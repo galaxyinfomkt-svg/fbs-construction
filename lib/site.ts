@@ -12,6 +12,8 @@ export const site = {
   phone: '(774) 285-6562',
   phoneRaw: '+17742856562',
   email: 'fbsconstruction@hotmail.com',
+  // Domain mailbox used in the SMS (A2P) registration: must stay visible on the website.
+  officeEmail: 'info@fbsconstructioninc.com',
   // Massachusetts credentials — must appear in the footer and on the About page.
   licenses: {
     cslLabel: 'MA Construction Supervisor License',
@@ -27,7 +29,8 @@ export const site = {
     regionName: 'Massachusetts',
     postalCode: '01588',
     country: 'US',
-    street: '',
+    // Principal office in the Massachusetts corporate registry.
+    street: '101 Church St, Suite 4',
   },
   geo: {
     // Whitinsville, MA approximate coordinates

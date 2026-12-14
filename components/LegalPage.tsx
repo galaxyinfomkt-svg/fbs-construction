@@ -17,13 +17,13 @@ export function LegalPage({ title, subtitle, children }: { title: string; subtit
           {children}
           <Block title="Contact us">
             <p>
-              {site.legalName}
+              FBS Construction, Inc.
               <br />
-              {site.address.city}, {site.address.region} {site.address.postalCode}
+              {site.address.street}, {site.address.city}, {site.address.region} {site.address.postalCode}
               <br />
               Phone: <a className="font-semibold text-ink underline" href={`tel:${site.phoneRaw}`}>{site.phone}</a>
               <br />
-              Email: <a className="font-semibold text-ink underline" href={`mailto:${site.email}`}>{site.email}</a>
+              Email: <a className="font-semibold text-ink underline" href={`mailto:${site.email}`}>{site.email}</a> or <a className="font-semibold text-ink underline" href={`mailto:${site.officeEmail}`}>{site.officeEmail}</a>
             </p>
             <p>
               <A href="/privacy">Privacy Policy</A> · <A href="/terms">Terms &amp; Conditions</A> · <A href="/sms-terms">SMS Terms</A>

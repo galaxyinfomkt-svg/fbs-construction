@@ -31,7 +31,7 @@ export default function PrivacyPage() {
       </Block>
       <Block title="4. Text messages (SMS)" id="sms">
         <p>We send text messages only to people who agreed to receive them. Agreeing is optional and is never a condition of getting an estimate or hiring us. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Details are in our <A href="/sms-terms">SMS Terms</A>.</p>
-        <p className="rounded-card border border-line bg-paper p-5 font-semibold text-ink">Mobile information will not be shared with third parties or affiliates for marketing or promotional purposes. Text messaging opt-in data and consent will not be shared with any third parties, except the providers that deliver our messages for us.</p>
+        <p className="rounded-card border border-line bg-paper p-5 font-semibold text-ink">Mobile information will not be shared with any third parties for marketing or promotional purposes. Text messaging opt-in data and consent will not be shared with any third parties, except the providers that deliver our messages for us.</p>
       </Block>
       <Block title="5. Who can see your information">
         <p>We do not sell or rent your personal information. We share it only with:</p>

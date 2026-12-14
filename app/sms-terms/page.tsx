@@ -34,11 +34,11 @@ export default function SmsTermsPage() {
         <List items={[
           <>Reply <strong>STOP</strong> to any message to opt out. You will get one confirmation and no further texts.</>,
           <>Reply <strong>START</strong> to opt back in.</>,
-          <>Reply <strong>HELP</strong>, call (774) 285-6562 or email fbsconstruction@hotmail.com for help.</>,
+          <>Reply <strong>HELP</strong>, call (774) 285-6562 or email info@fbsconstructioninc.com for help.</>,
         ]} />
       </Block>
       <Block title="6. Your mobile information">
-        <p className="rounded-card border border-line bg-paper p-5 font-semibold text-ink">Mobile information will not be shared with third parties or affiliates for marketing or promotional purposes. Text messaging opt-in data and consent will not be shared with any third parties, except the providers that deliver our messages for us.</p>
+        <p className="rounded-card border border-line bg-paper p-5 font-semibold text-ink">Mobile information will not be shared with any third parties for marketing or promotional purposes. Text messaging opt-in data and consent will not be shared with any third parties, except the providers that deliver our messages for us.</p>
         <p>Read the full <A href="/privacy">Privacy Policy</A>.</p>
       </Block>
       <Block title="7. Message examples">

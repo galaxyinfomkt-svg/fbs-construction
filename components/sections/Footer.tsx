@@ -104,13 +104,22 @@ export function Footer() {
               </a>
             </li>
             <li>
-              <a href={`mailto:${site.email}`} className="flex items-center gap-2.5 hover:text-gold">
-                <MailIcon className="h-4 w-4 text-gold" /> {site.email}
+              <a href={`mailto:${site.email}`} className="flex items-center gap-2.5 text-[0.8rem] hover:text-gold">
+                <MailIcon className="h-4 w-4 shrink-0 text-gold" /> {site.email}
+              </a>
+            </li>
+            <li>
+              <a href={`mailto:${site.officeEmail}`} className="flex items-center gap-2.5 text-[0.8rem] hover:text-gold">
+                <MailIcon className="h-4 w-4 shrink-0 text-gold" /> {site.officeEmail}
               </a>
             </li>
             <li className="flex items-start gap-2.5">
               <PinIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
-              {site.address.city}, {site.address.region} · New England
+              <span>
+                {site.address.street}
+                <br />
+                {site.address.city}, {site.address.region} {site.address.postalCode}
+              </span>
             </li>
           </ul>
           <p className="mt-4 text-xs">{site.hoursLabel}</p>
