@@ -21,8 +21,8 @@ export default function SmsTermsPage() {
         <p>FBS Construction Inc, a home addition and remodeling contractor in Whitinsville, Massachusetts (MA CSL CS-117744, HIC 179686).</p>
       </Block>
       <Block title="2. How you opt in">
-        <p>You opt in through the <strong>chat on this page</strong>: open the chat button in the corner of the screen, enter your name and mobile number, agree to receive text messages, and send your message.</p>
-        <p>This is the only way to opt in. Filling out our estimate form or calling us does not sign you up for text messages. Consent is optional and is not a condition of any purchase.</p>
+        <p>You opt in through the <strong>chat on this page</strong>: open the chat button in the corner of the screen, enter your name and mobile number, check the box to agree to receive text messages, and press Send. The box is not checked in advance.</p>
+        <p>This is the only way to opt in. Filling out our estimate form or calling us does not sign you up for text messages. You can send your question without checking the box. Consent is optional and is not a condition of any purchase.</p>
       </Block>
       <Block title="3. What we send">
         <List items={['Replies to the questions you send us.', 'Estimate and appointment confirmations or changes.', 'Scheduling and progress updates for your project.']} />
