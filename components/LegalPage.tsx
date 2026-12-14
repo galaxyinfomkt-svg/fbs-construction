@@ -23,7 +23,7 @@ export function LegalPage({ title, subtitle, children }: { title: string; subtit
               <br />
               Phone: <a className="font-semibold text-ink underline" href={`tel:${site.phoneRaw}`}>{site.phone}</a>
               <br />
-              Email: <a className="font-semibold text-ink underline" href={`mailto:${site.email}`}>{site.email}</a> or <a className="font-semibold text-ink underline" href={`mailto:${site.officeEmail}`}>{site.officeEmail}</a>
+              Email: <a className="font-semibold text-ink underline" href={`mailto:${site.email}`}>{site.email}</a>
             </p>
             <p>
               <A href="/privacy">Privacy Policy</A> · <A href="/terms">Terms &amp; Conditions</A> · <A href="/sms-terms">SMS Terms</A>

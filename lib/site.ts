@@ -11,9 +11,7 @@ export const site = {
   // Contact
   phone: '(774) 285-6562',
   phoneRaw: '+17742856562',
-  email: 'fbsconstruction@hotmail.com',
-  // Domain mailbox used in the SMS (A2P) registration: must stay visible on the website.
-  officeEmail: 'info@fbsconstructioninc.com',
+  email: 'info@fbsconstructioninc.com', // also the mailbox used in the SMS (A2P) registration
   // Massachusetts credentials — must appear in the footer and on the About page.
   licenses: {
     cslLabel: 'MA Construction Supervisor License',

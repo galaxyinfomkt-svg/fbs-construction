@@ -108,11 +108,6 @@ export function Footer() {
                 <MailIcon className="h-4 w-4 shrink-0 text-gold" /> {site.email}
               </a>
             </li>
-            <li>
-              <a href={`mailto:${site.officeEmail}`} className="flex items-center gap-2.5 text-[0.8rem] hover:text-gold">
-                <MailIcon className="h-4 w-4 shrink-0 text-gold" /> {site.officeEmail}
-              </a>
-            </li>
             <li className="flex items-start gap-2.5">
               <PinIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
               <span>
