@@ -1,6 +1,6 @@
-import Link from 'next/link';
 import { site } from '@/lib/site';
-import { PhoneIcon, ArrowRightIcon } from './icons';
+import { OpenChatButton } from './OpenChatButton';
+import { PhoneIcon } from './icons';
 
 export function MobileCta() {
   return (
@@ -12,13 +12,10 @@ export function MobileCta() {
         <PhoneIcon className="h-4 w-4" />
         Call Now
       </a>
-      <Link
-        href="/contact"
-        className="flex items-center justify-center gap-2 bg-gold py-3.5 text-sm font-bold uppercase tracking-wide text-charcoal"
-      >
+      {/* Right padding: the chat bubble sits over this corner. */}
+      <OpenChatButton className="flex items-center justify-center bg-gold py-3.5 pr-16 text-sm font-bold uppercase tracking-wide text-charcoal">
         Free Quote
-        <ArrowRightIcon className="h-4 w-4" />
-      </Link>
+      </OpenChatButton>
     </div>
   );
 }

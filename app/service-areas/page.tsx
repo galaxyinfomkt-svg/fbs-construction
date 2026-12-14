@@ -32,8 +32,7 @@ export default function ServiceAreasPage() {
 
       <QuoteSection
         title="Not sure if we cover your street?"
-        text="Send the form or call. If your town is on this page, we are already working there."
-        instance="areas"
+        text="Send us a message or call. If your town is on this page, we are already working there."
       />
 
       {regions.map((group) => (

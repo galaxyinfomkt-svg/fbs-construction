@@ -70,8 +70,7 @@ export default function ProjectsPage() {
 
       <QuoteSection
         title="Want something like one of these?"
-        text="Send the form or call. We will come out, look at the house and put a real number in writing."
-        instance="projects"
+        text="Send us a message or call. We will come out, look at the house and put a real number in writing."
       />
 
       <section className="bg-white py-20 font-geist sm:py-24">

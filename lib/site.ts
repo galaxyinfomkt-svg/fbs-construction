@@ -546,7 +546,7 @@ export const faqs: Faq[] = [
   {
     question: 'Do you offer free estimates on additions and remodeling?',
     answer:
-      'Yes — free and with no obligation. Call (774) 285-6562 or send your project details through the form and we will schedule a visit, walk the space with you and put a clear, itemized price in writing.',
+      'Yes — free and with no obligation. Call (774) 285-6562 or send your project details through the website chat and we will schedule a visit, walk the space with you and put a clear, itemized price in writing.',
   },
   {
     question: 'Can you remodel in the winter in Massachusetts?',

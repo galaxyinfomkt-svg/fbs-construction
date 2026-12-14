@@ -1,18 +1,16 @@
 import { PhoneIcon, CheckCircleIcon } from '@phosphor-icons/react/ssr';
 import { site } from '@/lib/site';
 import { quote } from '@/lib/home';
-import { LeadForm } from '@/components/LeadForm';
+import { QuoteActions } from '@/components/QuoteActions';
 
 type QuoteSectionProps = {
   /** City and service pages pass their own heading and lead-in. */
   title?: string;
   text?: string;
-  /** Each page needs its own iframe id when the form appears more than once. */
-  instance?: string;
 };
 
-// The form, directly under the hero. The hero's main button scrolls here.
-export function QuoteSection({ title, text, instance = 'top' }: QuoteSectionProps = {}) {
+// Chat and call buttons, directly under the hero. The hero's main button scrolls here.
+export function QuoteSection({ title, text }: QuoteSectionProps = {}) {
   return (
     <section id="estimate" className="scroll-mt-28 bg-ink pb-20 font-geist text-white sm:pb-28">
       <div className="container-x grid gap-10 lg:grid-cols-12 lg:gap-14">
@@ -39,7 +37,7 @@ export function QuoteSection({ title, text, instance = 'top' }: QuoteSectionProp
         </div>
         <div className="lg:col-span-7">
           <div className="mx-auto max-w-[36rem]">
-            <LeadForm instance={instance} />
+            <QuoteActions />
           </div>
         </div>
       </div>

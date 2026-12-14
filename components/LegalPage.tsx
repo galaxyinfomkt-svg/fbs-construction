@@ -3,14 +3,14 @@ import { PageHero } from './PageHero';
 import { site } from '@/lib/site';
 
 // Shared shell for /privacy, /terms and /sms-terms.
-// Keep showForm={false}: carriers want a single SMS opt-in (the chat widget) on
+// Carriers want a single SMS opt-in (the chat widget) on
 // the page they review, so no phone-collecting form may appear on these pages.
 export const LEGAL_UPDATED = 'December 14, 2026';
 
 export function LegalPage({ title, subtitle, children }: { title: string; subtitle: string; children: React.ReactNode }) {
   return (
     <>
-      <PageHero title={title} subtitle={subtitle} crumbs={[{ label: 'Home', href: '/' }, { label: title }]} showCtas={false} showForm={false} />
+      <PageHero title={title} subtitle={subtitle} crumbs={[{ label: 'Home', href: '/' }, { label: title }]} showCtas={false} />
       <section className="bg-white py-14 md:py-20">
         <div className="mx-auto max-w-3xl space-y-10 px-5 text-base leading-relaxed text-ink-muted">
           <p className="text-sm">Last updated: {LEGAL_UPDATED}</p>

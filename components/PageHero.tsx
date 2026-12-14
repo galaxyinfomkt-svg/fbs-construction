@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { site } from '@/lib/site';
 import { PhoneIcon, ArrowRightIcon, ShieldIcon } from './icons';
-import { LeadForm } from './LeadForm';
+import { OpenChatButton } from './OpenChatButton';
 
 type Crumb = { label: string; href?: string };
 
@@ -13,7 +13,6 @@ export function PageHero({
   imageAlt,
   crumbs,
   showCtas = true,
-  showForm = true,
 }: {
   title: string;
   subtitle?: string;
@@ -23,7 +22,6 @@ export function PageHero({
   imageAlt?: string;
   crumbs: Crumb[];
   showCtas?: boolean;
-  showForm?: boolean;
 }) {
   return (
     <section className="relative overflow-hidden bg-charcoal pt-32 pb-16 md:pt-40 md:pb-20">
@@ -46,9 +44,7 @@ export function PageHero({
       <div className="absolute inset-0 bg-gradient-to-t from-charcoal to-transparent" />
 
       <div
-        className={`container-x relative z-10 grid items-center gap-10 ${
-          showForm ? 'lg:grid-cols-[1fr_27rem]' : ''
-        }`}
+        className="container-x relative z-10"
       >
         <div>
           <nav aria-label="Breadcrumb" className="mb-4 animate-fadeUp">
@@ -86,17 +82,10 @@ export function PageHero({
               className="mt-7 flex flex-col gap-3 sm:flex-row animate-fadeUp"
               style={{ animationDelay: '240ms' }}
             >
-              {showForm ? (
-                <a href="#get-estimate" className="btn-primary shine">
-                  Get Free Estimate
-                  <ArrowRightIcon className="h-5 w-5" />
-                </a>
-              ) : (
-                <Link href="/contact" className="btn-primary shine">
-                  Get Free Estimate
-                  <ArrowRightIcon className="h-5 w-5" />
-                </Link>
-              )}
+              <OpenChatButton className="btn-primary shine">
+                Get Free Estimate
+                <ArrowRightIcon className="h-5 w-5" />
+              </OpenChatButton>
               <a href={`tel:${site.phoneRaw}`} className="btn-outline">
                 <PhoneIcon className="h-5 w-5" />
                 {site.phone}
@@ -113,33 +102,6 @@ export function PageHero({
             </p>
           )}
         </div>
-
-        {showForm && (
-          <div
-            id="get-estimate"
-            className="animate-fadeUp scroll-mt-32"
-            style={{ animationDelay: '200ms' }}
-          >
-            <div className="relative">
-              <div
-                className="absolute -inset-1 -z-10 rounded-3xl bg-gradient-to-br from-gold/40 to-gold/0 blur-xl"
-                aria-hidden
-              />
-              <div className="rounded-2xl border border-white/15 bg-white/95 p-5 shadow-2xl backdrop-blur-md sm:p-6">
-                <h2 className="font-display text-xl font-bold uppercase tracking-tight text-charcoal">
-                  Get Your Free Estimate
-                </h2>
-                <div className="mt-3">
-                  <LeadForm />
-                </div>
-                <p className="mt-2 flex items-center justify-center gap-1.5 text-center text-[11px] text-gray-400">
-                  <ShieldIcon className="h-3.5 w-3.5" />
-                  Licensed &amp; insured · Your info stays private
-                </p>
-              </div>
-            </div>
-          </div>
-        )}
       </div>
     </section>
   );

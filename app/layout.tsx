@@ -6,7 +6,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { TopBar } from '@/components/TopBar';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/sections/Footer';
-import { FloatingPhone } from '@/components/FloatingPhone';
+import { ChatWidget } from '@/components/ChatWidget';
 import { MobileCta } from '@/components/MobileCta';
 
 const inter = Inter({
@@ -101,11 +101,11 @@ export default function RootLayout({
       <body className="font-sans antialiased">
         <TopBar />
         <Header />
-        <main className="pb-14 lg:pb-0">{children}</main>
+        <main className="overflow-x-clip pb-14 lg:pb-0">{children}</main>
         <Footer />
-        <FloatingPhone />
         <MobileCta />
         <JsonLd />
+        <ChatWidget />
         {/* Bee Pro Hub External Tracking: page views + attribution */}
         <script
           id="bph-external-tracking"

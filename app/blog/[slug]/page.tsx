@@ -101,8 +101,7 @@ export default async function BlogPostPage({ params }: Params) {
 
       <QuoteSection
         title="Thinking about it for your house?"
-        text="Send the form or call. We will look at the house and tell you what it actually involves."
-        instance={`post-${post.slug}`}
+        text="Send us a message or call. We will look at the house and tell you what it actually involves."
       />
 
       {/* Hero image */}

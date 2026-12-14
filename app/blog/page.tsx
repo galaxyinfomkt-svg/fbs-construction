@@ -78,8 +78,7 @@ export default function BlogIndexPage() {
 
       <QuoteSection
         title="Rather just ask us?"
-        text="Send the form or call. No sales pitch — we will tell you what your project involves."
-        instance="blog"
+        text="Send us a message or call. No sales pitch — we will tell you what your project involves."
       />
 
       {/* Lead post */}
