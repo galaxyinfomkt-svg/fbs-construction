@@ -18,6 +18,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site.url}/projects`, lastModified: homeModified, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${site.url}/blog`, lastModified: homeModified, changeFrequency: 'weekly', priority: 0.7 },
     { url: `${site.url}/contact`, lastModified, changeFrequency: 'yearly', priority: 0.8 },
+    { url: `${site.url}/privacy`, lastModified: new Date('2026-12-14'), changeFrequency: 'yearly', priority: 0.2 },
+    { url: `${site.url}/terms`, lastModified: new Date('2026-12-14'), changeFrequency: 'yearly', priority: 0.2 },
+    { url: `${site.url}/sms-terms`, lastModified: new Date('2026-12-14'), changeFrequency: 'yearly', priority: 0.2 },
   ];
 
   // Project case studies and blog posts, added 20/11/2026.

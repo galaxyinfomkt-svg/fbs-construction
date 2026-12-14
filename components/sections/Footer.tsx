@@ -150,6 +150,11 @@ export function Footer() {
           <p>
             © {year} {site.name}. All rights reserved. {site.licenses.combined} · Fully insured.
           </p>
+          <p className="flex flex-wrap justify-center gap-x-4 gap-y-1">
+            <Link href="/privacy" className="underline underline-offset-2 hover:text-gold">Privacy Policy</Link>
+            <Link href="/terms" className="underline underline-offset-2 hover:text-gold">Terms &amp; Conditions</Link>
+            <Link href="/sms-terms" className="underline underline-offset-2 hover:text-gold">SMS Terms</Link>
+          </p>
           <p>
             Website by{' '}
             <a

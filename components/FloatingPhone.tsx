@@ -1,7 +1,13 @@
+'use client';
+
+import { usePathname } from 'next/navigation';
 import { site } from '@/lib/site';
 import { PhoneIcon } from './icons';
 
 export function FloatingPhone() {
+  // The chat button sits in the same corner on /sms-terms.
+  const onSmsPage = usePathname() === '/sms-terms';
+  if (onSmsPage) return null;
   return (
     <a
       href={`tel:${site.phoneRaw}`}
