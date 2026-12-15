@@ -8,6 +8,7 @@ import { Header } from '@/components/Header';
 import { Footer } from '@/components/sections/Footer';
 import { ChatWidget } from '@/components/ChatWidget';
 import { MobileCta } from '@/components/MobileCta';
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 
 const inter = Inter({
   subsets: ['latin'],
@@ -113,6 +114,7 @@ export default function RootLayout({
           data-tracking-id="tk_a9384347a0604263ae1eaa4ffe413bae"
           defer
         />
+      <GoogleAnalytics />
       </body>
     </html>
   );
