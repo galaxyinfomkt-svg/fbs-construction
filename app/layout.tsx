@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { Inter, Oswald } from 'next/font/google';
+import Script from 'next/script';
 import './globals.css';
 import { site } from '@/lib/site';
 import { JsonLd } from '@/components/JsonLd';
@@ -113,6 +114,12 @@ export default function RootLayout({
           src="https://link.msgsndr.com/js/external-tracking.js"
           data-tracking-id="tk_a9384347a0604263ae1eaa4ffe413bae"
           defer
+        />
+        <Script
+          src="https://widgets.leadconnectorhq.com/loader.js"
+          data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
+          data-widget-id="6b22cfbab7382b3c10fbbce8"
+          strategy="afterInteractive"
         />
       <GoogleAnalytics />
       </body>
