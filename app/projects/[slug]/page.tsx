@@ -91,7 +91,8 @@ export default async function ProjectPage({ params }: Params) {
 
       <QuoteSection
         title="Free quote on work like this"
-        text={`This job ran ${project.duration.toLowerCase()}. Send us a message or call and we will come look at yours.`}
+        text={`This job ran ${project.duration.toLowerCase()}. Send the form or call and we will come look at yours.`}
+        instance={`project-${project.slug}`}
       />
 
       {/* Spec strip */}

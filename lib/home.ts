@@ -56,7 +56,7 @@ export const quote = {
   title: 'Get a free quote',
   text: 'Tell us what you want to build. We call you back, set up a visit and put an itemized price in writing.',
   steps: [
-    'Message us in the chat or call',
+    'Send the form or call us',
     'We visit and measure the space',
     'You get a written, itemized price',
   ],
@@ -268,5 +268,5 @@ export const hoursText = [
 
 export const finalCta = {
   title: 'Tell us what the house needs',
-  text: 'A free visit, a written price and a licensed crew. Call or message us in the chat and we will take it from there.',
+  text: 'A free visit, a written price and a licensed crew. Call or send the form and we will take it from there.',
 };

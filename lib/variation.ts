@@ -151,7 +151,7 @@ export function sectionTitle(section: SectionName, ...keys: string[]): string {
 export const CTA_LINES = [
   'Tell us what the house needs and we will come look at it.',
   'A free visit, a written price, and a licensed crew.',
-  'Message us in the chat and we will call you back to set up a visit.',
+  'Send the form and we will call you back to set up a visit.',
   'No phone quotes. We measure first, then put a price in writing.',
   'We will walk the space with you before anyone talks about money.',
 ] as const;

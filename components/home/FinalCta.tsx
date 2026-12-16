@@ -1,9 +1,9 @@
 import { PhoneIcon, EnvelopeSimpleIcon, ClockIcon, CertificateIcon } from '@phosphor-icons/react/ssr';
 import { site } from '@/lib/site';
 import { finalCta, hoursText } from '@/lib/home';
-import { QuoteActions } from '@/components/QuoteActions';
+import { LeadForm } from '@/components/LeadForm';
 
-// Closing block: chat and call buttons at the end of the page, phone and contact details beside it.
+// Closing block: second form at the end of the page, phone and contact details beside it.
 export function FinalCta() {
   return (
     <section id="quote-bottom" className="scroll-mt-28 bg-ink py-20 font-geist text-white sm:py-28">
@@ -51,7 +51,7 @@ export function FinalCta() {
         </div>
         <div className="lg:col-span-7">
           <div className="mx-auto max-w-[36rem]">
-            <QuoteActions />
+            <LeadForm instance="bottom" />
           </div>
         </div>
       </div>

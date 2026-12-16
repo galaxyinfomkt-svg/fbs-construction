@@ -1,20 +1,21 @@
+import Link from 'next/link';
 import { site } from '@/lib/site';
-import { QuoteActions } from '../QuoteActions';
-import { PhoneIcon, MailIcon, PinIcon, ClockIcon } from '../icons';
+import { ContactForm } from '../ContactForm';
+import { PhoneIcon, MailIcon, PinIcon, ClockIcon, ArrowRightIcon } from '../icons';
 import { Reveal } from '../Reveal';
 
-export function Contact() {
+export function Contact({ showForm = true }: { showForm?: boolean }) {
   return (
     <section id="contact" className="bg-white py-24 lg:py-32">
       <div
-        className={`container-x grid gap-12 lg:gap-16 lg:grid-cols-2`}
+        className={`container-x grid gap-12 lg:gap-16 ${showForm ? 'lg:grid-cols-2' : 'lg:grid-cols-1'}`}
       >
         <Reveal variant="left">
           <span className="eyebrow">Get In Touch</span>
           <h2 className="section-title mt-4">Let&apos;s Build Something Great</h2>
           <p className="mt-5 text-lg text-gray-600">
             Ready to transform your home? Request a free, no-obligation estimate today. Call us or
-            send us a message in the chat and we&apos;ll get right back to you.
+            fill out the form and we&apos;ll get right back to you.
           </p>
 
           <div className="mt-10 space-y-6">
@@ -35,11 +36,24 @@ export function Contact() {
             <p className="mt-2 text-sm text-gray-600">{site.localTowns.join(' · ')} and surrounding towns across Massachusetts, Rhode Island, Connecticut, New Hampshire, Vermont &amp; Maine.</p>
           </div>
 
+          {!showForm && (
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a href="#get-estimate" className="btn-primary shine">
+                Get Your Free Estimate
+                <ArrowRightIcon className="h-5 w-5" />
+              </a>
+              <Link href="/contact" className="btn-dark">
+                Contact Page
+              </Link>
+            </div>
+          )}
         </Reveal>
 
-        <Reveal variant="right">
-          <QuoteActions />
-        </Reveal>
+        {showForm && (
+          <Reveal variant="right">
+            <ContactForm />
+          </Reveal>
+        )}
       </div>
     </section>
   );

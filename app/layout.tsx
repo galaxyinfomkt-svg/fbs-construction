@@ -6,7 +6,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { TopBar } from '@/components/TopBar';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/sections/Footer';
-import { ChatWidget } from '@/components/ChatWidget';
+import { FloatingPhone } from '@/components/FloatingPhone';
 import { MobileCta } from '@/components/MobileCta';
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 
@@ -104,9 +104,9 @@ export default function RootLayout({
         <Header />
         <main className="overflow-x-clip pb-14 lg:pb-0">{children}</main>
         <Footer />
+        <FloatingPhone />
         <MobileCta />
         <JsonLd />
-        <ChatWidget />
         {/* Bee Pro Hub External Tracking: page views + attribution */}
         <script
           id="bph-external-tracking"
