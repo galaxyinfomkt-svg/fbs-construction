@@ -47,7 +47,7 @@ export function Gallery() {
           <span className="eyebrow">Our Work</span>
           <h2 className="section-title mt-4">Recent Projects &amp; Transformations</h2>
           <p className="mt-5 text-lg text-gray-600">
-            Real homes across Massachusetts and New England. Tap any photo to take a closer look.
+            Real homes across Massachusetts. Tap any photo to take a closer look.
           </p>
         </Reveal>
 

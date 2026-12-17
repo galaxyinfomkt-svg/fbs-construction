@@ -55,14 +55,7 @@ export const site = {
     value: '5.0',
     count: 27,
   },
-  serviceAreas: [
-    'Massachusetts',
-    'Rhode Island',
-    'Connecticut',
-    'New Hampshire',
-    'Vermont',
-    'Maine',
-  ],
+  serviceAreas: ['Massachusetts'],
   localTowns: [
     'Whitinsville',
     'Northbridge',
@@ -542,7 +535,7 @@ export const faqs: Faq[] = [
   {
     question: 'What areas does FBS Construction serve?',
     answer:
-      'We are based in Whitinsville, Massachusetts and work throughout Worcester County — including Northbridge, Uxbridge, Sutton, Douglas, Millbury, Grafton and Worcester — plus surrounding towns in Massachusetts and New England.',
+      'We are based in Whitinsville, Massachusetts and work throughout Worcester County — including Northbridge, Uxbridge, Sutton, Douglas, Millbury, Grafton and Worcester — plus surrounding towns across Massachusetts.',
   },
   {
     question: 'Do you offer free estimates on additions and remodeling?',

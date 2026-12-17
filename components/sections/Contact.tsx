@@ -24,7 +24,7 @@ export function Contact({ showForm = true }: { showForm?: boolean }) {
             <ContactRow
               icon={PinIcon}
               label="Service Area"
-              value={`${site.address.city}, ${site.address.region} — serving all of New England`}
+              value={`${site.address.city}, ${site.address.region} — serving Worcester County, MA`}
             />
             <ContactRow icon={ClockIcon} label="Business Hours" value={site.hoursLabel} />
           </div>
@@ -33,7 +33,7 @@ export function Contact({ showForm = true }: { showForm?: boolean }) {
             <p className="text-sm font-bold uppercase tracking-wide text-gold-dark">
               Proudly Serving
             </p>
-            <p className="mt-2 text-sm text-gray-600">{site.localTowns.join(' · ')} and surrounding towns across Massachusetts, Rhode Island, Connecticut, New Hampshire, Vermont &amp; Maine.</p>
+            <p className="mt-2 text-sm text-gray-600">{site.localTowns.join(' · ')} and surrounding towns across Massachusetts.</p>
           </div>
 
           {!showForm && (

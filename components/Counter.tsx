@@ -12,7 +12,7 @@ type CounterProps = {
 
 export function Counter({ value, suffix = '', prefix = '', duration = 1800, className }: CounterProps) {
   const ref = useRef<HTMLSpanElement | null>(null);
-  const [display, setDisplay] = useState(0);
+  const [display, setDisplay] = useState(value);
   const started = useRef(false);
 
   useEffect(() => {
@@ -22,6 +22,7 @@ export function Counter({ value, suffix = '', prefix = '', duration = 1800, clas
       ([entry]) => {
         if (entry.isIntersecting && !started.current) {
           started.current = true;
+          setDisplay(0);
           const start = performance.now();
           const tick = (now: number) => {
             const progress = Math.min((now - start) / duration, 1);

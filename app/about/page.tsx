@@ -8,9 +8,9 @@ import { Reviews } from '@/components/sections/Reviews';
 import { CtaBanner } from '@/components/sections/CtaBanner';
 
 export const metadata: Metadata = {
-  title: 'About Us | Trusted Exterior Contractor in MA',
+  title: 'About Us | Additions & Remodeling in MA',
   description:
-    'Learn about FBS Construction Inc — a licensed, bonded and insured home exterior contractor with 15+ years of experience serving Massachusetts and New England.',
+    'Learn about FBS Construction Inc — a licensed and insured Massachusetts contractor for home additions, remodeling, siding and decks, serving Worcester County and nearby towns.',
   alternates: { canonical: '/about' },
 };
 
@@ -19,9 +19,9 @@ export default function AboutPage() {
     <>
       <PageHero
         title="About FBS Construction"
-        subtitle="New England's trusted home exterior experts — 15+ years of craftsmanship, thousands of happy homeowners."
+        subtitle="Home additions, remodeling and exteriors from Whitinsville, MA — 15+ years of craftsmanship."
         image="/images/about-deck-white.webp"
-        imageAlt="FBS Construction completed home exterior project in New England"
+        imageAlt="FBS Construction completed home exterior project in Massachusetts"
         crumbs={[{ label: 'Home', href: '/' }, { label: 'About' }]}
       />
       <About />

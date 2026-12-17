@@ -4,9 +4,9 @@ import { Contact } from '@/components/sections/Contact';
 import { Faq } from '@/components/sections/Faq';
 
 export const metadata: Metadata = {
-  title: 'Contact Us | Free Estimate in MA & New England',
+  title: 'Contact Us | Free Estimate in Whitinsville, MA',
   description:
-    'Contact FBS Construction Inc for a free, no-obligation estimate on siding, windows, doors or decks. Call (774) 285-6562 or request a quote online.',
+    'Contact FBS Construction Inc for a free, no-obligation estimate on home additions, remodeling, siding or decks. Call (774) 285-6562 or request a quote online.',
   alternates: { canonical: '/contact' },
 };
 

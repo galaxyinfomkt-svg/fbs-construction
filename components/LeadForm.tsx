@@ -20,6 +20,7 @@ export function LeadForm({ className, instance }: { className?: string; instance
         style={{ width: '100%', minHeight: 480, border: 'none', borderRadius: 8, background: 'transparent' }}
         allowTransparency
         id={iframeId}
+        loading="lazy"
         data-layout="{'id':'INLINE'}"
         data-trigger-type="alwaysShow"
         data-trigger-value=""
@@ -33,7 +34,7 @@ export function LeadForm({ className, instance }: { className?: string; instance
         data-form-id={FORM_ID}
         title="Free Estimate Request Form"
       />
-      <Script src="https://link.msgsndr.com/js/form_embed.js" strategy="afterInteractive" />
+      <Script src="https://link.msgsndr.com/js/form_embed.js" strategy="lazyOnload" />
     </div>
   );
 }

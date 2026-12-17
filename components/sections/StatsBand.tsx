@@ -4,7 +4,7 @@ import { Counter } from '../Counter';
 const stats = [
   { value: 15, suffix: '+', label: 'Years of Experience' },
   { value: 8, suffix: '', label: 'Worcester County Towns' },
-  { value: 6, suffix: '', label: 'New England States Served' },
+  { value: 111, suffix: '', label: 'Massachusetts Towns Served' },
   { value: 100, suffix: '%', label: 'Satisfaction Guarantee' },
 ];
 
