@@ -36,6 +36,95 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: 'second-story-addition-over-garage',
+    title: 'Second-story addition over a two-car garage in Groton, MA',
+    summary:
+      'A new second story built over an existing garage: framed, sheathed and wrapped through the winter, then finished with matching siding, a hallway, bedrooms, a walk-in closet and a laundry room.',
+    category: 'Home addition',
+    area: 'Groton, MA',
+    duration: 'Framed and closed in during winter',
+    service: 'home-additions',
+    photos: [
+      {
+        src: '/images/work/second-story-addition-over-garage-construction-groton-ma.webp',
+        alt: 'Second-story addition under construction above a two-car garage in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-zip-sheathing-winter-groton-ma.webp',
+        alt: 'Second-story addition sheathed with ZIP System panels in winter in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-house-wrap-groton-ma.webp',
+        alt: 'Second-story addition with sheathing and house wrap in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-wall-opening-framing-groton-ma.webp',
+        alt: 'Framed wall opening connecting the new addition to the home in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-hallway-drywall-groton-ma.webp',
+        alt: 'Hallway with new drywall during a second-story addition in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-over-garage-finished-groton-ma.webp',
+        alt: 'Finished second-story addition over a garage with new siding in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-garage-exterior-groton-ma.webp',
+        alt: 'Garage with a new second-story addition and matching siding in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-dormer-siding-groton-ma.webp',
+        alt: 'Second-story addition with matching siding and windows in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-hallway-groton-ma.webp',
+        alt: 'New hallway with recessed lighting in a second-story addition in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-built-in-shelves-hallway-groton-ma.webp',
+        alt: 'Hallway with built-in shelves and cabinets in a new addition in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-built-in-cabinet-groton-ma.webp',
+        alt: 'Custom built-in shelves and cabinet in a second-story addition in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-bedroom-ceiling-fan-groton-ma.webp',
+        alt: 'New bedroom with ceiling fan and carpet in a second-story addition in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-bedroom-closets-groton-ma.webp',
+        alt: 'Bedroom with double closet doors and built-in nook in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-walk-in-closet-groton-ma.webp',
+        alt: 'Walk-in closet with shelving in a new second-story addition in Groton, MA',
+      },
+      {
+        src: '/images/work/second-story-addition-laundry-room-groton-ma.webp',
+        alt: 'New laundry room with shelving in a second-story addition in Groton, MA',
+      },
+    ],
+    brief:
+      'The home needed more bedrooms and laundry space without giving up yard. Building up over the garage added a full floor of living space on the existing footprint.',
+    work: [
+      'Framed the new second story over the garage and opened the wall that connects the addition to the existing home.',
+      'Sheathed the addition with ZIP System panels and house wrap so it was weather-tight through the winter.',
+      'Finished the interior: hallway drywall and recessed lighting, new doors, bedrooms with closets and a ceiling fan, and a walk-in closet.',
+      'Built custom shelving and cabinet nooks in the hallway, and finished a laundry room with a tile floor and baseboard heat.',
+      'Matched the exterior siding and windows to the existing house so the addition reads as original.',
+    ],
+    specs: [
+      { label: 'Project type', value: 'Second-story addition' },
+      { label: 'Location', value: 'Groton, MA' },
+      { label: 'Rooms added', value: 'Bedrooms, walk-in closet, hallway, laundry room' },
+      { label: 'Sheathing', value: 'ZIP System panels with house wrap' },
+    ],
+    outcome:
+      'A full floor of new living space on the existing footprint, with siding and windows that match the rest of the home.',
+  },
+  {
     slug: 'gray-siding-full-exterior-renovation',
     title: 'Full exterior renovation in warm gray with black shutters',
     summary:
