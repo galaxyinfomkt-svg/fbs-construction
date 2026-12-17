@@ -132,6 +132,22 @@ export default async function PortfolioJobPage({ params }: Params) {
         </div>
       </section>
 
+      {job.video && (
+        <section className="bg-white pb-20 font-geist">
+          <div className="container-x">
+            <h2 className="text-3xl font-semibold tracking-[-0.03em] text-ink sm:text-4xl">Walkthrough</h2>
+            <video
+              src={job.video}
+              controls
+              playsInline
+              preload="metadata"
+              aria-label={`Walkthrough video of ${job.title} in ${job.city}, MA`}
+              className="mt-8 max-h-[80vh] w-full rounded-card bg-ink"
+            />
+          </div>
+        </section>
+      )}
+
       {stages.map((st) => {
         const list = job.photos.filter((p) => p.stage === st);
         if (!list.length) return null;

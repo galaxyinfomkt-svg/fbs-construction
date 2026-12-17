@@ -15,6 +15,8 @@ export type PortfolioJob = {
   scope: string[];
   cover: string;
   coverAlt: string;
+  /** Silent walkthrough clip from the job site. */
+  video?: string;
   photos: PortfolioPhoto[];
 };
 
@@ -116,6 +118,83 @@ export const portfolio: PortfolioJob[] = [
         "stage": "After",
         "w": 2000,
         "h": 1500
+      },
+      {
+        "src": "/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-13.webp",
+        "alt": "Shed wall with bare sheathing before new siding in Billerica, MA",
+        "stage": "Before",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-14.webp",
+        "alt": "Shed with old panels before the siding work in Billerica, MA",
+        "stage": "Before",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-15.webp",
+        "alt": "Front of the shed before new siding in Billerica, MA",
+        "stage": "Before",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-16.webp",
+        "alt": "Shed corner and window before new siding in Billerica, MA",
+        "stage": "Before",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-17.webp",
+        "alt": "Front of the home finished in blue-gray siding in Billerica, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-18.webp",
+        "alt": "Side wall with new blue-gray siding and white trim in Billerica, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-19.webp",
+        "alt": "Rear entries and stairs with new siding in Billerica, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-20.webp",
+        "alt": "Rear elevation with new siding and white windows in Billerica, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-21.webp",
+        "alt": "Gable end with new blue-gray siding in Billerica, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-22.webp",
+        "alt": "Shed finished in blue-gray siding with white trim in Billerica, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-23.webp",
+        "alt": "Side of the finished shed with new siding in Billerica, MA",
+        "stage": "After",
+        "w": 768,
+        "h": 1024
       }
     ],
     "cover": "/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-05.webp",
@@ -225,6 +304,55 @@ export const portfolio: PortfolioJob[] = [
         "stage": "After",
         "w": 2000,
         "h": 1500
+      },
+      {
+        "src": "/images/portfolio/pepperell-sun-room-siding-and-windows/pepperell-sun-room-siding-and-windows-14.webp",
+        "alt": "Sun room framing open to the yard during the rebuild in Pepperell, MA",
+        "stage": "During",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/pepperell-sun-room-siding-and-windows/pepperell-sun-room-siding-and-windows-15.webp",
+        "alt": "New windows in the sun room before wall finishing in Pepperell, MA",
+        "stage": "During",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/pepperell-sun-room-siding-and-windows/pepperell-sun-room-siding-and-windows-16.webp",
+        "alt": "New windows in the wood paneled sun room in Pepperell, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/pepperell-sun-room-siding-and-windows/pepperell-sun-room-siding-and-windows-17.webp",
+        "alt": "Sliding door from the sun room to the deck in Pepperell, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/pepperell-sun-room-siding-and-windows/pepperell-sun-room-siding-and-windows-18.webp",
+        "alt": "Sun room sliding door with wood paneled walls in Pepperell, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/pepperell-sun-room-siding-and-windows/pepperell-sun-room-siding-and-windows-19.webp",
+        "alt": "Pair of new windows in the sun room in Pepperell, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/pepperell-sun-room-siding-and-windows/pepperell-sun-room-siding-and-windows-20.webp",
+        "alt": "Sun room with ceiling fan, new windows and flooring in Pepperell, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
       }
     ],
     "cover": "/images/portfolio/pepperell-sun-room-siding-and-windows/pepperell-sun-room-siding-and-windows-09.webp",
@@ -369,6 +497,41 @@ export const portfolio: PortfolioJob[] = [
         "stage": "After",
         "w": 1500,
         "h": 2000
+      },
+      {
+        "src": "/images/portfolio/groton-siding-windows-deck-and-front-porch/groton-siding-windows-deck-and-front-porch-19.webp",
+        "alt": "Old red-stained deck stairs before the replacement in Groton, MA",
+        "stage": "Before",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-siding-windows-deck-and-front-porch/groton-siding-windows-deck-and-front-porch-20.webp",
+        "alt": "Front of the home with new siding and portico in Groton, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-siding-windows-deck-and-front-porch/groton-siding-windows-deck-and-front-porch-21.webp",
+        "alt": "Covered area between the house and garage after the work in Groton, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-siding-windows-deck-and-front-porch/groton-siding-windows-deck-and-front-porch-22.webp",
+        "alt": "New bay window and siding during the window work in Groton, MA",
+        "stage": "During",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-siding-windows-deck-and-front-porch/groton-siding-windows-deck-and-front-porch-23.webp",
+        "alt": "Front entry portico during finishing in Groton, MA",
+        "stage": "During",
+        "w": 768,
+        "h": 1024
       }
     ],
     "cover": "/images/portfolio/groton-siding-windows-deck-and-front-porch/groton-siding-windows-deck-and-front-porch-09.webp",
@@ -376,15 +539,17 @@ export const portfolio: PortfolioJob[] = [
   },
   {
     "slug": "groton-home-renovation",
-    "title": "Siding and trim renovation with a new interior wall opening",
+    "title": "Second-story addition over the garage, from framing to finished rooms",
     "city": "Groton",
-    "category": "Home renovation",
-    "service": "interior-remodeling",
-    "summary": "New sage-green siding, fresh trim and black shutters outside, and an opened-up wall framed for a bigger interior space.",
+    "category": "Home addition",
+    "service": "home-additions",
+    "summary": "A new second story built over the garage, shown from winter framing to the finished hallway, bedrooms, walk-in closet and laundry room.",
     "scope": [
-      "Installed new siding and white trim.",
-      "Hung black shutters sized to the windows.",
-      "Opened and framed a tall interior wall for more open space."
+      "Framed and sheathed a new second story above the garage.",
+      "Opened the existing wall to connect the new space.",
+      "Finished drywall, recessed lighting, doors and carpet.",
+      "Built shelving, a walk-in closet and a laundry room.",
+      "Matched the siding, trim and shutters to the existing house."
     ],
     "photos": [
       {
@@ -442,8 +607,156 @@ export const portfolio: PortfolioJob[] = [
         "stage": "During",
         "w": 2000,
         "h": 1125
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-09.webp",
+        "alt": "Second story over the garage framed and sheathed in winter in Groton, MA",
+        "stage": "During",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-10.webp",
+        "alt": "New second story with sheathing and house wrap in Groton, MA",
+        "stage": "During",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-11.webp",
+        "alt": "Garage with the new second story during construction in Groton, MA",
+        "stage": "During",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-12.webp",
+        "alt": "New dormer with windows in ZIP sheathing in Groton, MA",
+        "stage": "During",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-13.webp",
+        "alt": "Addition being framed above the garage in Groton, MA",
+        "stage": "During",
+        "w": 576,
+        "h": 1024
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-14.webp",
+        "alt": "New hallway with drywall before paint in Groton, MA",
+        "stage": "During",
+        "w": 768,
+        "h": 1024
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-15.webp",
+        "alt": "New bedroom with drywall and window before flooring in Groton, MA",
+        "stage": "During",
+        "w": 768,
+        "h": 1024
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-16.webp",
+        "alt": "Hallway and door openings during drywall in Groton, MA",
+        "stage": "During",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-17.webp",
+        "alt": "Finished hallway with built-in shelves and recessed lights in Groton, MA",
+        "stage": "After",
+        "w": 768,
+        "h": 1024
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-18.webp",
+        "alt": "Finished hallway with new carpet and recessed lights in Groton, MA",
+        "stage": "After",
+        "w": 768,
+        "h": 1024
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-19.webp",
+        "alt": "New bedroom seen from the doorway in Groton, MA",
+        "stage": "After",
+        "w": 768,
+        "h": 1024
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-20.webp",
+        "alt": "Bedroom with built-in nook, closet doors and ceiling fan in Groton, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-21.webp",
+        "alt": "Finished bedroom with window and ceiling fan in Groton, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-22.webp",
+        "alt": "Bedroom closet with double doors in Groton, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-23.webp",
+        "alt": "New laundry room seen from the hallway in Groton, MA",
+        "stage": "After",
+        "w": 768,
+        "h": 1024
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-24.webp",
+        "alt": "Laundry room with shelves, cabinet and window in Groton, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-25.webp",
+        "alt": "Tile floor in the new laundry room in Groton, MA",
+        "stage": "After",
+        "w": 768,
+        "h": 1024
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-26.webp",
+        "alt": "Built-in shelves and cabinet in Groton, MA",
+        "stage": "After",
+        "w": 768,
+        "h": 1024
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-27.webp",
+        "alt": "Finished bedroom with walk-in closet in Groton, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-28.webp",
+        "alt": "Bedroom doorway and closet in Groton, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/groton-home-renovation/groton-home-renovation-29.webp",
+        "alt": "Walk-in closet with shelving in Groton, MA",
+        "stage": "After",
+        "w": 768,
+        "h": 1024
       }
     ],
+    "video": "/images/portfolio/groton-home-renovation/walkthrough.mp4",
     "cover": "/images/portfolio/groton-home-renovation/groton-home-renovation-01.webp",
     "coverAlt": "Front of the home with new sage-green siding and white trim in Groton, MA"
   },
@@ -515,6 +828,20 @@ export const portfolio: PortfolioJob[] = [
         "stage": "After",
         "w": 2000,
         "h": 1500
+      },
+      {
+        "src": "/images/portfolio/north-andover-deck-renovation/north-andover-deck-renovation-09.webp",
+        "alt": "Deck framing exposed above the stone border in North Andover, MA",
+        "stage": "During",
+        "w": 576,
+        "h": 1024
+      },
+      {
+        "src": "/images/portfolio/north-andover-deck-renovation/north-andover-deck-renovation-10.webp",
+        "alt": "Old stained deck boards and railing in North Andover, MA",
+        "stage": "Before",
+        "w": 1024,
+        "h": 768
       }
     ],
     "cover": "/images/portfolio/north-andover-deck-renovation/north-andover-deck-renovation-04.webp",
@@ -721,6 +1048,20 @@ export const portfolio: PortfolioJob[] = [
         "stage": "After",
         "w": 2000,
         "h": 1500
+      },
+      {
+        "src": "/images/portfolio/foxboro-new-construction-vinyl-siding/foxboro-new-construction-vinyl-siding-04.webp",
+        "alt": "Gable end in white vinyl siding with black shutters in Foxboro, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
+      },
+      {
+        "src": "/images/portfolio/foxboro-new-construction-vinyl-siding/foxboro-new-construction-vinyl-siding-05.webp",
+        "alt": "Rear of the townhomes with black windows and white siding in Foxboro, MA",
+        "stage": "After",
+        "w": 1024,
+        "h": 768
       }
     ],
     "cover": "/images/portfolio/foxboro-new-construction-vinyl-siding/foxboro-new-construction-vinyl-siding-01.webp",
