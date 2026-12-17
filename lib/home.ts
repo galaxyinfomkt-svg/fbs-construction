@@ -34,17 +34,18 @@ export const hero = {
   subtitle:
     'Second-story additions, in-law suites, kitchens, baths and basements. Built by a licensed Massachusetts crew, permits handled start to finish.',
   image: {
-    src: '/images/hero-front.webp',
-    alt: 'Two-story colonial with navy siding, black shutters and attached garage built by FBS Construction',
+    src: '/images/portfolio/groton-siding-windows-deck-and-front-porch/groton-siding-windows-deck-and-front-porch-09.webp',
+    alt: 'Colonial with sage-green siding, white portico and black shutters by FBS Construction',
   },
   // Background slideshow: real FBS jobs only. `focus` is the object-position
   // that keeps the house in frame on both wide and tall screens.
   slides: [
-    { src: '/images/hero-front.webp', alt: 'Two-story colonial with navy siding and black shutters built by FBS Construction', focus: '50% 45%' },
-    { src: '/images/project-garage-navy.webp', alt: 'Navy home with three-bay garage and dormer by FBS Construction', focus: '45% 55%' },
-    { src: '/images/project-siding-gray-garage.webp', alt: 'Gray-sided three-story home with two-car garage by FBS Construction', focus: '50% 50%' },
-    { src: '/images/project-siding-navy-bay.webp', alt: 'Navy siding with bay window and white trim on an FBS project', focus: '50% 50%' },
-    { src: '/images/project-deck-white.webp', alt: 'White deck with railings on the back of a home by FBS Construction', focus: '40% 55%' },
+    { src: '/images/portfolio/groton-siding-windows-deck-and-front-porch/groton-siding-windows-deck-and-front-porch-09.webp', alt: 'Colonial with sage-green siding, white portico and black shutters by FBS Construction', focus: '50% 50%' },
+    { src: '/images/portfolio/groton-siding-windows-deck-and-front-porch/groton-siding-windows-deck-and-front-porch-16.webp', alt: 'Covered deck with white railings and gable roof by FBS Construction', focus: '50% 55%' },
+    { src: '/images/portfolio/north-andover-deck-renovation/north-andover-deck-renovation-04.webp', alt: 'New composite deck with white railings and wide steps by FBS Construction', focus: '45% 55%' },
+    { src: '/images/portfolio/groton-siding-windows-deck-and-front-porch/groton-siding-windows-deck-and-front-porch-12.webp', alt: 'Front of a home with new siding and rebuilt portico by FBS Construction', focus: '50% 50%' },
+    { src: '/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-07.webp', alt: 'Home with blue-gray siding, black shutters and white trim by FBS Construction', focus: '50% 55%' },
+    { src: '/images/portfolio/pepperell-sun-room-siding-and-windows/pepperell-sun-room-siding-and-windows-12.webp', alt: 'Rear of a home with a finished sun room and new siding by FBS Construction', focus: '50% 50%' },
   ],
   cta: 'Get a free quote',
   formTitle: 'Get a free quote',
@@ -132,8 +133,8 @@ export const homeServices = [
 export const whyAdd = {
   title: 'Why homeowners add on instead of moving',
   image: {
-    src: '/images/project-siding-navy-wall.webp',
-    alt: 'New two-story wing with navy lap siding and white trim by FBS Construction',
+    src: '/images/portfolio/windham-barn-siding-renovation/windham-barn-siding-renovation-03.webp',
+    alt: 'Large new home with cream siding, timber details and a three-bay garage by FBS Construction',
   },
   points: [
     {
@@ -181,14 +182,12 @@ export const projects = {
   title: 'Built by FBS crews',
   text: 'Real photos from our job sites. No stock images.',
   images: [
-    // Each photo appears once on the page: hero-front is the hero panorama,
-    // board-batten is the Home Additions tile, navy-wall is in "why add on".
-    { src: '/images/project-siding-gray-garage.webp', alt: 'Gray-sided three-story home with two-car garage and bay window', shape: 'tall' },
-    { src: '/images/project-garage-navy.webp', alt: 'Navy home with three-bay garage and dormer above built by FBS Construction', shape: 'wide' },
-    { src: '/images/project-deck-white.webp', alt: 'White deck with railings and stairs off the back of a gray home', shape: 'square' },
-    { src: '/images/project-siding-navy-bay.webp', alt: 'Navy siding with bay window and white trim on a renovated home', shape: 'wide' },
-    { src: '/images/project-deck-framing.webp', alt: 'New deck framing behind a blue-gray home with patio doors', shape: 'tall' },
-    { src: '/images/project-townhomes.webp', alt: 'Row of new townhomes with white and gray siding under construction', shape: 'wide' },
+    { src: '/images/portfolio/groton-siding-windows-deck-and-front-porch/groton-siding-windows-deck-and-front-porch-15.webp', alt: 'Covered rear deck with composite decking and white railings', shape: 'wide' },
+    { src: '/images/portfolio/billerica-siding-renovation/billerica-siding-renovation-10.webp', alt: 'Entry porch and garage with new blue-gray siding and white railings', shape: 'wide' },
+    { src: '/images/portfolio/north-andover-deck-renovation/north-andover-deck-renovation-05.webp', alt: 'Composite decking with white railing and black balusters', shape: 'wide' },
+    { src: '/images/portfolio/pepperell-sun-room-siding-and-windows/pepperell-sun-room-siding-and-windows-09.webp', alt: 'Finished sun room interior with ceiling fan and sliding door', shape: 'wide' },
+    { src: '/images/portfolio/brockton-new-construction-siding/brockton-new-construction-siding-02.webp', alt: 'New home in charcoal siding with a cream entry bump-out', shape: 'wide' },
+    { src: '/images/portfolio/foxboro-new-construction-hardie-board-siding/foxboro-new-construction-hardie-board-siding-03.webp', alt: 'Front of a new home in fiber cement siding with white trim', shape: 'wide' },
   ],
 };
 

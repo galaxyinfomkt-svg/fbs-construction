@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { site, services, remodelingServices, cities } from '@/lib/site';
 import { allServices } from '@/lib/all-services';
 import { projects } from '@/lib/projects';
+import { portfolio } from '@/lib/portfolio';
 import { blogPosts } from '@/lib/blog';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -16,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site.url}/about`, lastModified, changeFrequency: 'yearly', priority: 0.7 },
     { url: `${site.url}/gallery`, lastModified, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${site.url}/projects`, lastModified: homeModified, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${site.url}/portfolio`, lastModified: new Date('2026-12-17'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${site.url}/blog`, lastModified: homeModified, changeFrequency: 'weekly', priority: 0.7 },
     { url: `${site.url}/contact`, lastModified, changeFrequency: 'yearly', priority: 0.8 },
     { url: `${site.url}/privacy`, lastModified: new Date('2026-12-14'), changeFrequency: 'yearly', priority: 0.2 },
@@ -29,6 +31,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: homeModified,
     changeFrequency: 'yearly' as const,
     priority: 0.6,
+  }));
+
+  const portfolioRoutes: MetadataRoute.Sitemap = portfolio.map((j) => ({
+    url: `${site.url}/portfolio/${j.slug}`,
+    lastModified: new Date('2026-12-17'),
+    changeFrequency: 'yearly' as const,
+    priority: 0.7,
   }));
 
   const blogRoutes: MetadataRoute.Sitemap = blogPosts.map((p) => ({
@@ -77,6 +86,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...remodelingRoutes,
     ...serviceRoutes,
     ...projectRoutes,
+    ...portfolioRoutes,
     ...blogRoutes,
     ...cityRoutes,
     ...cityServiceRoutes,

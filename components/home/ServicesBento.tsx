@@ -53,7 +53,7 @@ export function ServicesBento() {
                   {feature && (
                     <>
                       <Image
-                        src="/images/project-board-batten.webp"
+                        src="/images/portfolio/groton-siding-windows-deck-and-front-porch/groton-siding-windows-deck-and-front-porch-16.webp"
                         alt="Second-floor framing and new windows on an FBS Construction job"
                         fill
                         sizes="(min-width: 1024px) 600px, 100vw"
