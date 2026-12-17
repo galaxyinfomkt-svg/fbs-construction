@@ -9,6 +9,7 @@ import { Header } from '@/components/Header';
 import { Footer } from '@/components/sections/Footer';
 import { FloatingPhone } from '@/components/FloatingPhone';
 import { MobileCta } from '@/components/MobileCta';
+import { ReviewsWidget } from '@/components/ReviewsWidget';
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 
 const inter = Inter({
@@ -104,6 +105,7 @@ export default function RootLayout({
         <TopBar />
         <Header />
         <main className="overflow-x-clip pb-14 lg:pb-0">{children}</main>
+        <ReviewsWidget />
         <Footer />
         <FloatingPhone />
         <MobileCta />
