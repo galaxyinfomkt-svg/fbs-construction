@@ -48,7 +48,7 @@ export function JobCard({ job, priority = false }: { job: Job; priority?: boolea
       <p className="mt-2 line-clamp-3 leading-relaxed text-ink-muted">{job.summary}</p>
       <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-ink">
         {job.pairs.length ? `${job.pairs.length} before & after · ` : ''}
-        {photoCount(job)} photos
+        {photoCount(job)} {photoCount(job) === 1 ? 'photo' : 'photos'}
         <ArrowRightIcon aria-hidden className="h-4 w-4 transition-transform group-hover:translate-x-1" />
       </span>
     </Link>
