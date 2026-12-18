@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const samples = [
   'FBS Construction: Hi Mike, thanks for contacting us about your home addition. What is the best time to call you? Reply STOP to opt out, HELP for help.',
   'FBS Construction: Hi Mike, this confirms your estimate visit on Tuesday at 3 PM. Reply here if you need to reschedule. Reply STOP to opt out.',
-  'FBS Construction: Hi Mike, our crew will arrive Monday at 8 AM to start your project. Questions? Call (774) 285-6562. Reply STOP to opt out.',
+  'FBS Construction: Hi Mike, our crew will arrive Monday at 8 AM to start your project. Questions? Call (774) 458-7891. Reply STOP to opt out.',
 ];
 
 export default function SmsTermsPage() {
@@ -22,7 +22,7 @@ export default function SmsTermsPage() {
       </Block>
       <Block title="2. How you opt in">
         <p>You opt in through the <strong>chat on this page</strong>: open the chat button in the corner of the screen, enter your name, mobile number and question, read the consent notice shown above the Send button, and press Send. By pressing Send you authorize FBS Construction, Inc. to text or call that number about your inquiry and project.</p>
-        <p>This is the only way to opt in. Filling out our estimate form, calling or emailing us does not sign you up for text messages, so if you do not want texts, use the form, call (774) 285-6562 or email us instead. Consent is optional and is not a condition of any purchase.</p>
+        <p>This is the only way to opt in. Filling out our estimate form, calling or emailing us does not sign you up for text messages, so if you do not want texts, use the form, call (774) 458-7891 or email us instead. Consent is optional and is not a condition of any purchase.</p>
       </Block>
       <Block title="3. What we send">
         <List items={['Replies to the questions you send us.', 'Estimate and appointment confirmations or changes.', 'Scheduling and progress updates for your project.']} />
@@ -35,7 +35,7 @@ export default function SmsTermsPage() {
         <List items={[
           <>Reply <strong>STOP</strong> to any message to opt out. You will get one confirmation and no further texts.</>,
           <>Reply <strong>START</strong> to opt back in.</>,
-          <>Reply <strong>HELP</strong>, call (774) 285-6562 or email info@fbsconstructioninc.com for help.</>,
+          <>Reply <strong>HELP</strong>, call (774) 458-7891 or email info@fbsconstructioninc.com for help.</>,
         ]} />
       </Block>
       <Block title="6. Your mobile information">

@@ -22,7 +22,7 @@ export default function TermsPage() {
           <><strong>Program:</strong> FBS Construction Inc text messages about your inquiry, estimate, appointments and project.</>,
           'You receive them only if you agreed to. Consent is not a condition of any purchase.',
           'Message frequency varies. Message and data rates may apply.',
-          <>Reply <strong>STOP</strong> to cancel at any time. Reply <strong>HELP</strong> for help, or call (774) 285-6562.</>,
+          <>Reply <strong>STOP</strong> to cancel at any time. Reply <strong>HELP</strong> for help, or call (774) 458-7891.</>,
           'Mobile carriers are not liable for delayed or undelivered messages.',
         ]} />
         <p>See the full <A href="/sms-terms">SMS Terms</A> and our <A href="/privacy">Privacy Policy</A>.</p>

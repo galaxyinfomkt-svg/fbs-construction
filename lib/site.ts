@@ -9,8 +9,8 @@ export const site = {
     'Licensed home addition and remodeling contractor in Whitinsville, MA. Second-story additions, in-law suites, kitchen and bathroom remodeling, basement finishing, sunrooms and screen porches across Worcester County. MA CSL CS-117744 · HIC 179686.',
   url: 'https://fbsconstructioninc.com',
   // Contact
-  phone: '(774) 285-6562',
-  phoneRaw: '+17742856562',
+  phone: '(774) 458-7891',
+  phoneRaw: '+17744587891',
   email: 'info@fbsconstructioninc.com', // also the mailbox used in the SMS (A2P) registration
   // Massachusetts credentials — must appear in the footer and on the About page.
   licenses: {
@@ -540,7 +540,7 @@ export const faqs: Faq[] = [
   {
     question: 'Do you offer free estimates on additions and remodeling?',
     answer:
-      'Yes — free and with no obligation. Call (774) 285-6562 or send your project details through the form and we will schedule a visit, walk the space with you and put a clear, itemized price in writing.',
+      'Yes — free and with no obligation. Call (774) 458-7891 or send your project details through the form and we will schedule a visit, walk the space with you and put a clear, itemized price in writing.',
   },
   {
     question: 'Can you remodel in the winter in Massachusetts?',
