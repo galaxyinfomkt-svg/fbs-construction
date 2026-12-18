@@ -38,7 +38,7 @@ export function LegalPage({ title, subtitle, children }: { title: string; subtit
 export function Block({ title, id, children }: { title: string; id?: string; children: React.ReactNode }) {
   return (
     <section id={id} className="scroll-mt-28 space-y-4">
-      <h2 className="font-display text-2xl font-bold tracking-tight text-ink">{title}</h2>
+      <h2 className="text-2xl font-semibold tracking-[-0.02em] text-ink">{title}</h2>
       {children}
     </section>
   );

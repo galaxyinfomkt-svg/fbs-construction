@@ -71,7 +71,7 @@ export function WhyUs() {
               <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gold/12 text-gold-dark transition-colors duration-300 group-hover:bg-gold group-hover:text-charcoal">
                 <f.icon className="h-7 w-7" />
               </span>
-              <h3 className="mt-5 font-display text-xl font-bold uppercase tracking-tight text-charcoal">
+              <h3 className="mt-5 text-xl font-semibold tracking-[-0.02em] text-charcoal">
                 {f.title}
               </h3>
               <p className="mt-2.5 leading-relaxed text-gray-600">{f.text}</p>

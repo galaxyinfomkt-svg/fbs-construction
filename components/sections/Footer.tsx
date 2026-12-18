@@ -49,7 +49,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h3 className="font-display text-base font-bold uppercase tracking-wide text-white">
+          <h3 className="text-base font-semibold tracking-[-0.02em] text-white">
             Additions &amp; Remodeling
           </h3>
           <ul className="mt-4 space-y-2.5 text-sm">
@@ -64,7 +64,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h3 className="font-display text-base font-bold uppercase tracking-wide text-white">
+          <h3 className="text-base font-semibold tracking-[-0.02em] text-white">
             Exterior
           </h3>
           <ul className="mt-4 space-y-2.5 text-sm">
@@ -79,15 +79,13 @@ export function Footer() {
         </div>
 
         <div>
-          <h3 className="font-display text-base font-bold uppercase tracking-wide text-white">
+          <h3 className="text-base font-semibold tracking-[-0.02em] text-white">
             Company
           </h3>
           <ul className="mt-4 space-y-2.5 text-sm">
             <li><Link href="/about" className="hover:text-gold">About Us</Link></li>
             <li><Link href="/services" className="hover:text-gold">Services</Link></li>
-            <li><Link href="/portfolio" className="hover:text-gold">Portfolio</Link></li>
-            <li><Link href="/projects" className="hover:text-gold">Our Projects</Link></li>
-            <li><Link href="/gallery" className="hover:text-gold">Project Gallery</Link></li>
+            <li><Link href="/projects" className="hover:text-gold">Our Work</Link></li>
             <li><Link href="/blog" className="hover:text-gold">Blog</Link></li>
             <li><Link href="/#reviews" className="hover:text-gold">Reviews</Link></li>
             <li><Link href="/contact" className="hover:text-gold">Free Estimate</Link></li>
@@ -95,7 +93,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h3 className="font-display text-base font-bold uppercase tracking-wide text-white">
+          <h3 className="text-base font-semibold tracking-[-0.02em] text-white">
             Contact
           </h3>
           <ul className="mt-4 space-y-3 text-sm">
@@ -126,12 +124,12 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="container-x py-8">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <h3 className="font-display text-base font-bold uppercase tracking-wide text-white">
+            <h3 className="text-base font-semibold tracking-[-0.02em] text-white">
               Service Areas
             </h3>
             <Link
               href="/service-areas"
-              className="text-xs font-bold uppercase tracking-wide text-gold hover:underline"
+              className="text-sm font-semibold text-gold hover:underline"
             >
               View all service areas →
             </Link>

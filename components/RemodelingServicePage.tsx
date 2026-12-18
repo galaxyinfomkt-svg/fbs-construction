@@ -73,7 +73,7 @@ export function RemodelingServicePage({
           <Reveal variant="right">
             <div className="lg:sticky lg:top-32">
               <div className="rounded-2xl border border-gray-100 bg-gray-50 p-7 shadow-card">
-                <h3 className="font-display text-xl font-bold uppercase tracking-tight text-charcoal">
+                <h3 className="text-xl font-semibold tracking-[-0.02em] text-charcoal">
                   Get a Free {service.title} Quote
                 </h3>
                 <p className="mt-2 text-sm text-gray-600">
@@ -149,10 +149,10 @@ export function RemodelingServicePage({
                 variant="scale"
                 className="group rounded-2xl border border-gray-100 bg-white p-7 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:border-gold/40 hover:shadow-xl"
               >
-                <span className="font-display text-3xl font-bold text-gold/40 transition-colors group-hover:text-gold">
+                <span className="text-3xl font-semibold text-gold/40 transition-colors group-hover:text-gold">
                   0{i + 1}
                 </span>
-                <h3 className="mt-2 font-display text-xl font-bold uppercase tracking-tight text-charcoal">
+                <h3 className="mt-2 text-xl font-semibold tracking-[-0.02em] text-charcoal">
                   {b.title}
                 </h3>
                 <p className="mt-2.5 leading-relaxed text-gray-600">{b.text}</p>
@@ -180,7 +180,7 @@ export function RemodelingServicePage({
                   <CheckIcon className="h-5 w-5" />
                 </span>
                 <div>
-                  <h3 className="font-display text-lg font-bold uppercase tracking-tight text-charcoal">
+                  <h3 className="text-lg font-semibold tracking-[-0.02em] text-charcoal">
                     {o.name}
                   </h3>
                   <p className="mt-1 text-sm leading-relaxed text-gray-600">{o.text}</p>
@@ -210,7 +210,7 @@ export function RemodelingServicePage({
                     <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-gold/12 text-gold-dark transition-colors duration-300 group-hover:bg-gold group-hover:text-charcoal">
                       <OIcon className="h-6 w-6" />
                     </span>
-                    <h3 className="mt-4 font-display text-lg font-bold uppercase tracking-tight text-charcoal">
+                    <h3 className="mt-4 text-lg font-semibold tracking-[-0.02em] text-charcoal">
                       {o.title}
                     </h3>
                     <p className="mt-1.5 flex-1 text-sm text-gray-600">{o.short}</p>

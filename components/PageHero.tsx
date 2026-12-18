@@ -52,7 +52,7 @@ export function PageHero({
       >
         <div>
           <nav aria-label="Breadcrumb" className="mb-4 animate-fadeUp">
-            <ol className="flex flex-wrap items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-white/60">
+            <ol className="flex flex-wrap items-center gap-1.5 text-sm font-medium text-white/60">
               {crumbs.map((c, i) => (
                 <li key={c.label} className="flex items-center gap-1.5">
                   {c.href ? (
@@ -68,7 +68,7 @@ export function PageHero({
             </ol>
           </nav>
           <h1
-            className="max-w-3xl font-display text-4xl font-bold uppercase leading-[1.05] tracking-tight text-white animate-fadeUp sm:text-5xl lg:text-6xl"
+            className="max-w-3xl text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-white animate-fadeUp sm:text-5xl lg:text-6xl"
             style={{ animationDelay: '80ms' }}
           >
             {title}
@@ -126,7 +126,7 @@ export function PageHero({
                 aria-hidden
               />
               <div className="rounded-2xl border border-white/15 bg-white/95 p-5 shadow-2xl backdrop-blur-md sm:p-6">
-                <h2 className="font-display text-xl font-bold uppercase tracking-tight text-charcoal">
+                <h2 className="text-xl font-semibold tracking-[-0.02em] text-charcoal">
                   Get Your Free Estimate
                 </h2>
                 <div className="mt-3">

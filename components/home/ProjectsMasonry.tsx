@@ -39,10 +39,10 @@ export function ProjectsMasonry() {
         </div>
 
         <Link
-          href="/gallery"
+          href="/projects"
           className="group mt-8 inline-flex items-center gap-2 text-base font-semibold text-ink underline decoration-gold decoration-2 underline-offset-[6px] hover:decoration-ink"
         >
-          View the full gallery
+          See every job, before and after
           <ArrowRightIcon aria-hidden className="h-4 w-4 transition-transform group-hover:translate-x-1" />
         </Link>
       </div>

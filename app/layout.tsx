@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter, Oswald } from 'next/font/google';
+import { Geist } from 'next/font/google';
 import Script from 'next/script';
 import './globals.css';
 import { site } from '@/lib/site';
@@ -12,17 +12,11 @@ import { MobileCta } from '@/components/MobileCta';
 import { ReviewsWidget } from '@/components/ReviewsWidget';
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 
-const inter = Inter({
+// One typeface for the whole site, the same one the home was built with.
+const geist = Geist({
   subsets: ['latin'],
   display: 'swap',
-  variable: '--font-inter',
-});
-
-const oswald = Oswald({
-  subsets: ['latin'],
-  display: 'swap',
-  weight: ['500', '600', '700'],
-  variable: '--font-oswald',
+  variable: '--font-geist',
 });
 
 export const metadata: Metadata = {
@@ -100,7 +94,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${oswald.variable}`}>
+    <html lang="en" className={geist.variable}>
       <body className="font-sans antialiased">
         <TopBar />
         <Header />

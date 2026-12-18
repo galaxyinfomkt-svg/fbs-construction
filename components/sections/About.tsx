@@ -26,7 +26,7 @@ export function About() {
             imgClassName="h-full w-full object-cover"
           />
           <div className="absolute -bottom-6 -right-4 hidden rounded-2xl bg-gold px-8 py-6 shadow-gold sm:block lg:-right-6">
-            <p className="font-display text-5xl font-bold leading-none text-charcoal">
+            <p className="text-5xl font-semibold leading-none text-charcoal">
               {site.yearsExperience}
             </p>
             <p className="mt-1 text-xs font-bold uppercase tracking-wide text-charcoal/80">

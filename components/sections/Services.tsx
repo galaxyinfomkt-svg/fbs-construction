@@ -44,7 +44,7 @@ export function Services() {
                   <span className="absolute left-5 top-5 flex h-12 w-12 items-center justify-center rounded-xl bg-gold text-charcoal shadow-gold">
                     <Icon className="h-6 w-6" />
                   </span>
-                  <h3 className="absolute bottom-4 left-5 right-5 font-display text-2xl font-bold uppercase tracking-tight text-white">
+                  <h3 className="absolute bottom-4 left-5 right-5 text-2xl font-semibold tracking-[-0.02em] text-white">
                     {s.title}
                   </h3>
                 </Link>
