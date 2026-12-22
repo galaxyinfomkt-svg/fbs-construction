@@ -53,10 +53,10 @@ export function Process() {
               delay={i * 100}
               className="group relative rounded-2xl border border-white/10 bg-white/5 p-7 backdrop-blur transition-all duration-300 hover:-translate-y-1.5 hover:border-gold/40 hover:bg-white/[0.08]"
             >
-              <span className="font-display text-5xl font-bold text-gold/30 transition-colors duration-300 group-hover:text-gold">
+              <span className="text-5xl font-semibold text-gold/30 transition-colors duration-300 group-hover:text-gold">
                 {s.n}
               </span>
-              <h3 className="mt-3 font-display text-xl font-bold uppercase tracking-tight text-white">
+              <h3 className="mt-3 text-xl font-semibold tracking-[-0.02em] text-white">
                 {s.title}
               </h3>
               <p className="mt-2.5 text-sm leading-relaxed text-white/70">{s.text}</p>

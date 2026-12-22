@@ -51,7 +51,7 @@ export default function ServicesPage() {
                     <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-gold/12 text-gold-dark transition-colors duration-300 group-hover:bg-gold group-hover:text-charcoal">
                       <Icon className="h-6 w-6" />
                     </span>
-                    <h3 className="mt-4 font-display text-lg font-bold uppercase leading-tight tracking-tight text-charcoal">
+                    <h3 className="mt-4 text-lg font-semibold leading-tight tracking-[-0.02em] text-charcoal">
                       {s.title}
                     </h3>
                     <p className="mt-2 flex-1 text-sm leading-relaxed text-gray-600">{s.short}</p>
@@ -105,7 +105,7 @@ export default function ServicesPage() {
                     <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gold/15 text-gold-dark">
                       <Icon className="h-7 w-7" />
                     </span>
-                    <h3 className="mt-5 font-display text-3xl font-bold uppercase tracking-tight text-charcoal">
+                    <h3 className="mt-5 text-3xl font-semibold tracking-[-0.02em] text-charcoal">
                       {s.title}
                     </h3>
                     <p className="mt-3 leading-relaxed text-gray-600">{s.description}</p>

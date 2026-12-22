@@ -45,7 +45,7 @@ export function Remodeling() {
                   <Icon className="h-7 w-7" />
                 </span>
 
-                <h3 className="mt-5 font-display text-xl font-bold uppercase leading-tight tracking-tight text-charcoal">
+                <h3 className="mt-5 text-xl font-semibold leading-tight tracking-[-0.02em] text-charcoal">
                   {s.title}
                 </h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-gray-600">{s.short}</p>
@@ -75,7 +75,7 @@ export function Remodeling() {
         <Reveal className="mt-14 rounded-2xl bg-gray-50 p-8 ring-1 ring-gray-100 sm:p-10">
           <div className="flex flex-col items-center gap-6 text-center lg:flex-row lg:text-left">
             <div className="flex-1">
-              <h3 className="font-display text-2xl font-bold uppercase tracking-tight text-charcoal">
+              <h3 className="text-2xl font-semibold tracking-[-0.02em] text-charcoal">
                 Not sure what your project needs?
               </h3>
               <p className="mt-2 text-gray-600">

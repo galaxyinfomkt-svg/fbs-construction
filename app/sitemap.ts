@@ -1,8 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { site, services, remodelingServices, cities } from '@/lib/site';
 import { allServices } from '@/lib/all-services';
-import { projects } from '@/lib/projects';
-import { portfolio } from '@/lib/portfolio';
+import { jobs } from '@/lib/jobs';
 import { blogPosts } from '@/lib/blog';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -15,9 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site.url}/services`, lastModified, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${site.url}/service-areas`, lastModified, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${site.url}/about`, lastModified, changeFrequency: 'yearly', priority: 0.7 },
-    { url: `${site.url}/gallery`, lastModified, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${site.url}/projects`, lastModified: homeModified, changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${site.url}/portfolio`, lastModified: new Date('2026-12-17'), changeFrequency: 'monthly', priority: 0.8 },
+    // /gallery and /portfolio were merged into /projects on 17/12/2026 (301s in next.config).
+    { url: `${site.url}/projects`, lastModified: new Date('2026-12-17'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${site.url}/blog`, lastModified: homeModified, changeFrequency: 'weekly', priority: 0.7 },
     { url: `${site.url}/contact`, lastModified, changeFrequency: 'yearly', priority: 0.8 },
     { url: `${site.url}/privacy`, lastModified: new Date('2026-12-14'), changeFrequency: 'yearly', priority: 0.2 },
@@ -25,19 +23,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site.url}/sms-terms`, lastModified: new Date('2026-12-14'), changeFrequency: 'yearly', priority: 0.2 },
   ];
 
-  // Project case studies and blog posts, added 20/11/2026.
-  const projectRoutes: MetadataRoute.Sitemap = projects.map((p) => ({
-    url: `${site.url}/projects/${p.slug}`,
-    lastModified: homeModified,
-    changeFrequency: 'yearly' as const,
-    priority: 0.6,
-  }));
-
-  const portfolioRoutes: MetadataRoute.Sitemap = portfolio.map((j) => ({
-    url: `${site.url}/portfolio/${j.slug}`,
+  // One page per job (old projects and the former portfolio jobs, merged 17/12/2026).
+  const projectRoutes: MetadataRoute.Sitemap = jobs.map((j) => ({
+    url: `${site.url}/projects/${j.slug}`,
     lastModified: new Date('2026-12-17'),
     changeFrequency: 'yearly' as const,
-    priority: 0.7,
+    priority: j.recent ? 0.7 : 0.6,
   }));
 
   const blogRoutes: MetadataRoute.Sitemap = blogPosts.map((p) => ({
@@ -86,7 +77,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...remodelingRoutes,
     ...serviceRoutes,
     ...projectRoutes,
-    ...portfolioRoutes,
     ...blogRoutes,
     ...cityRoutes,
     ...cityServiceRoutes,

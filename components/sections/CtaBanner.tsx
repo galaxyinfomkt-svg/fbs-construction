@@ -7,7 +7,7 @@ export function CtaBanner() {
     <section className="relative overflow-hidden bg-gold">
       <div className="container-x flex flex-col items-center gap-6 py-12 text-center md:flex-row md:justify-between md:text-left">
         <div>
-          <h2 className="font-display text-3xl font-bold uppercase tracking-tight text-charcoal sm:text-4xl">
+          <h2 className="text-3xl font-semibold tracking-[-0.02em] text-charcoal sm:text-4xl">
             Ready to Transform Your Home?
           </h2>
           <p className="mt-2 text-charcoal/80">

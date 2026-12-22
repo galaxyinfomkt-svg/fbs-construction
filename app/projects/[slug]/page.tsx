@@ -2,53 +2,52 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { Geist } from 'next/font/google';
 import { CheckCircleIcon, ArrowRightIcon } from '@phosphor-icons/react/ssr';
 import { site } from '@/lib/site';
-import { projects, getProject } from '@/lib/projects';
+import { jobs, getJobBySlug } from '@/lib/jobs';
 import { getService } from '@/lib/all-services';
-import { HomeHero } from '@/components/home/HomeHero';
-import { QuoteSection } from '@/components/home/QuoteSection';
-import { Credentials } from '@/components/home/Credentials';
-import { ProcessTimeline } from '@/components/home/ProcessTimeline';
-import { WinterBand } from '@/components/home/WinterBand';
+import { WorkHero } from '@/components/work/WorkHero';
+import { JobCard } from '@/components/work/JobCard';
+import { PhotoGrid } from '@/components/work/PhotoGrid';
 import { FinalCta } from '@/components/home/FinalCta';
-
-const geist = Geist({ subsets: ['latin'], display: 'swap', variable: '--font-geist' });
 
 type Params = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
-  return projects.map((p) => ({ slug: p.slug }));
+  return jobs.map((j) => ({ slug: j.slug }));
 }
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
-  const project = getProject(slug);
-  if (!project) return {};
+  const job = getJobBySlug(slug);
+  if (!job) return {};
+  const title = job.title.includes(job.place) ? job.title : `${job.title} in ${job.place}`;
   return {
-    title: { absolute: `${project.title} | ${site.name}` },
-    description: project.summary,
-    alternates: { canonical: `/projects/${project.slug}` },
+    title: { absolute: `${title} | ${site.name}` },
+    description: job.summary,
+    alternates: { canonical: `/projects/${job.slug}` },
     openGraph: {
       type: 'article',
-      url: `${site.url}/projects/${project.slug}`,
+      url: `${site.url}/projects/${job.slug}`,
       siteName: site.name,
-      title: project.title,
-      description: project.summary,
-      images: [{ url: project.photos[0].src, width: 1400, height: 1050, alt: project.photos[0].alt }],
+      title: job.title,
+      description: job.summary,
+      images: [{ url: job.cover.src, alt: job.cover.alt }],
     },
   };
 }
 
-export default async function ProjectPage({ params }: Params) {
+export default async function JobPage({ params }: Params) {
   const { slug } = await params;
-  const project = getProject(slug);
-  if (!project) notFound();
+  const job = getJobBySlug(slug);
+  if (!job) notFound();
 
-  const service = getService(project.service);
-  const others = projects.filter((p) => p.slug !== project.slug).slice(0, 3);
-  const url = `${site.url}/projects/${project.slug}`;
+  const service = getService(job.service);
+  const url = `${site.url}/projects/${job.slug}`;
+  const pool = jobs.filter((j) => j.slug !== job.slug);
+  const others = [...pool.filter((j) => j.recent && j.pairs.length), ...pool].filter(
+    (j, i, a) => a.findIndex((x) => x.slug === j.slug) === i,
+  ).slice(0, 3);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -57,172 +56,162 @@ export default async function ProjectPage({ params }: Params) {
         '@type': 'WebPage',
         '@id': `${url}#webpage`,
         url,
-        name: project.title,
-        description: project.summary,
+        name: job.title,
+        description: job.summary,
         inLanguage: 'en-US',
         about: { '@id': `${site.url}/#business` },
-        primaryImageOfPage: { '@type': 'ImageObject', url: `${site.url}${project.photos[0].src}` },
+        primaryImageOfPage: { '@type': 'ImageObject', url: `${site.url}${job.cover.src}` },
       },
       {
         '@type': 'Service',
-        name: service?.title ?? project.category,
+        name: service?.title ?? job.category,
         provider: { '@id': `${site.url}/#business` },
-        areaServed: { '@type': 'AdministrativeArea', name: project.area },
+        areaServed: { '@type': 'AdministrativeArea', name: job.place },
       },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: site.url },
-          { '@type': 'ListItem', position: 2, name: 'Projects', item: `${site.url}/projects` },
-          { '@type': 'ListItem', position: 3, name: project.title, item: url },
+          { '@type': 'ListItem', position: 2, name: 'Our Work', item: `${site.url}/projects` },
+          { '@type': 'ListItem', position: 3, name: job.title, item: url },
         ],
       },
     ],
   };
 
   return (
-    <div className={geist.variable}>
-      <HomeHero
-        eyebrow={`${project.category} · ${project.area}`}
-        title={project.title}
-        subtitle={project.summary}
-        ariaLabel={project.title}
+    <>
+      <WorkHero
+        crumbs={[{ label: 'Home', href: '/' }, { label: 'Our Work', href: '/projects' }, { label: job.place }]}
+        eyebrow={`${job.category} · ${job.place}`}
+        title={job.title}
+        text={job.summary}
+        image={job.cover}
       />
 
-      <QuoteSection
-        title="Free quote on work like this"
-        text={`This job ran ${project.duration.toLowerCase()}. Send the form or call and we will come look at yours.`}
-        instance={`project-${project.slug}`}
-      />
-
-      {/* Spec strip */}
-      <section className="bg-paper py-14 font-geist sm:py-16">
-        <div className="container-x grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          {project.specs.map((s) => (
-            <div key={s.label} className="border-l-2 border-gold pl-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-ink-muted">{s.label}</p>
-              <p className="mt-2 text-[1.05rem] font-semibold leading-snug text-ink">{s.value}</p>
+      {job.pairs.length > 0 && (
+        <section className="bg-white py-20 sm:py-28">
+          <div className="container-x">
+            <p className="text-sm font-medium text-gold-dark">Same spot, before and after</p>
+            <h2 className="mt-3 text-4xl font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-5xl">
+              Before and after
+            </h2>
+            <div className="mt-12 space-y-14">
+              {job.pairs.map((pair) => (
+                <figure key={pair.label}>
+                  <figcaption className="text-xl font-semibold tracking-[-0.01em] text-ink">{pair.label}</figcaption>
+                  <div className="mt-5 grid grid-cols-2 gap-2 sm:gap-4">
+                    {[pair.before, pair.after].map((p, i) => (
+                      <div key={p.src} className="relative aspect-[4/5] overflow-hidden rounded-card bg-paper sm:aspect-[4/3]">
+                        <Image
+                          src={p.src}
+                          alt={p.alt}
+                          fill
+                          sizes="(min-width: 1280px) 600px, 50vw"
+                          className="object-cover"
+                        />
+                        <span
+                          className={`absolute left-3 top-3 rounded-full px-3.5 py-1.5 text-sm font-semibold sm:left-4 sm:top-4 ${
+                            i === 0 ? 'bg-white/90 text-ink' : 'bg-gold text-ink'
+                          }`}
+                        >
+                          {i === 0 ? 'Before' : 'After'}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </figure>
+              ))}
             </div>
-          ))}
-        </div>
-      </section>
-
-      {/* Brief */}
-      <section className="bg-white py-20 font-geist sm:py-24">
-        <div className="container-x grid gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-4">
-            <h2 className="text-3xl font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-4xl">
-              What they asked for
-            </h2>
           </div>
-          <div className="lg:col-span-8">
-            <p className="text-lg leading-relaxed text-gray-700">{project.brief}</p>
-          </div>
-        </div>
-      </section>
+        </section>
+      )}
 
-      {/* Photos */}
-      <section className="bg-ink py-20 font-geist sm:py-24">
-        <div className="container-x">
-          <h2 className="text-3xl font-semibold leading-[1.08] tracking-[-0.03em] text-white sm:text-4xl">
-            The job
-          </h2>
-          <div className={`mt-10 grid gap-6 ${project.photos.length > 1 ? 'sm:grid-cols-2' : ''}`}>
-            {project.photos.map((photo) => (
-              <figure key={photo.src} className="overflow-hidden rounded-card bg-white/5">
-                <div className="relative aspect-[4/3]">
-                  <Image
-                    src={photo.src}
-                    alt={photo.alt}
-                    fill
-                    sizes={project.photos.length > 1 ? '(max-width: 640px) 100vw, 50vw' : '100vw'}
-                    className="object-cover"
-                  />
+      <section className={`${job.pairs.length ? 'bg-paper' : 'bg-white'} py-20 sm:py-28`}>
+        <div className="container-x grid gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-5">
+            <h2 className="text-4xl font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-5xl">What we did</h2>
+            {job.brief && <p className="mt-5 text-lg leading-relaxed text-ink-muted">{job.brief}</p>}
+            <dl className="mt-10 grid grid-cols-2 gap-6">
+              {job.specs.map((s) => (
+                <div key={s.label} className="border-l-2 border-gold pl-4">
+                  <dt className="text-sm text-ink-muted">{s.label}</dt>
+                  <dd className="mt-1 font-semibold leading-snug text-ink">{s.value}</dd>
                 </div>
-                <figcaption className="px-5 py-4 text-sm leading-relaxed text-white/60">{photo.alt}</figcaption>
-              </figure>
-            ))}
+              ))}
+            </dl>
+          </div>
+          <div className="lg:col-span-7">
+            <ul className="space-y-6">
+              {job.work.map((w) => (
+                <li key={w} className="flex gap-4">
+                  <CheckCircleIcon aria-hidden weight="fill" className="mt-0.5 h-6 w-6 shrink-0 text-gold" />
+                  <p className="text-[1.05rem] leading-relaxed text-ink">{w}</p>
+                </li>
+              ))}
+            </ul>
+            {job.outcome && (
+              <p className="mt-10 rounded-card bg-ink p-7 text-lg leading-relaxed text-white/85">{job.outcome}</p>
+            )}
           </div>
         </div>
       </section>
 
-      {/* Work done */}
-      <section className="bg-white py-20 font-geist sm:py-24">
-        <div className="container-x grid gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-4">
-            <h2 className="max-w-[16ch] text-3xl font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-4xl">
-              What we actually did
-            </h2>
+      {job.video && (
+        <section className={`${job.pairs.length ? 'bg-white' : 'bg-paper'} py-20 sm:py-28`}>
+          <div className="container-x">
+            <h2 className="text-4xl font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-5xl">Walkthrough</h2>
+            <video
+              src={job.video}
+              controls
+              playsInline
+              preload="metadata"
+              aria-label={`Walkthrough video of ${job.title} in ${job.place}`}
+              className="mt-10 max-h-[80vh] w-full rounded-card bg-ink"
+            />
           </div>
-          <ol className="space-y-5 lg:col-span-8">
-            {project.work.map((step, i) => (
-              <li key={i} className="flex gap-4">
-                <CheckCircleIcon aria-hidden weight="fill" className="mt-1 h-6 w-6 shrink-0 text-gold" />
-                <p className="text-[1.05rem] leading-relaxed text-gray-700">{step}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
+        </section>
+      )}
 
-      {/* Outcome */}
-      <section className="bg-paper py-20 font-geist sm:py-24">
-        <div className="container-x">
-          <h2 className="text-3xl font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-4xl">
-            How it came out
-          </h2>
-          <p className="mt-6 max-w-[70ch] text-xl leading-relaxed text-gray-700">{project.outcome}</p>
-          {service && (
-            <Link
-              href={`/services/${service.slug}`}
-              className="group mt-10 inline-flex items-center gap-3 rounded-full bg-ink px-8 py-4 font-semibold text-white transition hover:bg-gold hover:text-ink"
-            >
-              More on {service.title.toLowerCase()}
-              <ArrowRightIcon aria-hidden weight="bold" className="h-5 w-5 transition-transform group-hover:translate-x-1" />
-            </Link>
-          )}
-        </div>
-      </section>
-
-      {/* More projects */}
-      <section className="bg-white py-20 font-geist sm:py-24">
-        <div className="container-x">
-          <div className="flex flex-wrap items-baseline justify-between gap-4">
-            <h2 className="text-3xl font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-4xl">
-              Other jobs
-            </h2>
-            <Link href="/projects" className="font-semibold text-ink underline decoration-gold decoration-2 underline-offset-4">
-              See all projects
-            </Link>
-          </div>
-          <div className="mt-10 grid gap-6 sm:grid-cols-3">
-            {others.map((p) => (
+      {job.photos.length > 0 && (
+        <section className={`${job.video ? 'bg-paper' : 'bg-white'} py-20 sm:py-28`}>
+          <div className="container-x">
+            <h2 className="text-4xl font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-5xl">More photos</h2>
+            <p className="mt-4 text-lg text-ink-muted">The finished job first, then the work in progress. Tap a photo to see it larger.</p>
+            <div className="mt-10">
+              <PhotoGrid photos={job.photos} />
+            </div>
+            {service && (
               <Link
-                key={p.slug}
-                href={`/projects/${p.slug}`}
-                className="group overflow-hidden rounded-card border border-gray-200 transition hover:border-gold"
+                href={`/services/${service.slug}`}
+                className="group mt-10 inline-flex items-center gap-2 text-base font-semibold text-ink underline decoration-gold decoration-2 underline-offset-[6px] hover:decoration-ink"
               >
-                <div className="relative aspect-[4/3] bg-ink">
-                  <Image
-                    src={p.photos[0].src}
-                    alt={p.photos[0].alt}
-                    fill
-                    sizes="(max-width: 640px) 100vw, 33vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-                  />
-                </div>
-                <p className="px-5 py-5 font-semibold leading-snug text-ink">{p.title}</p>
+                More about {service.title.toLowerCase()}
+                <ArrowRightIcon aria-hidden className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>
+            )}
+          </div>
+        </section>
+      )}
+
+      <section className="bg-paper py-20 sm:py-28">
+        <div className="container-x">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <h2 className="text-4xl font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-5xl">More jobs</h2>
+            <Link href="/projects" className="font-semibold text-ink underline decoration-gold decoration-2 underline-offset-[6px] hover:decoration-ink">
+              See all our work
+            </Link>
+          </div>
+          <div className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+            {others.map((o) => (
+              <JobCard key={o.slug} job={o} />
             ))}
           </div>
         </div>
       </section>
 
-      <ProcessTimeline />
-      <Credentials />
-      <WinterBand />
       <FinalCta />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    </div>
+    </>
   );
 }

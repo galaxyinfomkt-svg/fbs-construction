@@ -31,8 +31,9 @@ const config: Config = {
         line: '#e3e3de',
       },
       fontFamily: {
-        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
-        display: ['var(--font-oswald)', 'Impact', 'sans-serif'],
+        sans: ['var(--font-geist)', 'system-ui', 'sans-serif'],
+        // Inner pages used Oswald capitals; they now share the home's Geist.
+        display: ['var(--font-geist)', 'system-ui', 'sans-serif'],
         geist: ['var(--font-geist)', 'system-ui', 'sans-serif'],
       },
       borderRadius: {

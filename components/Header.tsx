@@ -10,9 +10,7 @@ const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About' },
   { href: '/services', label: 'Services', hasChildren: true },
-  { href: '/portfolio', label: 'Portfolio' },
-  { href: '/projects', label: 'Projects' },
-  { href: '/gallery', label: 'Gallery' },
+  { href: '/projects', label: 'Our Work' },
   { href: '/blog', label: 'Blog' },
   { href: '/#reviews', label: 'Reviews' },
   { href: '/contact', label: 'Contact' },
@@ -75,7 +73,7 @@ export function Header() {
               >
                 <Link
                   href={l.href}
-                  className={`flex items-center gap-1 text-sm font-semibold uppercase tracking-wide transition-colors hover:text-gold ${
+                  className={`flex items-center gap-1 text-sm font-medium transition-colors hover:text-gold ${
                     solid ? 'text-charcoal' : 'text-white'
                   }`}
                 >
@@ -120,7 +118,7 @@ export function Header() {
                     <div className="my-1 border-t border-gray-100" />
                     <Link
                       href="/service-areas"
-                      className="flex items-center justify-between gap-2 px-4 py-2.5 text-sm font-bold uppercase tracking-wide text-gold-dark transition-colors hover:bg-gold/10"
+                      className="flex items-center justify-between gap-2 px-4 py-2.5 text-sm font-semibold text-gold-dark transition-colors hover:bg-gold/10"
                     >
                       All Service Areas
                       <PinIcon className="h-4 w-4" />
@@ -132,7 +130,7 @@ export function Header() {
               <Link
                 key={l.href}
                 href={l.href}
-                className={`text-sm font-semibold uppercase tracking-wide transition-colors hover:text-gold ${
+                className={`text-sm font-medium transition-colors hover:text-gold ${
                   solid ? 'text-charcoal' : 'text-white'
                 }`}
               >
@@ -180,7 +178,7 @@ export function Header() {
               <Link
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="block border-b border-gray-100 py-3.5 text-base font-semibold uppercase tracking-wide text-charcoal"
+                className="block border-b border-gray-100 py-3.5 text-base font-medium text-ink"
               >
                 {l.label}
               </Link>
@@ -215,7 +213,7 @@ export function Header() {
                   <Link
                     href="/service-areas"
                     onClick={() => setOpen(false)}
-                    className="block py-2 text-sm font-bold uppercase tracking-wide text-gold-dark"
+                    className="block py-2 text-sm font-semibold text-gold-dark"
                   >
                     📍 All Service Areas
                   </Link>
