@@ -1,0 +1,49 @@
+{
+  "meta": "Sunrooms in Princeton, MA framed for 50 psf ground snow and 116 mph design wind. Three-season or four-season, real footings, heat with no gas line.",
+  "answer": "A sunroom in Princeton, MA has to hold hilltop snow and stand up to wind: the state building code sets ground snow at 50 psf and design wind at 116 mph for this town. FBS Construction builds three-season and insulated four-season rooms on proper footings, framed into the house, and prices them in writing after a site visit.",
+  "sections": [
+    {
+      "heading": "The roof decides whether the room lasts",
+      "paragraphs": [
+        "Most sunroom trouble starts overhead. Code tables put Princeton's ground snow load at 50 psf and the flat-roof figure at 35 psf. A shallow-pitch room roof tucked under a second-story wall is exactly where wind piles that snow into a drift, so rafter size, spacing and the header over the glass need to be engineered for it, not borrowed from a kit catalog.",
+        "Ask the estimate to name the roof structure in plain terms: rafter dimensions, what carries the load at the house wall, and how the tie-in is flashed. Ice barrier should cover the whole low-slope area and run up under the existing shingles. At 116 mph design wind, tall glass walls also need corner posts and sheathed sections that resist racking."
+      ]
+    },
+    {
+      "heading": "Three-season or four-season on the Wachusett slope",
+      "paragraphs": [
+        "NOAA averages show 136 frost nights a year at the town center, with some years as low as 116 and others as high as 157. About 45 days a year never climb above freezing, and roughly 5 nights drop to zero or below. A three-season room here is a spring-to-fall space that gets shut for deep winter, which is fine if you plan for it.",
+        "A four-season room is a heated addition with a lot of glass. Floor, walls and ceiling get full insulation, the glazing is a low-E insulated unit, and the room is counted as conditioned space. Princeton adopted the stretch energy code on July 1, 2020, so a heated sunroom has to meet its insulation and window requirements, and the window package should be chosen with that paperwork in mind rather than after."
+      ]
+    },
+    {
+      "heading": "Footings first, and why the old deck rarely qualifies",
+      "paragraphs": [
+        "Frost heave lifts anything that sits above the frost line, and a room with glass walls cracks or racks when one corner moves. New footings or a frost wall go down to code depth before framing starts. Many owners hope to build on an existing deck; the posts, beam and ledger of a deck were sized for people and furniture, not for walls, roof weight and snow.",
+        "Our [Pepperell sun room project](/projects/pepperell-sun-room-siding-and-windows) shows what a rebuild of a tired deck-side room involves: the space opened up, then new sliding doors, windows, house wrap and siding."
+      ]
+    },
+    {
+      "heading": "Heating the room when there is no gas main",
+      "paragraphs": [
+        "Princeton has no natural gas utility, so a four-season room is warmed by a new zone off the oil boiler, a ductless heat pump, or a wood or pellet stove with the right clearances and hearth. A heat pump runs on service from the town's municipal light plant, so check panel capacity before settling on it.",
+        "The full list of sunroom options, including conversions and roof types, is on our [sunrooms service page](/services/sunrooms). For how this fits with the rest of the house, see the [Princeton service area overview](/service-areas/princeton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Princeton sunroom have a glass roof?",
+      "answer": "It can, but at a 50 psf ground snow load the glazed panels and their frame must be rated for it, and glass roofs lose heat fast in winter. Many owners here choose a solid insulated roof with skylights instead."
+    },
+    {
+      "question": "Is a three-season room worth building this high up?",
+      "answer": "For many families, yes. It gives a bright room from spring to late fall with a simpler build than a heated room. Just plan to close it for the coldest weeks and choose flooring that tolerates freezing."
+    },
+    {
+      "question": "Who pulls the permit for a sunroom in Princeton?",
+      "answer": "The contractor holding the construction supervisor license should, and FBS works under CS-117744. The permit set needs footing, framing and energy details, so it is drawn before any glass is ordered."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; NOAA 1991-2020; Mass. DOER; MassGIS"
+}

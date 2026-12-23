@@ -1,0 +1,46 @@
+{
+  "meta": "Home additions in Westborough, MA: second stories, rear wings and in-law suites framed for 50 psf ground snow and the stretch energy code. Free estimate.",
+  "answer": "FBS Construction designs and builds home additions in Westborough, MA, from rear family rooms and primary suites to second stories and in-law apartments. Westborough sits in a higher snow zone than towns closer to Boston and is moving from the stretch energy code to the specialized code, and both affect how an addition is framed and insulated.",
+  "sections": [
+    {
+      "heading": "Framing for Westborough's snow load",
+      "paragraphs": [
+        "Under 780 CMR, the ground snow load for Westborough is 50 psf, with a flat-roof snow load of 35 psf. That figure drives rafter and ridge sizing, header spans over wide openings and the posts that carry those headers down to the foundation. An addition built against a taller main house also has to handle snow sliding or drifting onto its roof, which concentrates load right along the joint between old and new.",
+        "On a second-story addition, the existing first-floor walls and footings become part of the load path. Many ranches and split-levels from the 1960s and 1970s have footings sized only for one story, so an engineer should confirm what is there before the design is drawn. The [second-story addition over a garage in Groton](/projects/groton-home-renovation) shows that sequence, from winter framing to finished bedrooms, hallway and laundry."
+      ]
+    },
+    {
+      "heading": "Energy code dates that matter",
+      "paragraphs": [
+        "Westborough adopted the stretch energy code in 2018, and the DOER list shows the specialized code taking effect in the town on January 1, 2027. Which version applies depends on the permit application date, so a project planned now should ask which code it will be reviewed under. New walls, roof and floor of an addition must meet the insulation and air-sealing levels of that code, and the drawings should name the assemblies, such as wall cavity insulation with continuous exterior foam or an insulated sheathing panel."
+      ]
+    },
+    {
+      "heading": "Heating the new rooms",
+      "paragraphs": [
+        "Westborough's heating mix is unusual. Gas serves 49% of occupied homes, electricity 26% and oil 20%. A house on oil or electric baseboard may not have a system that can stretch to more rooms, and adding a zone to an older boiler does not always deliver even heat. Many additions here are better served by a ducted or ductless heat pump of their own, sized from a heat-loss calculation for the new space. Ask the estimate to state which approach is planned and why."
+      ]
+    },
+    {
+      "heading": "Planning an addition that belongs",
+      "paragraphs": [
+        "Match roof pitch, eave depth and window proportions to the main house so the addition reads as original. Decide early whether the existing siding will be replaced or patched, since matching faded vinyl is rarely invisible. Check setbacks early, and if the lot has a septic system, locate the tank and leach field, since either can rule out the obvious spot for a wing. For what we build and how, see our [home additions service](/services/home-additions), the broader [Westborough service area page](/service-areas/westborough), or [book a site visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can an in-law suite be added to a Westborough home?",
+      "answer": "Massachusetts now allows accessory dwelling units by right in most single-family zones, subject to local rules on size, parking and design. Ask the Westborough building and planning offices about current requirements, then design the suite with its own entry, bath and kitchen as allowed."
+    },
+    {
+      "question": "Does an addition need a new foundation?",
+      "answer": "A ground-level addition needs its own foundation, usually a full basement, crawl space or slab with frost walls. A second story needs no new foundation but may need the existing footings strengthened. Either way, the soil and drainage at the site shape the choice."
+    },
+    {
+      "question": "How is the roof of the new section tied into the old?",
+      "answer": "The new rafters either bear on a ledger against the house or frame into the existing roof with valleys. Ice-and-water membrane along valleys and the wall joint, step flashing and kick-out flashing at the eaves keep meltwater out of the seam."
+    }
+  ],
+  "sources": "780 CMR; Mass. DOER; US Census ACS 2020-2024"
+}

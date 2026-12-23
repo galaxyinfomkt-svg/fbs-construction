@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Norfolk, MA for 1970s to 1990s houses: sizing for 35 psf flat-roof snow and heating new rooms in an oil-heated town.",
+  "answer": "FBS Construction builds additions in Norfolk, where most houses went up between the 1970s and 1990s and 63% of occupied homes heat with oil. A Norfolk addition has to answer two questions early: how the roof handles a 35 psf flat-roof snow load, and how the new rooms get heat.",
+  "sections": [
+    {
+      "heading": "Adding to a 1980s Colonial or raised ranch",
+      "paragraphs": [
+        "Norfolk's typical home dates to 1984, and the 1980s alone account for 23% of its housing. Those houses were built with standard dimensional framing, which makes them friendly to additions: wall and floor layouts are predictable, and a structural engineer can usually confirm the existing headers and footings quickly.",
+        "The common Norfolk options are a family room bump-out off the kitchen, a primary suite over an attached garage, or a full second floor on a one-story ranch. Each one changes the roof. Ask for elevations that show the new roofline against the old, so the addition looks planned from the street."
+      ]
+    },
+    {
+      "heading": "Snow load and roof shape",
+      "paragraphs": [
+        "Norfolk's design values in 780 CMR are a 40 psf ground snow load and a 35 psf flat-roof snow load, slightly heavier than towns closer to Boston. A low-slope roof over a bump-out or a shed dormer collects drifting snow from the taller roof beside it. Rafters, ledgers and the connection to the house should be sized for that drift, and the drawings should show ice and water barrier along the eaves and in the valleys.",
+        "With about 134 frost nights a year, footings for any new foundation or pier go below frost depth set by the building official. Ask how the new foundation is drained and how it ties to the existing one so the two parts do not move independently."
+      ]
+    },
+    {
+      "heading": "Heating the new space in an oil town",
+      "paragraphs": [
+        "Oil heats 2,177 of Norfolk's occupied homes, about 63%, with gas at 19% and bottled gas at 11%. Extending an existing oil boiler to a new zone works if the boiler has capacity and the piping run is reasonable. A ductless or ducted heat pump for the addition alone avoids loading an older boiler and gives the new rooms cooling too.",
+        "Norfolk follows the stretch energy code, adopted on 2018-01-01. The addition's insulation, windows and air sealing will be checked against it at inspection, so the estimate should name the wall and roof assemblies rather than say insulation per code."
+      ]
+    },
+    {
+      "heading": "Lot, permits and a reference job",
+      "paragraphs": [
+        "Many Norfolk lots are generous, but setbacks, wetlands near the Stop River and the location of wells or septic systems decide where an addition can sit. Pull the plot plan before design starts. The permit itself goes through the town building department with a licensed Construction Supervisor on the job.",
+        "Our documented [Groton second-story addition](/projects/groton-home-renovation) over a garage is a close model for the over-garage suites common on Norfolk Colonials. The full scope is on the [home additions service page](/services/home-additions), and town details are on [our Norfolk page](/service-areas/norfolk)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Norfolk ranch take a full second story?",
+      "answer": "Often, but it depends on the existing foundation and first-floor walls. An engineer checks footing size and wall framing; where they fall short, new posts and footings are added before the new floor goes on."
+    },
+    {
+      "question": "Should a Norfolk addition tie into our oil boiler?",
+      "answer": "Only if the boiler has spare capacity and is not near the end of its life. Otherwise a heat pump for the new rooms is simpler. Ask for both options in the estimate."
+    },
+    {
+      "question": "What decides where on a Norfolk lot an addition can go?",
+      "answer": "Zoning setbacks, any wetland buffer, and the position of the well, septic system or utility lines. The plot plan and a site visit answer that before any drawing is made."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; US Census ACS 2020-2024; NOAA 1991-2020; Mass. DOER"
+}

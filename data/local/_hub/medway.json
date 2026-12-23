@@ -1,0 +1,54 @@
+{
+  "meta": "Medway, MA windows, doors, additions and remodels from FBS Construction: 50 inches of rain a year, oil heat and Medway Village's older homes.",
+  "answer": "FBS Construction replaces windows and doors, builds additions and remodels interiors in Medway, about 28 minutes from Whitinsville. Two facts shape most Medway projects: the town gets around 50 inches of precipitation a year, and more than a third of its homes still heat with oil, so keeping water out and heat in comes before finishes.",
+  "sections": [
+    {
+      "heading": "Water first: 50 inches a year along the Charles",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals for Medway's town center show 50 inches of annual precipitation, about 137 frost nights and 22 days that never rise above freezing. Medway sits along the Charles River at roughly 192 feet of elevation. That much rain and freeze-thaw cycling finds every weak point in the envelope: a window sill without a pan, a door threshold set flat on the subfloor, a deck ledger nailed over the siding.",
+        "In practice, the failures show up as soft sill plates under patio doors, rot at the bottom of window casings and stained drywall below old skylights. Any exterior project in Medway should include a look at the framing around each opening, not just the unit being replaced."
+      ]
+    },
+    {
+      "heading": "Oil heat and the case for a tighter shell",
+      "paragraphs": [
+        "Census heating data puts oil at 37% of Medway homes, with gas at 48% from Eversource's EGMA territory. On an oil-heated house, air leakage at old windows is felt directly in fuel deliveries. [Window replacement in Medway](/service-areas/medway/window-replacement) is most effective when the job includes low-expansion foam between the frame and rough opening, a sill pan, and exterior trim flashed back to the house wrap.",
+        "An old entry or patio door is often the leakiest opening in the room. [Door installation in Medway](/service-areas/medway/door-installation) should replace a rotted sill with treated or composite material, set the new threshold on a sloped pan, and adjust the weatherstrip so the door closes against even compression. A storm door on a sunny south face can trap heat against a fiberglass or painted door, so ask about venting glass."
+      ]
+    },
+    {
+      "heading": "Medway Village houses and 1980s colonials",
+      "paragraphs": [
+        "The state inventory records 405 Medway buildings, 318 of them from the 1800s, with Greek Revival (85) and Italianate (75) leading and the oldest dated 1730. Medway Village and Rabbit Hill are National Register districts. Outside the old village, the town is newer: the 1980s (20%) and 1990s (16%) were the biggest building decades, and of 4,768 homes, 81% are single-family and 86% are owner-occupied.",
+        "Families in those 1980s and 1990s colonials often want a first-floor bedroom suite or a larger family room. [Home additions in Medway](/service-areas/medway/home-additions) on that type of house usually go off the back or over the garage, and the drawing should show new framing sized to the town's 40 psf ground snow load and 120 mph design wind (780 CMR), and how the addition's heat is supplied if the existing boiler burns oil."
+      ]
+    },
+    {
+      "heading": "Permits and codes in Medway",
+      "paragraphs": [
+        "Medway was an early adopter of the stretch energy code, in effect since July 2011, so new heated space has to be insulated and tested to that standard. Medway has no local historic district on the state list; the building permit, and the conservation commission if the work is near wetlands or the river, are the approvals to plan for."
+      ]
+    },
+    {
+      "heading": "FBS Construction in Medway",
+      "paragraphs": [
+        "FBS Construction, based in Whitinsville since 2010, works under Massachusetts CSL CS-117744 and HIC 179686 and provides a free written estimate after seeing the house. There is no Medway job in our published projects yet; the [Pepperell sun room rebuild with new doors and windows](/projects/pepperell-sun-room-siding-and-windows) shows similar opening work. We also serve [Millis](/service-areas/millis), [Franklin](/service-areas/franklin) and [Bellingham](/service-areas/bellingham). Start on the [contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why do window sills rot so often on older Medway houses?",
+      "answer": "Water reaches the bottom of the opening and has nowhere to drain. Without a sloped sill pan and proper flashing, it soaks the sill plate and casing through every freeze and thaw. Replacing the window without fixing that detail repeats the problem."
+    },
+    {
+      "question": "How should an addition be heated if my Medway house uses an oil boiler?",
+      "answer": "Options include a new zone off the existing boiler if it has capacity, or a ductless heat pump for the addition alone. The choice should be made during design and included in the estimate."
+    },
+    {
+      "question": "Do I need conservation commission approval for work near the Charles River?",
+      "answer": "Work within the buffer zone of a wetland or river generally needs a filing with the Medway conservation commission. Ask the town early if your lot is close to the river or a wetland."
+    }
+  ],
+  "sources": "NOAA 1991-2020; US Census ACS 2020-2024; MHC MACRIS; 780 CMR; Mass. DOER; MassGIS"
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Sunrooms in Berlin, MA: three-season or heated rooms built on new footings, sized for a 50 psf snow load, with a heat plan for an oil-heat town.",
+  "answer": "Most Berlin sunrooms go on the back of a house built since the 1990s, often where an aging deck already stands. The room has to be planned for 29 days a year that never get above freezing, a 50 psf ground snow load and a heating source in a town where 47% of homes burn oil. FBS Construction writes a free estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "How much of the year will you use it",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals for Berlin show 136 frost nights a year and 5 nights at or below zero. A three-season room with single-glazed panels and an uninsulated floor is comfortable from roughly the first warm weekend of spring to the first hard frost, and then it becomes storage. That is fine if you plan for it. If the goal is coffee in the room in January, the floor, walls and roof have to be insulated like the rest of the house, and the room needs its own heat.",
+        "The difference is not just glass. A four-season room needs a frost-protected foundation, an insulated floor system and a roof assembly with room for insulation and ventilation. Our [sunroom service page](/services/sunrooms) explains both builds in general terms."
+      ]
+    },
+    {
+      "heading": "Why the old deck frame rarely stays",
+      "paragraphs": [
+        "A developer deck on a 2000s house was framed to carry people and furniture, not walls, a roof and a winter of snow. Its posts usually sit on shallow precast blocks or sonotube piers, and the ledger is often nailed rather than bolted. A room built on top of that inherits every weakness. The usual approach is to remove the deck, pour footings below frost depth sized for the new loads, and frame a proper floor.",
+        "For an example of an existing sun room being opened up and rebuilt with new doors, windows and wall wrap, see the [Pepperell sun room project](/projects/pepperell-sun-room-siding-and-windows). It is in Pepperell, not Berlin, but it shows the stages clearly."
+      ]
+    },
+    {
+      "heading": "Roof choice under Berlin snow",
+      "paragraphs": [
+        "Under 780 CMR, Berlin's ground snow load is 50 psf and the flat-roof figure is 35 psf, with a 117 mph design wind speed. Glass roof panels are possible, but they hold snow, collect leaves on sloped lots, and lose heat in a four-season room. A solid insulated roof with skylights is the more common choice here.",
+        "On a colonial, the eave of the main house often sits low, which forces a shallow shed roof on the sunroom. Shallow pitches need a fully adhered membrane, not shingles alone. Ask whether the plan instead calls for a gable roof tied into the main roof, which gives more ceiling height."
+      ]
+    },
+    {
+      "heading": "Heating a new room in an oil-heat town",
+      "paragraphs": [
+        "Close to half of Berlin homes heat with oil, and a boiler sized for the original house may not have capacity for another zone. A ductless heat pump on National Grid power is often simpler for a single room and avoids running piping through an exterior wall. Berlin follows the stretch energy code, in effect since January 2012, so a heated sunroom is permitted as conditioned space with matching insulation.",
+        "For what else Berlin homeowners tend to call about, see the [Berlin service area page](/service-areas/berlin)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I enclose my existing Berlin deck instead of building new?",
+      "answer": "Only if the deck framing, posts and footings are confirmed adequate for walls and a roof, which is uncommon. Expect the estimate to price the deck removal and new footings as a separate line."
+    },
+    {
+      "question": "Are glass roof panels practical in Berlin?",
+      "answer": "On a three-season room they can work, but snow sits on them and cleaning is constant under trees. A solid roof with skylights stays quieter in rain and keeps a heated room warmer."
+    },
+    {
+      "question": "Does a three-season sunroom need its own heat?",
+      "answer": "No, and adding a heater does not make it a four-season room. Without insulation in the floor and roof, the heat goes straight through the glass."
+    }
+  ],
+  "sources": "NOAA 1991-2020; 780 CMR; ACS 2020-2024; Mass. DOER"
+}

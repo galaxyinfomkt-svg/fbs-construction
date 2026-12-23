@@ -1,0 +1,54 @@
+{
+  "meta": "Additions, remodeling, decks and porches in Douglas, MA from a contractor 15 min away: oil and propane homes, 1990s subdivisions and old village houses.",
+  "answer": "Douglas is one of the closest towns to FBS Construction's Whitinsville shop, about 15 min by car, and FBS takes on additions, remodels, porches and exterior work across it. The town has no piped gas service in the state utility maps, so heating fuel, venting and electrical capacity come up in almost every Douglas project.",
+  "sections": [
+    {
+      "heading": "Mostly built after 1980",
+      "paragraphs": [
+        "The Census (ACS 2020-2024) counts 3,497 homes in Douglas, with a median construction year of 1986. Some 19% were built in the 1990s, 14% in the 1980s and 14% in the 2000s. Large lots carved out of the woods around Douglas State Forest and Wallum Lake filled with colonials, capes with dormers and raised ranches.",
+        "Houses from those decades are now twenty to forty years old. The decks, porches, original baths and builder-grade kitchens are worn out, but the frame is sound and the lot usually has room to build. That combination makes Douglas a town of additions and outdoor rooms more than structural repairs. See [home additions in Douglas](/service-areas/douglas/home-additions) and [screen porches in Douglas](/service-areas/douglas/screen-porches)."
+      ]
+    },
+    {
+      "heading": "The old village is different",
+      "paragraphs": [
+        "About 22% of Douglas homes predate 1940, clustered in the old center and the mill villages. The Massachusetts Historical Commission inventory has 434 Douglas entries, led by Greek Revival (97), Federal (61) and Victorian Eclectic (56) houses, and the Octagon House is a familiar village landmark. Two National Register districts, Old Douglas Center and Hayward Mill, cover parts of that older fabric. There is no local historic district on the MHC list.",
+        "Work on those houses calls for a different checklist: sills sitting on dry-laid stone, plank or board sheathing, chimneys without liners, and lead paint on nearly every painted surface. Plan for opening up a wall and finding something, and write a repair allowance into the contract."
+      ]
+    },
+    {
+      "heading": "Heat without a gas line",
+      "paragraphs": [
+        "Oil heats about 59% of Douglas homes and bottled gas about 18%, with electric at 9% and wood at 4%. National Grid supplies electricity, and no gas utility appears for Douglas in the MassGIS layers. That has consequences. A new kitchen range is induction or propane. A finished basement has to work around a boiler and an oil tank. A heated addition or four-season room usually gets a ductless heat pump, which means checking the electrical service before design.",
+        "Douglas has used the stretch energy code since July 2017, so heated additions are tested for air leakage at the end. Ask for air sealing and insulation details in writing, and the [Douglas basement finishing page](/service-areas/douglas/basement-finishing) covers working around a tank."
+      ]
+    },
+    {
+      "heading": "Building near the state forest",
+      "paragraphs": [
+        "At about 613 feet, Douglas averages roughly 132 frost nights a year and 33 days that never get above freezing, according to NOAA normals. The state code gives a 40 psf ground snow load and 120 mph design wind. Wooded lots mean shade, wet soil and leaf litter on roofs, so a [roof over a Douglas deck](/service-areas/douglas/deck-roofs) should have generous overhangs, gutters that can be cleaned and footings set below frost in soil that stays damp. Composite decking resists the mildew that shaded wood decks pick up."
+      ]
+    },
+    {
+      "heading": "Close by, and easy to visit",
+      "paragraphs": [
+        "Because Douglas borders the company's home ground, site visits are simple to schedule. FBS also serves [Whitinsville](/service-areas/whitinsville), [Northbridge](/service-areas/northbridge), [Uxbridge](/service-areas/uxbridge), [Sutton](/service-areas/sutton), [Webster](/service-areas/webster) and [Oxford](/service-areas/oxford). The company has operated since 2010 under MA CSL CS-117744 and HIC 179686, and the estimate is written and free after a visit. [Get in touch](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I get a gas cooktop in a Douglas kitchen remodel?",
+      "answer": "Yes, using propane. A tank, a regulator and a new line run by a licensed gas fitter are part of the job, along with a gas permit."
+    },
+    {
+      "question": "Is a screen porch or a deck roof better for a shaded Douglas lot?",
+      "answer": "A screen porch keeps insects out in summer near the forest and ponds. A roof over an open deck is simpler and lighter. Both need footings below frost and a roof sized for the snow load."
+    },
+    {
+      "question": "Does an addition on a 1990s Douglas colonial need a new septic review?",
+      "answer": "Adding a bedroom on a private septic system usually triggers a board of health review of the system's design capacity. Ask the town before drawings are final."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MassGIS; MHC MACRIS; NOAA 1991-2020; 780 CMR"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Leicester, MA: induction or propane when piped gas is rare, layout by house era, venting and the permits behind it.",
+  "answer": "Remodeling a kitchen in Leicester usually means planning the cooktop without a gas main: only about 6% of Leicester homes heat with utility gas. The choice between induction on a new electric circuit and propane from a tank shapes the panel, the venting and the permits before a single cabinet is ordered.",
+  "sections": [
+    {
+      "heading": "Induction or propane",
+      "paragraphs": [
+        "Census heating data (ACS 2020-2024) shows bottled gas in about 10% of Leicester homes and electric heat in about 17%, with oil carrying most of the rest. So when a Leicester owner says they want to cook on gas, the real question is whether a propane tank, a regulator and a new line to the kitchen are worth it.",
+        "Propane work is done by a licensed gas fitter under its own permit, and the tank location has setback rules from windows and property lines. Induction skips all of that but needs a dedicated range circuit and enough panel capacity. In a postwar Leicester house still on its original service, a panel or service upgrade from National Grid may come first. Either path works; the estimate should say which one it assumes and who handles it."
+      ]
+    },
+    {
+      "heading": "Layout by era",
+      "paragraphs": [
+        "About 17% of Leicester homes date from the 1950s and 14% from the 1970s, and their kitchens show it. The 1950s cape or small ranch tends to have a closed kitchen with a doorway to the dining room and a window over the sink. Opening that wall is the usual goal, and if it carries ceiling joists or a bearing line from the floor above, it needs a sized beam and posts down to a footing.",
+        "The 1970s raised ranch puts the kitchen upstairs over a garage or lower level, so plumbing and the range hood duct have to route through floor framing that may be cramped. In the newer 2000s homes the footprint is usually fine and the work is cabinets, counters and lighting."
+      ]
+    },
+    {
+      "heading": "Venting a tight kitchen",
+      "paragraphs": [
+        "Older Leicester houses that get new windows and insulation become tighter, and a powerful range hood can start pulling air back down a chimney or an oil burner flue. Ask for the hood size, the duct route to the outside and whether makeup air is needed. Recirculating hoods avoid the issue but do little for moisture and cooking odor, which matters in a house closed up for a long winter."
+      ]
+    },
+    {
+      "heading": "What a solid kitchen estimate shows",
+      "paragraphs": [
+        "Line items for demolition, framing changes, electrical, plumbing, any gas or propane work, drywall, cabinets, counters, flooring and trim, plus who pulls each permit. A remodel that moves the sink or adds circuits will need plumbing and electrical permits and inspections, separate from the building permit.",
+        "The [kitchen remodeling service page](/services/kitchen-remodeling) explains the scope options, from a cabinet and counter refresh to a full gut. For roofs, snow and the rest of the town's housing picture, see the [Leicester service area page](/service-areas/leicester). FBS works under CSL CS-117744 and HIC 179686, and the estimate is free and written after a visit. [Schedule it here](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I have a gas range in Leicester without a gas main?",
+      "answer": "Yes, with propane. That means a tank placed to meet setback rules, a regulator, a line run by a licensed gas fitter and a separate gas permit."
+    },
+    {
+      "question": "Will induction require a new electrical panel in my Leicester home?",
+      "answer": "It depends on the existing service size and what else is on it. An electrician should do a load calculation during the estimate stage so the panel question is settled before cabinets are ordered."
+    },
+    {
+      "question": "Is it worth opening the wall in a 1950s Leicester cape kitchen?",
+      "answer": "Often, because those kitchens are small and closed. Confirm whether the wall is bearing first. If it is, the beam, posts and footing become part of the job and part of the permit."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MassGIS"
+}

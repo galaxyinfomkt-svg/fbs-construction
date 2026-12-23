@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Stoneham, MA: work around oil tanks and boilers, 49 inches of yearly rain, fieldstone and block walls, egress and the stretch code.",
+  "answer": "Finishing a basement in Stoneham, MA starts with two things already down there: the heating equipment and the water. 29% of occupied homes in town still heat with oil, often from a tank and boiler in the basement, and the town averages 49 inches of precipitation a year, so FBS Construction plans the mechanical room and the moisture path before any framing.",
+  "sections": [
+    {
+      "heading": "Oil tank, boiler, gas meter: plan the room around them",
+      "paragraphs": [
+        "Census heating figures for Stoneham show gas in 44% of occupied homes, oil in 29% and electricity in 21%. In a gas house the furnace or boiler and the National Grid meter need clear access and combustion air; walling them into a closet without planning for air supply is a frequent mistake. In an oil house there is also a tank, a fill pipe and a vent on the outside wall, and the delivery driver has to reach them.",
+        "Three paths are typical. Leave a finished mechanical room with a solid door and proper clearances. Relocate an old tank to a better corner. Or, if the owner is already converting heat, remove the tank entirely before finishing. Either way, the estimate should show the mechanical room on the floor plan with dimensions, not leave it as a blank corner."
+      ]
+    },
+    {
+      "heading": "Water first: rain, grading and the foundation wall",
+      "paragraphs": [
+        "Forty-nine inches of yearly precipitation, much of it arriving in coastal storms 10 miles from the ocean, finds every low spot along a foundation. Before anything is framed, walk the outside: gutters that dump at the corner, downspouts with no extension, and patios that slope toward the house cause most damp basements. Inside, white mineral streaks, a musty corner or rust on the bottom of the water heater are clues.",
+        "Then the wall assembly. Rigid foam against the concrete, sealed at the seams, keeps the cold surface away from room air, with a framed wall inside it for wiring. Plastic sheeting stapled behind fiberglass against a damp wall is a recipe for mold. Where water actually comes in, an interior drain and sump come before insulation."
+      ]
+    },
+    {
+      "heading": "What Stoneham basements look like by era",
+      "paragraphs": [
+        "A quarter of Stoneham homes predate 1940, and many of those stand on fieldstone or rubble foundations that breathe and weep. They can be finished, but the wall needs a drainage gap and the floor may need leveling. The 1950s added 16% of today's homes, mostly on poured or block foundations with low clearance under the ductwork and a steel or built-up wood beam down the middle.",
+        "Measure ceiling height under the lowest beam and duct before drawing anything. A bedroom below grade needs an emergency escape opening under the state code, so an egress window well is often part of the plan."
+      ]
+    },
+    {
+      "heading": "Insulation and the energy code",
+      "paragraphs": [
+        "Stoneham adopted the Massachusetts stretch energy code on July 1, 2017. A finished basement becomes conditioned space, so wall and rim joist insulation should be specified, not improvised. The rim joist, where the floor framing sits on the foundation, is the leakiest part of most old basements and is easiest to seal while the ceiling is still open.",
+        "For what a finished basement can include, from a family room to a guest suite with a bath, see the [basement finishing service page](/services/basement-finishing). For the wider picture of houses and projects in town, see [our Stoneham page](/service-areas/stoneham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I have to move my oil tank to finish my Stoneham basement?",
+      "answer": "Not always. A tank can stay inside a finished mechanical room with clear access to the fill and vent lines. If it is old or sits where the main room should be, relocating or removing it is easier before framing than after."
+    },
+    {
+      "question": "Can my Stoneham basement have a legal bedroom?",
+      "answer": "Yes, if it gets a code-compliant emergency escape opening and enough ceiling height. That usually means cutting the foundation for an egress window and well, which the permit drawings have to show."
+    },
+    {
+      "question": "Which flooring works below grade?",
+      "answer": "Luxury vinyl plank, tile and engineered products made for basements tolerate humidity and minor water. Solid hardwood and carpet over bare concrete are the usual regrets."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25034); NOAA 1991-2020; Mass. DOER"
+}

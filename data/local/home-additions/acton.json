@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Acton, MA: over-garage, second-story and rear additions framed for a 50 psf snow load under the specialized energy code.",
+  "answer": "An Acton home addition is designed under the specialized opt-in energy code the town adopted in 2024 and framed for a 50 psf ground snow load. FBS Construction plans over-garage, second-story and rear additions on Acton's colonials, raised ranches and split-levels, starting with a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Picking the addition that suits the house you have",
+      "paragraphs": [
+        "The houses Acton built in the 1960s and 1970s tend to point toward one of three answers. A colonial or split-level with an attached garage is the natural candidate for rooms over the garage, because the footprint and foundation already exist and the new roof can tie into the main ridge. A single-story ranch can take a full second floor, but only after someone checks the existing ceiling joists, the bearing walls and the footing under them, since none of it was sized to carry a floor of bedrooms. A cramped kitchen is often better solved by a rear bump-out on its own foundation.",
+        "Our general approach to framing, tie-in and finish is laid out on the [home additions service page](/services/home-additions). For a look at the over-garage route from framing to finished rooms, the nearest documented job is a [second story over a garage in Groton](/projects/groton-home-renovation), a town with the same kind of house stock."
+      ]
+    },
+    {
+      "heading": "Roof loads, wind and the joint between old and new",
+      "paragraphs": [
+        "The state building code (780 CMR) sets Acton's ground snow load at 50 psf, with 35 psf on flat roofs and a design wind speed of 117 mph. Those figures size rafters and headers, but what fails in practice is the valley where the addition's roof meets the original. Snow drifts into that corner, melts against the warm wall and refreezes at the eave. The drawings should show ice barrier membrane running up both slopes of every new valley, step flashing at each course where the roof meets a wall, and hold-downs that carry uplift from the new rafters into the walls below.",
+        "Ask how new framing attaches to old. On a 1970s house the band joist is often a single 2x board, and bolting a new floor to it without checking for rot is a common shortcut."
+      ]
+    },
+    {
+      "heading": "Energy paperwork that starts at the drawing stage",
+      "paragraphs": [
+        "Since January 2024 Acton permits new living space under the specialized code, so the energy approach has to be settled before framing, not at the insulation inspection.",
+        "Decide early how walls and roof get insulated, how air leakage is tested and how the rooms are heated. Extending a gas or oil system to a new wing is one route; a separate heat pump for the addition is another, and it avoids pushing an older boiler past what it was sized for. The estimate should name the route, not leave it as an allowance."
+      ]
+    },
+    {
+      "heading": "What to gather before the site visit",
+      "paragraphs": [
+        "A plot plan or mortgage survey shows setbacks and saves a trip to town records. Know whether the house is on town sewer or a private septic system, and if it is septic, whether the design covers the extra bedroom you have in mind. Photos of the attic, the basement and the electrical panel help too.",
+        "Housing stock and historic districts are covered on the [Acton service area page](/service-areas/acton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a 1960s Acton ranch carry a second floor?",
+      "answer": "Often, but it depends on the footing and the walls that would carry the new load. An engineer or experienced framer should open the attic and basement before anyone draws a floor plan, because reinforcing the first floor can change the scope."
+    },
+    {
+      "question": "Will the siding on an Acton addition match the original house?",
+      "answer": "Painted cedar can be matched with new cedar and paint. Faded vinyl rarely matches new stock, so re-siding the visible walls at the same time usually gives a cleaner elevation."
+    },
+    {
+      "question": "Does a small bump-out still fall under the specialized code in Acton?",
+      "answer": "Any added conditioned space goes through the energy review in some form. Ask the designer which compliance path applies to your size of addition before the drawings are finished, because the path changes what the insulation and testing plan must show."
+    }
+  ],
+  "sources": "780 CMR; Mass. DOER; ACS 2020-2024"
+}

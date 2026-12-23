@@ -1,0 +1,49 @@
+{
+  "meta": "Sunrooms in Brookline, MA: enclosing open and sleeping porches on pre-war houses, glazing for 120 mph wind, heated rooms under the specialized code.",
+  "answer": "In Brookline a sunroom is usually an old open porch or second-floor sleeping porch closed in with glass, not a new room bolted onto a deck. The work is engineered for a 120 mph design wind and, for a heated room, documented under the specialized energy code Brookline adopted in July 2023. FBS Construction gives a free written estimate after seeing the porch.",
+  "sections": [
+    {
+      "heading": "Starting from the porch that is already there",
+      "paragraphs": [
+        "Many Queen Anne, Shingle Style and Colonial Revival houses in Brookline were built with a front or side porch and, upstairs, a screened sleeping porch. Those porches were framed to be open: floors pitched to shed water, columns sitting on wood or brick piers, and a roof with no insulation. Turning one into a room starts with an honest inspection. Probe the sills and column bases, check whether the piers have settled, and look at the porch roof from the attic side for old leaks.",
+        "Often the floor framing needs to be leveled or rebuilt, the piers replaced with real footings, and the roof reframed to take insulation. None of that shows in a sketch of glass walls, so ask for it to be priced separately. The [sunrooms service page](/services/sunrooms) describes the general difference between a three-season and a four-season build."
+      ]
+    },
+    {
+      "heading": "Approvals before the drawings are final",
+      "paragraphs": [
+        "If the house is in one of Brookline's local historic districts, enclosing a porch visible from the street changes the facade and goes through preservation review first. Window divisions, trim profiles and whether the original columns stay exposed are the usual points of discussion, so bring them into the design rather than defending them later.",
+        "In a two-family or a small condo building, the porch may be common or limited common property, and the association's approval comes before the town's. Get the deed language and the association rules in hand at the first meeting."
+      ]
+    },
+    {
+      "heading": "Glass, wind and snow at this location",
+      "paragraphs": [
+        "Brookline's design wind speed under 780 CMR is 120 mph, with a 40 psf ground snow load and 30 psf on flat roofs. A wall that is mostly glass has little room for shear bracing, so the corners and the sections between window units have to be designed to resist racking, usually with structural sheathing or engineered posts. The window units themselves should carry a design pressure rating suited to the wind exposure, and the estimate should name it.",
+        "On a second-floor porch, the floor below is often a ceiling of the room underneath. Waterproofing that floor properly before it becomes an interior space is one of the details most often missed."
+      ]
+    },
+    {
+      "heading": "Heated rooms under the specialized code",
+      "paragraphs": [
+        "Since July 2023 a conditioned sunroom in Brookline is permitted under the specialized code. Decide early whether the room will be heated, because a three-season enclosure and a heated room are drawn, insulated and inspected differently. With 25 days a year that never get above freezing, an unheated enclosure is still pleasant for most of the year, and that is a reasonable choice for a porch that faces south.",
+        "For other kinds of work we do in town, see the [Brookline service area page](/service-areas/brookline)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a second-floor sleeping porch in Brookline become a sunroom?",
+      "answer": "Usually yes. The key checks are the floor framing, the waterproofing over the room below, and whether the walls can be braced with that much glass."
+    },
+    {
+      "question": "Do I need approval before enclosing a porch on a historic Brookline street?",
+      "answer": "If the address is in a local historic district and the porch is visible from a public way, yes. Contact the town's preservation staff before finalizing drawings."
+    },
+    {
+      "question": "Is a three-season room worth it in Brookline?",
+      "answer": "For a south-facing porch, often yes. Brookline is milder than inland towns, so an unheated glass room stays usable well into fall and returns early in spring."
+    }
+  ],
+  "sources": "780 CMR; Mass. DOER; NOAA 1991-2020"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Three-season and four-season sunrooms in Wellesley, MA: snow-rated roofs, specialized energy code, municipal light plant service. Free written estimate.",
+  "answer": "FBS Construction builds three-season and four-season sunrooms in Wellesley, MA, framed and roofed like an addition and set on a real foundation. A heated sunroom in Wellesley falls under the town's specialized energy code and draws power from the Wellesley Municipal Light Plant, so both shape the design from the start.",
+  "sections": [
+    {
+      "heading": "Picking the season count for a Wellesley winter",
+      "paragraphs": [
+        "NOAA's 1991-2020 averages give Wellesley about 131 frost nights a year, with 25 days that never rise above freezing and 3 nights at or below zero. A three-season room handles spring through fall well: screens or single glazing, no heat, and a floor on piers or a slab. Once the cold settles in, it becomes a bright storage room.",
+        "A four-season room is a true addition with insulated walls, floor and roof, high-performance glass and a heat source. It takes more material and planning, and it gets used in January. The question to settle first is simple: do you want to sit in it with coffee when there is snow outside? If yes, plan for four seasons from the foundation up, because converting later usually means rebuilding the floor and roof."
+      ]
+    },
+    {
+      "heading": "Snow on a low-slope roof",
+      "paragraphs": [
+        "Sunroom roofs are often kept shallow so they slip under second-floor windows. Under 780 CMR, Wellesley's ground snow load is 40 psf and the flat-roof snow load is 35 psf, and a low roof below a taller main roof also collects drifting and sliding snow. Rafter or truss sizing has to account for that extra pile, not just the even layer.",
+        "Where the sunroom roof meets the house wall, step flashing and a counterflashing or a membrane run up behind the siding keep meltwater out. Ice dams form when heat escapes into a poorly insulated roof, so a four-season room needs a ventilated or fully insulated assembly. Skylights add light but are the first place a shallow roof leaks; ask how they will be curbed and flashed."
+      ]
+    },
+    {
+      "heading": "Specialized code and the light plant",
+      "paragraphs": [
+        "Wellesley moved to the stretch energy code in 2012 and to the specialized code on January 1, 2024, per the DOER list. A heated sunroom counts as conditioned space, so its glass area, insulation and air sealing are reviewed against that standard, and an all-glass room may need better glazing or more solid wall than the first sketch shows.",
+        "Electricity in Wellesley comes from the Wellesley Municipal Light Plant rather than an investor-owned utility. If the plan relies on a heat pump or electric radiant floor, check the panel capacity and talk with the light plant about the service early, before the mechanical design is locked."
+      ]
+    },
+    {
+      "heading": "What a sunroom estimate should spell out",
+      "paragraphs": [
+        "Ask for the foundation type, the window and door product with its performance ratings, how the roof ties into the house, the flooring, the heating and cooling method, and who files for the permit. The [Pepperell sun room rebuild](/projects/pepperell-sun-room-siding-and-windows) shows the kind of work involved: a tired deck-side room opened up and rebuilt with new sliders, windows, house wrap and siding. Read more on our [sunrooms service page](/services/sunrooms), see the wider [Wellesley service area](/service-areas/wellesley), or [ask for a site visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing deck become a sunroom?",
+      "answer": "Only if the framing and footings can carry walls, a roof and snow. Most decks were sized for people and furniture, not a structure, so expect new footings or a new foundation. A careful inspection of the posts, beams and ledger comes before any design work."
+    },
+    {
+      "question": "Will a sunroom make the room behind it darker?",
+      "answer": "It can, because the old exterior window becomes an interior one. Widening that opening, adding a transom or using a cased opening instead of a door keeps daylight moving into the main house."
+    },
+    {
+      "question": "Does a four-season sunroom need its own heat?",
+      "answer": "Usually. Extending a hot-water zone from an older boiler rarely keeps a glass-heavy room comfortable. A ductless heat pump or radiant floor sized for the room's heat loss tends to work far better, and the heat-loss calculation should be part of the plan."
+    }
+  ],
+  "sources": "NOAA 1991-2020; 780 CMR; Mass. DOER; MassGIS"
+}

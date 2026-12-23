@@ -1,0 +1,55 @@
+{
+  "meta": "Home additions, remodels and exterior work in Leicester, MA: hilltop snow loads, oil-heated older homes and the Leicester Common district.",
+  "answer": "FBS Construction builds additions, remodels and exterior projects in Leicester, roughly 28 min from its Whitinsville base. Leicester's town center sits near 980 feet above sea level on high ground west of Worcester, so roofs, foundations and heating plans here are sized for a colder, snowier site than the valley below.",
+  "sections": [
+    {
+      "heading": "Building on the hill",
+      "paragraphs": [
+        "Massachusetts' 780 CMR assigns Leicester a ground snow load of 50 psf and a design wind speed of 117 mph. NOAA normals for the town center show about 124 frost nights a year and 44 days that stay below freezing all day, which is a long, hard winter by central Massachusetts standards.",
+        "For an addition, a covered deck or any new roof plane, that snow figure drives rafter and header sizes and the drift load where a lower roof meets a taller wall. For anything at grade, frost decides footing depth. If an estimate for a Leicester job reads the same as one for a town at river level, ask why."
+      ]
+    },
+    {
+      "heading": "What the housing looks like",
+      "paragraphs": [
+        "The Census (ACS 2020-2024) counts 4,296 homes in Leicester. Some 85% are single-family and 89% are owner-occupied, so most projects here are owners improving the house they plan to stay in. The median construction year is 1965, but the spread is wide: 26% predate 1940, 17% came in the 1950s, 14% in the 1970s and 12% in the 2000s.",
+        "That spread means four different starting points. Village houses near Washburn Square and Leicester Center carry old timber framing and stone foundations. Postwar capes and ranches along the side streets off Route 9 have small rooms and closed kitchens. Raised ranches and split-levels from the 1970s have their own quirks, and the newer subdivisions mostly need finishing rather than fixing."
+      ]
+    },
+    {
+      "heading": "Oil heat and the basement",
+      "paragraphs": [
+        "Oil heats about 59% of Leicester homes, with electric at 17%, bottled gas at 10% and wood at 5%. Piped gas reaches only a small slice of town. A tank in the basement shapes any finishing plan: it needs clearance, a fill and vent route, and access for service. Many owners use a basement project as the moment to move or replace the tank, or to add a heat pump and keep oil as backup.",
+        "The [Leicester basement finishing page](/service-areas/leicester/basement-finishing) covers moisture control and egress on these foundations. Electric service comes from National Grid, which matters any time a project adds a large new load."
+      ]
+    },
+    {
+      "heading": "Older houses and the Leicester Common district",
+      "paragraphs": [
+        "The Massachusetts Historical Commission inventory lists 285 Leicester properties, with Greek Revival (83) far ahead of Federal (30) and Colonial Revival (23). The Washburn Square - Leicester Common district is on the National Register. Leicester has no local historic district in the MHC data, so exterior work is not routed through a district commission, but owners of the older houses still do well to keep corner boards, window casings and clapboard exposure close to the original."
+      ]
+    },
+    {
+      "heading": "Where to go next",
+      "paragraphs": [
+        "Kitchens draw some of the most specific questions here because so few Leicester homes have a gas line. The [Leicester kitchen remodeling page](/service-areas/leicester/kitchen-remodeling) explains range and venting choices. For more room, see [home additions in Leicester](/service-areas/leicester/home-additions), and for covered outdoor space, [deck roofs in Leicester](/service-areas/leicester/deck-roofs). FBS also serves [Worcester](/service-areas/worcester), [Paxton](/service-areas/paxton), [Spencer](/service-areas/spencer), [Auburn](/service-areas/auburn), [Charlton](/service-areas/charlton) and [Oxford](/service-areas/oxford).",
+        "The company has worked since 2010 under MA Construction Supervisor License CS-117744 and HIC registration 179686. The estimate is written and free after a site visit. [Ask for one here](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why would a Leicester addition need heavier framing than one in Worcester?",
+      "answer": "Both towns sit in the 50 psf ground snow band under 780 CMR, but Leicester's higher ground gives it more days below freezing, and many lots are exposed. The engineer sizes roof framing for the code load and for drifts at roof steps, which are often larger on a hilltop lot."
+    },
+    {
+      "question": "Leicester adopted the stretch energy code. What does that mean for my project?",
+      "answer": "Leicester has used the stretch code since July 2017. New additions and major renovations have to show an energy compliance path, usually with testing at the end, so insulation and air sealing are planned up front rather than added later."
+    },
+    {
+      "question": "Can FBS remove my oil tank during a basement remodel?",
+      "answer": "Tank removal or relocation is handled by licensed oil and heating trades with a fire department permit. FBS can coordinate that work in the schedule so the basement is framed after the tank is out or moved."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; 780 CMR; NOAA 1991-2020; MHC MACRIS; Mass. DOER"
+}
