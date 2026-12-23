@@ -58,12 +58,7 @@ export default async function BlogPostPage({ params }: Params) {
   if (!post) notFound();
 
   const service = getService(post.relatedService);
-  // The next 3 posts in circular order, so every post gets links from 3 others
-  // (it used to be always the 3 newest, leaving the older ones with 2 links).
-  const postIndex = postsByDate.findIndex((p) => p.slug === post.slug);
-  const more = [1, 2, 3]
-    .map((k) => postsByDate[(postIndex + k) % postsByDate.length])
-    .filter((p) => p.slug !== post.slug);
+  const more = postsByDate.filter((p) => p.slug !== post.slug).slice(0, 3);
   const url = `${site.url}/blog/${post.slug}`;
 
   const jsonLd = {

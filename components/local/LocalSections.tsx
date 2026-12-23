@@ -3,7 +3,6 @@ import { ArrowRightIcon, CheckCircleIcon, MapPinIcon } from '@phosphor-icons/rea
 import type { City } from '@/lib/cities';
 import type { LocalService } from '@/lib/all-services';
 import type { LocalPage } from '@/lib/local-copy';
-import { isKeptCityService } from '@/lib/kept-city-services';
 
 /**
  * The blocks a city or city + service page is built from. They take the copy
@@ -70,17 +69,17 @@ export function LocalServices({
       <div className="container-x">
         <h2 className="text-3xl font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-4xl">{title}</h2>
         <p className="mt-4 max-w-[60ch] text-lg text-gray-600">
-          Everything below is work we do in {city.name}, {city.county} County.
+          Everything below is work we do in {city.name}, {city.county} County — each one has its own page for this town.
         </p>
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {list.map((s) => (
             <Link
               key={s.slug}
-              href={isKeptCityService(city.slug, s.slug) ? `/service-areas/${city.slug}/${s.slug}` : `/services/${s.slug}`}
+              href={`/service-areas/${city.slug}/${s.slug}`}
               className="group flex items-center justify-between gap-4 rounded-card border border-gray-200 bg-white px-6 py-5 transition hover:border-gold hover:bg-paper"
             >
               <span className="font-semibold text-ink">
-                {isKeptCityService(city.slug, s.slug) ? `${s.title} in ${city.name}` : s.title}
+                {s.title} in {city.name}
               </span>
               <ArrowRightIcon
                 aria-hidden
@@ -141,11 +140,7 @@ export function NearbyTowns({
           {page.nearby.map((c) => (
             <Link
               key={c.slug}
-              href={
-                serviceSlug && isKeptCityService(c.slug, serviceSlug)
-                  ? `/service-areas/${c.slug}/${serviceSlug}`
-                  : `/service-areas/${c.slug}`
-              }
+              href={serviceSlug ? `/service-areas/${c.slug}/${serviceSlug}` : `/service-areas/${c.slug}`}
               className="inline-flex items-center gap-2 rounded-full border border-gray-200 px-5 py-2.5 text-sm font-semibold text-ink transition hover:border-gold hover:bg-paper"
             >
               <MapPinIcon aria-hidden weight="fill" className="h-4 w-4 text-gold" />

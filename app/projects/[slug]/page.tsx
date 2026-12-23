@@ -44,12 +44,10 @@ export default async function JobPage({ params }: Params) {
 
   const service = getService(job.service);
   const url = `${site.url}/projects/${job.slug}`;
-  // The next 3 jobs in circular order, so every job gets links from 3 others
-  // (it used to be always the same recent ones, leaving 13 jobs with 2 links).
-  const jobIndex = jobs.findIndex((j) => j.slug === job.slug);
-  const others = [1, 2, 3]
-    .map((k) => jobs[(jobIndex + k) % jobs.length])
-    .filter((j) => j.slug !== job.slug);
+  const pool = jobs.filter((j) => j.slug !== job.slug);
+  const others = [...pool.filter((j) => j.recent && j.pairs.length), ...pool].filter(
+    (j, i, a) => a.findIndex((x) => x.slug === j.slug) === i,
+  ).slice(0, 3);
 
   const jsonLd = {
     '@context': 'https://schema.org',
