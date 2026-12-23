@@ -1,0 +1,55 @@
+{
+  "meta": "Boylston, MA additions, remodeling and exterior work: oil-heated 1950s and 1970s houses, base energy code, 50 psf snow load and a local historic district.",
+  "answer": "FBS Construction plans and builds additions, remodels and exterior upgrades in Boylston, about 28 min north of our Whitinsville office. Boylston is a town of detached, owner-occupied houses, most of them heated with oil, so the projects that make the biggest difference usually start with the building shell and then move inside.",
+  "sections": [
+    {
+      "heading": "What a Boylston street of houses looks like on paper",
+      "paragraphs": [
+        "The Census counts 1,998 homes here, and 85% of them are single-family. Detached houses (1,700) far outnumber everything else; buildings with two to four units make up just 4%. Owners live in 79% of homes, which means most projects are decided by the person who will live with the result for years.",
+        "Two building waves stand out. The 1950s produced 16% of today's stock, mostly capes and small ranches on generous lots. The 1970s added another 19%, the raised ranches and center-entrance colonials with attached garages. The typical Boylston house dates to 1977, and only 10% were built before 1940. Newer subdivisions from the 1990s and 2010s sit beside the older roads around the common."
+      ]
+    },
+    {
+      "heading": "Oil heat and a municipal light plant: why the envelope comes first",
+      "paragraphs": [
+        "Boylston is one of the most oil-dependent towns we serve. Of 1,966 occupied homes, 1,196 heat with oil, which is 61%. Gas from Eversource reaches 19%, and electricity comes from the Boylston Municipal Light Department rather than one of the big utilities. If you are thinking about a heat pump, ask the light department about its own programs before you size equipment, because a municipal plant sets its own terms.",
+        "In an oil-heated 1970s colonial, the leaks are predictable: the rim joist above the foundation, the attic hatch, recessed lights in the top-floor ceiling, and original sliding windows that no longer close tight. Fixing those before new finishes go in keeps you from opening a fresh wall later. Our page on [window replacement in Boylston](/service-areas/boylston/window-replacement) goes through how to judge whether an old sash is worth saving."
+      ]
+    },
+    {
+      "heading": "The code Boylston builds to",
+      "paragraphs": [
+        "Unlike most of its neighbors, Boylston stays on the base Massachusetts energy code rather than the stretch or specialized versions, according to the state DOER adoption list. In practice that means the energy paperwork for a new addition is simpler than in [Shrewsbury](/service-areas/shrewsbury) or [Northborough](/service-areas/northborough), though insulation and air sealing still have to meet the current base code.",
+        "Structural loads are another matter. The state building code (780 CMR) sets a ground snow load of 50 psf for Boylston, a flat-roof snow load of 35 psf, and a design wind speed of 117 mph. A new roof framed off an existing wall, or a covered porch tied into an older house, has to be engineered for those numbers. Read [home additions in Boylston](/service-areas/boylston/home-additions) for how rafter sizing, headers and footings are handled when the old frame was built to an earlier standard."
+      ]
+    },
+    {
+      "heading": "Old houses near the common",
+      "paragraphs": [
+        "The state historical inventory (MACRIS) lists 66 Boylston properties. Twenty-three are dated before 1800, and the oldest entry carries a date of 1630. Federal is the style recorded most often (15), followed by Greek Revival (7). The town has a local district, the Boylston Historic District, so exterior work on a listed house near the center may need review before the building permit. Call the town early if your house is in or near it.",
+        "On a Federal or Greek Revival house the trim carries the design: wide corner boards, a frieze under the eaves, simple flat casings. When a house like that is re-sided, those pieces should be rebuilt in a rot-resistant material at the same proportions, not wrapped in coil stock. See [siding installation in Boylston](/service-areas/boylston/siding-installation) for the trim details worth writing into the estimate."
+      ]
+    },
+    {
+      "heading": "Outdoor projects at 385 feet",
+      "paragraphs": [
+        "The town center sits at 385 feet, 38 miles from the coast, and NOAA's 1991-2020 normals show 136 frost nights a year, 31 days that stay below freezing and 47 inches of precipitation. Frost-depth footings, a flashed ledger and composite or properly spaced boards matter more than the railing style. Our page on [custom deck construction in Boylston](/service-areas/boylston/custom-deck-construction) covers footings and ledger work. We have no published Boylston job yet; the nearest documented deck is a [composite rebuild in North Andover](/projects/north-andover-deck-renovation). Every project starts with a free written estimate after a site visit, under CSL CS-117744 and HIC 179686, and FBS has been in business since 2010."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Boylston's base energy code make an addition easier to permit?",
+      "answer": "The energy compliance path is simpler than in a stretch-code town, but the structural rules are the same. The plan still needs snow and wind loads from 780 CMR, frost-depth footings and insulation that meets the base code."
+    },
+    {
+      "question": "My Boylston house heats with oil. Should I fix the windows or the attic first?",
+      "answer": "Usually the attic and rim joist, because they leak the most air for the least money and disruption. Windows come next, ideally with siding so the flashing laps correctly into the wall wrap."
+    },
+    {
+      "question": "Is a house near the Boylston common subject to historic review?",
+      "answer": "Possibly. Boylston has a local historic district, and visible exterior changes inside it can need approval. Confirm with the town before you choose siding, windows or porch details."
+    }
+  ],
+  "sources": "ACS 2020-2024; MACRIS; NOAA normals; 780 CMR; DOER; MassGIS"
+}

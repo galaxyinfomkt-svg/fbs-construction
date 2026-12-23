@@ -1,0 +1,55 @@
+{
+  "meta": "Remodeling, additions and exterior work in Dover, MA: large 1960s colonials, oil and propane heat, few gas lines and a stretch-code town.",
+  "answer": "FBS Construction plans and builds additions, remodels and exterior upgrades in Dover, roughly 42 min from Whitinsville. Almost every Dover home is a detached, owner-occupied house and 71% of them heat with oil, so most projects come down to how a large 1960s or 1970s house gets bigger, tighter or renewed.",
+  "sections": [
+    {
+      "heading": "A town that built most of itself in the 1960s",
+      "paragraphs": [
+        "Dover has 1,998 homes, 96% of them single-family and 98% owner-occupied. The 1960s alone produced 27% of them, the largest share of any decade, and the typical Dover house dates to 1970. About 10% are older than 1940, and the 2010s brought a second burst of building that accounts for 11% of today's houses.",
+        "The 1960s Dover house tends to be a center-hall or garrison colonial on a wooded lot, with an attached garage, oak floors and a masonry fireplace. Sixty years in, the weak points are predictable: an electrical panel sized for a 1960s kitchen, early double-pane or storm-window setups, clapboard or cedar shingle painted many times over, and a rim joist that has taken decades of roof splash at the foundation line. Opening any of these is the time to check the others."
+      ]
+    },
+    {
+      "heading": "Heating where gas mains are rare",
+      "paragraphs": [
+        "Only 8% of occupied Dover homes heat with gas from Eversource. Oil serves 71%, bottled gas 9% and electricity 7%, with power also from Eversource. That changes the heating plan for any new room. Extending the oil boiler requires confirming the boiler has spare capacity and a place for a new zone; a ductless heat pump depends on whether the panel can carry it; propane means a tank location that meets the supplier's clearances.",
+        "The basement is where this shows up first. Oil tank, boiler and chimney cleanout must stay reachable, and any oil odor has to be traced before a finished floor goes down. Our [basement finishing page for Dover](/service-areas/dover/basement-finishing) covers planning a finished lower level around mechanical equipment."
+      ]
+    },
+    {
+      "heading": "Stretch code, without the specialized step",
+      "paragraphs": [
+        "Dover adopted the stretch energy code in 2017. On the state DOER list of November 2026 it had not moved to the specialized code that neighboring Sherborn and Needham use. For an addition, the energy code still decides wall and ceiling insulation, window performance and air sealing, so ask early whether the project will need a blower door test and who books it. The [home additions page for Dover](/service-areas/dover/home-additions) goes into the design side."
+      ]
+    },
+    {
+      "heading": "Weather near the Charles and Noanet Woodlands",
+      "paragraphs": [
+        "Dover center sits at 170 feet, 18 miles from the coast. NOAA's 1991-2020 normals give it 132 nights at or below freezing in an average year (111 in a mild one, 154 in a hard one), 24 days that stay below freezing and 3 nights at or below zero, with 48 inches of precipitation. Design figures under 780 CMR are a ground snow load of 40 pounds per square foot and wind of 120 mph.",
+        "Large trees close to the house are common here, and shade changes deck decisions. Pressure-treated pine stays damp and grows mildew under a canopy; cedar needs regular finish; composite handles shade better but needs proper joist spacing and ventilation underneath. A screened room is often a better use of a shaded deck than another set of boards, as our [Dover screen porch page](/service-areas/dover/screen-porches) explains."
+      ]
+    },
+    {
+      "heading": "Older houses and the next step",
+      "paragraphs": [
+        "The state inventory lists 160 Dover properties, the oldest dated 1685, with Colonial Revival (33), Greek Revival (17) and Federal (14) recorded most often. No local historic district appears in that inventory; Elm Bank is on the National Register. Every Dover estimate from FBS Construction is written and free, after a site visit, and the work runs under Construction Supervisor License CS-117744 and HIC registration 179686, held since our start in 2010.",
+        "There is no published Dover project on our site yet. For a house of similar scale, see the [Groton whole-house re-side](/projects/groton-siding-windows-deck-and-front-porch) with new windows, a front portico and a covered deck. Nearby we also serve [Sherborn](/service-areas/sherborn), [Medfield](/service-areas/medfield), [Needham](/service-areas/needham) and [Wellesley](/service-areas/wellesley)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Dover addition use a heat pump if the rest of the house runs on oil?",
+      "answer": "Yes. A separate heat pump for the new rooms also keeps the boiler from being stretched past its capacity. The deciding check is the electrical panel: ask the estimate to state whether the service needs an upgrade and where the outdoor unit and line set will go."
+    },
+    {
+      "question": "Is there a historic district review for siding in Dover?",
+      "answer": "The state inventory shows no local historic district in Dover, so a standard building permit covers most re-siding. If your house is old, still ask the town whether it carries any individual protection before choosing materials."
+    },
+    {
+      "question": "What should a re-side estimate for a 1960s Dover colonial include?",
+      "answer": "Removal of the old layers, repair of any rotted sheathing and rim board, the weather barrier, flashing at every window and door, trim material and the siding product by name. If those lines are missing, the comparison between bids means little."
+    }
+  ],
+  "sources": "ACS 2020-2024; MACRIS; NOAA 1991-2020; 780 CMR; DOER; MassGIS"
+}

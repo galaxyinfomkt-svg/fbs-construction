@@ -1,0 +1,55 @@
+{
+  "meta": "Braintree, MA additions, basement finishing and window work for postwar capes and ranches, with oil heat, BELD and code notes.",
+  "answer": "FBS Construction builds additions, finishes basements and replaces windows, siding and decks in Braintree, about 62 min from Whitinsville. Braintree grew fastest after the war, and its typical home dates from 1957, so the common project is a postwar cape or ranch that needs more room and a tighter shell.",
+  "sections": [
+    {
+      "heading": "The postwar house that defines Braintree",
+      "paragraphs": [
+        "Of Braintree's 15,163 homes, 28% predate 1940, but the 1940s (10%) and especially the 1950s (18%) added many of the houses between the Monatiquot River and Braintree Highlands. Single-family homes make up 65% of the town and 78% are owner-occupied.",
+        "Those houses share a short list of traits. The capes have one and a half stories, knee walls upstairs and two small bedrooms under the roof slope. The ranches are one level on a full basement, with a kitchen at one end and three bedrooms down a hall. Exterior walls are thin by current standards, attics were insulated lightly if at all, and many still have original wood windows behind aluminum storms. They are solid, plain houses that take additions well."
+      ]
+    },
+    {
+      "heading": "Growing a cape or ranch",
+      "paragraphs": [
+        "On a Braintree cape, the classic move is a full-width shed dormer on the back, which turns the cramped upstairs into two real bedrooms and a bath. Before that, check whether the first-floor ceiling joists can carry a living floor, since many were sized only for an attic. On a ranch, adding a second story or a rear family room depends on the foundation and the lot. A second floor needs the existing walls and footings confirmed for the new load, and the roof has to be designed for Braintree's 35 psf ground snow load and 122 mph design wind under 780 CMR.",
+        "Our [home additions page for Braintree](/service-areas/braintree/home-additions) goes further, and the [second story built over a garage in Groton](/projects/second-story-addition-over-garage) shows the framing sequence on a documented FBS job."
+      ]
+    },
+    {
+      "heading": "Basements under 1950s houses",
+      "paragraphs": [
+        "A poured or block foundation from the 1950s usually gives enough height for a finished room, which makes the basement the lowest-disruption way to add space. The order matters. Fix the grading and gutters outside, deal with any water coming through the walls or floor, insulate the walls with a material that tolerates damp concrete, and only then frame and finish. Avoid fiberglass batts against foundation walls and carpet directly on the slab. A bedroom also needs an egress window. See [basement finishing in Braintree](/service-areas/braintree/basement-finishing)."
+      ]
+    },
+    {
+      "heading": "Oil heat, BELD and the energy code",
+      "paragraphs": [
+        "31% of Braintree homes still heat with oil, with gas from National Grid at 51%. In an oil-heated cape, the simplest fixes matter most: seal the attic floor, insulate the knee-wall spaces properly, and replace leaky original windows. The [Braintree window replacement page](/service-areas/braintree/window-replacement) explains full-frame versus insert units.",
+        "Electricity comes from the Braintree Electric Light Department, the town's own utility, so panel and service upgrades for a heat pump or an addition are coordinated with BELD. Braintree adopted the stretch energy code in 2021 and had not adopted the specialized code as of the state's November 2026 list."
+      ]
+    },
+    {
+      "heading": "Weather, history and next steps",
+      "paragraphs": [
+        "Braintree is 79 feet up and 5 miles from the coast. NOAA's 1991-2020 normals give it 105 frost nights a year, 24 days below freezing all day, 1 night at or below zero and 51 inches of precipitation. Deck footings and front steps need to sit below frost, and exterior paint and caulk see a long wet season.",
+        "MACRIS records 744 Braintree properties, 26 of them dated before 1800, and Federal style (47) appears alongside Colonial Revival (162) and Queen Anne (71). The Braintree Town Center Historic District is a local district, so exterior work there is reviewed before a permit. Braintree visits are scheduled with [Quincy](/service-areas/quincy), [Weymouth](/service-areas/weymouth) and [Randolph](/service-areas/randolph), and every estimate is free and written after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I dormer my Braintree cape or build out the back?",
+      "answer": "A dormer adds space without using yard or new foundation, but it depends on the ceiling joists and the roof pitch. A rear addition keeps the upstairs as is and adds first-floor living space. A site visit and a look in the attic usually settle it."
+    },
+    {
+      "question": "Is a 1950s Braintree basement dry enough to finish?",
+      "answer": "Many are, once gutters, grading and any wall seepage are dealt with. Watch it through a wet spring before framing. If water shows up, solve it first."
+    },
+    {
+      "question": "What licenses should a Braintree contractor show?",
+      "answer": "A Massachusetts Construction Supervisor License for structural work and a Home Improvement Contractor registration for work on an owner-occupied home. FBS holds CS-117744 and HIC 179686."
+    }
+  ],
+  "sources": "ACS 2020-2024; MACRIS; NOAA 1991-2020; 780 CMR; DOER; MassGIS"
+}

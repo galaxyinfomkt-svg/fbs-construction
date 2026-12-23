@@ -1,0 +1,56 @@
+{
+  "meta": "Additions, remodeling and exterior work in Stow, MA: antique farmhouses, oil heat, Hudson Light and Power service and 50 psf design snow.",
+  "answer": "FBS Construction plans and builds additions, remodels and exterior upgrades in Stow, about 45 min north of our Whitinsville office. Half of Stow homes burn oil and 22% were standing before 1940, so a good Stow project usually starts with the walls, roof and windows before anyone talks about finishes.",
+  "sections": [
+    {
+      "heading": "A farm town with two newer layers on top",
+      "paragraphs": [
+        "The Census counts 2,820 homes in Stow, with a typical construction year of 1974. The pattern underneath that median is lumpy: 22% of houses predate 1940, building was slow through the 1940s and 1950s, the 1970s added 17%, and then the 2000s (13%) and 2010s (12%) brought a second wave. Eight in ten homes are single-family and 85% are owner-occupied.",
+        "A Stow street can hold a Federal farmhouse, a 1970s garrison and a 2010s colonial within a few driveways, and each asks for a different first look. The state inventory lists 412 Stow properties, with Greek Revival (50) and Federal (47) the most recorded styles and the oldest dated to 1669. On those early houses, the questions are about sills sitting on fieldstone, ells added by different generations, and plank or board walls that were never meant to hold insulation."
+      ]
+    },
+    {
+      "heading": "Oil, propane and a town-owned electric utility",
+      "paragraphs": [
+        "Fifty percent of occupied Stow homes heat with oil and another 11% with bottled gas. Piped gas from Eversource reaches 22%, and 16% heat with electricity. That electricity comes from the Hudson Light and Power Department, a municipal light plant, so heat pump and insulation incentives follow that department's own program. Call them before sizing equipment for a new room.",
+        "In an oil-heated house, leaky sash and an unsealed attic show up on every fuel delivery. That is why window work and air sealing tend to come before cosmetic upgrades here; our [Stow window replacement page](/service-areas/stow/window-replacement) goes into sash types and how the new unit gets flashed into an old wall. Stow adopted the stretch energy code in 2016 and the specialized code took effect on January 1, 2024. The specialized code is aimed mostly at new houses, so for an addition ask the building department which compliance path the plans should follow."
+      ]
+    },
+    {
+      "heading": "Framing for Stow snow and wind",
+      "paragraphs": [
+        "The state building code sets Stow's ground snow load at 50 psf, with 35 psf for a flat roof and a design wind speed of 117 mph. NOAA's 1991-2020 normals for the town center add 136 nights a year at or below freezing (anywhere from 114 to 155 in a given year), 29 days that never climb above freezing and 49 inches of precipitation.",
+        "Those numbers matter most where a new roof meets an old one: snow drifts against the taller wall and a low-slope tie-in over a bump-out is where leaks start. Ask that the framing plan state the snow load it was designed for, and that the estimate show ice and water membrane at every valley and eave. Our pages on [home additions in Stow](/service-areas/stow/home-additions) and [deck roofs in Stow](/service-areas/stow/deck-roofs) cover the roof details in depth."
+      ]
+    },
+    {
+      "heading": "Questions worth asking on a Stow estimate",
+      "paragraphs": [
+        "On an antique house, ask how the estimate handles rot found once the old clapboard comes off: is sill and sheathing repair priced as a unit, or left open? Ask whether replacement windows are full-frame or inserts, since inserts in a crooked eighteenth-century opening rarely seal well. For an addition, ask how the new foundation meets a fieldstone one and whether an engineer has looked at the connection.",
+        "Typical mistakes: new vinyl hung over soft sheathing, an addition tied into an oil boiler that is already near the end of its life, or a deck ledger bolted to a rim joist that was never inspected. Our [siding installation page for Stow](/service-areas/stow/siding-installation) explains what a proper tear-off should uncover."
+      ]
+    },
+    {
+      "heading": "Starting a project in Stow",
+      "paragraphs": [
+        "Every job starts with a free written estimate after a site visit. We usually pair Stow visits with [Hudson](/service-areas/hudson), [Bolton](/service-areas/bolton) and [Maynard](/service-areas/maynard). FBS Construction has worked since 2010 under Massachusetts Construction Supervisor License CS-117744 and Home Improvement Contractor registration 179686.",
+        "There is no published Stow job yet. The closest documented examples are a [sun room rebuild in Pepperell](/projects/pepperell-sun-room-siding-and-windows) with new doors, windows and siding, and a [whole-house re-side in Groton](/projects/groton-siding-windows-deck-and-front-porch) where rotted wall bases were repaired before the new siding went on."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Stow house heats with oil. Should a new addition run off the existing boiler?",
+      "answer": "Only if the boiler has capacity and years left. Many owners heat a new room with a ductless heat pump instead, which avoids extending old piping. Check incentives with the Hudson Light and Power Department first, since it supplies Stow's electricity."
+    },
+    {
+      "question": "Is there historic district review for re-siding an antique house in Stow?",
+      "answer": "The state inventory shows no local historic district in Stow, so a re-side normally needs only a building permit. Confirm with the town, and check the deed for any preservation restriction before choosing materials."
+    },
+    {
+      "question": "What should I look at first on a 1970s Stow garrison?",
+      "answer": "Start with the overhang and the rim joist above the foundation, where water tends to sit behind the siding. Then check attic insulation and window seals. Those three decide whether the next job is outside or in."
+    }
+  ],
+  "sources": "ACS 2020-2024; MACRIS; NOAA 1991-2020; 780 CMR; DOER; MassGIS"
+}

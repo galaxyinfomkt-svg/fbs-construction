@@ -1,0 +1,56 @@
+{
+  "meta": "Bolton, MA additions, remodels and exterior work: 1980s-2000s single-family homes, oil and propane heat, upland weather and National Register districts.",
+  "answer": "FBS Construction builds additions, remodels and exterior projects in Bolton, about 40 min north of Whitinsville. Bolton is almost all owner-occupied single-family houses built since the 1970s, and only 2% of them have piped gas, so heating and fuel shape more decisions here than in most towns.",
+  "sections": [
+    {
+      "heading": "A young housing stock in an old town",
+      "paragraphs": [
+        "The Census counts 2,084 homes in Bolton, and the typical one was built in 1988. The 1990s were the busiest decade (18%), followed by the 2000s (15%), the 1970s (15%) and the 2010s (14%). Only 12% of houses predate 1940. Ninety-two percent are single-family and 95% are lived in by their owners, with a median value of $796,000.",
+        "That profile produces a specific kind of work. Colonials and contemporaries from the late 1980s and 1990s are now on their first generation of everything: vinyl or early fiberglass windows losing their seals, pressure-treated decks gone gray and soft at the stair stringers, cedar or vinyl siding with trouble at the corners, and kitchens and primary baths that look their age."
+      ]
+    },
+    {
+      "heading": "Heating a house with no gas main",
+      "paragraphs": [
+        "Sixty-five percent of Bolton homes heat with oil, 16% with bottled gas and 14% with electricity, which National Grid supplies. Piped gas is close to nonexistent. That has knock-on effects. A kitchen remodel that adds a gas range needs a propane line and a code-compliant tank location. An addition can be served by a new zone off the boiler, but a ductless heat pump is often simpler and keeps the new room independent of the oil system. Read [kitchen remodeling in Bolton](/service-areas/bolton/kitchen-remodeling) for how fuel choice affects the layout.",
+        "Bolton has been a stretch energy code town since 2017 and is not on the state's specialized code list. If a new bedroom is planned and the house is on septic, Title 5 requires the Board of Health to confirm the system can carry it before a building permit is issued, so start that conversation early."
+      ]
+    },
+    {
+      "heading": "Building for Bolton's uplands",
+      "paragraphs": [
+        "Bolton's center sits at 378 feet, 34 miles inland. NOAA's 1991-2020 normals there show 132 frost nights a year, 31 days that never get above freezing and 48 inches of precipitation. Design values in 780 CMR are 50 psf ground snow, 35 psf flat-roof snow and 117 mph wind.",
+        "Many Bolton lots slope, and the walk-out deck is the result: tall posts, long stair runs and a ledger high off the ground. On a deck like that, ask for footings below frost depth, diagonal bracing or engineered post bases, and a lateral load connection between deck and house frame. The estimate should name the fasteners, not just the boards. Our pages on [custom deck construction in Bolton](/service-areas/bolton/custom-deck-construction) and [screen porches in Bolton](/service-areas/bolton/screen-porches) go into framing and covered options."
+      ]
+    },
+    {
+      "heading": "Bolton Center, the East End and Pan",
+      "paragraphs": [
+        "The state inventory lists 584 Bolton properties, 53 of them dated before 1800 and the oldest to 1700. Federal (50), Greek Revival (31) and Cape (29) lead the recorded styles. Bolton Center, the East End and Pan are listed on the National Register as historic districts, but the town has no local historic district, so a listing on its own does not put private exterior work under commission review.",
+        "That freedom cuts both ways. On a Federal house, the window casings, corner boards and frieze define the facade, and a re-side that swaps them for flat trim loses the house. Ask for trim drawn to match the existing profile. The [Bolton siding installation page](/service-areas/bolton/siding-installation) covers materials suited to older facades."
+      ]
+    },
+    {
+      "heading": "From first call to written estimate",
+      "paragraphs": [
+        "Each project starts with a visit and a free written estimate. Bolton fits into a day with [Stow](/service-areas/stow), [Berlin](/service-areas/berlin), [Harvard](/service-areas/harvard) and [Lancaster](/service-areas/lancaster). FBS Construction, in business since 2010, works under Construction Supervisor License CS-117744 and Home Improvement Contractor registration 179686.",
+        "No Bolton job is published yet. For a comparable deck, see the [North Andover deck replacement](/projects/north-andover-deck-renovation) with composite boards and white rails; for added space, the [second story over a garage in Groton](/projects/second-story-addition-over-garage)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is it worth running propane to a new kitchen in Bolton?",
+      "answer": "If you already have a propane tank for heat or hot water, adding a range line is usually straightforward. If not, compare the tank placement and line run against an induction range before the cabinet layout is fixed."
+    },
+    {
+      "question": "Does a National Register district limit changes to my Bolton Center house?",
+      "answer": "Not by itself. Bolton has no local historic district on the state list, so private work needs only the usual permits. Federal or state funding, or a preservation restriction on the deed, can change that."
+    },
+    {
+      "question": "My 1990s Bolton colonial needs windows and siding. Should they be done together?",
+      "answer": "Ideally, yes. With the siding off, each window can be flashed into a new weather barrier instead of being caulked to the old one, and rot at the sills is easy to find and fix."
+    }
+  ],
+  "sources": "ACS 2020-2024; MACRIS; NOAA 1991-2020; 780 CMR; DOER; MassGIS"
+}

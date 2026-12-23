@@ -1,0 +1,55 @@
+{
+  "meta": "Bellingham, MA additions and remodeling: 1960s and 1970s raised ranches and split-levels, two electric utilities, 121 mph wind, stretch code since 2020.",
+  "answer": "Bellingham grew fastest in the 1960s and 1970s, and its raised ranches and split-levels are the houses we are most often asked to enlarge or rework here. FBS Construction is about 25 min from Bellingham in Whitinsville and handles additions, interior remodeling and exterior work across the town.",
+  "sections": [
+    {
+      "heading": "Raised ranches, split-levels and the decades that built them",
+      "paragraphs": [
+        "Bellingham has 6,691 homes by the latest Census count, typical year built 1973. The 1960s produced 20% of them and the 1970s another 17%, so more than a third of the town comes from those two decades; overall 62% predates 1980 and only 12% predates 1940. Single-family homes are 74% of the total, owners occupy 79%, and the town also has 557 attached units and 53 mobile homes.",
+        "The raised ranch is the signature house of that period: a main floor of kitchen, living room and bedrooms set half a level above grade, with a lower level that holds the garage, a family room and the furnace. Split-levels stagger the same idea across three short flights. Both work well for families until they don't, and the problems are predictable: a kitchen boxed in by the stairwell, one full bath for the whole main floor, and a lower level that feels like a basement because of low windows and a cold slab."
+      ]
+    },
+    {
+      "heading": "Getting more out of the lower level",
+      "paragraphs": [
+        "On a raised ranch, the half-buried lower level is the most direct place to find new living space because the walls and roof already exist. The work starts with the slab and the foundation walls: insulation against the concrete, a vapor-managed floor build-up, and egress windows big enough to count for any room used for sleeping. The garage wall needs to keep its fire separation and a self-closing door to the house.",
+        "Stair placement is the next decision. Many raised ranches have the stair landing right at the front door, and moving or opening it changes how the whole house flows. See [interior remodeling in Bellingham](/service-areas/bellingham/interior-remodeling) for layout options, and [basement finishing in Bellingham](/service-areas/bellingham/basement-finishing) for the moisture and insulation details below grade."
+      ]
+    },
+    {
+      "heading": "Building out or up",
+      "paragraphs": [
+        "When the lower level is not enough, a raised ranch can take a rear addition at main-floor height, a garage conversion with a new garage beside it, or a full second story. Each choice depends on the existing foundation and roof framing; trusses from the 1960s and 1970s cannot simply be cut for a new opening. Our documented [second story built over a garage in Groton](/projects/second-story-addition-over-garage) shows the sequence from framing to finished rooms. For Bellingham specifics, read [home additions in Bellingham](/service-areas/bellingham/home-additions).",
+        "Loads matter for any of these. 780 CMR gives Bellingham a 40 psf ground snow load, 35 psf flat-roof snow load and a 121 mph design wind speed. The town has been on the stretch energy code since 2020, so the new part of the house will be checked against that standard."
+      ]
+    },
+    {
+      "heading": "Utilities: check which company serves your street",
+      "paragraphs": [
+        "Bellingham is split between electric companies, with Eversource on some streets and National Grid on others, and gas is supplied by Eversource or Liberty Utilities. That matters when you apply for insulation or heat pump incentives. Oil heats 43% of homes and gas 37%, with electric heat at 13%. In a raised ranch with oil heat, the attic over the main floor and the band joist around the lower level are usually the leakiest spots."
+      ]
+    },
+    {
+      "heading": "Weather, history and next steps",
+      "paragraphs": [
+        "At 300 feet and 31 miles from the coast, Bellingham averages 133 frost nights, 23 days below freezing all day, 3 nights at or below zero and 50 inches of precipitation (NOAA 1991-2020). Wet weather is the bigger enemy than deep cold: grade sloping toward the lower level, short gutters and missing kick-out flashing account for many of the wall rot repairs here.",
+        "The state inventory lists 124 Bellingham properties, the oldest dated to 1702, mostly Colonial Revival (23) and Greek Revival (17). The town has no historic districts. FBS has been in business since 2010 under CSL CS-117744 and HIC 179686, and gives a free written estimate after a site visit. We also serve [Franklin](/service-areas/franklin), [Blackstone](/service-areas/blackstone) and [Medway](/service-areas/medway)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a bedroom go on the lower level of my Bellingham raised ranch?",
+      "answer": "Yes, if it has an egress window of code size, a proper ceiling height and heat. The window is often the hardest part, since the lower walls sit partly below grade and may need a cut opening and a window well."
+    },
+    {
+      "question": "Is a second story on a raised ranch realistic?",
+      "answer": "It can be, but the foundation and the main-floor walls have to carry the new load, and existing trusses usually come off. Start with an engineer's review before planning rooms."
+    },
+    {
+      "question": "Why does it matter which electric company serves my Bellingham house?",
+      "answer": "Incentive programs for insulation and heat pumps run through your utility. Knowing yours before the estimate lets the scope match the program's requirements."
+    }
+  ],
+  "sources": "ACS 2020-2024; MACRIS; NOAA 1991-2020; 780 CMR; DOER; MassGIS"
+}

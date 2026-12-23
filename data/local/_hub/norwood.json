@@ -1,0 +1,55 @@
+{
+  "meta": "Home additions, kitchens, basements and deck roofs in Norwood, MA: 1950s houses, a municipal light plant, the specialized code and snow loads.",
+  "answer": "FBS Construction handles additions, interior remodeling and exterior projects in Norwood, a 48 min drive from Whitinsville. A fifth of Norwood's houses went up in the 1950s alone, and those capes, ranches and small colonials now ask for the same things: more room, better kitchens and baths, and a shell that keeps the weather out.",
+  "sections": [
+    {
+      "heading": "What the 1950s left on Norwood's side streets",
+      "paragraphs": [
+        "Norwood has 13,815 homes and a typical build year of 1960. The 1950s account for 20% of the stock, more than any decade after it, while 25% is older than 1940 and sits mostly closer to the center and the Town Common. 47% are single-family houses and 54% are owner-occupied, with another 19% in two- to four-family buildings.",
+        "The postwar houses share a construction vocabulary: block or poured foundations with a low basement ceiling, a single bathroom, plank sheathing under the siding, a shallow attic with knee walls on the capes, and an electrical service sized for far fewer appliances. Most remodels end up touching three of those at once, which is why the order of work matters more than the finish catalog."
+      ]
+    },
+    {
+      "heading": "Electricity from the town, not a utility company",
+      "paragraphs": [
+        "Norwood runs its own municipal light plant. Power comes from the Norwood Municipal Light Department, while gas comes from National Grid. 62% of homes heat with gas, 17% with oil and 17% with electricity.",
+        "For a remodel, that changes who gets the call. A service upgrade for a new kitchen, a heat pump or an addition is coordinated with the light department rather than an investor-owned utility, and incentive programs differ from the statewide offers the large utilities advertise. Have the electrician confirm meter and service requirements with the department before the kitchen layout is final, especially when an induction range or an oil conversion is part of the plan. Sequencing a kitchen in a postwar house is covered on [kitchen remodeling in Norwood](/service-areas/norwood/kitchen-remodeling)."
+      ]
+    },
+    {
+      "heading": "On the specialized code since July 2024",
+      "paragraphs": [
+        "Norwood took the stretch energy code in July 2019 and moved to the specialized code in July 2024. For new homes, the specialized code steers design toward all-electric or solar-ready construction; additions are generally handled under the stretch requirements it carries forward, so ask the building department which path applies before drawings are finished. Either way, the new walls will be tighter than anything the original house was built to, and the joint between old and new framing is where drafts and condensation show up. Our [home additions page for Norwood](/service-areas/norwood/home-additions) covers how that joint is detailed."
+      ]
+    },
+    {
+      "heading": "A 35 psf flat-roof load and low roofs",
+      "paragraphs": [
+        "780 CMR assigns Norwood 40 psf of ground snow, 35 psf on a flat roof and a 121 mph design wind. The flat-roof figure is the one to watch on low-slope structures: a covered patio, a porch roof tucked under a second-floor window, a shed dormer. Rafter size, the ledger connection and the beam over the posts all follow from that load, and a roof framed by eye for a lighter number tends to sag at midspan.",
+        "NOAA normals record 129 frost nights, 25 days that stay below freezing, 4 nights at or below zero and 49 inches of precipitation, at 126 feet and 15 miles from the coast. Ice dams form where a low roof meets a wall, so ice-and-water membrane under the first courses and step flashing at the wall belong in the plan. [Deck roofs in Norwood](/service-areas/norwood/deck-roofs) goes through framing and drainage options."
+      ]
+    },
+    {
+      "heading": "No historic commission, and how a job starts",
+      "paragraphs": [
+        "The state inventory lists 303 Norwood properties, the oldest dated 1680, mostly Colonial Revival (51) and Italianate (45), and records no local or National Register district. Exterior changes go through ordinary building permits. That freedom is a reason to keep the trim on an Italianate house on purpose, because nothing will require it. Basements in postwar houses are a common place to gain room without touching the footprint; [basement finishing in Norwood](/service-areas/norwood/basement-finishing) starts with the moisture checks.",
+        "We begin with a site visit and a free written estimate. FBS has been in business since 2010, holds Massachusetts CSL CS-117744 and HIC registration 179686, and also works in [Dedham](/service-areas/dedham), [Walpole](/service-areas/walpole), [Canton](/service-areas/canton) and [Needham](/service-areas/needham). We have not published a Norwood job. The closest documented work is new construction in Foxboro, including a [two-story home clad in fiber cement](/projects/foxboro-new-construction-hardie-board-siding)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Norwood's municipal light department affect a kitchen or heat pump project?",
+      "answer": "It can. Service upgrades, meter work and any rebates run through the Norwood Municipal Light Department, not a statewide utility, so have the electrician check its requirements before you order appliances or equipment."
+    },
+    {
+      "question": "How do I tell whether my 1950s Norwood basement can be finished?",
+      "answer": "Measure the clear height under ducts and beams, look for white mineral deposits or water lines on the walls, and note where the laundry, the boiler and any oil tank sit. Height and dampness decide the project; finishes come last."
+    },
+    {
+      "question": "Is a roofed patio off a Norwood house a permit job?",
+      "answer": "Yes. A roofed structure attached to the house needs a building permit, and its framing has to carry the 35 psf flat-roof snow load the code sets for Norwood. Ask for rafter and beam sizes to be written on the plan."
+    }
+  ],
+  "sources": "ACS 2020-2024; MACRIS; NOAA 1991-2020; 780 CMR; DOER; MassGIS"
+}
