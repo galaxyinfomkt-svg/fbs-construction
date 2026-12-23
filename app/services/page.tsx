@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 export default function ServicesPage() {
   return (
-    <>
+    <main id="main">
       <PageHero
         title="Our Services"
         subtitle="Home additions and remodeling across Worcester County — plus the exterior work FBS has always done."
@@ -145,6 +145,6 @@ export default function ServicesPage() {
       <Process />
       <StatsBand />
       <CtaBanner />
-    </>
+    </main>
   );
 }

@@ -13,6 +13,8 @@ import { ProjectsMasonry } from '@/components/home/ProjectsMasonry';
 import { WinterBand } from '@/components/home/WinterBand';
 import { FinalCta } from '@/components/home/FinalCta';
 import { LocalIntro, LocalWhy, LocalServices, LocalFaq, NearbyTowns } from '@/components/local/LocalSections';
+import { LocalBody } from '@/components/local/LocalBody';
+import { getWrittenCity } from '@/lib/local-written';
 
 const geist = Geist({ subsets: ['latin'], display: 'swap', variable: '--font-geist' });
 
@@ -27,16 +29,18 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const found = getCity(city);
   if (!found) return {};
   const page = buildCityPage(found, allServices);
+  const written = getWrittenCity(found.slug);
+  const description = written?.meta || page.metaDescription;
   return {
     title: { absolute: page.metaTitle },
-    description: page.metaDescription,
+    description,
     alternates: { canonical: `/service-areas/${found.slug}` },
     openGraph: {
       type: 'website',
       url: `${site.url}/service-areas/${found.slug}`,
       siteName: site.name,
       title: page.metaTitle,
-      description: page.metaDescription,
+      description,
       images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: `${site.name} in ${found.name}, MA` }],
     },
   };
@@ -48,6 +52,8 @@ export default async function CityPage({ params }: Params) {
   if (!found) notFound();
 
   const page = buildCityPage(found, allServices);
+  const written = getWrittenCity(found.slug);
+  const faq = written ? written.faqs : page.faq;
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -57,7 +63,7 @@ export default async function CityPage({ params }: Params) {
         '@id': `${site.url}/service-areas/${found.slug}#webpage`,
         url: `${site.url}/service-areas/${found.slug}`,
         name: page.metaTitle,
-        description: page.metaDescription,
+        description: written?.meta || page.metaDescription,
         inLanguage: 'en-US',
         about: { '@id': `${site.url}/#business` },
       },
@@ -71,7 +77,7 @@ export default async function CityPage({ params }: Params) {
       },
       {
         '@type': 'FAQPage',
-        mainEntity: page.faq.map((f) => ({
+        mainEntity: faq.map((f) => ({
           '@type': 'Question',
           name: f.question,
           acceptedAnswer: { '@type': 'Answer', text: f.answer },
@@ -108,22 +114,35 @@ export default async function CityPage({ params }: Params) {
     faq: <LocalFaq key="faq" page={page} />,
   };
 
+  // Page's own words (fase 2): only this goes inside <main>. The blocks that
+  // repeat on every town page (other services, process, gallery, credentials,
+  // nearby towns, winter band, final call) sit after it in an <aside>.
+  const own = ['local-intro', 'why-this-town', 'faq'];
   return (
     <div className={geist.variable}>
-      <HomeHero
-        eyebrow={`Licensed MA builder · serving ${found.name}`}
-        title={page.heroTitle}
-        subtitle={page.heroSubtitle}
-        ariaLabel={`FBS Construction in ${found.name}, Massachusetts`}
-      />
-      <QuoteSection
-        title={`Free quote in ${found.name}`}
-        text={page.cta}
-        instance={`city-${found.slug}`}
-      />
-      {page.sections.map((name) => blocks[name])}
-      <WinterBand />
-      <FinalCta />
+      <main id="main">
+        <HomeHero
+          eyebrow={`Licensed MA builder · serving ${found.name}`}
+          title={page.heroTitle}
+          subtitle={page.heroSubtitle}
+          ariaLabel={`FBS Construction in ${found.name}, Massachusetts`}
+        />
+        <QuoteSection
+          title={`Free quote in ${found.name}`}
+          text={page.cta}
+          instance={`city-${found.slug}`}
+        />
+        {written ? (
+          <LocalBody doc={written} faqTitle={page.faqTitle} />
+        ) : (
+          page.sections.filter((name) => own.includes(name)).map((name) => blocks[name])
+        )}
+      </main>
+      <aside aria-label="More from FBS Construction">
+        {page.sections.filter((name) => !own.includes(name)).map((name) => blocks[name])}
+        <WinterBand />
+        <FinalCta />
+      </aside>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </div>
   );

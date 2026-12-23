@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <>
+    <main id="main">
       <PageHero
         title="Get In Touch"
         subtitle="Ready to transform your home? Request your free, no-obligation estimate today."
@@ -22,6 +22,6 @@ export default function ContactPage() {
       />
       <Contact showForm={false} />
       <Faq />
-    </>
+    </main>
   );
 }

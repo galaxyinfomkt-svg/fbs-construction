@@ -132,7 +132,7 @@ export default async function ServicePage({ params }: Params) {
   };
 
   return (
-    <>
+    <main id="main">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <PageHero
@@ -322,6 +322,6 @@ export default async function ServicePage({ params }: Params) {
       </section>
 
       <CtaBanner />
-    </>
+    </main>
   );
 }

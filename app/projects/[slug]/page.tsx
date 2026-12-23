@@ -80,7 +80,7 @@ export default async function JobPage({ params }: Params) {
   };
 
   return (
-    <>
+    <main id="main">
       <WorkHero
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Our Work', href: '/projects' }, { label: job.place }]}
         eyebrow={`${job.category} · ${job.place}`}
@@ -212,6 +212,6 @@ export default async function JobPage({ params }: Params) {
 
       <FinalCta />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    </>
+    </main>
   );
 }

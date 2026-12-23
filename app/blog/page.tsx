@@ -68,7 +68,7 @@ export default function BlogIndexPage() {
   };
 
   return (
-    <div className={geist.variable}>
+    <main id="main" className={geist.variable}>
       <HomeHero
         eyebrow="Licensed MA builder · plain answers"
         title="What we tell homeowners before they hire anyone"
@@ -155,6 +155,6 @@ export default function BlogIndexPage() {
       <WinterBand />
       <FinalCta />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    </div>
+    </main>
   );
 }

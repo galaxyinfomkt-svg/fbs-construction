@@ -91,7 +91,7 @@ export default async function BlogPostPage({ params }: Params) {
   };
 
   return (
-    <div className={geist.variable}>
+    <main id="main" className={geist.variable}>
       <HomeHero
         eyebrow={`${post.category} · ${post.readTime}`}
         title={post.title}
@@ -215,6 +215,6 @@ export default async function BlogPostPage({ params }: Params) {
       <WinterBand />
       <FinalCta />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    </div>
+    </main>
   );
 }

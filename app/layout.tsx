@@ -98,7 +98,7 @@ export default function RootLayout({
       <body className="font-sans antialiased">
         <TopBar />
         <Header />
-        <main className="overflow-x-clip pb-14 lg:pb-0">{children}</main>
+        <div className="overflow-x-clip pb-14 lg:pb-0">{children}</div>
         <ReviewsWidget />
         <Footer />
         <FloatingPhone />

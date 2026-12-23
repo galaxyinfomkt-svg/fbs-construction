@@ -13,6 +13,8 @@ import { ProjectsMasonry } from '@/components/home/ProjectsMasonry';
 import { WinterBand } from '@/components/home/WinterBand';
 import { FinalCta } from '@/components/home/FinalCta';
 import { LocalIntro, LocalWhy, LocalServices, LocalFaq, NearbyTowns } from '@/components/local/LocalSections';
+import { LocalBody } from '@/components/local/LocalBody';
+import { getWrittenCityService } from '@/lib/local-written';
 
 const geist = Geist({ subsets: ['latin'], display: 'swap', variable: '--font-geist' });
 
@@ -35,16 +37,18 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const built = build(city, slug);
   if (!built) return {};
   const { page, city: found, service } = built;
+  const written = getWrittenCityService(found.slug, service.slug);
+  const description = written?.meta || page.metaDescription;
   return {
     title: { absolute: page.metaTitle },
-    description: page.metaDescription,
+    description,
     alternates: { canonical: `/service-areas/${found.slug}/${service.slug}` },
     openGraph: {
       type: 'website',
       url: `${site.url}/service-areas/${found.slug}/${service.slug}`,
       siteName: site.name,
       title: page.metaTitle,
-      description: page.metaDescription,
+      description,
       images: [
         service.image
           ? { url: service.image, width: 1400, height: 1050, alt: service.imageAlt ?? service.title }
@@ -59,6 +63,8 @@ export default async function CityServicePage({ params }: Params) {
   const built = build(city, slug);
   if (!built) notFound();
   const { city: found, service, page } = built;
+  const written = getWrittenCityService(found.slug, service.slug);
+  const faq = written ? written.faqs : page.faq;
 
   const url = `${site.url}/service-areas/${found.slug}/${service.slug}`;
   const jsonLd = {
@@ -69,14 +75,14 @@ export default async function CityServicePage({ params }: Params) {
         '@id': `${url}#webpage`,
         url,
         name: page.metaTitle,
-        description: page.metaDescription,
+        description: written?.meta || page.metaDescription,
         inLanguage: 'en-US',
         about: { '@id': `${site.url}/#business` },
       },
       {
         '@type': 'Service',
         name: `${service.title} in ${found.name}, MA`,
-        description: page.metaDescription,
+        description: written?.meta || page.metaDescription,
         serviceType: service.title,
         provider: { '@id': `${site.url}/#business` },
         areaServed: { '@type': 'City', name: `${found.name}, MA` },
@@ -84,7 +90,7 @@ export default async function CityServicePage({ params }: Params) {
       },
       {
         '@type': 'FAQPage',
-        mainEntity: page.faq.map((f) => ({
+        mainEntity: faq.map((f) => ({
           '@type': 'Question',
           name: f.question,
           acceptedAnswer: { '@type': 'Answer', text: f.answer },
@@ -126,22 +132,35 @@ export default async function CityServicePage({ params }: Params) {
     faq: <LocalFaq key="faq" page={page} />,
   };
 
+  // Page's own words (fase 2): only this goes inside <main>. The blocks that
+  // repeat on every town page (other services, process, gallery, credentials,
+  // nearby towns, winter band, final call) sit after it in an <aside>.
+  const own = ['local-intro', 'why-this-town', 'faq'];
   return (
     <div className={geist.variable}>
-      <HomeHero
-        eyebrow={`${service.title} · ${found.name}, MA`}
-        title={page.heroTitle}
-        subtitle={page.heroSubtitle}
-        ariaLabel={`${service.title} in ${found.name}, Massachusetts`}
-      />
-      <QuoteSection
-        title={`Free quote for ${service.title.toLowerCase()} in ${found.name}`}
-        text={page.cta}
-        instance={`cs-${found.slug}-${service.slug}`}
-      />
-      {page.sections.map((name) => blocks[name])}
-      <WinterBand />
-      <FinalCta />
+      <main id="main">
+        <HomeHero
+          eyebrow={`${service.title} · ${found.name}, MA`}
+          title={page.heroTitle}
+          subtitle={page.heroSubtitle}
+          ariaLabel={`${service.title} in ${found.name}, Massachusetts`}
+        />
+        <QuoteSection
+          title={`Free quote for ${service.title.toLowerCase()} in ${found.name}`}
+          text={page.cta}
+          instance={`cs-${found.slug}-${service.slug}`}
+        />
+        {written ? (
+          <LocalBody doc={written} faqTitle={page.faqTitle} />
+        ) : (
+          page.sections.filter((name) => own.includes(name)).map((name) => blocks[name])
+        )}
+      </main>
+      <aside aria-label="More from FBS Construction">
+        {page.sections.filter((name) => !own.includes(name)).map((name) => blocks[name])}
+        <WinterBand />
+        <FinalCta />
+      </aside>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </div>
   );

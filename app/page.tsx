@@ -91,7 +91,7 @@ function HomeJsonLd() {
 
 export default function HomePage() {
   return (
-    <div className={geist.variable}>
+    <main id="main" className={geist.variable}>
       <HomeHero />
       <QuoteSection />
       <Credentials />
@@ -105,6 +105,6 @@ export default function HomePage() {
       <FaqAccordion />
       <FinalCta />
       <HomeJsonLd />
-    </div>
+    </main>
   );
 }

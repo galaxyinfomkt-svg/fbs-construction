@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <>
+    <main id="main">
       <PageHero
         title="About FBS Construction"
         subtitle="Home additions, remodeling and exteriors from Whitinsville, MA — 15+ years of craftsmanship."
@@ -30,6 +30,6 @@ export default function AboutPage() {
       <Process />
       <Reviews />
       <CtaBanner />
-    </>
+    </main>
   );
 }
