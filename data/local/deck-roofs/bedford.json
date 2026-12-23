@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Bedford, MA: covered decks framed for a 30 psf low-slope snow value and 118 mph design wind, with new post footings and flashing.",
+  "answer": "Putting a roof over a Bedford deck means designing for the 30 psf flat-roof snow value and the 118 mph design wind that 780 CMR lists for the town. FBS Construction builds covered decks and patio roofs in Bedford, checks the deck and footings that will carry the new posts, and gives a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Shallow pitch, heavy snow",
+      "paragraphs": [
+        "Many deck roofs are shed roofs with a low pitch so they fit under a second-floor window, and low-pitched roofs hold snow instead of shedding it. Bedford's flat-roof value of 30 psf is the starting load for the rafters and the beam that carries them, and snow drifting against the house wall raises it near the ledger. An engineer or experienced framer should size those members, not a span chart for an open deck.",
+        "Pitch also decides the roofing. Below the shingle maker's minimum slope, use a low-slope membrane or standing-seam metal, because shingles leak when meltwater backs up under them."
+      ]
+    },
+    {
+      "heading": "Uplift from below",
+      "paragraphs": [
+        "An open-sided roof catches wind from underneath as well as from above. With a 118 mph design wind, and Bedford only 18 miles from the coast, every rafter needs a metal connector to its beam, every post a connector at the top and at the footing, and the ledger needs through-bolts or rated structural screws into a sound house rim. Toe-nailed rafters and posts simply set on top of decking are the failures seen after a storm."
+      ]
+    },
+    {
+      "heading": "Posts, footings and the deck underneath",
+      "paragraphs": [
+        "A roof adds concentrated loads where its posts land. Deck footings were sized for people and furniture, not for a roof carrying snow. Expect new footings under each roof post, set below frost and sometimes placed beside the deck with the post passing through it. While the area is open, pull a board or two near the house and check the deck ledger for missing flashing and soft wood.",
+        "Rotted deck framing under a new roof is a poor trade. If the deck is near the end of its life, rebuild it together with the roof."
+      ]
+    },
+    {
+      "heading": "Meeting the house cleanly",
+      "paragraphs": [
+        "A roof that ties into the main roof has to be laid out so water flows past the joint, with ice barrier under the shingles and step flashing at the walls. A roof hung on the wall below the eave needs a flashed ledger and enough headroom for a storm door to swing. Put a gutter on the low edge so water does not sheet onto the deck or the stairs. Ceilings can stay open with stained rafters or be closed with beadboard, with wiring for a fan and lights roughed in first.",
+        "FBS scope is on the [deck roofs service](/services/deck-roofs) page; the [Bedford service area page](/service-areas/bedford) covers the town. For a covered deck from a documented FBS job, see the [Groton whole-house exterior with a covered deck](/projects/groton-siding-windows-deck-and-front-porch)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a shallow Bedford deck roof be shingled?",
+      "answer": "Only if its pitch meets the shingle manufacturer's minimum. Lower than that, a membrane or standing-seam metal roof is the right choice."
+    },
+    {
+      "question": "Do the existing deck footings work for a new roof?",
+      "answer": "Rarely as they are. Each new post usually gets its own footing sized for the roof's snow and dead load and set below frost."
+    },
+    {
+      "question": "Is a skylight a good idea in a covered deck?",
+      "answer": "It brightens the house wall behind the deck but adds summer heat and another flashing detail. Many owners get more from a light-colored ceiling and a fan."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

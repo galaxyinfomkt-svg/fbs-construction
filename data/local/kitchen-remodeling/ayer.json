@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Ayer, MA: gas, propane or induction, range hoods that vent outside, and stacked kitchens in two-family houses.",
+  "answer": "Most Ayer kitchens are remodeled around a gas line, since 2,120 of the town's 3,654 occupied homes heat with utility gas. FBS Construction plans the layout, cooking fuel, venting, cabinets and finishes, and gives a free written estimate after seeing the room.",
+  "sections": [
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "National Grid supplies piped gas in Ayer through its Boston Gas company, so a gas cooktop is usually a matter of extending a line from the meter or the existing manifold. Another 162 homes run on bottled gas, which means an outdoor propane tank and a regulator sized for the appliances; adding a range may require the supplier to confirm tank and line capacity. Induction suits kitchens without gas or owners moving away from it, and it needs a dedicated circuit and room in the panel.",
+        "Choose the fuel before cabinets are ordered. The gas shutoff, the receptacle behind the range and the hood duct all fix where the range has to sit."
+      ]
+    },
+    {
+      "heading": "Range hoods that actually exhaust outside",
+      "paragraphs": [
+        "Many older kitchens in town have a recirculating hood or nothing at all. A ducted hood should run to an exterior wall or the roof through smooth metal duct, with a backdraft damper and as few elbows as possible. Larger hoods move enough air to trigger makeup air requirements under the mechanical code, which matters in a tightly sealed house. Over a gas burner, real venting is about indoor air quality as much as grease."
+      ]
+    },
+    {
+      "heading": "Kitchens stacked in a two-family",
+      "paragraphs": [
+        "In an Ayer two-family, the upstairs kitchen usually sits above the downstairs one, sharing the drain stack and often the gas riser. Remodeling the upper kitchen eventually means opening part of the lower ceiling, and drain slope and venting must work for both units. If one unit is rented, schedule the noisy and wet stages with written notice to the tenant."
+      ]
+    },
+    {
+      "heading": "Layout, cabinets and what the estimate should list",
+      "paragraphs": [
+        "A useful kitchen estimate names the cabinet line and box count, countertop material and edge profile, sink and faucet, backsplash area, flooring, lighting, new circuits and any wall or window changes. In older houses, add a line for leveling the floor and straightening walls, since cabinets and stone tops reveal every dip. Confirm appliance dimensions before the cabinet order, because a refrigerator a little deeper than planned can throw off a whole run.",
+        "Work triangle rules are a starting point, not a law. In a narrow galley typical of small postwar houses, a single wall of tall storage plus an island or peninsula often beats squeezing in corner cabinets.",
+        "The [kitchen remodeling service page](/services/kitchen-remodeling) explains the process and [Ayer's service area page](/service-areas/ayer) covers the town. We also remodel kitchens in [Shirley](/service-areas/shirley) and [Harvard](/service-areas/harvard)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I switch my Ayer kitchen from an electric to a gas range?",
+      "answer": "Usually, if a gas main runs in the street. National Grid sets the service and meter, and a licensed gas fitter runs the line to the kitchen under permit."
+    },
+    {
+      "question": "Is induction practical in an older Ayer house?",
+      "answer": "It works well when the panel has space for a dedicated circuit. An older panel may need an upgrade first, so have it checked during the estimate visit."
+    },
+    {
+      "question": "Does a new range hood need a permit?",
+      "answer": "Cutting a duct through a wall or roof and adding a circuit typically involves building and electrical permits. Your contractor should confirm with the town."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS"
+}

@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Wellesley, MA: gas or induction, range hoods and makeup air, islands and cabinets planned around older framing. Free written estimate.",
+  "answer": "FBS Construction remodels kitchens in Wellesley, MA, from new cabinets and counters in the same footprint to full new layouts with an island and a wall removed. Since most Wellesley homes run on natural gas, an early decision is whether the range stays gas or moves to induction, because that choice changes the gas piping, the electrical service and the hood.",
+  "sections": [
+    {
+      "heading": "Gas range, induction, or both",
+      "paragraphs": [
+        "ACS 2020-2024 counts 6,433 of Wellesley's 9,174 occupied homes heating with utility gas from National Grid (Boston Gas), and another 137 using bottled gas. In those houses a gas range is the easy default because the line is already in the basement. Moving the range to an island means a new branch run under the floor, pressure-tested and inspected, and installed by a licensed gas fitter.",
+        "Induction needs a dedicated circuit at the cooktop and often a review of the panel, since many older services were never sized for a large electric load on top of a modern kitchen. If the panel is crowded, an upgrade involves the town's own municipal light department, so the electrician should start that conversation before cabinets are ordered."
+      ]
+    },
+    {
+      "heading": "Hoods and makeup air",
+      "paragraphs": [
+        "A powerful hood pulls a lot of air out of a tight house. Past a certain exhaust rate, the code expects makeup air so the hood does not draw combustion gases back down a boiler or water heater flue. Ask the designer to state the hood's rating, the duct route to the outside and whether a makeup-air damper is in the plan. Recirculating hoods skip the ductwork but do little for grease and moisture."
+      ]
+    },
+    {
+      "heading": "Layout in a mid-century or older kitchen",
+      "paragraphs": [
+        "Wellesley kitchens from the forties and fifties are often narrow galleys at the back of the house, sometimes with a chimney or a back stair in the way. Gaining an island usually means borrowing space from a breakfast nook, a pantry or a mudroom, or opening the wall to the dining room. Before picking cabinet doors, settle the work aisle, the landing space beside the range and sink, and the swing of the refrigerator door.",
+        "Old floors are rarely level across a big kitchen. Cabinets set on an uneven floor show it at the countertop seams, so shimming and scribing belong in the plan, and stone counters should be templated only after the cabinets are fixed in place."
+      ]
+    },
+    {
+      "heading": "Questions to settle before signing",
+      "paragraphs": [
+        "Ask whether the estimate separates cabinetry, counters, plumbing, electrical, gas work and finishes; who pulls each permit; and how the kitchen will be closed off from the rest of the house during demolition. See the [kitchen remodeling service](/services/kitchen-remodeling), the [Wellesley overview](/service-areas/wellesley), or [contact FBS](/contact) to set up a site visit. FBS also works in [Weston](/service-areas/weston) and [Dedham](/service-areas/dedham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a gas line reach a new island in a Wellesley kitchen?",
+      "answer": "Yes, typically through the basement or crawlspace and up inside the island base. It has to be installed and pressure-tested by a licensed gas fitter under a permit."
+    },
+    {
+      "question": "Does switching to induction always mean a new panel?",
+      "answer": "Not always. It depends on the existing service size and what else is on the panel. A load calculation by the electrician answers it before anything is ordered."
+    },
+    {
+      "question": "What can be done about a chimney in the middle of the kitchen?",
+      "answer": "If it still vents a boiler or water heater, it stays and the layout works around it or encloses it. An abandoned chimney can sometimes come down, but it has to be removed or supported properly through every floor and the roof."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040)"
+}

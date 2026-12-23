@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Belmont, MA: second floors, rear bump-outs and dormers framed for a 40 psf ground snow load and the specialized energy code.",
+  "answer": "An addition in Belmont is designed around two requirements before any finish is chosen: a 40 psf ground snow load under the state building code, and the specialized energy code the town took on January 1, 2025. FBS Construction plans rear bump-outs, second floors and dormers on Belmont houses with both settled on paper first.",
+  "sections": [
+    {
+      "heading": "Going up or going out on a Belmont lot",
+      "paragraphs": [
+        "Many Belmont lots are narrow, and side setbacks leave little room to build sideways. That pushes a lot of projects upward: a full second floor over a one-story wing, a shed dormer across the back of a Cape, or a bedroom over an attached garage. Building up saves the yard but loads walls and footings that were sized for the original house, so an engineer should confirm the foundation and any beam that will now carry a floor above it.",
+        "On Belmont Hill, where streets climb and lots fall away, a rear addition can stand a full story above grade at one corner. The foundation then becomes a tall wall or a set of piers rather than a short frost wall, and a walkout room underneath may become possible. A survey with spot elevations is worth ordering before the design starts."
+      ]
+    },
+    {
+      "heading": "Snow drift and the joint between old roof and new",
+      "paragraphs": [
+        "The 40 psf figure in 780 CMR is converted into a design load for the new rafters or trusses. Where a lower addition roof meets a taller existing wall, wind piles snow against that step, and the drift is often what decides rafter size. Ask the designer to mark the drift zone on the framing plan.",
+        "Most leaks in additions start at the tie-in. A new roof plane that dies into an old one needs a valley or a cricket, the existing shingles opened back, underlayment lapped in the right order and an ice barrier carried through the valley. If the main roof is slate or wood shingle, the scope should say where matching material for the tie-in comes from."
+      ]
+    },
+    {
+      "heading": "New rooms under the specialized code",
+      "paragraphs": [
+        "New conditioned space in Belmont falls under the specialized code. In practice that shapes the wall and roof assembly, the air sealing at every penetration, and how the rooms will be heated and cooled. Extending a gas boiler loop into an addition is rarely the plan anymore; a ducted or ductless heat pump serving the new rooms is common, and the electrical load for it should be checked during design.",
+        "Book the energy rater early: the rater reviews plans, inspects insulation before drywall and runs the final test, and failing it after the walls close is a slow fix."
+      ]
+    },
+    {
+      "heading": "A documented example and how to begin",
+      "paragraphs": [
+        "FBS has not published a Belmont addition. The closest documented job is a [second story built over a garage in Groton](/projects/second-story-addition-over-garage), photographed from winter framing to finished bedrooms, a walk-in closet and a laundry room.",
+        "What every addition includes, from foundation to trim, is on the [home additions service page](/services/home-additions), and the [Belmont town page](/service-areas/belmont) covers local housing and the other services. Start with a measured visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can one unit of a Belmont two-family get an addition on its own?",
+      "answer": "Often, if zoning allows the extra floor area. The new space has to keep the fire separation between the two units intact, and the other unit may hear and feel the framing work, so both households should be part of the planning."
+    },
+    {
+      "question": "Is a dormer treated like an addition in Belmont?",
+      "answer": "It changes the roof framing, so it needs a building permit and structural review. Whether zoning counts it as new floor area depends on the headroom it creates, a question to settle with the Belmont building department before the drawings are final."
+    },
+    {
+      "question": "Will the new rooms feel warmer than the rest of my older house?",
+      "answer": "Usually, because the addition is insulated and sealed to current code while the original walls may have little insulation. Decide where the thermostats go and whether the old rooms get attic or wall insulation at the same time, so the house does not run as two climates."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); Mass. DOER code list"
+}

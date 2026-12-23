@@ -1,0 +1,47 @@
+{
+  "meta": "Sunrooms in Westborough, MA: three-season and four-season rooms with insulated glass, real foundations and heat that suits the house. Free estimate.",
+  "answer": "FBS Construction builds three-season and four-season sunrooms in Westborough, MA. NOAA's normals for the town put frost nights anywhere from 115 to 156 in a given year, so the difference between a room used in March and one closed until May comes down to glass, insulation and how the room is heated.",
+  "sections": [
+    {
+      "heading": "Choosing the season you want",
+      "paragraphs": [
+        "A three-season room is a roofed, glazed space without a heating system of its own. It extends spring and fall and keeps rain and pollen out, but on a hard winter night it will be close to outdoor temperature. A four-season room is built like an addition: insulated floor, walls and roof, insulated low-e glass and a permanent heat source. It is reviewed under the energy code like any other conditioned space.",
+        "The decision changes the foundation, the framing and the windows, so make it before the drawings start. Converting a three-season room later usually means rebuilding the floor and roof to add insulation."
+      ]
+    },
+    {
+      "heading": "Glass and the cold side of the room",
+      "paragraphs": [
+        "A sunroom has far more glass than wall, and glass is the weak point for heat. Double-pane units with a low-e coating and gas fill are the baseline for a four-season room. Kneewalls of insulated framing below the windows, instead of floor-to-ceiling glass, keep feet warmer and give a place for outlets and baseboard. A solid insulated roof with skylights is warmer and quieter in rain than a glass roof, and it carries snow better.",
+        "Facing matters too. A room on the south side gains heat on clear winter days and can overheat in summer without shades or an overhang. A north-facing room stays cooler and needs more heat."
+      ]
+    },
+    {
+      "heading": "Heating a four-season room",
+      "paragraphs": [
+        "The Census counts 2,048 Westborough homes heated by electricity, many with baseboard, and extending that baseboard into a glass room tends to be expensive to run. A ductless mini-split heat pump on a dedicated circuit is often the practical choice for a sunroom, giving heat in winter and cooling in summer. Ask the estimate to show the circuit, the outdoor unit location and the line set route. On a house with a boiler, a separate zone is possible if the boiler has the capacity."
+      ]
+    },
+    {
+      "heading": "From a tired room to a new one",
+      "paragraphs": [
+        "Many sunrooms in town are older kits on a deck that leak at the roof joint and fog between panes. Rebuilding usually starts with the support: footings below frost, beams sized for the roof load and a proper ledger flashing at the house. Our [Pepperell sun room rebuild](/projects/pepperell-sun-room-siding-and-windows) shows that kind of job, with new windows, sliding doors, house wrap and siding. For scope, see the [sunrooms service](/services/sunrooms) and the [Westborough service area page](/service-areas/westborough). We also build in [Northborough](/service-areas/northborough). [Book a visit](/contact) to talk through the room."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a sunroom in Westborough sit on an existing deck?",
+      "answer": "Only if the deck footings, beams and joists can carry walls, glass and a roof with snow. Most decks were built for people and furniture, not a structure, so they need new footings or a new frame."
+    },
+    {
+      "question": "Will a sunroom make the rooms behind it darker?",
+      "answer": "A solid roof can, especially if it is shallow. A taller roof pitch, clerestory windows or skylights keep light reaching the original rooms. Look at eave and window heights on the house before settling the roof."
+    },
+    {
+      "question": "Is a sunroom counted as living space for the assessor?",
+      "answer": "A heated four-season room generally is, while an unheated three-season room may be valued differently. The Westborough assessor's office can confirm how it will be treated."
+    }
+  ],
+  "sources": "NOAA 1991-2020; ACS 2020-2024 (B25040)"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Arlington, MA: gas or induction, cabinets and islands in narrow pre-war kitchens and two-family units, with panel and venting checks.",
+  "answer": "Gas from National Grid heats 59% of Arlington homes, so most kitchen remodels here start with one decision: keep the gas range or switch to induction on the Eversource service. FBS Construction rebuilds Arlington kitchens, from narrow galleys in two-family flats to full layouts with an island, with the electrical, venting and floor checked before cabinets are ordered.",
+  "sections": [
+    {
+      "heading": "Gas line or induction circuit",
+      "paragraphs": [
+        "Keeping gas is the simpler path when the line is already at the range wall, though old black pipe and flex connectors should be inspected and pressure tested if they are moved. Going to induction means a dedicated heavy-duty range circuit, and in many older houses that is where the panel runs out of room. Before choosing appliances, have an electrician total the existing load, including any heat pump, dryer or car charger, and say whether a service upgrade is needed.",
+        "A range hood that actually vents outside is worth the effort with either fuel. The duct should run the shortest straight path to an exterior wall, with a makeup air question answered if the fan is large."
+      ]
+    },
+    {
+      "heading": "Kitchens in two- and three-family flats",
+      "paragraphs": [
+        "Arlington counts 1,151 homes in three- and four-unit buildings on top of its two-family stock, and each unit has its own kitchen stacked over or under a neighbor's. That changes the plan. Drain lines usually tie into a shared stack, so moving the sink across the room may mean a new vent path through the wall above. Floors between units are a fire separation, and the ceiling under an upper-unit kitchen cannot simply be opened and patched with any board.",
+        "Landlords redoing a rental unit tend to choose durable, replaceable pieces: plywood-box cabinets, a solid surface or quartz top, sheet vinyl or porcelain tile. Owner-occupants on the first floor more often want the island and the wall removed. Both are workable; the layout changes, the permit path does not."
+      ]
+    },
+    {
+      "heading": "Fitting cabinets to an old room",
+      "paragraphs": [
+        "Pre-war kitchens were small, and their walls are rarely flat or square. Measure after the plaster or drywall is fixed, not before, and expect fillers and scribed panels at the corners. Window placement is often the limit for upper cabinets, and a radiator under the window is common; relocating it or replacing it with a toe-kick heater frees a run of base cabinets.",
+        "The floor matters more than people expect. Layers of old linoleum and plywood may raise the room above the hall. Take the floor down to the subfloor, check it for deflection, and set the cabinets on the finished level the room will keep."
+      ]
+    },
+    {
+      "heading": "Permits and the estimate",
+      "paragraphs": [
+        "Arlington requires electrical, plumbing and gas permits for that work, plus a building permit when walls move. A clear estimate lists the cabinets, counter, appliances by who supplies them, and what happens if rot or old wiring appears behind the sink wall. FBS Construction works under CSL CS-117744 and HIC 179686 and writes the estimate free after a visit. More about the [kitchen remodeling service](/services/kitchen-remodeling) and [work in Arlington](/service-areas/arlington); Somerville owners see [Somerville](/service-areas/somerville)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will switching to an induction range overload my Arlington panel?",
+      "answer": "It depends on what else is on it. Many smaller older services handle it after a load calculation; some need an upgrade. Ask for that calculation before buying the range."
+    },
+    {
+      "question": "Can I move the sink in the upper unit of a two-family?",
+      "answer": "Usually, but the drain has to slope to the shared stack and be vented properly. Over a long distance that may mean a new vent through the wall or roof."
+    },
+    {
+      "question": "Does the condo association need to approve a kitchen remodel?",
+      "answer": "If the work touches common plumbing, the floor assembly or exterior vents, most associations require notice or approval. Check the bylaws before ordering cabinets."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS utilities"
+}

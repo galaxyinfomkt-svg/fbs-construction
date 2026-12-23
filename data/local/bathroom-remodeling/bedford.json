@@ -1,0 +1,49 @@
+{
+  "meta": "Bathroom remodeling in Bedford, MA: stacked baths in two- to four-family buildings, shower waterproofing, ducted fans and pipes kept off cold walls.",
+  "answer": "Bathroom remodeling in Bedford covers single-family houses and the 8% of homes in two- to four-family buildings, where one bath often sits directly above another unit's ceiling. FBS Construction plans waterproofing, ventilation and plumbing for Bedford bathrooms, from tub-to-shower conversions to full gut remodels, with a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Baths stacked over a neighbor",
+      "paragraphs": [
+        "Census data lists 226 Bedford homes in two-family buildings and 269 in three- and four-family buildings. In those houses the bathrooms usually stack, and the drain, vent and supply lines are shared risers. A slow leak upstairs becomes the downstairs ceiling. While the walls are open, inspect the shared risers, add a shutoff for each unit, and flood test the shower pan before any tile goes down.",
+        "Sound control is worth the small extra effort. Mineral wool in the joist bays, a cast iron or insulated drain stack, and a resilient channel ceiling below cut the noise of water and footsteps for the people underneath."
+      ]
+    },
+    {
+      "heading": "What actually keeps a shower dry",
+      "paragraphs": [
+        "Tile and grout shed water but do not stop it. Behind them the shower needs a continuous waterproof layer: a sheet or liquid membrane over cement board, or a foam board system with sealed seams, carried up the walls and tied into the pan or a curbless floor. Niches, benches and the valve opening are where leaks start, so they need preformed parts or extra membrane.",
+        "Ask which system will be used, whether its manufacturer's flood test is on the schedule, and how the curb or linear drain is built."
+      ]
+    },
+    {
+      "heading": "Cold walls and frozen supply lines",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals show 29 days a year in Bedford when the temperature stays below freezing all day. Supply lines in an exterior wall, common in older baths where the tub sits under the window, are the ones that freeze. Move them to an interior wall when the room is gutted, or insulate the cavity on the outdoor side of the pipe and air seal it. PEX tolerates freezing better than copper but still needs protection.",
+        "Moisture is the other winter problem. A quiet exhaust fan ducted outside, never just into the attic, and wired to a timer or humidity control keeps mold off the ceiling when windows stay shut for months."
+      ]
+    },
+    {
+      "heading": "Scope choices that change the plumbing",
+      "paragraphs": [
+        "Tub-to-shower conversions, double vanities, heated floors and curbless entries each affect plumbing and floor framing differently. A curbless shower, for example, needs the subfloor recessed or a sloped system built in, which is easy over a new joist layout and harder over an existing one. Relocating a toilet across joists may require a new drain path through the ceiling below.",
+        "FBS scope is described on the [bathroom remodeling service](/services/bathroom-remodeling) page, and housing details for the town are on the [Bedford service area page](/service-areas/bedford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "In a Bedford two-family, can one bath be remodeled while the other unit keeps its water?",
+      "answer": "Usually, if each unit can be valved off separately. Add shutoffs early in the job and schedule any full-building water shutdowns with the other household."
+    },
+    {
+      "question": "Is a heated bathroom floor worth adding?",
+      "answer": "On a slab or over an unheated space it adds real comfort in winter. It needs a dedicated GFCI-protected circuit and a thermostat, which belong in the electrical plan from the start."
+    },
+    {
+      "question": "Why do new tile showers leak?",
+      "answer": "Most often through a gap in the waterproofing at a niche, bench, valve or curb, or from a pan without proper slope. A flood test before tile catches nearly all of it."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024); NOAA 1991-2020"
+}

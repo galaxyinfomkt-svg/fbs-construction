@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Watertown, MA: water control near the Charles River, oil tanks and boilers, shared two-family basements, egress and insulation.",
+  "answer": "FBS Construction finishes basements in Watertown, MA, where the low ground near the Charles River and oil equipment in many cellars shape the plan. Dry walls and safe mechanicals come first, and the finished room is built around them.",
+  "sections": [
+    {
+      "heading": "Low ground and the Charles River",
+      "paragraphs": [
+        "USGS data puts the center of Watertown at about 63 feet above sea level, and much of the city slopes toward the Charles River. Cellars on lower streets can see seasonal dampness or water at the floor joint after heavy rain. Finishing over a wall that weeps traps the moisture behind insulation and drywall, where it turns into mold.",
+        "Start outside: gutters that discharge well away from the foundation, soil sloped away from the house and window wells with drains. If water still comes in, an interior perimeter drain to a sump pump with a battery backup is the usual remedy. Watch the basement through a wet season before closing the walls."
+      ]
+    },
+    {
+      "heading": "Oil tanks and boilers in the cellar",
+      "paragraphs": [
+        "Oil heats 2,068 occupied homes in Watertown, and in most of them the tank and boiler sit in the basement. A finished space has to keep clearances around the tank and burner, combustion air for the boiler and access for service. Enclosing the boiler room with a door is common; boxing it in tightly is not.",
+        "Check the tank's age and condition before finishing. A leaking or corroded tank should be replaced or removed first, and an owner planning to switch to gas or a heat pump soon may want to do that before the drywall goes up, so the space where the tank stood becomes usable."
+      ]
+    },
+    {
+      "heading": "Shared basements in two-family houses",
+      "paragraphs": [
+        "In a Watertown two-family the cellar usually holds both units' meters, panels, water heaters and storage. Those stay accessible to both households, and any finished room has to leave a clear path to them. Fire separation between the finished area and the mechanical space may also be required, so ask the building department what the layout needs.",
+        "A finished basement used as a bedroom needs an emergency escape opening, which often means cutting a larger window into the foundation with a well outside. That step is worth pricing early, because it is one of the larger line items."
+      ]
+    },
+    {
+      "heading": "Walls, floor and ceiling height",
+      "paragraphs": [
+        "Rigid foam board glued and sealed against the concrete, with a stud wall in front, keeps the dew point away from the framing. Fiberglass batts pressed against a foundation wall tend to get wet. On the floor, a dimpled membrane or insulated subfloor panels make a slab warmer and more forgiving.",
+        "Old cellars often have low beams and ducts. Measure the clear height before designing rooms, since it decides whether a space can legally be habitable. More on finishes is on our [basement finishing service page](/services/basement-finishing), and the [Watertown page](/service-areas/watertown) covers local housing. We also finish basements in [Arlington](/service-areas/arlington). [Set up a visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a Watertown basement that gets wet a few times a year?",
+      "answer": "Only after the water is controlled. Fix grading and gutters, then add a perimeter drain and sump if needed, and confirm the space stays dry through a season before building walls."
+    },
+    {
+      "question": "Does the oil tank have to move before finishing the basement?",
+      "answer": "Not always. It can stay if it is in good shape and has the required clearances and access. Many owners replace an old tank or convert the heat first, because doing it afterward means working through finished walls."
+    },
+    {
+      "question": "Can the downstairs owner finish a shared basement?",
+      "answer": "In a two-unit condo, the basement is often common area and needs association approval. In an owner-occupied two-family, both units' meters, shutoffs and storage must stay reachable."
+    }
+  ],
+  "sources": "USGS elevation; ACS 2020-2024 (B25040)"
+}

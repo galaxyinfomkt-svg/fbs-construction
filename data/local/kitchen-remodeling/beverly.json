@@ -1,0 +1,54 @@
+{
+  "meta": "Kitchen remodeling in Beverly, MA: widening small mid-century kitchens, gas service from National Grid, and finishes suited to a $650,300 median home.",
+  "answer": "Half of Beverly's occupied homes heat with utility gas from National Grid, and the median owner-occupied home is valued at $650,300. FBS Construction remodels Beverly kitchens by fixing the layout and the utilities first, so the cabinets and counters go into a room that already works.",
+  "sections": [
+    {
+      "heading": "The small kitchen in a Beverly cape or ranch",
+      "paragraphs": [
+        "Many kitchens here sit in houses from the postwar decades: a narrow room at the back, a doorway to the dining room, a window over the sink and a basement stair stealing a corner. The usual improvements are widening or removing the dining room wall, relocating the basement door, and turning one long run of counter into an L or a peninsula.",
+        "Measure the clearances before falling for an island. A working aisle needs room for an open dishwasher and a person standing behind it. In a tight room a peninsula often gives more counter and seating than an island squeezed into the middle."
+      ]
+    },
+    {
+      "heading": "Working with the gas line already in the basement",
+      "paragraphs": [
+        "The Census counts 8,538 Beverly homes heated by utility gas, served by National Grid's Boston Gas territory, and in many of those houses the range runs on gas as well. Moving that range to a new wall is a plumbing permit item. The line should be sized for every appliance it feeds, with a shutoff the owner can reach behind or beside the range.",
+        "If you are thinking about leaving gas for induction, decide before the cabinet order. Induction needs a dedicated heavy circuit, and the panel in a mid-century house may not have room for it alongside a dryer, a heat pump or a car charger."
+      ]
+    },
+    {
+      "heading": "Spending wisely against the value of the house",
+      "paragraphs": [
+        "With a median value of $650,300, buyers in Beverly look closely at the kitchen, but they also notice when it outclasses the rest of the house. Durable middle choices tend to age well: plywood cabinet boxes, soft-close hardware, quartz or a good granite, and a tile backsplash run to the underside of the upper cabinets.",
+        "Money spent where nobody sees it pays back longest: a properly ducted range hood, enough outlets on dedicated circuits, under-cabinet lighting wired from the start, and flooring laid under the cabinets rather than cut around them."
+      ]
+    },
+    {
+      "heading": "Ventilation and the outside wall",
+      "paragraphs": [
+        "A hood ducted outdoors removes moisture and cooking byproducts that a recirculating fan leaves in the room. Keep the run short and smooth, use rigid duct and finish with a damped wall or roof cap. Near the water, choose a cap made to resist corrosion so the flap keeps closing tight through the winter."
+      ]
+    },
+    {
+      "heading": "Reading a kitchen estimate",
+      "paragraphs": [
+        "Cabinets, counters, appliances, electrical, plumbing and gas should each be listed separately, with any wall removal shown as its own item and its beam described. The [kitchen remodeling service page](/services/kitchen-remodeling) lays out the work from layout to trim, and the [Beverly page](/service-areas/beverly) covers the rest of what FBS Construction does in the city. Every estimate is written after a visit to the house."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the wall between my Beverly kitchen and dining room come out?",
+      "answer": "Usually yes, but if it carries the floor or roof above, a beam and posts take its place. The estimate should name the beam and say whether it sits flush in the ceiling or drops below it."
+    },
+    {
+      "question": "Do I need a permit to move a gas range in Beverly?",
+      "answer": "Yes. Gas piping changes require a permit and inspection, and the work is done by a licensed gas fitter."
+    },
+    {
+      "question": "Is a peninsula or an island better in a small Beverly kitchen?",
+      "answer": "In a narrow room a peninsula usually wins, because it adds counter and seating without forcing tight aisles on both sides."
+    }
+  ],
+  "sources": "Census ACS (B25040, B25077); MassGIS utility layers"
+}

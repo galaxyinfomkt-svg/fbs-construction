@@ -1,0 +1,47 @@
+{
+  "meta": "Basement finishing in Bolton, MA: walk-out lower levels, working around oil tanks and boilers, moisture control, egress and bedrooms that pass code.",
+  "answer": "Finishing a basement in Bolton usually means planning around an oil boiler and tank, since 65% of homes here heat with oil, and often means a walk-out lower level on a sloping lot. FBS Construction lays out the mechanical room, moisture control and egress before any framing and writes a free estimate after the visit.",
+  "sections": [
+    {
+      "heading": "Start with the oil tank and boiler",
+      "paragraphs": [
+        "The Census counts 1,285 Bolton households heating with oil. In most of those houses the boiler, the tank and the flue connection sit in the basement, and a finished plan has to give them a proper room: clear service access, the clearances the manufacturer and fire code call for, a supply of combustion air, and a door wide enough to swap the tank someday. An older steel tank on legs is worth replacing before finished walls go up around it, because moving it later means tearing out new work.",
+        "If a switch to heat pumps is on the horizon, decide before finishing. Retiring the oil system frees floor space and changes where the mechanical room needs to be."
+      ]
+    },
+    {
+      "heading": "Walk-outs on a sloping lot",
+      "paragraphs": [
+        "Many Bolton houses sit on lots that fall away from the street, which leaves the downhill wall of the basement above grade with windows or a slider. That side is the natural place for a bedroom or family room, since daylight and an exit are already there. The uphill side, where the wall holds back soil, is where moisture arrives, and it suits storage, a gym or the mechanical room."
+      ]
+    },
+    {
+      "heading": "Dry before it is finished",
+      "paragraphs": [
+        "Signs to look for: white mineral deposits on the concrete, staining where wall meets floor, and a sump pump that cycles often in spring. Gutters, downspout extensions and grading fix a lot of it from outside. Inside, the wall assembly should be rigid foam against the concrete with taped seams and a stud wall in front, with no plastic sheet trapped behind the drywall. Choose flooring that tolerates an occasional damp season, such as luxury vinyl plank or porcelain tile.",
+        "Radon is common in New England soils, and a basement that becomes living space is worth testing before and after it is finished."
+      ]
+    },
+    {
+      "heading": "Bedrooms, egress and the permit",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape window or door, smoke and carbon monoxide alarms and adequate ceiling height, and where the house is on septic the new bedroom counts against the system's approval. FBS works under CSL CS-117744 and HIC 179686. See our [basement finishing](/services/basement-finishing) approach or return to the [Bolton service area](/service-areas/bolton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I have to move my oil tank to finish the basement?",
+      "answer": "Not always, but it needs service access and room to be replaced. If the tank is old, replacing or relocating it before framing saves opening new walls later."
+    },
+    {
+      "question": "Can a walk-out basement in Bolton hold a legal bedroom?",
+      "answer": "Usually, if a window or door meets egress size, the ceiling is tall enough and the septic approval covers the added bedroom."
+    },
+    {
+      "question": "Which flooring survives below grade?",
+      "answer": "Luxury vinyl plank, porcelain tile or sealed and stained concrete. Solid hardwood and carpet over foam pad are the first to fail after a wet spring."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040)"
+}

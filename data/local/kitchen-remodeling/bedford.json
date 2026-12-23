@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Bedford, MA: keep gas or go induction, duct the hood outside, check panel capacity and open up postwar galley layouts.",
+  "answer": "In Bedford, 60% of occupied homes heat with gas from National Grid, so many kitchen remodels begin with a choice about the range: keep cooking on gas, or switch to induction on the Eversource electric service. FBS Construction plans the layout, venting and utility work for Bedford kitchens and provides a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Gas line, propane tank or induction",
+      "paragraphs": [
+        "Census data counts 3,534 Bedford homes on utility gas and 250 on bottled gas. Where a gas line already reaches the kitchen, moving the range a few feet means extending the piping under a permit pulled by a licensed gas fitter, with a pressure test before the appliance is hooked up. On propane, the tank location and the regulator matter if a larger cooktop or a second oven is planned.",
+        "Induction is the other path. It needs its own heavy circuit, and an older panel may have no room for one. Run a load calculation on the panel before cabinets are ordered, so a service upgrade with Eversource is planned rather than discovered after delivery."
+      ]
+    },
+    {
+      "heading": "Getting the range hood ducted outside",
+      "paragraphs": [
+        "A hood that recirculates through a charcoal filter removes grease and little else; moisture and combustion byproducts stay in the room. Ducting it outdoors means picking a route: straight through the wall behind the range, up through wall cabinets to the roof, or along a joist bay to the rim. Smooth rigid duct, few elbows, a short run and a wall cap with a damper do more for performance than a higher fan rating.",
+        "Large hoods can trigger the mechanical code's makeup air requirement in a tight house, which adds a motorized damper and interlock to the design. Size the hood to the cooktop, not to the showroom."
+      ]
+    },
+    {
+      "heading": "Opening up a postwar galley",
+      "paragraphs": [
+        "Kitchens in Bedford's 1950s and 1960s capes and ranches are often galley or L-shaped, closed off from the dining room, with the sink window setting the whole plan. Opening the wall to the dining room makes space for an island or peninsula, but first find out what that wall carries and what runs inside it, especially a plumbing vent or a heating supply line.",
+        "An island sink needs a venting solution, typically an air admittance valve where it is allowed or a loop vent below the counter. Leave enough aisle for two people to pass and for the dishwasher door to drop without blocking the path. Tape the island outline on the floor and live with it for a few days before signing off on cabinets."
+      ]
+    },
+    {
+      "heading": "Sequence and what the estimate should spell out",
+      "paragraphs": [
+        "A clean order runs demolition, framing and blocking for cabinets, rough plumbing, gas and electrical, inspections, insulation where exterior walls are open, drywall, flooring, cabinets, countertop templating, tops, then backsplash and fixtures. Skipping blocking is a common mistake that shows up later as a loose upper cabinet.",
+        "The estimate should say who supplies cabinets, appliances and fixtures, whether the new floor runs under the cabinets, and what happens to the existing soffits. FBS scope is outlined on the [kitchen remodeling service](/services/kitchen-remodeling) page, and the [Bedford service area page](/service-areas/bedford) covers the town's housing mix and condo rules."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a permit needed to move a gas range in a Bedford kitchen?",
+      "answer": "Yes. Gas piping is installed by a licensed gas fitter under its own permit, then pressure tested and inspected before the range is connected."
+    },
+    {
+      "question": "Will induction run on my existing electrical panel?",
+      "answer": "That depends on the panel size and what is already on it. A load calculation shows whether a new circuit fits or the service has to be upgraded."
+    },
+    {
+      "question": "Should hardwood or tile run under the new cabinets?",
+      "answer": "Usually, since it keeps appliance heights correct and allows future layout changes. Floating floors are the exception and are installed around the cabinets so they can move."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utility layers"
+}

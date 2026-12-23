@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Arlington, MA: moisture first, old fieldstone walls, oil tanks and egress, then framing, insulation and floors. Free written estimate.",
+  "answer": "Arlington sits about 70 feet above sea level and gets roughly 48 inches of precipitation a year, so a finished basement here is only as good as the water plan under it. The order that works in Arlington: moisture, mechanicals and egress first, then framing, insulation, drywall and floor.",
+  "sections": [
+    {
+      "heading": "Read the walls before you frame them",
+      "paragraphs": [
+        "Foundations under older Arlington houses are fieldstone, brick or early poured concrete, and none of them were built to keep a living room dry. Walk the basement after a heavy rain and in late winter. White powder on the wall, a tide line, rust at the base of the boiler or a musty smell all point to water that needs a path out before any stud goes up.",
+        "Outside fixes come first and are the simplest: gutters that empty well away from the house, downspout extensions, and soil that slopes away from the foundation. Inside, the usual answers are an interior perimeter drain to a sump, a dimple mat on the walls and a dehumidifier sized for the space. Houses on the lower streets near Spy Pond and the Mystic Valley Parkway are worth a closer look at the sump question."
+      ]
+    },
+    {
+      "heading": "The oil tank and the boiler",
+      "paragraphs": [
+        "Heating oil still serves 3,646 Arlington homes, and in most of them the tank sits in the basement exactly where a new room would go. If the plan is to stay on oil, the tank needs clearance and access for delivery and service. If the house is converting to gas or a heat pump, remove the tank before finishing, with the permit and fire department paperwork the town requires.",
+        "Boilers, water heaters and the electrical panel need working space and a door wide enough to replace them someday. Build a mechanical room with a fire-rated door and combustion air rather than boxing equipment into a closet."
+      ]
+    },
+    {
+      "heading": "Head room, egress and insulation",
+      "paragraphs": [
+        "Older basements are often short, with ducts and pipes hanging below the joists. Measure the clear height under beams and ducts, not just between joists, before committing to a layout. A bedroom needs an egress window or door that meets size and sill height rules, which usually means cutting the foundation and installing a window well.",
+        "Insulate the walls with rigid foam glued directly to the masonry, joints taped, then frame inside it. Fiberglass batts against a cold stone wall trap moisture and grow mold. A floating floor over a dimpled underlayment, or luxury vinyl plank, handles the occasional damp day better than carpet on bare slab."
+      ]
+    },
+    {
+      "heading": "Permits and planning",
+      "paragraphs": [
+        "Turning a basement into living space needs a building permit, and electrical and plumbing work is permitted and inspected separately. Smoke and carbon monoxide alarms are checked at the final.",
+        "FBS Construction works under CSL CS-117744 and HIC 179686 and writes a free estimate after seeing the basement. Details on the [basement finishing service](/services/basement-finishing) and the [Arlington service area](/service-areas/arlington); owners in [Winchester](/service-areas/winchester) ask the same questions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Arlington basement only gets wet a few times a year. Can I still finish it?",
+      "answer": "Yes, if the water is managed first. Fix grading and gutters, add a perimeter drain and sump if water comes through the floor joint, and use materials that tolerate moisture."
+    },
+    {
+      "question": "Do I have to remove the oil tank to finish the basement?",
+      "answer": "Not if you keep oil heat, but the tank needs clearance and access. If you are converting fuels, removing it before finishing is far easier than after."
+    },
+    {
+      "question": "Can a basement room in Arlington count as a bedroom?",
+      "answer": "Only with code-compliant egress, adequate ceiling height and proper heat and alarms. Without egress it can be an office or family room, not a bedroom."
+    }
+  ],
+  "sources": "USGS elevation; NOAA 1991-2020; ACS 2020-2024 (B25040)"
+}

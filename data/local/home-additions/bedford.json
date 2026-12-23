@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Bedford, MA: rooms over garages, second floors and rear wings on 1970s-era houses, framed for 50 psf snow under the specialized code.",
+  "answer": "A Bedford home addition is drawn under the specialized energy code the town has used since July 2024 and framed for the 50 psf ground snow load listed in 780 CMR. FBS Construction designs and builds rooms over garages, second floors and rear wings on Bedford houses, starting with a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "The median Bedford house was built in 1976",
+      "paragraphs": [
+        "Census figures put the median year built for Bedford homes at 1976, and the decades around it are well represented: 13% of homes went up in the 1960s, 9% in the 1970s and 7% in the 1980s. Those are split-entries, garrison colonials and ranches with attached garages, framed in dimensional lumber on poured or block foundations. That regular framing is easy to read once the attic and basement are open.",
+        "Three routes cover most requests. Rooms over an attached garage reuse an existing foundation, though the garage walls and door header usually need reinforcing. A full second story on a ranch means tracing every bearing wall down to its footing. A rear wing on new footings leaves the existing roof alone and is often the simplest way to gain a family room or a first-floor bedroom. The [home additions service](/services/home-additions) explains how FBS approaches framing and the tie-in to the original house."
+      ]
+    },
+    {
+      "heading": "Where snow causes trouble on an addition",
+      "paragraphs": [
+        "Rafters and headers get sized to the 50 psf figure, but leaks on additions come from geometry rather than from undersized lumber. A new roof meeting an old sidewall, or a valley where drifts sit for weeks, is where meltwater refreezes and backs up. The drawings should call for ice barrier at every new eave and valley, step flashing woven course by course along each sidewall, and a cricket wherever a chimney or a wide wall would trap snow.",
+        "When the addition roof sits below the main roof, the engineer should also count the snow that slides off the upper slope onto it."
+      ]
+    },
+    {
+      "heading": "Settle the energy design before framing",
+      "paragraphs": [
+        "Bedford was a stretch-code town from January 2012 before moving to the specialized code in July 2024. For new living space, that puts the insulation levels, the air-leakage target and the heating method in the drawings rather than leaving them for the insulation inspection.",
+        "Extending ductwork or a boiler loop from the main house works when the existing equipment has spare capacity, which a heat-loss calculation will show. Otherwise a ductless heat pump for the new rooms is the usual route, and the estimate should name it."
+      ]
+    },
+    {
+      "heading": "Value, setbacks and the first visit",
+      "paragraphs": [
+        "With a median home value of $898,500 in census figures, many Bedford owners weigh an addition against moving. That comparison only means something once the site is understood: setbacks from the lot lines, the sewer connection or septic design, the slope behind the house and where a new roof can meet the old one. Have the plot plan and photos of the attic and electrical panel ready for the visit.",
+        "Housing ages and the historic districts in town are summarized on the [Bedford service area page](/service-areas/bedford). To see the over-garage route from start to finish, FBS documented a [second story built over a garage in Groton](/projects/second-story-addition-over-garage), from winter framing to the finished hallway, bedrooms and laundry."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the garage of a 1970s Bedford split-level carry a room above it?",
+      "answer": "Often, after reinforcement. The header over the garage door, the side walls and sometimes the slab edge have to be checked, and an engineer may call for new posts and footings inside the garage."
+    },
+    {
+      "question": "Does a small Bedford addition still go through the specialized code review?",
+      "answer": "Any new conditioned space is reviewed for energy compliance. The path depends on the size of the addition and how it is heated, so agree on it with the designer before the final drawings."
+    },
+    {
+      "question": "Will my current furnace or boiler heat the new rooms?",
+      "answer": "Sometimes. Compare a heat-loss figure for the addition with the capacity the equipment can spare. If the margin is thin, separate heat pumps for the new space are the usual answer."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; DOER; ACS 2020-2024"
+}

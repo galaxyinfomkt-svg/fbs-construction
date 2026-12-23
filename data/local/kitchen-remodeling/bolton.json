@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Bolton, MA: propane or induction cooking, ducted range hoods, reworked 1990s layouts and what a full kitchen estimate should list.",
+  "answer": "A kitchen remodel in Bolton starts with a fuel decision many towns never face: the Census counts only 38 Bolton homes on utility gas, so a gas range almost always means propane. FBS Construction plans the layout, ventilation and fuel together and gives a free written estimate after measuring the room.",
+  "sections": [
+    {
+      "heading": "Cooking without a gas main",
+      "paragraphs": [
+        "State utility maps show Eversource gas territory in Bolton, yet only 38 occupied homes use it, while 313 heat with bottled gas. Owners who already keep a propane tank for heat, hot water or a generator can usually add a range line with modest work: a regulator check, a line sized for the new appliance and a pressure test. Owners without propane are looking at a tank location away from doors and windows, truck access for deliveries and a buried line.",
+        "Induction avoids all of that. It needs a dedicated circuit and compatible cookware, and in an older panel it may need a subpanel or a service upgrade coordinated with National Grid. Make the call before the cabinet drawings are final, since a gas line and a heavy circuit enter the room in different places."
+      ]
+    },
+    {
+      "heading": "A hood that vents outdoors",
+      "paragraphs": [
+        "A bigger range in a tighter house raises the stakes on ventilation. Recirculating hoods filter grease but do little for moisture or burner by-products. Run smooth metal duct outdoors by the shortest path, with a damper at the cap, and ask whether the hood's airflow is high enough that makeup air will be required.",
+        "In a well-sealed house with a fuel-burning boiler in the basement, a powerful hood with no makeup air can pull exhaust back down the chimney. That is a safety check, not a detail, and it belongs in the design conversation."
+      ]
+    },
+    {
+      "heading": "Updating the boom-era layout",
+      "paragraphs": [
+        "Kitchens from Bolton's 1980s and 1990s building years tend to have a peninsula, a built-in desk, a soffit above the wall cabinets and a slider to the deck. Common changes now are removing the soffit for full-height cabinets, trading the peninsula for an island where aisle space allows, and turning the desk into a pantry wall. Open the soffit first; it sometimes carries a bath exhaust duct or a vent stack that has to be rerouted.",
+        "Moving the sink off the window wall changes drain and vent routing in the floor below, so look at the basement ceiling before committing to it. On a private well, leave room under the sink for a filter and plan a treated-water line to the refrigerator."
+      ]
+    },
+    {
+      "heading": "What a complete estimate covers",
+      "paragraphs": [
+        "Cabinets and counters are the visible lines. A useful estimate also lists demolition and disposal, subfloor repair, each appliance circuit, the hood duct route, plumbing changes, drywall, lighting and paint, plus who orders which materials. FBS works under HIC registration 179686. Read about our [kitchen remodeling](/services/kitchen-remodeling) process, or start from the [Bolton service area page](/service-areas/bolton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What does an induction cooktop need that an old electric range did not?",
+      "answer": "Usually a dedicated circuit of the right size and pans that a magnet sticks to. Check panel capacity first; a full panel can add a subpanel or service upgrade to the job."
+    },
+    {
+      "question": "Can the soffit above my kitchen cabinets come out?",
+      "answer": "Often, but soffits from this period sometimes hide exhaust ducts, plumbing vents or heating lines. A small opening before demolition shows what is inside and whether it can be moved."
+    },
+    {
+      "question": "Where would a new propane tank go for the range?",
+      "answer": "Away from doors, windows and the lot line, where the delivery hose can reach it. The propane supplier sets the exact spot under its own safety rules, so bring them in before the kitchen design is final."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utility layers"
+}

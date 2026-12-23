@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Walpole, MA: 35 psf flat-roof snow, uplift from 121 mph design wind, posts and footings, low-slope versus pitched roofs and the house tie-in.",
+  "answer": "A roof over a Walpole deck has to hold snow and resist lift: Massachusetts code sets the town's flat-roof snow load at 35 pounds per square foot and its design wind at 121 mph. FBS Construction designs deck roofs in Walpole with posts, beams, footings and connectors chosen for both forces, then flashes the roof into the house so the wall behind it stays dry.",
+  "sections": [
+    {
+      "heading": "Why an open roof wants to lift",
+      "paragraphs": [
+        "A roof over an open deck catches wind from below as well as above. Gusts push up under the overhang and try to peel the roof off its posts, which is why the connections matter more than the lumber size. Look for metal post bases and post caps rated for uplift, hurricane ties or straps at every rafter, and a continuous load path from the roof down to the footings.",
+        "Snow is the other force. A low-slope roof holds more of it than a steep one, so rafters, the beam and the footings are sized from the flat-roof figure, with drift added if the roof sits below a taller wall."
+      ]
+    },
+    {
+      "heading": "Pitched roof or low slope",
+      "paragraphs": [
+        "Where there is room under the existing eaves or second-floor windows, a pitched roof with shingles matching the house sheds snow and rain well and reads as part of the original design. A shed roof with low pitch fits under windows that would otherwise block the tie-in, but it needs a membrane roof rather than shingles, because shingles leak on very low slopes.",
+        "A gable roof gives the most headroom and a finished ceiling, and is a common choice when the plan may later turn the deck into a screened or three-season room. Our documented [Groton exterior project](/projects/groton-siding-windows-deck-and-front-porch) includes a new covered deck with white railings."
+      ]
+    },
+    {
+      "heading": "Posts, footings and the existing deck",
+      "paragraphs": [
+        "Most deck footings were sized for people and furniture, not a roof under snow. Adding a roof usually means new or enlarged footings under each post and a heavier beam. Inspect the ledger too: if it is nailed rather than bolted, or the flashing above it has failed, it should be corrected before any roof load is added.",
+        "Where the new roof meets the house, the siding comes off along the joint, the roof is flashed under the wall wrap, and the siding goes back over it. Caulk alone at that joint fails within a few winters."
+      ]
+    },
+    {
+      "heading": "Lights, fans and the permit",
+      "paragraphs": [
+        "Running wiring through the ceiling during framing is far easier than adding it later, so decide on fans, lights and heaters before the ceiling is closed. Any roofed structure attached to the house needs a building permit with framing drawings.",
+        "Read how FBS builds [deck roofs](/services/deck-roofs), see our [Walpole service area page](/service-areas/walpole), and [request a visit](/contact) for a free written estimate. We also serve [Foxborough](/service-areas/foxborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof be added to my existing Walpole deck?",
+      "answer": "Usually, once the footings, beam and ledger are checked. Many decks need new post footings, but the framing and boards can often stay."
+    },
+    {
+      "question": "Will a deck roof make my kitchen darker?",
+      "answer": "It can. A higher pitch, skylights or a lighter ceiling finish keep more daylight reaching the windows behind it."
+    },
+    {
+      "question": "What roofing goes on a low deck roof under my windows?",
+      "answer": "A membrane such as EPDM or a modified bitumen roof. Shingles need more pitch than those tight spots allow."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

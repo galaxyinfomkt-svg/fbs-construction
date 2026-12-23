@@ -1,0 +1,53 @@
+{
+  "meta": "Interior remodeling in Beverly, MA: opening walls in Greek Revival and Italianate houses, plaster on lath, balloon framing and hidden wiring.",
+  "answer": "Interior remodeling in Beverly often happens inside a nineteenth-century frame: the state historic inventory dates 534 Beverly properties to the 1800s. FBS Construction plans these jobs around what sits behind the plaster, so walls come out only after the loads, wiring and pipes inside them are known.",
+  "sections": [
+    {
+      "heading": "What hides behind old Beverly plaster",
+      "paragraphs": [
+        "Among the styles the Massachusetts Historical Commission recorded in Beverly are 92 Greek Revival and 73 Italianate houses. Many buildings of that period are balloon framed, with studs running unbroken from the sill to the roof. Open a wall in one of them and you may find a clear channel from basement to attic with no blocking at the floors. Any interior job that exposes those cavities should add fire blocking before the wall is closed again.",
+        "The plaster itself is usually troweled over wood lath, held on by keys pushed through the gaps. It cracks along those keys when the house moves, and it sheds a surprising amount of dust when removed. Old paint layers on trim and plaster often contain lead, so demolition in an older home has to follow lead-safe work practices, with containment and cleanup planned from day one."
+      ]
+    },
+    {
+      "heading": "Taking out a wall with no surprises",
+      "paragraphs": [
+        "Whether a wall carries weight is a framing question, not a guess. Check which way the joists run above it, whether a wall or post upstairs lands on it, and what supports it in the basement. In older houses, joists are frequently notched for pipes or sistered from a past repair, which changes what they can carry.",
+        "A bearing wall can come out with a beam in its place, either dropped below the ceiling or flush with it. A flush beam looks cleaner but means opening the ceiling on both sides and hanging every joist. Either way, temporary shoring holds the floor above while the wall is removed, and the posts at each beam end need a proper footing below, not just the old basement slab."
+      ]
+    },
+    {
+      "heading": "Wiring and plumbing found inside the walls",
+      "paragraphs": [
+        "Expect a mix: some knob-and-tube or early cloth-covered cable, ungrounded outlets, galvanized water lines that have narrowed inside, and cast iron drains. None of that should be buried behind new drywall. A sensible estimate carries an allowance for these finds and says plainly how changes will be priced and approved when the walls are open."
+      ]
+    },
+    {
+      "heading": "Floors, stairs and ceilings that are out of level",
+      "paragraphs": [
+        "A center girder that has settled over a century leaves floors that slope toward the middle of the house. Leveling can mean jacking slowly from the basement, sistering joists or building up the floor with tapered sleepers. Owners should decide early how much slope they will live with, because the answer drives door heights, cabinet installs and tile layouts. A stair that gets rebuilt must meet current rise and run limits, which old stairs rarely do."
+      ]
+    },
+    {
+      "heading": "Questions to settle before demolition",
+      "paragraphs": [
+        "Ask how dust will be contained from the rest of the house, who files the electrical and plumbing permits, and whether damaged plaster will be patched or replaced with drywall. The [interior remodeling service page](/services/interior-remodeling) explains the layout and structural work FBS Construction takes on, and the [Beverly overview](/service-areas/beverly) shows how the city's housing breaks down by age."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is it risky to tear out plaster in an older Beverly house?",
+      "answer": "The main hazards are lead in the paint and heavy dust. The room should be sealed off, debris bagged and the area cleaned with HEPA vacuums before anyone moves back in."
+    },
+    {
+      "question": "How can I tell if a wall in my Beverly home holds up the floor above?",
+      "answer": "Look at joist direction, at what stands on top of it upstairs and at what is directly under it in the basement. A contractor or engineer should confirm before any cut is made."
+    },
+    {
+      "question": "Should cracked plaster be repaired or replaced with drywall?",
+      "answer": "Sound plaster with hairline cracks can be reattached with plaster washers and skimmed. Plaster that has lost its keys over a large area is often faster to remove and replace."
+    }
+  ],
+  "sources": "MHC MACRIS inventory; Census ACS"
+}

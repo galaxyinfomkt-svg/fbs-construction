@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Westborough, MA: layout, cabinets, counters, gas or induction cooking and venting, planned around the house you have.",
+  "answer": "A Westborough kitchen remodel is judged against a median home value of $685,300 in the Census figures, so buyers and owners alike expect a kitchen that works and lasts. FBS Construction handles layout, cabinetry, counters and the plumbing, gas and electrical behind them, beginning with a free written estimate after we see the room.",
+  "sections": [
+    {
+      "heading": "Start with how the room is used",
+      "paragraphs": [
+        "Before picking a door style, write down what goes wrong today. Two cooks colliding at the sink, a refrigerator door that blocks the only walkway, no landing space beside the oven, a dishwasher that cannot open when the pantry door is open. A good plan fixes those first. Keep the sink, range and refrigerator within a short walk of each other without the main traffic path cutting through the triangle, and give each appliance a stretch of counter on at least one side.",
+        "Islands are the most requested change and the most often oversized. An island needs clear aisle space all around it, and if it will hold a sink or cooktop, the drain, vent and power have to come up through the floor, which is simple over an open basement and difficult over a slab."
+      ]
+    },
+    {
+      "heading": "Fuel at the range",
+      "paragraphs": [
+        "The Census counts 3,904 Westborough homes heating with utility gas, delivered by Eversource, so many kitchens already have a gas line nearby. Another 215 homes run on bottled gas, which works with most ranges once the conversion orifices are installed and the tank supplier confirms capacity. Induction needs no gas at all but draws a large dedicated circuit from the National Grid service, and an older panel may need an upgrade first.",
+        "Gas lines and new circuits are each permitted separately in Massachusetts and done by the licensed trade."
+      ]
+    },
+    {
+      "heading": "Materials that age well",
+      "paragraphs": [
+        "Cabinet boxes in plywood hold screws and resist a slow leak under the sink better than particleboard. Full-extension drawers in the base cabinets are more useful than shelves behind doors. For counters, quartz needs no sealing, granite needs occasional sealing, and butcher block on an island needs oil and care. Ask the fabricator where the seams will fall and avoid one directly beside the sink or cooktop.",
+        "Flooring should go in under the cabinets or be planned so a future layout change does not leave a gap. A ducted hood vented to the outside, not a recirculating one, keeps grease off new cabinets and moisture out of the walls. In a house that has been tightened with new windows and insulation, a large hood may need makeup air."
+      ]
+    },
+    {
+      "heading": "Reading the kitchen estimate",
+      "paragraphs": [
+        "A complete estimate lists demolition, any wall or beam work, rough plumbing and electrical, cabinets and who supplies them, counter templating and installation, backsplash, flooring, paint, appliance installation and permits. If one of those lines is missing, ask why. Also ask how long you will be without a working sink, and where a temporary one can go.",
+        "Our [kitchen remodeling service page](/services/kitchen-remodeling) shows the full scope, and the [Westborough service area page](/service-areas/westborough) covers the town's housing in general. We also work in [Shrewsbury](/service-areas/shrewsbury) and [Marlborough](/service-areas/marlborough), and you can [schedule a visit](/contact) any time."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should a Westborough kitchen keep the sink under the window?",
+      "answer": "Not necessarily. Moving it is possible if the drain can slope to the stack and a vent can be run or an approved air admittance valve used. The window spot is popular for light, not because plumbing demands it."
+    },
+    {
+      "question": "Can I reuse my existing cabinets and change only the counters?",
+      "answer": "If the boxes are solid, level and sized for the new appliances, yes. Stone counters are heavy, so check that the bases are sound and the walls behind are straight enough for the backsplash."
+    },
+    {
+      "question": "What should I order first for a new kitchen?",
+      "answer": "Appliances. Cabinet sizes, gas and electrical locations and the hood all depend on the exact models, so having the specification sheets before final drawings avoids rework."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25077); MassGIS"
+}

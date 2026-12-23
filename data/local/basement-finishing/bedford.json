@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Bedford, MA: planning around oil tanks and boilers, moisture control, egress for bedrooms and foam-insulated walls.",
+  "answer": "A Bedford basement finish often starts at the furnace room: 22% of occupied homes in town still heat with fuel oil, and the tank and boiler shape the floor plan. FBS Construction finishes Bedford basements into family rooms, offices and guest space, with moisture, egress and insulation settled first and a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Planning around an oil tank and boiler",
+      "paragraphs": [
+        "Census data counts 1,288 Bedford homes heated with oil. Most have a steel tank in the basement, a fill and vent pipe through the foundation wall, and a boiler or furnace that needs clearance for service and air for combustion. The finished plan should leave a utility room with a door wide enough to swap the tank, an unobstructed path to the fill line, and a dedicated combustion air supply if the room is closed in.",
+        "Some owners use the remodel to change fuels. If the tank is coming out, its removal, the capped fill pipe and the new equipment location belong in the scope before framing starts."
+      ]
+    },
+    {
+      "heading": "Dry first, then finish",
+      "paragraphs": [
+        "Bedford averages 48 inches of precipitation a year in NOAA normals, and a basement is only worth finishing if it stays dry through a wet spring. Look for white efflorescence on block, rust at the foot of steel columns, water lines on stored boxes and stains where the slab meets the wall. Gutters that discharge well away from the house and grade that slopes outward are the first fixes; an interior perimeter drain with a sump is the next step if water still comes in.",
+        "Finishing over a damp wall traps moisture behind drywall, where it grows mold unseen. Run a dehumidifier for a season and watch the walls before deciding."
+      ]
+    },
+    {
+      "heading": "Wall and floor assemblies under the specialized code",
+      "paragraphs": [
+        "Bedford adopted the specialized energy code in July 2024, and new basement living space is insulated to it. The usual assembly is rigid foam board glued tight to the concrete with taped seams, then a stud wall inside it for wiring and drywall. Fiberglass batts pressed against bare concrete collect condensation and should be avoided. The rim joist is the biggest air leak in most basements; seal it with spray foam or cut-and-sealed rigid board.",
+        "Over the slab, a dimpled membrane with subfloor panels or a floating floor over a vapor barrier both work. Glue-down carpet straight on concrete is a poor match for a humid summer."
+      ]
+    },
+    {
+      "heading": "Bedrooms, ceilings and safety",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape opening, which means cutting the foundation for an egress window with a well, or a door to grade. Ducts and the main beam set the ceiling height, so draw soffits before framing and plan lighting around them. With a fuel-burning appliance downstairs, interconnected smoke and carbon monoxide alarms near the sleeping area are required.",
+        "See the [basement finishing service](/services/basement-finishing) for FBS scope and the [Bedford service area page](/service-areas/bedford) for the town's housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a Bedford basement that still has an oil tank?",
+      "answer": "Yes. The tank stays in a separate, reachable utility room with proper air for the burner, or it is removed if you switch fuels. Decide which before framing."
+    },
+    {
+      "question": "Will a finished basement need a dehumidifier?",
+      "answer": "In most Bedford basements, at least through summer. Give it a spot near a floor drain or a condensate pump so nobody has to empty a bucket."
+    },
+    {
+      "question": "What makes a basement bedroom legal?",
+      "answer": "An emergency escape opening of code size, smoke and carbon monoxide alarms, adequate ceiling height, and a permit with framing, electrical and final inspections."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); NOAA 1991-2020; DOER"
+}

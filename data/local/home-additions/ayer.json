@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Ayer, MA: roof framing for a 50 psf ground snow load, stretch code insulation, garage second stories and room for detached homes.",
+  "answer": "An addition in Ayer is designed around a 50 psf ground snow load and the stretch energy code the town has followed since January 2012, so structure and insulation are settled on paper before anyone digs. FBS Construction plans and builds additions here, from a single ground-floor room to a second story over a garage.",
+  "sections": [
+    {
+      "heading": "Where the extra room can actually go",
+      "paragraphs": [
+        "Only 1,990 of the town's housing units are detached houses, and those are where an addition is usually simplest: a rear bump-out, a family room off the kitchen, a primary suite over an attached garage. On a lot near downtown, setbacks and the location of the sewer lateral or septic system often fix the footprint before taste does. Out toward Pingry Hill and the roads that lead to Groton, lots are generally larger and the limit is more often grade or ledge.",
+        "Before a designer draws anything, get the plot plan from the town, locate the property lines and mark where the well, septic, gas service and overhead wires run. That single sheet rules out half the options and prevents a redesign."
+      ]
+    },
+    {
+      "heading": "Snow on the new roof, and where it piles up",
+      "paragraphs": [
+        "The Massachusetts residential code assigns Ayer a ground snow load of 50 pounds per square foot. That value sets rafter or truss size, the header over every wide opening and the posts that carry weight down to the footings. The tricky spot is the valley where new roof meets old: wind drifts snow into that corner, and the framing beneath it should be checked for the extra weight, not only the base figure.",
+        "Ice dams follow the same geometry. Ask for ice and water membrane along the eaves and in the valley, step flashing where the new roof runs into an existing wall, and enough insulation depth over the top plate that escaping heat does not melt snow from below."
+      ]
+    },
+    {
+      "heading": "Insulation rules for new conditioned space",
+      "paragraphs": [
+        "Because Ayer is a stretch code town, new walls, roof and floor are built to a tighter envelope, and the work is typically verified with an energy rating or a blower door test, depending on the compliance path the designer picks. Expect continuous exterior insulation or deeper framing, careful air sealing at the seam between old and new structure, and a heating plan for the room: extend the gas system, add a ductless head, or run new ducts if the furnace has spare capacity."
+      ]
+    },
+    {
+      "heading": "A comparable project one town over",
+      "paragraphs": [
+        "We have no finished Ayer addition on the site yet. The nearest documented one is in Groton, a [second story built over the garage](/projects/second-story-addition-over-garage), followed from winter framing to finished bedrooms, a walk-in closet and a laundry room. A garage is often the easiest place to add a floor because footprint, foundation and access already exist; the open questions are whether its footings and walls can carry another level and how a stair reaches it without eating a room in the main house.",
+        "The [home additions service page](/services/home-additions) lays out the stages from design to finish, and [our Ayer page](/service-areas/ayer) describes the housing in town. FBS holds Construction Supervisor License CS-117744, which covers the structural permit an addition needs, plus HIC registration 179686. The first step is a site visit and a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Ayer garage carry a second-story addition?",
+      "answer": "Sometimes. The footings, slab edge and wall framing have to be examined, often by opening a small section. Many older garages need new footings or added posts before a second floor goes on."
+    },
+    {
+      "question": "Does a new addition need its own heat source?",
+      "answer": "Living space has to be heated. Options include tying into the existing furnace or boiler, a ductless heat pump, or new duct runs. The energy calculation shows how much heat the room needs."
+    },
+    {
+      "question": "Why does the roof tie-in get so much attention?",
+      "answer": "That seam is where drifts and ice dams form. A sound tie-in has membrane in the valley, step flashing at the wall and framing sized for drifting snow."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; Mass. DOER; ACS 2020-2024"
+}

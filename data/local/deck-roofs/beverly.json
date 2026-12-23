@@ -1,0 +1,53 @@
+{
+  "meta": "Deck roofs in Beverly, MA: 30 psf flat-roof snow, 119 mph design wind, post footings, ledger tie-in and low-slope membrane over an existing deck.",
+  "answer": "A roof over a Beverly deck is designed for 30 psf of snow on a flat roof and a 119 mph design wind, which together decide the beam sizes, the post footings and the hardware that keeps the roof down. FBS Construction builds Beverly deck roofs after checking that the deck below can carry them.",
+  "sections": [
+    {
+      "heading": "Two loads, two directions",
+      "paragraphs": [
+        "Snow pushes down. The 780 CMR tables give Beverly a flat-roof snow load of 30 psf, and a low-slope deck roof is often close to flat. Wind pulls up. At a 119 mph design wind speed, an open-sided roof acts like a wing, and the uplift can be larger than many owners imagine. A deck roof has to resist both.",
+        "That is why the connections matter as much as the lumber. Rafters or trusses need metal ties at the beam, beams need post caps, and posts need bases anchored to the footing. Toenails alone do not hold an open roof down in a coastal storm."
+      ]
+    },
+    {
+      "heading": "Footings under the posts",
+      "paragraphs": [
+        "A deck spreads its weight across many posts. A roof gathers it onto a few, so each roof post carries a point load the old deck footing was not sized for. Plan on new or enlarged footings under every roof post, dug below frost depth, and confirm the deck beam is not being asked to carry the roof by itself."
+      ]
+    },
+    {
+      "heading": "Pitched roof or low-slope membrane",
+      "paragraphs": [
+        "If there is room under the second-floor windows, a pitched roof with shingles that match the house sheds water and snow easily. Where the roof must stay low, a low-slope roof finished with EPDM or TPO membrane fits under the windows. It needs a slight pitch to drain, a gutter at the low edge and careful flashing where it meets the wall.",
+        "A low roof against the house also creates the spot where snow from the main roof lands. Account for that extra snow in the design, and use ice and water membrane under the first courses at the wall."
+      ]
+    },
+    {
+      "heading": "Tying in at the house",
+      "paragraphs": [
+        "The roof ledger is fastened to the house framing, not just the siding or sheathing, with structural screws or bolts at a set pattern. Flashing runs behind the siding and over the ledger so water cannot get behind it. On a house with old clapboards, that usually means removing a band of siding and reinstalling or replacing it afterward."
+      ]
+    },
+    {
+      "heading": "Ceiling, light and the permit",
+      "paragraphs": [
+        "A finished ceiling of beadboard or vinyl soffit hides the rafters and gives a place for a fan and lights. A deck roof is a structural change, so a building permit and drawings are required. See the [deck roofs service page](/services/deck-roofs) for the work involved, and the [Beverly service area page](/service-areas/beverly) for the city overview and nearby towns."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Beverly deck support a roof?",
+      "answer": "The decking surface usually can. The footings and beam often cannot carry the roof's point loads, so most projects add footings under the new posts."
+    },
+    {
+      "question": "Do deck roofs in Beverly need hurricane ties?",
+      "answer": "They need connectors that resist uplift at every rafter and post. Metal ties, post caps and anchored post bases are standard for an open roof this close to the coast."
+    },
+    {
+      "question": "Will a low deck roof block my second-floor windows?",
+      "answer": "A low-slope membrane roof can sit just under the sills where a pitched roof would not fit. The drawings should show the height at the wall before you sign."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2)"
+}

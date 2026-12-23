@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Belmont, MA: covers framed for a 30 psf flat-roof snow load, tied into older walls and drained away from the house.",
+  "answer": "State code sets a flat-roof snow load of 30 psf for Belmont, and a roof over a deck has to carry that weight down through posts that were often never meant for it. FBS Construction designs Belmont deck roofs with the load path, the connection to the house and the water runoff worked out together.",
+  "sections": [
+    {
+      "heading": "Following the weight to the ground",
+      "paragraphs": [
+        "Snow on a deck roof travels through rafters to a beam, from the beam into posts, and from the posts into footings. Each step has to be sized for it. The weak link is usually at the bottom: deck footings poured as small tubes for foot traffic can settle under a roof. Plan on new footings at every roof post, below frost and wide enough for the load, and on posts that run continuously from footing to beam rather than resting on the deck boards.",
+        "Belmont is about 12 miles from the coast, close enough for heavy, wet nor'easter snow. Wet snow is dense, so a shallow roof that looks fine after a light storm can be carrying far more after a coastal one."
+      ]
+    },
+    {
+      "heading": "Attaching to a stucco, brick or clapboard wall",
+      "paragraphs": [
+        "The house side of the roof hangs on a ledger or rests on its own beam and posts. On a clapboard wall, the siding comes off where the ledger goes, the ledger is bolted into the house framing, and flashing laps over it under the siding above. Stucco and brick are harder. Bolting through brick veneer into the frame behind it is not a sound connection, so a freestanding beam just off the wall is often the better design, with a flashed counterflashing strip closing the gap.",
+        "Watch the second-floor windows. A shed roof has to clear their sills with enough pitch to drain, and the gap between roof and sill sets the steepest pitch that fits."
+      ]
+    },
+    {
+      "heading": "Gutters, ceilings and daylight",
+      "paragraphs": [
+        "A deck roof doubles the water coming off that side of the house. Size gutters and downspouts for it, and carry the downspouts to a splash block or drain well clear of the foundation and of the basement window wells common on older houses.",
+        "Underneath, a tongue-and-groove or beadboard ceiling hides the framing and gives a place for a fan and recessed lights. A skylight or a higher gable roof can make up for the light the cover takes from the room behind."
+      ]
+    },
+    {
+      "heading": "Plans and next steps",
+      "paragraphs": [
+        "Roof styles and the build process are on the [deck roofs service page](/services/deck-roofs). The [Belmont town page](/service-areas/belmont) has the other services and local details. A covered deck needs a building permit and framing drawings."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Belmont deck hold a roof?",
+      "answer": "Sometimes, with reinforcement. The usual changes are new footings under each roof post, a stronger beam and confirmed bolting at the ledger. An inspection of the framing tells which parts can stay."
+    },
+    {
+      "question": "What roofing goes on a low-pitch deck cover?",
+      "answer": "Below a certain slope, standard asphalt shingles leak. Low-slope roofs get a membrane or standing-seam metal, with an ice barrier under the whole area that meets the house."
+    },
+    {
+      "question": "Should a Belmont deck roof match the main house roof?",
+      "answer": "It reads better when the pitch, trim and color follow the house, but a metal roof on a porch is a traditional contrast on older homes. The deciding factor is often how low the roof has to sit under the upstairs windows."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2)"
+}

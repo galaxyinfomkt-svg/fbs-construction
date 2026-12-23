@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Walpole, MA: natural gas, propane or induction cooking, 1950s ranch kitchens, cabinet and counter choices and a clear order of work.",
+  "answer": "Choosing the cooking fuel is the first fork in a Walpole kitchen remodel. Census data shows 5,081 homes in town heating with natural gas, 279 on bottled gas and 1,038 on electricity, and that mix decides whether the new range is gas, propane or induction before cabinets are drawn. FBS Construction plans the layout, rough-in and finishes around that choice.",
+  "sections": [
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "Houses on an Eversource gas main can usually extend a line to a new range position with a permit and pressure test. A house on bottled gas is different: the range must be ordered or converted for propane, and the tank outside has clearance rules from windows and doors that can limit where a new gas line enters.",
+        "Induction removes the flame and the need for a gas line, and it pairs well with a quieter hood. It does need its own heavy circuit, so the panel and service size should be checked during the first visit, not after the appliance arrives."
+      ]
+    },
+    {
+      "heading": "Working with a 1950s ranch kitchen",
+      "paragraphs": [
+        "About 13% of Walpole homes date from the 1950s. Kitchens from that era were planned for one cook: a galley or L along the outside walls, a window centered over the sink, and a doorway on two or three sides. The common move today is to take down the wall to the dining room and add a peninsula or small island where that wall stood.",
+        "Before committing, check the floor. Ranch kitchens often have several layers of vinyl or linoleum over the subfloor, and older sheet goods and their adhesive can contain asbestos. A lab test on a small sample settles how the old floor comes out."
+      ]
+    },
+    {
+      "heading": "Cabinets, counters and the order they arrive",
+      "paragraphs": [
+        "Framed and frameless cabinets both work in older houses; frameless gives slightly more drawer space, while framed boxes forgive walls that are out of plumb. Stone or quartz counters are templated only after base cabinets are set and level, so the counter fabricator's visit is a fixed point in the schedule. Plan the sink, faucet and cooktop models before templating, since the cutouts are made in the shop.",
+        "A good estimate breaks out demolition, electrical with new countertop circuits and GFCI protection, plumbing, drywall, cabinets, counters, backsplash tile, flooring and final connections as separate lines."
+      ]
+    },
+    {
+      "heading": "Planning your Walpole kitchen",
+      "paragraphs": [
+        "Measure how you actually cook: where groceries land, where the trash goes, how many people work at once. Those habits shape the work triangle more than any catalog layout. Read how FBS approaches [kitchen remodeling](/services/kitchen-remodeling), see the [Walpole service page](/service-areas/walpole) for the town's housing, and [contact us](/contact) for a site visit and free written estimate. FBS also works in [Medfield](/service-areas/medfield) and [Foxborough](/service-areas/foxborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Walpole house uses propane. Can I still get a gas range?",
+      "answer": "Yes. The range is set up for propane, and a line is run from the tank system. Tank placement and clearances can affect where the line can come into the house."
+    },
+    {
+      "question": "Is it worth testing old kitchen flooring before demolition?",
+      "answer": "In a 1950s or 1960s house, yes. Old sheet flooring and mastic may contain asbestos, and a lab result decides whether it is removed by an abatement firm or covered."
+    },
+    {
+      "question": "Can the kitchen stay usable during a remodel?",
+      "answer": "Rarely in full. Many families set up a temporary kitchen with a fridge, microwave and a folding table in another room for the duration of the work."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS"
+}

@@ -1,0 +1,55 @@
+{
+  "meta": "Home additions in Beverly, MA: snow where new and old roofs meet, mid-century framing, building over a garage and the specialized code since 2026.",
+  "answer": "Any addition built in Beverly is framed for a 50 psf ground snow load, and permits issued since January 1, 2026 fall under the Massachusetts specialized energy code. FBS Construction plans each Beverly addition around the existing house first, because a new wing can only be as sound as the frame it is tied to.",
+  "sections": [
+    {
+      "heading": "Start with the frame you already have",
+      "paragraphs": [
+        "Beverly's typical home dates to 1956 in the Census estimates, and the 1950s produced 16% of the city's housing stock. Houses of that era hold assumptions that fail once a new wing leans on them: rafters sized only for the original span, ceiling joists that are the sole tie across the walls, and block foundations never meant to pick up another floor.",
+        "Before anything is drawn, someone should spend time in the attic, the basement and at the electrical panel. The rafters show whether the old roof can accept a new valley, the sill shows where fresh footings must go, and the panel shows whether a service upgrade belongs in the scope."
+      ]
+    },
+    {
+      "heading": "Snow where two roofs meet",
+      "paragraphs": [
+        "The 50 psf figure is what a designer uses to size rafters, headers and beams. On an addition the weak spot is the junction: a lower roof tucked under a taller one catches snow sliding off the upper slope, and a valley holds snow and meltwater longer than either open roof.",
+        "The details that stop leaks are plain: self-adhering membrane well up both sides of each valley, step flashing woven with every shingle course where new roof meets old wall, and a cricket behind any chimney left downhill of the new ridge. Ask to see all three on the drawings."
+      ]
+    },
+    {
+      "heading": "Up, out, or over the garage",
+      "paragraphs": [
+        "Building out at the back needs a new foundation and enough yard to stay inside the setbacks. Building up keeps the footprint, but every load path to the ground has to be traced. Going over an attached garage is often the middle ground, if its walls and footings can carry living space.",
+        "FBS documented that last option in Groton, where a [second story went up over the garage](/projects/second-story-addition-over-garage) from winter framing to finished bedrooms and a laundry. A Beverly garage gets the same first questions: footing depth, slab condition and the fire separation required between the car bay and the rooms above."
+      ]
+    },
+    {
+      "heading": "New square footage under the specialized code",
+      "paragraphs": [
+        "Beverly took on the stretch code in January 2012 and moved to the specialized code at the start of 2026. Wall and roof assemblies, the air barrier and the heating source are now design decisions, and a blower door test at the end checks the work, so the seam between old and new walls needs a detail on paper.",
+        "Extending the existing boiler loop is one route; a heat pump serving only the addition is another. The boiler's age and any plan to convert the whole house later usually decide it."
+      ]
+    },
+    {
+      "heading": "Lines a Beverly addition estimate should separate",
+      "paragraphs": [
+        "Foundation, framing, roofing, cladding, windows, insulation, mechanicals and interior finish should each appear as their own line, along with who pulls the permit and orders the plot plan. FBS Construction works under CSL CS-117744 and HIC registration 179686 and writes each estimate after a site visit. The full scope is on the [home additions service page](/services/home-additions); the city's housing picture is on the [Beverly service area page](/service-areas/beverly)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Beverly garage carry a second floor?",
+      "answer": "Only an inspection of the footings, wall framing and slab can answer that. Many attached garages need larger footings at the corners and a new beam line before living space goes on top."
+    },
+    {
+      "question": "Will siding on a new Beverly addition match the original house?",
+      "answer": "Profiles and colors change over the decades, so an exact match on old vinyl or weathered shingles is rare. Many owners re-side the elevation the addition faces instead."
+    },
+    {
+      "question": "Do I need a variance to add on to my Beverly home?",
+      "answer": "That depends on the lot, the zoning district and how close the addition comes to the property lines. A plot plan from a surveyor answers it before design money is spent."
+    }
+  ],
+  "sources": "780 CMR snow table; ACS 2020-2024; DOER code list"
+}

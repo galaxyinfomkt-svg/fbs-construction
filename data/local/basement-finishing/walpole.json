@@ -1,0 +1,43 @@
+{
+  "meta": "Basement finishing in Walpole, MA: working around oil tanks and boilers, about 50 inches of yearly rain, egress windows, insulation and moisture control.",
+  "answer": "Many Walpole basements share space with the heating plant: 2,932 occupied homes in town, 31%, heat with fuel oil, which usually means a tank and boiler on the basement floor. FBS Construction finishes Walpole basements around that equipment, with moisture control, insulation and egress planned before any framing goes up.",
+  "sections": [
+    {
+      "heading": "Planning around the oil tank and boiler",
+      "paragraphs": [
+        "An oil tank, burner and chimney connection need clear access for service and must stay in a space separated from finished rooms. The usual layout walls the mechanical area off with a door wide enough to replace the tank, and keeps combustion air available to the burner. Closing a boiler into a tight closet without an air supply is one of the most common basement mistakes.",
+        "If the tank is old, it is worth asking the oil company to inspect it before finishing. Replacing or relocating a tank is far simpler before walls and flooring surround it, and some owners take the moment to plan a later switch to a heat pump."
+      ]
+    },
+    {
+      "heading": "Water first, finishes second",
+      "paragraphs": [
+        "Walpole averages about 50 inches of precipitation a year according to NOAA, and a lot of it arrives as heavy rain and spring melt. Before finishing, watch the basement through a wet season. Efflorescence on the block, a damp line at the floor, or rust on the bottom of the water heater all tell you where water gets in.",
+        "Outside fixes come first: gutters and downspouts that discharge well away from the foundation, and soil graded to slope away from the house. Inside, an interior drain with a sump pump handles groundwater that still finds its way through. A dehumidifier belongs in the plan either way."
+      ]
+    },
+    {
+      "heading": "Walls, floor and the bedroom question",
+      "paragraphs": [
+        "Foundation walls should be insulated with rigid foam glued or fastened directly to the concrete, with framing in front of it. Fiberglass batts against bare concrete trap moisture and grow mold. On the floor, a dimpled or insulated subfloor panel keeps finished flooring off cold, damp slab.",
+        "A finished basement bedroom must have an emergency escape opening, a window or door large enough and low enough to climb out of. In most Walpole houses that means cutting the foundation for a new egress window with a well outside. Smoke and carbon monoxide alarms are required where the new rooms are created.",
+        "Read how FBS approaches [basement finishing](/services/basement-finishing), see the [Walpole service area page](/service-areas/walpole), and [request a site visit](/contact) for a free written estimate. We also serve [Norfolk](/service-areas/norfolk)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish my Walpole basement if the oil tank stays?",
+      "answer": "Yes. The tank and boiler go in a walled mechanical room with service access and combustion air. Finished rooms are built around it, not over it."
+    },
+    {
+      "question": "Is radon a concern in a finished basement?",
+      "answer": "It can be anywhere in Massachusetts. A simple test before finishing tells you whether a mitigation fan and sealed sump lid should be part of the work."
+    },
+    {
+      "question": "What ceiling height does a finished basement need?",
+      "answer": "The building code sets a minimum for habitable rooms, with allowances for beams and ducts. Measure under the lowest beam and duct early, because it can decide the room layout."
+    }
+  ],
+  "sources": "ACS 2020-2024; NOAA 1991-2020; 780 CMR"
+}

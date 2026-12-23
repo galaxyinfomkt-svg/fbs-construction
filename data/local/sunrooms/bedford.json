@@ -1,0 +1,49 @@
+{
+  "meta": "Sunrooms in Bedford, MA: three-season or year-round, glass choice, footings under an old deck and heat for nights at or below zero.",
+  "answer": "A Bedford sunroom has to be defined as three-season or year-round before anything is drawn, because NOAA normals show about 4 nights a year at or below zero there and frost on 108 to 152 nights depending on the year. FBS Construction builds both kinds of sunroom in Bedford and gives a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Three-season room or four-season room",
+      "paragraphs": [
+        "A three-season room uses lighter glazing, modest insulation and no permanent heat. It is used from spring to late fall and closed up in deep winter. A year-round room is really an addition with a lot of glass: insulated floor, walls and roof built to the energy code, double or triple low-e glazing, and a heat source sized for the coldest night.",
+        "Bedford's frost season ran anywhere from 108 to 152 nights across the 1991-2020 record, so a three-season room there closes earlier in the fall and opens later in spring than many owners expect. The choice also changes the foundation, the window order and the permit drawings, which is why it comes first."
+      ]
+    },
+    {
+      "heading": "Glass, sun and overheating",
+      "paragraphs": [
+        "More glass means more heat gain in July and more loss in January. On a south or west wall, low-e glass with a lower solar heat gain rating and an insulated solid roof keep the room comfortable in summer. Skylights add light and also heat; choose venting units or leave them out. Windows that open on two sides and a ceiling fan keep air moving on still days.",
+        "Ask for the glass performance numbers on the window quote itself, not only the frame color and grille pattern."
+      ]
+    },
+    {
+      "heading": "Building on an existing deck",
+      "paragraphs": [
+        "Many sunrooms go on top of a deck that is already there, and that is where trouble starts. Deck footings are rarely sized for walls, glass and a roof, and the ledger may not be flashed for an enclosed room. Inspect the frame, then plan new footings below frost depth or a new foundation. The roof has to tie into the house with flashing and carry the code snow load for Bedford.",
+        "FBS documented a [sun room rebuild in Pepperell](/projects/pepperell-sun-room-siding-and-windows), where a tired deck-side room was opened up and rebuilt with new sliding doors, windows, house wrap and siding. It is a useful reference for an owner who already has a room that leaks or feels cold."
+      ]
+    },
+    {
+      "heading": "Heat for the coldest nights",
+      "paragraphs": [
+        "For a year-round room, a ductless heat pump on the Eversource service is the usual choice, with backup heat if the room has to hold temperature through a night near zero. Extending a hot-water loop from the main boiler also works when the boiler has spare capacity. Electric radiant floor under tile is comfortable but draws heavily if it is the only source.",
+        "FBS scope is on the [sunrooms service](/services/sunrooms) page, and the town's housing and districts are covered on the [Bedford service area page](/service-areas/bedford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the deck behind my Bedford house be turned into a sunroom?",
+      "answer": "Sometimes. Its footings, beam, ledger and joists must be checked for the weight of walls, glass and roof, and new footings or a new foundation are often needed."
+    },
+    {
+      "question": "Does an unheated three-season room need a building permit?",
+      "answer": "Yes. An enclosed room attached to the house is permitted and inspected for footings and framing even without heat."
+    },
+    {
+      "question": "Will a glass room get too hot in summer?",
+      "answer": "It can. Glass type, a solid roof, shading and cross ventilation decide it, so ask how each is handled for the wall the room faces."
+    }
+  ],
+  "sources": "NOAA 1991-2020; 780 CMR"
+}

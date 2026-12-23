@@ -1,0 +1,47 @@
+{
+  "meta": "Deck roofs in Ayer, MA: framing for a 35 psf flat-roof snow load and 116 mph design wind, roof shapes, new posts and flashing to the house.",
+  "answer": "A roof over an Ayer deck is designed for a flat-roof snow load of 35 psf and a 116 mph design wind under the state code, so it is framed and anchored like a small building, not an awning. FBS Construction builds pitched and low-slope deck roofs, with a free written estimate after a visit.",
+  "sections": [
+    {
+      "heading": "Snow pressing down, wind lifting up",
+      "paragraphs": [
+        "The 35 psf flat-roof value is the starting point for sizing rafters, beams and posts. Low slopes hold snow longer, and a deck roof set below the main roof can also catch snow sliding off the house. Open roofs face the opposite problem too: wind gets underneath them. At a 116 mph design wind, uplift on an open structure is real, so rafters need tie-down connectors at the beam and the ledger, and posts need hardware that locks them to the footing."
+      ]
+    },
+    {
+      "heading": "Picking the roof shape",
+      "paragraphs": [
+        "A shed roof attached to the house wall is the simplest, but it needs enough height at the wall to get usable pitch. A gable roof gives more headroom, sheds snow well and ties into the main roof. A hip roof handles wind well and looks finished from every side. On a two-story house, the sill of a second-floor window above the deck often decides how high the roof can start.",
+        "Roofing should match the slope. Asphalt shingles need a minimum pitch to shed water; below that, standing seam metal or a membrane roof is the right material."
+      ]
+    },
+    {
+      "heading": "Posts, footings and the deck underneath",
+      "paragraphs": [
+        "A roof adds load most decks were never built for. The common approach is new posts on new footings that carry the roof directly, independent of the deck joists, with footings set below frost depth. Inspect the existing deck at the same time. If the ledger lacks flashing or the joists are soft, rebuilding the deck while the roof goes on saves tearing into finished work later."
+      ]
+    },
+    {
+      "heading": "Flashing, gutters and the ceiling",
+      "paragraphs": [
+        "Where the roof meets the house, flashing goes under the siding and over the roofing, with ice and water membrane at the joint. Gutters keep runoff off the stairs and away from the footings. For the ceiling, beadboard, tongue-and-groove pine or vented soffit panels all tolerate humidity. A fan and lights need weather-rated boxes and an electrical permit.",
+        "The [deck roofs service page](/services/deck-roofs) explains the options and [Ayer's area page](/service-areas/ayer) covers the town. For a fully screened space, see [screen porches in Ayer](/service-areas/ayer/screen-porches). We also build deck roofs in [Harvard](/service-areas/harvard)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof go over my existing Ayer deck?",
+      "answer": "Often, with new posts and footings for the roof. The deck itself must be sound, with a flashed ledger and solid joists."
+    },
+    {
+      "question": "Is a permit required for a deck roof?",
+      "answer": "Yes. A roof is a structure, so it goes through a building permit with footing and framing inspections."
+    },
+    {
+      "question": "Does metal roofing make sense over a deck?",
+      "answer": "Standing seam metal sheds snow quickly and suits low slopes, but snow guards may be needed above stairs and walkways."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}
