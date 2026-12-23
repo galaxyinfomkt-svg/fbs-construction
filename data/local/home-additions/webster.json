@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Webster, MA: second stories, bump-outs and over-garage rooms framed for the town's 50 psf ground snow load. Free written estimate.",
+  "answer": "An addition in Webster, MA has to carry the 50 psf ground snow load that 780 CMR assigns the town, and it has to tie into a house that, for the median Webster home, went up around 1962. Second stories, rear bump-outs and rooms over a garage are all planned around those two facts first.",
+  "sections": [
+    {
+      "heading": "What a 50 psf ground snow load does to the new roof",
+      "paragraphs": [
+        "Massachusetts sets snow load town by town, and Webster falls in the 50 psf ground snow zone. The roof over an addition is designed from that figure: rafter or truss size and spacing, the ridge, and the connectors that keep the roof tied down to the walls. A lower roof against a taller wall also collects drift, which is sized separately.",
+        "The same load travels down. A second story puts a new roof, a new floor and everything in the rooms onto walls and footings sized for one level, so the designer usually wants to see the footing itself. A test hole at one corner of the foundation is a fair request before drawings are final."
+      ]
+    },
+    {
+      "heading": "Capes and ranches from the postwar decades",
+      "paragraphs": [
+        "Census figures place 11% of Webster homes in the 1950s and 12% in the 1960s, the era of the cape with a half story upstairs and the one-level ranch. Each points to a different addition. A cape often gains the most from full-width dormers or a raised roof that turns cramped knee-wall rooms into real bedrooms. A ranch on a sound foundation is the classic candidate for a full second floor, or for a rear bump-out when the lot is wide enough.",
+        "Houses from the 1980s, 13% of the stock, are often split-levels and raised ranches, where the hard part is the stair. The stair that reaches new rooms takes floor area from the level below, so its location belongs on the first sketch."
+      ]
+    },
+    {
+      "heading": "Building above the garage",
+      "paragraphs": [
+        "An attached garage is often the easiest place to add rooms, because the footprint and foundation are already there. The [second-story addition FBS built over a garage in Groton](/projects/second-story-addition-over-garage) shows the sequence from winter framing to a finished hallway, bedrooms, a walk-in closet and laundry. The same questions apply on a Webster lot: can the garage walls and slab edge carry a floor above, how will that floor be insulated against an unheated space below, and how does the new roof meet the main house without forming a valley that holds snow.",
+        "Garage-to-house separation is a code item: fire-rated drywall on the shared ceiling and walls, and a rated door into the house."
+      ]
+    },
+    {
+      "heading": "Reading an addition estimate",
+      "paragraphs": [
+        "With the median Webster home valued at $361,500, owners often weigh adding on against moving, and that comparison only holds if the scope is complete. The written estimate should show foundation or structural tie-in, framing, roofing, windows, siding matched to the existing house, insulation, and how heat and electrical reach the new rooms, each as its own line.",
+        "Structural additions in Massachusetts are permitted under a licensed Construction Supervisor; FBS works under CSL CS-117744 and HIC 179686. See how FBS approaches [home additions](/services/home-additions), or start from the [Webster service area page](/service-areas/webster). The same visit is available in [Oxford](/service-areas/oxford) and [Charlton](/service-areas/charlton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Webster ranch carry a full second story?",
+      "answer": "Often, but not always. It depends on the footings, the existing wall framing and whether the first-floor ceiling joists can be reinforced or replaced to work as a floor. A site visit and a look at the foundation settle it before you pay for full plans."
+    },
+    {
+      "question": "Why does snow load matter on a small bump-out?",
+      "answer": "A small addition usually has a low roof tucked against a taller wall, which is exactly where snow drifts. The 50 psf ground figure is the starting point, and drift load is added for that section of roof."
+    },
+    {
+      "question": "How is a room over the garage heated?",
+      "answer": "With a heat source sized for a room that has cold space under the floor: a new zone or duct run if the system has spare capacity, otherwise often a ductless heat pump."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; US Census ACS 2020-2024"
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Medway, MA: natural gas, propane or induction cooking, venting, circuits and layout changes in colonials and older village homes.",
+  "answer": "A Medway kitchen remodel usually turns on one early decision: what the new range will burn. Census data shows 48% of Medway homes on utility gas from Eversource, 3% on bottled gas and 10% heated by electricity, so the fuel already at the house shapes the gas line, the circuits and the hood that a new layout needs.",
+  "sections": [
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "Eversource's EGMA gas territory covers much of Medway, but 140 homes in the Census count rely on bottled gas, which usually means a propane tank outside and a range set up for LP. Converting a range between natural gas and propane takes the manufacturer's orifice kit, and any new or relocated gas line is run, tested and permitted by a licensed gas fitter.",
+        "Induction is a common choice for owners moving away from combustion indoors. It needs a dedicated high-amperage circuit of the size the cooktop specifies, and in a house with an older or crowded panel, that one appliance can trigger a panel or service upgrade with Eversource. Check panel capacity before you fall in love with a cooktop."
+      ]
+    },
+    {
+      "heading": "Venting the range properly",
+      "paragraphs": [
+        "A recirculating hood filters grease but does not remove moisture or combustion byproducts. On a gas range, a ducted hood vented outdoors is the sounder choice. The duct should be rigid metal, as short and straight as the layout allows, and end at a wall or roof cap with a damper. A powerful hood in a tight house may require makeup air so it does not pull air down a chimney or water heater flue.",
+        "In a two-story colonial, the kitchen often sits under a bedroom, so a roof vent may not be possible. Plan the hood location on an exterior wall early, before the cabinet layout is fixed."
+      ]
+    },
+    {
+      "heading": "Layout in a colonial kitchen",
+      "paragraphs": [
+        "Many Medway colonials from the 1980s and 1990s have a kitchen with a breakfast area at one end and a family room through a wide opening. Those rooms are good candidates for an island, provided there is enough clearance on each side for traffic and open dishwasher and oven doors. An island sink needs a drain and vent; where the code allows, an air admittance valve can serve as the vent.",
+        "In the older houses around the village center, kitchens are smaller and often carved out of what were once pantries and back rooms. There, the gain usually comes from relocating a doorway, removing a chimney that no longer serves anything, or borrowing a few feet from a mudroom."
+      ]
+    },
+    {
+      "heading": "What the proposal should list",
+      "paragraphs": [
+        "A complete kitchen estimate names the cabinet line and finish, countertop material and who templates it, every new circuit, plumbing and gas changes, the hood and its duct route, flooring, drywall, paint and trim. Electrical, plumbing and gas permits are pulled by the licensed trades.",
+        "Our full [kitchen remodeling service](/services/kitchen-remodeling) lays out the scope. The [Medway service area page](/service-areas/medway) covers the town, and we also serve [Franklin](/service-areas/franklin) and [Bellingham](/service-areas/bellingham). Request a free written estimate on the [contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move my Medway kitchen sink to the island?",
+      "answer": "Usually yes. The drain has to be run with proper slope through the floor framing to the main stack, and the sink needs a vent. Access from an unfinished basement makes it much simpler."
+    },
+    {
+      "question": "Do I need a new electrical panel for a kitchen remodel?",
+      "answer": "Not always. Modern kitchens need several dedicated circuits, and an electrician should count the free spaces and the service size before the design is finished."
+    },
+    {
+      "question": "Is a propane range different from a natural gas range?",
+      "answer": "The range is the same model with a different orifice setup and regulator. It must be converted to match the fuel, and the conversion should be done and checked by a licensed gas fitter."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utility layers"
+}

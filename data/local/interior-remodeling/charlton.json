@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Charlton, MA: opening up 1970s and 1980s floor plans, load-bearing walls, lead-safe work in older rooms and stretch-code upgrades.",
+  "answer": "Interior remodeling in Charlton usually means reworking a house from the 1970s or 1980s: closing off a dated formal room, opening a kitchen to the family room, or finishing a bonus space. Those two decades account for more than a third of the town's homes, and their framing, wiring and layouts set the plan before any finish is chosen.",
+  "sections": [
+    {
+      "heading": "Floor plans from the split-level era",
+      "paragraphs": [
+        "The Census counts 15% of Charlton homes from the 1970s and 22% from the 1980s. Many are split-levels, raised ranches and center-hall colonials with a formal living room nobody sits in and a kitchen boxed in by walls. Owners now want one open room from the kitchen to the back door, a mudroom near the garage entry, and a first-floor office.",
+        "Opening those layouts is mostly a structural question. In a center-hall colonial the wall between kitchen and dining room often carries second-floor joists. Removing it means a flush or dropped beam, posts that land on something solid in the basement, and sometimes a new footing under the post. A good estimate names the beam, the post locations and whether a framing plan or an engineer's letter will go with the permit."
+      ]
+    },
+    {
+      "heading": "What is behind the drywall in a Charlton house of this age",
+      "paragraphs": [
+        "Houses from the 1970s may still have aluminum branch wiring in places, two-prong outlets in finished basements or an undersized panel feeding a modern kitchen. Ductwork is rare in an oil-heated house with baseboard radiators, so the plumbing loops for hot-water baseboard often run through the very walls an owner wants gone. Rerouting those loops is ordinary work, but it has to be planned, because a frozen baseboard loop in an outside wall is a classic winter failure.",
+        "About 40% of Charlton homes were built before 1980. Paint in rooms of that age can contain lead, and federal rules require renovation firms disturbing it to follow lead-safe practices with containment and cleanup. Ask how dust will be controlled and whether the work area is sealed from the rest of the house."
+      ]
+    },
+    {
+      "heading": "Insulation and air sealing while the walls are open",
+      "paragraphs": [
+        "A gutted exterior wall is the easiest moment to fix comfort. Charlton has been a stretch energy code town since January 2017, and when renovation exposes an exterior wall cavity, the inspector expects it to be filled to current levels. Dense-pack cellulose or closed-cell foam in a two-by-four wall, sealed top plates and gasketed electrical boxes make a real difference in rooms that run cold.",
+        "Interior soundproofing is the other upgrade owners often skip and regret. Mineral wool in the walls of a home office or between a bedroom and a bathroom is simple to add while the framing is exposed."
+      ]
+    },
+    {
+      "heading": "Scope, licensing and next steps",
+      "paragraphs": [
+        "Removing a bearing wall is structural work, which in Massachusetts requires a licensed Construction Supervisor; FBS works under CSL CS-117744 and HIC 179686. Read the [interior remodeling service page](/services/interior-remodeling) for the full scope, or the [Charlton town page](/service-areas/charlton) for other projects here. We also work in [Oxford](/service-areas/oxford) and [Dudley](/service-areas/dudley). Request a free written estimate after a site visit through the [contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I tell if a wall in my Charlton colonial is load-bearing?",
+      "answer": "Look in the basement and attic: a wall that sits over a beam or girder, or under joists that break or overlap on top of it, is usually bearing. A contractor confirms it on site before any demolition is priced."
+    },
+    {
+      "question": "Do the baseboard heating pipes have to move if we open up the kitchen?",
+      "answer": "If they run through the wall being removed, yes. They are rerouted through the floor or a new interior wall, kept out of cold exterior cavities so they cannot freeze."
+    },
+    {
+      "question": "Can we live in the house during an interior remodel?",
+      "answer": "Usually, if the work area is sealed with plastic barriers and negative air, and the kitchen or one bathroom stays usable. Discuss phasing before the work is scheduled."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; Mass. DOER; EPA RRP rule"
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Webster, MA: stacked kitchens in three- and four-unit buildings, Boston Gas or propane ranges, venting and layout. Free estimate.",
+  "answer": "Many Webster, MA kitchens sit one above another: the Census counts 1,461 homes in three- and four-unit buildings in town. Remodeling one of those kitchens means working with a shared drain stack, a gas line from National Grid (Boston Gas) or a propane tank, and the tenants or owners above and below.",
+  "sections": [
+    {
+      "heading": "The stacked kitchen problem",
+      "paragraphs": [
+        "In a Webster triple-decker or four-unit building, the kitchens usually line up floor over floor so they can share one waste and vent stack. That shapes the layout. Keeping the sink near its original wall is simple; moving it to an island means a new horizontal drain run through floor joists that may also carry the ceiling of the unit below, and an island vent that has to be designed rather than improvised.",
+        "Old stacks are often cast iron with galvanized branch lines. Once the cabinets are out, ask for the branch to the sink to be inspected and, if it is galvanized, replaced back to the stack. Leaving it behind new cabinets is the most common way a fresh kitchen ends up with a ceiling stain in the unit below."
+      ]
+    },
+    {
+      "heading": "Gas from the street or gas from a tank",
+      "paragraphs": [
+        "About 29% of occupied Webster homes heat with utility gas, which means 2,197 homes on a National Grid (Boston Gas) line. If your building is one of them, a new or relocated range is a line extension by a licensed gas fitter under its own gas permit. Another 279 homes, about 4%, run on bottled gas, where the tank, regulator and line are part of the kitchen plan.",
+        "Induction removes the fuel question but needs a dedicated circuit, and the electrical service in an older multi-unit building is often split into small panels per apartment. A load calculation before the appliance order avoids buying a range the unit panel cannot feed."
+      ]
+    },
+    {
+      "heading": "Venting, fire separation and the unit next door",
+      "paragraphs": [
+        "A range hood that actually exhausts outside matters more in an apartment than in a house, because cooking moisture and grease otherwise end up in shared hallways and walls. The duct route should be planned early: through an exterior wall is usually simple, up through another unit usually is not.",
+        "Ceilings and walls between units are part of the fire separation. When a kitchen ceiling is opened for new lights or plumbing, it has to be closed again with the same fire-rated assembly, and recessed lights in that ceiling need housings rated for the purpose."
+      ]
+    },
+    {
+      "heading": "Owner-occupied or rented",
+      "paragraphs": [
+        "Census data shows 60% of Webster homes are owner-occupied and the rest are rented, and the kitchen brief changes with that. An owner living on one floor tends to invest in layout and finishes. A unit between tenants needs durable counters, a sheet or tile floor that survives move-outs, standard cabinet sizes that can be replaced, and a schedule built around the lease.",
+        "Massachusetts requires a registered Home Improvement Contractor for this work on owner-occupied buildings of up to four units; FBS holds HIC 179686. Learn more about FBS [kitchen remodeling](/services/kitchen-remodeling), see the [Webster overview](/service-areas/webster), or ask about nearby [Douglas](/service-areas/douglas)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move the sink in a Webster triple-decker kitchen?",
+      "answer": "Usually a short move is fine. A long move, or one to an island, needs a new drain slope and vent through framing shared with the unit below, so it should be checked on site before the layout is fixed."
+    },
+    {
+      "question": "Do I need a separate permit for a new gas range?",
+      "answer": "Yes. Gas piping is permitted separately from the building work and installed by a licensed gas fitter, whether the supply is the utility main or a propane tank."
+    },
+    {
+      "question": "What lasts longest in a rental kitchen?",
+      "answer": "Quartz or solid-surface counters, a floor without grout lines to stain, plywood cabinet boxes and standard appliance widths that a future replacement will fit."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MassGIS utility layers"
+}

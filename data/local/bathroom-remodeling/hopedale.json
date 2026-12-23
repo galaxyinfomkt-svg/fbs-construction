@@ -1,0 +1,49 @@
+{
+  "meta": "Bathroom remodeling in Hopedale, MA: waterproofing showers, stacked baths in two-family houses, venting fans outdoors and working above a rental unit.",
+  "answer": "Bathroom remodeling in Hopedale, MA often involves more than one household: 80% of homes are owner-occupied, the rest are rented, and the Census counts 154 homes in two-unit buildings and 33 in three- and four-unit buildings. FBS Construction is 18 minutes away and plans baths from the shower pan up.",
+  "sections": [
+    {
+      "heading": "Waterproofing comes before tile",
+      "paragraphs": [
+        "Tile and grout are not waterproof. What keeps water out of the framing is the layer behind them: a bonded sheet membrane or liquid-applied membrane over cement board or foam board, carried into the shower pan and lapped at every seam and corner. A traditional mortar bed with a vinyl liner still works when it is built carefully, but the liner has to slope to the drain and the drain has to be the right type for it.",
+        "Ask which system the estimate assumes, how niches and benches are waterproofed, and whether a flood test of the pan is planned before tile goes on. Those three answers say more about a bathroom than the tile sample."
+      ]
+    },
+    {
+      "heading": "Stacked bathrooms in a two-family",
+      "paragraphs": [
+        "In a two-unit building, the upstairs bath usually sits right over the one below and shares a drain stack. A leak upstairs shows up in someone else's ceiling. Before demolition, find the shutoffs for each unit, and plan to open the floor enough to inspect the drain, the closet flange and the joists around the toilet, where rot is common.",
+        "If you own one unit and rent the other, tell the tenant in writing when water will be off and when the stack is opened. Plaster ceilings below can crack from the vibration of tearing out an old tub, so protecting and inspecting the room below is part of the job, not an extra."
+      ]
+    },
+    {
+      "heading": "Moisture has to leave the house",
+      "paragraphs": [
+        "An exhaust fan vented into the attic or into a soffit that pulls air back in is one of the most common defects found in older baths. The duct should be insulated, sloped and run to a dedicated exterior hood. A fan on a humidity sensor or timer actually gets used. Windows in a shower wall need a sill sloped to drain and a vinyl or fiberglass unit that tolerates water.",
+        "Under the Massachusetts plumbing code, new fixtures, drains and supply lines are installed by a licensed plumber under a separate permit, and the inspector sees the work before walls close."
+      ]
+    },
+    {
+      "heading": "Choosing fixtures that fit the room",
+      "paragraphs": [
+        "Older Hopedale baths are often small, with a window where you would want the shower and a radiator where you would want the vanity. A curbless shower needs the floor recessed, which may mean cutting down joists only within strict limits or building the floor up in the rest of the room. A wall-hung vanity or a corner sink can free floor space without moving drains.",
+        "The [bathroom remodeling service page](/services/bathroom-remodeling) walks through the stages FBS follows, and the [Hopedale service area page](/service-areas/hopedale) describes the town's housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I remodel the bathroom in my unit while a tenant lives below?",
+      "answer": "Yes, with planning. Give notice about water shutoffs, protect the ceiling below and inspect the shared drain stack when the floor is open."
+    },
+    {
+      "question": "Is a fiberglass tub surround a bad choice?",
+      "answer": "Not at all. A one-piece surround has no grout lines to fail. Tile allows more design freedom but depends entirely on the membrane behind it."
+    },
+    {
+      "question": "Why does my bathroom ceiling get mildew?",
+      "answer": "Usually the fan is undersized, not ducted outside or not run long enough. A properly vented fan on a humidity control is the fix."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25003, B25024)"
+}

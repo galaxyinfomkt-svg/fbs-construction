@@ -1,0 +1,48 @@
+{
+  "meta": "Custom deck construction in Bellingham, MA: composite or wood decking, footings below frost, ledger attachment on older houses, railings and stairs.",
+  "answer": "A quarter of Bellingham's homes were built before 1960, and on houses that age the hardest part of a new deck is the connection to the house: the rim joist, sill and foundation behind the ledger. Building a deck here means footings deep enough to stay below frost, a ledger that is bolted and flashed, and decking chosen for wet New England seasons.",
+  "sections": [
+    {
+      "heading": "Attaching to an older house",
+      "paragraphs": [
+        "A deck ledger carries half the deck's load into the house framing. On a house built before 1960, the rim may be a single board of irregular size, it may have rot from decades of water behind old siding, or the floor framing may sit on a sill that is close to grade. Before anything is fastened, the siding comes off at the ledger location so the rim can be inspected. If it is sound, the ledger is fastened with through-bolts or structural screws in a staggered pattern, with flashing that runs up behind the house wrap and over the top of the ledger.",
+        "If the rim is not sound, or the house wall cannot take the load, a freestanding deck is the alternative. It uses a second beam and row of footings near the house and only touches the wall with flashing. Massachusetts code does not allow a deck ledger fastened to a brick veneer or through siding alone."
+      ]
+    },
+    {
+      "heading": "Footings and frost",
+      "paragraphs": [
+        "Footings must sit below the frost line so freeze-thaw cycles cannot lift them. Poured concrete piers in tube forms are the most common choice; helical piles are an option where soil or access make digging difficult. The post connection to the footing should be a metal base that holds the post off the concrete so the end grain stays dry.",
+        "Spacing of footings depends on beam size and span, and a larger deck often has more footings than people expect. Hot tubs, outdoor kitchens and planters bring concentrated loads, so mention them at the planning stage, not after framing is done."
+      ]
+    },
+    {
+      "heading": "Composite, PVC or wood",
+      "paragraphs": [
+        "Pressure-treated pine is the standard for framing and the lowest-cost decking, but it checks and needs regular sealing. Cedar and tropical hardwoods look rich and also need upkeep. Capped composite and PVC boards resist staining and do not split, though they can get hot in direct sun and need joist spacing matched to the manufacturer's spans. Hidden fasteners give a clean surface, while face screws are easier to replace later.",
+        "Our documented [deck replacement in North Andover](/projects/north-andover-deck-renovation) shows a weathered stained deck torn out and rebuilt with composite boards, white rails with black balusters and wide steps. That project is in North Andover; the same scope suits Bellingham houses where the old deck has gone gray and soft."
+      ]
+    },
+    {
+      "heading": "Railings, stairs and permits",
+      "paragraphs": [
+        "Guardrails are required where the deck surface is above grade by the code height, and stairs need uniform risers, handrails and a solid landing at the bottom. A permit and inspections at footing and framing stages are standard. See our [custom deck construction service](/services/custom-deck-construction) and the [Bellingham service area](/service-areas/bellingham); we also work in [Franklin](/service-areas/franklin). Ask for a free written estimate after a visit through [contact](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a new deck attach to my older Bellingham house?",
+      "answer": "If the rim joist and sill are sound and the ledger can be bolted and flashed. Otherwise a freestanding deck with its own beam near the house is safer."
+    },
+    {
+      "question": "Does composite decking need different framing?",
+      "answer": "Often closer joist spacing than wood, especially for diagonal patterns. The manufacturer's span chart sets it, and it should be checked before framing."
+    },
+    {
+      "question": "Why do deck stairs settle or tilt?",
+      "answer": "Usually the bottom landing or stringer rests on soil or a thin pad that moves with frost. A proper footing or pad below the stairs prevents it."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034); 780 CMR"
+}

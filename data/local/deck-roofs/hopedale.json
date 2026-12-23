@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Hopedale, MA: framing for a 35 psf flat-roof snow load and 120 mph design wind, tying into the house, posts, footings and flashing.",
+  "answer": "A roof over a deck in Hopedale, MA has to handle two forces from the state code: a 35 psf flat-roof snow load and a 120 mph design wind that tries to lift an open roof off its posts. FBS Construction is 18 minutes away and plans covered decks with both in mind.",
+  "sections": [
+    {
+      "heading": "Snow pushes down, wind pulls up",
+      "paragraphs": [
+        "The 10th edition of 780 CMR gives Hopedale a 35 pounds per square foot flat-roof snow load. A covered deck carries that weight on a few posts, which means the beam over them and the footings under them carry a lot. The roof also has to resist uplift. Wind blowing under an open roof acts like a hand pushing a lid up, and at a 120 mph design wind the connections matter as much as the lumber.",
+        "Ask how the rafters are tied to the beam, the beam to the posts and the posts to the footings. Metal connectors at each joint are standard practice; toe nails alone are not enough."
+      ]
+    },
+    {
+      "heading": "Can the existing deck carry a roof",
+      "paragraphs": [
+        "Most decks were built to carry people and snow on the floor, not the point loads a roof puts on its posts. Before adding a roof, the footings should be located and checked for depth and size, the beams checked for span, and the ledger checked for bolts and flashing. Often new footings and posts go in at the roof line while the old deck framing stays.",
+        "If the deck boards are near the end of their life, it can be simpler to rebuild the deck and the roof together. See the [custom deck page for Hopedale](/service-areas/hopedale/custom-deck-construction) for the deck side of that decision."
+      ]
+    },
+    {
+      "heading": "Roof shape and the tie-in",
+      "paragraphs": [
+        "A shed roof slopes away from the house and attaches under the eaves or to the wall; it is the simplest but can block upstairs windows. A gable roof gives height and a clean look on a two-story house. A hip roof sheds wind well from every side. Whatever the shape, the joint between the new roof and the house is the place most likely to leak.",
+        "That joint needs step flashing and a counter-flashing where the roof meets siding, ice barrier membrane at the eaves and in any valley, and a clear plan for where water goes. Gutters on a covered deck keep runoff from splashing the deck boards and the foundation."
+      ]
+    },
+    {
+      "heading": "Ceiling, lights and permit",
+      "paragraphs": [
+        "Under the roof, a tongue-and-groove or vinyl soffit ceiling hides the framing and gives a place for a fan and lights. Run the wiring before the ceiling is closed and use fixtures rated for damp locations. A roofed deck is a structure in Massachusetts, so Hopedale requires a building permit with plans showing footings, beam sizes and connections.",
+        "The [deck roof service page](/services/deck-roofs) explains FBS's approach in more detail, and the [Hopedale service area page](/service-areas/hopedale) has the town overview."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I add a roof to my existing Hopedale deck?",
+      "answer": "Often, after the footings, beams and ledger are checked. New posts and footings at the roof line are common because roof loads land on fewer points."
+    },
+    {
+      "question": "Why do covered decks need metal connectors?",
+      "answer": "Wind under an open roof creates uplift. Connectors at the rafters, beam and post bases keep the roof attached during strong storms."
+    },
+    {
+      "question": "Which roof shape suits a deck on a ranch house?",
+      "answer": "A shed roof is common, but on a low ranch it may need a shallow pitch. A gable can work if the deck sticks out far enough to give it room."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

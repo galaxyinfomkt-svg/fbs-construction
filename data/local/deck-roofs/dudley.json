@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Dudley, MA: framed for 35 psf roof snow and 119 mph design wind, uplift ties, flashing at the house. FBS Construction, licensed MA contractor.",
+  "answer": "A roof over a Dudley deck has to hold a 35 psf flat-roof snow load and resist a 119 mph design wind that tries to lift it off the posts. FBS Construction builds covered decks and roofs over existing decks in Dudley, checking footings and posts first and flashing the roof into the house wall.",
+  "sections": [
+    {
+      "heading": "Two loads that pull in opposite directions",
+      "paragraphs": [
+        "The Massachusetts code, 780 CMR, sets Dudley's flat-roof snow load at 35 psf and its design wind speed at 119 mph. Snow presses a deck roof down onto its beam, posts and footings. Wind does the opposite: a roof open on three sides acts like a wing, and gusts underneath try to lift it. A porch roof that looks sturdy can still fail if it was nailed together without hardware to resist that uplift.",
+        "Ask how the load path works from the rafters to the ground. Each rafter should be tied to the beam with a metal connector, the beam fastened to the post with a post cap, and the post anchored to its footing with a base that holds it down as well as up. The estimate should name that hardware."
+      ]
+    },
+    {
+      "heading": "Checking the deck underneath",
+      "paragraphs": [
+        "Putting a roof on an existing deck changes the job from a floor to a structure. The roof posts usually need their own footings, sized for the snow load and set below frost depth, because the original deck footings were sized for a much lighter load. Where the roof posts land on the deck beam instead of going to the ground, that beam has to be checked for the concentrated weight.",
+        "Rotten ledger boards, posts notched too deeply and joists with soft ends are common on older decks. Those get fixed before the roof goes on, not after."
+      ]
+    },
+    {
+      "heading": "Where the roof meets the house",
+      "paragraphs": [
+        "Most leaks on a covered deck start at the wall. The new roof either ties into the existing roof plane or attaches to the wall with a ledger. On a wall, the siding comes off, a ledger is bolted to the house framing, and step or apron flashing runs up behind the housewrap before the siding goes back. A bead of caulk where the roof meets the siding is not flashing.",
+        "Pitch matters too. A low-slope roof needs a membrane rather than shingles. A steeper gable sheds snow better and gives a taller, brighter ceiling. Plan lighting, a fan box and gutters while the framing is open."
+      ]
+    },
+    {
+      "heading": "A documented example",
+      "paragraphs": [
+        "We have no published Dudley deck roof yet. The closest documented job is the [covered deck in Groton](/projects/groton-siding-windows-deck-and-front-porch), where a new roofed deck with white railings went in alongside a whole-house re-side. Details on the work are on the [deck roofs service page](/services/deck-roofs), and the [Dudley service area page](/service-areas/dudley) covers the town. A roofed structure needs a building permit, and FBS works under CSL CS-117744."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof sit on my existing Dudley deck posts?",
+      "answer": "Rarely as they are. Deck posts and footings are usually sized for floor loads only. Roof posts typically need new footings and larger posts."
+    },
+    {
+      "question": "Why does wind matter for a deck roof?",
+      "answer": "An open roof catches wind from below. Without metal ties from rafter to beam to post to footing, a strong gust can lift or rack the structure."
+    },
+    {
+      "question": "Shingles or a membrane on a deck roof?",
+      "answer": "It depends on the pitch. Shingles need enough slope to shed water. A shallow roof that fits under a second-floor window usually needs a membrane."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

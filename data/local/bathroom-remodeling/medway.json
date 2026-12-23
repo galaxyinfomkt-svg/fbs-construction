@@ -1,0 +1,48 @@
+{
+  "meta": "Bathroom remodeling in Medway, MA: waterproofing, ventilation and layout for single-family homes, condos and two- to four-unit buildings.",
+  "answer": "Medway is mostly single-family and owner-occupied, but the Census also counts 385 homes in buildings of five or more units, 162 in two-unit buildings and 180 in three- and four-unit buildings. A bathroom remodel works differently in each: in a detached house the limits are framing and venting, while in a condo or multi-unit building they are the shared drain stack, the association's rules and the unit below.",
+  "sections": [
+    {
+      "heading": "Detached houses: tub, shower and the floor underneath",
+      "paragraphs": [
+        "Of Medway's 4,768 homes, 3,851 are detached. In those houses the most common bathroom project is replacing a tub with a walk-in shower, or rebuilding a hall bath that still has its original tile. The work that decides how long the result lasts is behind the finish: a sloped mortar bed or foam tray, a waterproof membrane that runs continuously over the pan and up the walls, and a drain matched to that membrane.",
+        "Pull the old floor and check the joists. A toilet flange that has leaked for years leaves soft subfloor and sometimes cut or notched joists from an earlier plumber. Sistering those joists before tile goes down prevents cracked grout and loose tiles later."
+      ]
+    },
+    {
+      "heading": "Condos and multi-unit buildings",
+      "paragraphs": [
+        "In a condominium or a two- to four-unit house, the drain and vent stack usually serves more than one bathroom, so moving the toilet across the room may not be possible. Before designing, find out from the association what is common property, what needs board approval, whether there are work-hour limits and what insurance the contractor must show.",
+        "Sound and water travel down. A shower over another unit deserves extra care on the membrane and a flood test before tile, and a quieter floor assembly is worth asking about if the bathroom sits above a bedroom."
+      ]
+    },
+    {
+      "heading": "Ventilation and moisture",
+      "paragraphs": [
+        "A bathroom fan has to exhaust outdoors through a sealed duct, never into the attic. The fan should be sized for the room and controlled by a timer or humidity sensor so it runs long enough after a shower. In older Medway houses, many fans were vented to a soffit where the moist air was pulled right back into the attic; correcting that is part of a proper remodel.",
+        "Choose cement board or a foam backer in wet areas, not standard drywall, and seal every penetration for the valve and shower head through the membrane."
+      ]
+    },
+    {
+      "heading": "Getting started",
+      "paragraphs": [
+        "Plumbing permits are taken out by the licensed plumber, and the contract should list the contractor's HIC registration, which for FBS Construction is 179686. The details of what we do in bathrooms are on the [bathroom remodeling service page](/services/bathroom-remodeling), and town facts are on the [Medway service area page](/service-areas/medway). We also serve [Milford](/service-areas/milford). A free written estimate comes after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Medway condo owner remodel a bathroom without association approval?",
+      "answer": "It depends on the master deed and rules. Work on common elements, such as stacks or exterior walls, typically needs approval. Ask the management company before ordering fixtures."
+    },
+    {
+      "question": "Is a curbless shower practical in an older house?",
+      "answer": "It can be, if the floor framing can be recessed or the subfloor lowered in the shower area to make room for the slope. In some houses a low threshold is the more realistic option."
+    },
+    {
+      "question": "How do I know if my bathroom fan vents outside?",
+      "answer": "Look for a hood or cap on the roof or wall near the bathroom, or trace the duct in the attic. If the duct ends loose in the attic or at a soffit, it needs to be extended to a proper exterior termination."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024, B25003)"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Charlton, MA, where no gas mains reach: propane, induction and electric ranges, panel capacity, ventilation and layouts that fit.",
+  "answer": "A Charlton kitchen remodel starts with a question most towns skip: what will you cook on? No natural gas utility serves Charlton, so a new range runs on bottled propane or on National Grid electricity, and that choice sets the panel work, the venting and even where the range can go.",
+  "sections": [
+    {
+      "heading": "Propane, induction or electric: the fuel decision",
+      "paragraphs": [
+        "Census data shows 11% of Charlton homes using bottled propane as their main heating fuel, and many more keep a tank for a range, dryer or fireplace. If the house already has a propane line to the kitchen, staying with a gas range is straightforward. Adding a new propane range means a supply line from the tank, a regulator and a shutoff, and in Massachusetts that piping has to be installed by a licensed gas fitter under the state plumbing and gas code.",
+        "Induction is the alternative many Charlton owners now choose. It needs a dedicated circuit on the existing service, and older panels in houses from the 1970s and 1980s may not have the free space or capacity once a new range, dishwasher, microwave and refrigerator circuits are added. A load calculation by the electrician, done before cabinets are ordered, avoids a surprise service upgrade halfway through the job."
+      ]
+    },
+    {
+      "heading": "Ventilation that actually leaves the house",
+      "paragraphs": [
+        "A propane range produces combustion byproducts and moisture, and a recirculating hood only filters grease. Ducting the hood outside through an exterior wall or the roof, with a backdraft damper and a short, straight run, is the right detail. In a tight stretch-code house, a large hood can pull air back down a chimney or a wood stove flue, so ask whether make-up air is needed for the hood size you want.",
+        "Charlton has been on the stretch energy code since January 2017, which also matters for the wall behind the range: when it is opened, the cavity gets insulated and air-sealed to current levels before the new drywall and backsplash go up."
+      ]
+    },
+    {
+      "heading": "Layout in the typical Charlton kitchen",
+      "paragraphs": [
+        "Kitchens in the colonials and raised ranches built here between the 1980s and 2000s tend to be a galley or an L with a small peninsula, often closed off from the family room. The most common requests are an island, a pantry wall and a wider opening to the eating area. Keep the working triangle tight, leave clearance around the island for an open dishwasher door, and plan outlets on the island to meet the electrical code.",
+        "With a median home value of $427,500 in the Census estimates, Charlton owners often weigh how far to go. Cabinets, counters and appliances are where the scope grows; moving the sink or range across the room adds plumbing, venting and possibly floor framing work. The estimate should separate those layers so you can see what each change involves."
+      ]
+    },
+    {
+      "heading": "Getting started",
+      "paragraphs": [
+        "FBS Construction holds CSL CS-117744 and HIC 179686 and has worked out of Whitinsville since 2010. Compare scope on the [kitchen remodeling service page](/services/kitchen-remodeling), read about the town on the [Charlton service area page](/service-areas/charlton), or see nearby work in [Webster](/service-areas/webster). A free written estimate follows a visit; start on the [contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a propane range in my Charlton kitchen if the house has no gas now?",
+      "answer": "Yes. A propane supplier sets a tank, and a licensed gas fitter runs the line to the kitchen with a regulator and shutoff. Plan the tank location and the line route early."
+    },
+    {
+      "question": "Will an induction cooktop need a new electric panel?",
+      "answer": "Not always. It needs a dedicated circuit, and an electrician's load calculation shows whether the current panel and service have room once all the new kitchen circuits are counted."
+    },
+    {
+      "question": "Does a range hood in Charlton have to vent outside?",
+      "answer": "For a propane range it should. Ducting to the exterior removes moisture and combustion gases; large hoods in a tight house may also need make-up air."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MassGIS utilities; Mass. DOER"
+}

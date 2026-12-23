@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Dudley, MA: stretch energy code since July 2012, 50 psf ground snow, tie-ins to detached homes. Licensed CSL contractor, written estimate.",
+  "answer": "A home addition in Dudley is permitted under the Massachusetts stretch energy code, which the town adopted on July 1, 2012, and framed for a 50 psf ground snow load. FBS Construction designs and builds second stories, bump-outs and in-law suites in Dudley under CSL CS-117744, starting with a site visit and a written estimate.",
+  "sections": [
+    {
+      "heading": "What the stretch code asks of new rooms",
+      "paragraphs": [
+        "Dudley has been a stretch code town since 2012, so new conditioned space is held to a higher energy bar than the base code that some Massachusetts towns still follow. In practice the permit set for an addition carries an energy compliance path, either a prescriptive insulation table or a modeled path checked by a rater, and the inspector expects the air barrier to be continuous where the new walls meet the old ones.",
+        "That junction is where additions usually fall short. The existing house may have balloon framing, empty wall cavities or a fieldstone foundation, and the new wing has none of those problems. The drawings should show how the two envelopes are joined: how the sheathing laps, where the air seal runs at the floor and roof lines, and whether the old wall that becomes an interior partition still needs insulation."
+      ]
+    },
+    {
+      "heading": "Framing for Dudley snow",
+      "paragraphs": [
+        "The state building code, 780 CMR, lists a 50 psf ground snow load for Dudley. That figure drives rafter and header sizing on every addition roof. The bigger risk is drift. When a new one-story roof sits below the eaves of a taller house, snow slides and blows onto the lower roof and piles up against the wall. The engineer or designer should check that drift case, not only the uniform load, and the estimate should list the rafter size, spacing and any added beams.",
+        "On a second story, the existing walls and footings carry everything above. Opening a wall to look at the headers and digging beside a footing are normal steps before a final design."
+      ]
+    },
+    {
+      "heading": "Where an addition fits on a Dudley lot",
+      "paragraphs": [
+        "The Census counts 3,128 detached single-family homes in town, which is where nearly every addition goes. Before design, confirm the setbacks and lot coverage with the town, check where the septic system and leach field sit if the house is not on sewer, and locate the well. Those three things decide whether a family room goes off the back, the side or straight up.",
+        "For a sense of what a finished project looks like, see the documented [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), followed from winter framing to finished bedrooms. The full scope of the service is on the [home additions page](/services/home-additions), and the town's housing profile is on the [Dudley service area page](/service-areas/dudley)."
+      ]
+    },
+    {
+      "heading": "Questions to settle before the estimate",
+      "paragraphs": [
+        "Decide early whether the new space is heated by extending the existing system or by its own equipment, since an older boiler may not have the capacity for another zone. Ask how the roofline will be matched, whether the siding and windows on the new wall will match the house, and who pulls the building permit. Massachusetts requires a licensed construction supervisor on structural work, and FBS holds CSL CS-117744 and HIC 179686."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Dudley addition tie into the heating system I already have?",
+      "answer": "Sometimes. A heat-loss calculation for the new rooms shows whether the existing boiler or furnace can carry them. If it cannot, a separate heat pump for the addition is a common answer."
+    },
+    {
+      "question": "Is a second story or a ground-level addition easier on an older Dudley house?",
+      "answer": "It depends on the foundation and first-floor framing. A ground-level addition needs new footings but leaves the old structure alone. Going up needs proof that the existing walls and footings can carry the new floor."
+    },
+    {
+      "question": "Who checks the snow and drift loads on the plans?",
+      "answer": "The designer or engineer sizes the framing, and the building department reviews it with the permit. Ask to see the drift check where the new roof sits below an existing one."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); DOER code list; ACS 2020-2024 (B25024)"
+}

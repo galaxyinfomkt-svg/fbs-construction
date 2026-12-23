@@ -1,0 +1,49 @@
+{
+  "meta": "Sunrooms in Webster, MA: three-season vs four-season rooms, heat for 30 days below freezing, glazing, foundation and permits. Free written estimate.",
+  "answer": "Webster, MA averages 30 days a year when the temperature never rises above freezing, and that number decides the sunroom question. A three-season room closes for those weeks; a four-season room needs insulation, a heat source and glass rated for the cold, and it is built like an addition.",
+  "sections": [
+    {
+      "heading": "Three seasons or four",
+      "paragraphs": [
+        "A three-season sunroom is a bright, enclosed room with single-pane or basic double-pane glass and little or no insulation. From spring through fall it extends the house. In the coldest weeks it is closed off from the main house by an exterior-grade door, and that door is what keeps the heating bill unchanged.",
+        "A four-season sunroom is a heated room with insulated walls, floor and roof, low-e glazing and a conditioned connection to the house. It has to meet the energy code like any other habitable space, which limits how much glass it can carry or demands higher-performing windows. Owners who expect to sit in the room in January should buy the four-season version, not upgrade a three-season room later."
+      ]
+    },
+    {
+      "heading": "How the room gets heat",
+      "paragraphs": [
+        "About 28% of occupied Webster homes, 2,163 of them, already heat with electricity, and in many of those houses the easy answer for a new sunroom is a ductless heat pump. It heats and cools, mounts high on the wall away from the glass, and avoids extending a boiler loop or duct run into a room that loses heat fast. For houses on hot-water baseboard, a new zone is possible if the boiler has the capacity and the pipe route is short.",
+        "Electric baseboard under a wall of windows works, but it draws the most electricity of any option. Whatever the source, the estimate should name it and size it for the glass area."
+      ]
+    },
+    {
+      "heading": "Foundation, frame and glass",
+      "paragraphs": [
+        "A sunroom on footings below the frost line, framed and roofed to the same snow and wind loads as the house, behaves like part of the house. A kit room set on an existing deck often does not: the deck footings were not sized for walls and a roof, and the frame flexes enough to break seals. If the plan is to enclose a deck, the deck framing has to be checked first.",
+        "The [sun room FBS rebuilt in Pepperell](/projects/pepperell-sun-room-siding-and-windows) is a good example of a deck-side room opened up and redone with new sliding doors, windows, house wrap and siding. The house wrap and flashing at each window are what keep a sunroom dry for decades, and they are invisible once the siding is on."
+      ]
+    },
+    {
+      "heading": "Permits and planning",
+      "paragraphs": [
+        "Any enclosed sunroom in Massachusetts is a building permit, and a four-season room is reviewed against the energy code as habitable space. Ask the estimate to show the foundation, glazing specification, roof type and the heat source.",
+        "See FBS [sunrooms](/services/sunrooms), the [Webster page](/service-areas/webster), or nearby [Charlton](/service-areas/charlton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a three-season sunroom in Webster be used in winter?",
+      "answer": "On a sunny afternoon, sometimes. On the coldest days it will be close to outdoor temperature, which is why the door to the house should be an insulated exterior door."
+    },
+    {
+      "question": "Can my existing deck become a sunroom?",
+      "answer": "Only if its footings and framing can carry walls, glass and a roof under snow. Many decks need new footings or a rebuilt frame first."
+    },
+    {
+      "question": "What glass should a four-season room have?",
+      "answer": "Insulated double or triple glazing with a low-e coating and warm-edge spacers. It cuts heat loss in winter and glare and heat gain in summer."
+    }
+  ],
+  "sources": "NOAA 1991-2020; US Census ACS 2020-2024 (B25040)"
+}

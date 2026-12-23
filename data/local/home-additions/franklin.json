@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Franklin, MA: building up or out on 1980s-2000s houses, 40 psf ground snow, stretch energy code and Construction Supervisor rules.",
+  "answer": "Most home additions in Franklin go onto detached houses from the 1980s through the 2000s, and the real design limits are snow load, the stretch energy code and how the new roof meets the old one. A good plan settles all three before anyone talks about finishes.",
+  "sections": [
+    {
+      "heading": "Up, out, or over the garage",
+      "paragraphs": [
+        "Franklin has 8,129 detached single-family houses, and the Census median value of an owner-occupied home here is $611,700. With that much equity tied up in the house and lot, adding space usually beats moving. The three shapes we see asked about most are a full second floor over a ranch or split, a room over an attached garage, and a one-story bump-out off the kitchen or family room.",
+        "Each one stresses the existing house differently. Going up puts new weight on walls and footings that were sized for a lighter roof. Building over a garage depends on whether the garage walls and header can carry floor and roof loads, and on how the slab and foundation were poured. A ground-level extension needs its own frost-protected foundation and a clean tie-in at the sill. A documented example of the garage approach is our [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), shown from winter framing to finished bedrooms and laundry."
+      ]
+    },
+    {
+      "heading": "Snow numbers that size the roof",
+      "paragraphs": [
+        "The state building code, 780 CMR, assigns Franklin a ground snow load of 40 pounds per square foot. That figure drives rafter and truss sizing, the header over every new opening and the posts that carry those loads down to the foundation. It matters most where an addition creates a lower roof next to a taller wall, because drifting snow piles up in that valley.",
+        "Ask the designer to show where the new roof planes meet the old ones and how that junction is framed and flashed. Ice dams form where heat escapes into a roof that is not insulated and vented properly, and a new addition is the right moment to fix that along the whole eave line."
+      ]
+    },
+    {
+      "heading": "Energy code and paperwork",
+      "paragraphs": [
+        "Franklin adopted the Massachusetts stretch energy code effective 2018, so a heated addition has to meet its insulation and air-tightness requirements, which typically means testing the finished envelope. Plan the heating early: on a gas-heated house the existing system may have spare capacity, while a ductless heat pump is often simpler for one isolated room.",
+        "Structural work in Massachusetts has to be supervised by a licensed Construction Supervisor; FBS holds CSL CS-117744 and Home Improvement Contractor registration 179686. Zoning setbacks and lot coverage are checked with the town before drawings are final. The full scope we offer is on our [home additions page](/services/home-additions), and more about the town is on the [Franklin service area page](/service-areas/franklin)."
+      ]
+    },
+    {
+      "heading": "Questions for the estimate",
+      "paragraphs": [
+        "A clear addition proposal names the foundation type, framing lumber or engineered members, roof covering, siding and window products, how the exterior will be matched to the existing house, and what happens inside the existing rooms where the openings are cut. It should also say who handles the electrical, plumbing and HVAC permits.",
+        "FBS works from Whitinsville, about 30 min from Franklin, and also serves [Medfield](/service-areas/medfield) and [Wrentham](/service-areas/wrentham). The first step is a site visit and a free written estimate through [our contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Franklin split-level take a full second story?",
+      "answer": "Often, but only after someone checks the existing foundation, bearing walls and lower-level framing. Some need new footings or posts inside before the new floor goes on."
+    },
+    {
+      "question": "Will the new roof on my addition match the old shingles?",
+      "answer": "The color can come close, but weathered shingles rarely match new ones exactly. Many owners re-roof the visible slope at the same time so the whole face reads as one roof."
+    },
+    {
+      "question": "Does a screened space count as an addition under the energy code?",
+      "answer": "An unheated porch is treated differently from a conditioned room. Once you add heat, insulation and windows to live in it year round, it is held to the energy code like any addition."
+    }
+  ],
+  "sources": "ACS 2020-2024; 780 CMR 10th ed.; Mass. DOER"
+}

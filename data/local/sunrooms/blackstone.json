@@ -1,0 +1,49 @@
+{
+  "meta": "Sunrooms in Blackstone, MA: three-season or four-season, heating with a heat pump, foundations, glazing, and rebuilding an old deck-side room.",
+  "answer": "A Blackstone sunroom meant for winter use has to handle a few nights a year at or below zero, about 3 on average, so the real decision is three-season or fully insulated four-season. Only 381 homes in town heat with electricity, so for most owners heating a new sunroom means a separate plan, often a ductless heat pump, rather than tapping an oil or gas system.",
+  "sections": [
+    {
+      "heading": "Three-season or four-season",
+      "paragraphs": [
+        "A three-season room uses single-glazed or basic insulated windows, light framing and no permanent heat. It is comfortable from spring into fall and becomes a cold, bright storage room in January. A four-season room is built like an addition: insulated floor, walls and roof, high-performance glazing and a heat source, on a foundation below frost depth.",
+        "The difference in scope is large, so decide first. Converting a three-season room into a heated one later usually means replacing most of the windows and opening the roof to add insulation."
+      ]
+    },
+    {
+      "heading": "Heating the room",
+      "paragraphs": [
+        "With oil the dominant fuel in town, extending a hot-water loop from a basement boiler is possible but awkward, and the new zone has to be protected from freezing. A ductless mini-split heat pump is the usual choice: it heats in winter, cools in summer and runs on a dedicated circuit. Size it for the glass area, which loses far more heat than an insulated wall.",
+        "Radiant electric mats under tile or vinyl plank make the floor pleasant, though they work as comfort heat, not as the only source."
+      ]
+    },
+    {
+      "heading": "Glass, roof and light",
+      "paragraphs": [
+        "Low-E glass that blocks solar gain keeps a south-facing room from overheating in summer, while a north-facing room benefits from glass that lets more heat in. A solid insulated roof with a few skylights is easier to keep comfortable than a glass roof. Ceiling fans help in all seasons.",
+        "Floors set slightly below the main house floor shed water better at the doorway, and a sill pan under the door keeps wind-driven rain out."
+      ]
+    },
+    {
+      "heading": "Rebuilding an existing room",
+      "paragraphs": [
+        "Many houses have a tired sun room added decades ago over a deck. The [Pepperell sun room rebuild](/projects/pepperell-sun-room-siding-and-windows) shows what that work looks like on an FBS job: the room opened up, new sliding doors and windows, house wrap and siding. Before a rebuild, check whether the deck framing underneath was ever built to carry walls and a roof; often it was not.",
+        "A sunroom is a permitted structure in Massachusetts and is inspected like any other addition. Read more on the [sunrooms service page](/services/sunrooms) and see local housing notes on the [Blackstone service area page](/service-areas/blackstone)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a sunroom go on my existing Blackstone deck?",
+      "answer": "Only if the deck framing and footings can carry walls, a roof and snow. Many need new footings and a rebuilt frame first, or a new foundation entirely for a four-season room."
+    },
+    {
+      "question": "Does a four-season room need its own heat?",
+      "answer": "Yes. A ductless heat pump is common, or a zone off the main heating system if the boiler or furnace has capacity and the pipes are protected from cold."
+    },
+    {
+      "question": "Will a sunroom make the room behind it colder or darker?",
+      "answer": "It can darken it slightly, but the shared wall becomes interior and warmer. Wide openings between the two rooms help light and air move."
+    }
+  ],
+  "sources": "NOAA 1991-2020; ACS 2020-2024 (B25040)"
+}

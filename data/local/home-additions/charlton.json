@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Charlton, MA: raised ranches and 1980s colonials grown up, out or over the garage, framed for snow and the stretch energy code.",
+  "answer": "Most Charlton homes that need more room were built between the 1980s and the 2000s, which makes them good candidates for an addition. Here an addition has to carry heavy snow, meet the stretch energy code the town has followed since January 2017, and get its own heat in a town without gas mains.",
+  "sections": [
+    {
+      "heading": "The houses Charlton families are adding on to",
+      "paragraphs": [
+        "Census figures put 22% of Charlton's housing in the 1980s, 15% in the 1990s and 19% in the 2000s: raised ranches, garrison colonials and gambrels on wooded lots, many with an attached two-car garage. Those houses share traits that shape an addition: dimensional lumber floor joists, roof trusses rather than stick-built rafters, and a poured foundation in decent shape.",
+        "Trusses matter more than most owners expect. Every web member is part of an engineered load path, so tying a side addition into a truss roof usually means a girder truss or a new beam at the joint, designed before anyone picks up a saw."
+      ]
+    },
+    {
+      "heading": "Choosing the direction: over the garage, behind the kitchen, or up",
+      "paragraphs": [
+        "A room over the attached garage is often the most efficient move on a Charlton colonial. The footprint and foundation already exist and the new floor can meet the upstairs hallway. The catch: garage walls and footings were sized for a roof, and the garage ceiling becomes a fire separation. FBS documented this type of job on a [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), from winter framing to finished bedrooms and a laundry room. We have not yet published a Charlton addition.",
+        "A rear bump-out behind the kitchen is the other common choice. It needs new frost-depth footings, a tie-in at the existing rim joist and careful flashing where the new roof meets the old wall. Adding a full second floor to a raised ranch calls for an engineer's review of the existing walls and footings first."
+      ]
+    },
+    {
+      "heading": "Snow load is the number that sizes the roof",
+      "paragraphs": [
+        "The 10th edition of the state code (780 CMR) assigns Charlton a ground snow load of 50 psf. On an addition, that figure drives rafter or truss design, header sizes over wide windows, and the point loads that land on posts and footings. The weak spot is usually the valley where the new roof meets the old one, because snow collects there and the old roof may have been framed for a lighter load. Ask that the estimate name who is sizing the framing and whether existing members at the tie-in will be reinforced.",
+        "Because Charlton is a stretch-code town, insulation, air sealing and window performance on the addition are checked at inspection, so the wall and roof assembly should be specified on paper before framing starts."
+      ]
+    },
+    {
+      "heading": "Permits and paperwork",
+      "paragraphs": [
+        "Structural work on a one- or two-family home in Massachusetts must be supervised by a licensed Construction Supervisor; FBS holds CSL CS-117744 and HIC 179686. Before design, confirm setbacks and the septic design capacity with the town, then compare the scope on our [home additions service page](/services/home-additions). The [Charlton service area overview](/service-areas/charlton) covers the town as a whole, and we also build in [Spencer](/service-areas/spencer). Book a site visit on the [contact page](/contact) for a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the garage of a 1990s Charlton colonial hold a room on top?",
+      "answer": "Often yes, but the garage walls, headers and footings were sized only for a roof. An engineer or the framing designer checks whether they can take a floor, walls and the 50 psf snow load, and specifies any new beams or footings."
+    },
+    {
+      "question": "How is a new addition heated in a Charlton house that burns oil?",
+      "answer": "The usual options are a new zone off the existing boiler, if it has spare capacity, or a ductless heat pump on the National Grid service. The choice depends on the boiler's age and the electric panel, and it should be written into the estimate."
+    },
+    {
+      "question": "What should a Charlton addition estimate spell out?",
+      "answer": "Foundation type, who sizes the framing, how the roofs tie together, the stretch-code insulation assembly, the heat source and who pulls which permits."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; 780 CMR 10th ed.; Mass. DOER"
+}

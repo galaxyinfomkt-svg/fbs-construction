@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Bellingham, MA: covering a deck for a 35 psf roof snow load and 121 mph design wind, posts, footings, ledger and flashing.",
+  "answer": "A roof over a Bellingham deck has to carry the 35 psf flat-roof snow load in 780 CMR and resist uplift from a 121 mph design wind. That makes covering a deck a structural project: new posts and footings, a beam sized for snow, and hardware that keeps the roof attached in a storm.",
+  "sections": [
+    {
+      "heading": "Snow from above, wind from below",
+      "paragraphs": [
+        "Snow is the load people picture. A low-slope or shed roof over a deck can hold a lot of it, and where that roof sits below the main roof, sliding snow and drift add to it. Rafters, the header beam and the posts are sized for the combined load, and the footings under the new posts often have to be larger than the ones that held the deck.",
+        "Wind is the load people forget. An open-sided roof acts like a wing: wind blowing under it pushes up. At 121 mph design wind, that uplift has to be resisted at every joint, with hurricane ties from rafter to beam, post caps and bases from beam to post to footing, and a positive connection to the house. A roof that only rests on its posts can lift in a strong storm even if it holds snow without trouble. Bellingham sits 31 miles from the coast, close enough that remnant tropical storms and nor'easters reach it with force."
+      ]
+    },
+    {
+      "heading": "Tying the roof to the house",
+      "paragraphs": [
+        "There are two ways to connect. A ledger fastened to the house framing supports one side of the new roof, which only works if the house wall has a rim or band that can take it, located below the existing eaves. Alternatively, the new rafters tie into the existing roof, which means opening shingles, adding framing and reflashing a long line where the two meet. Each approach has its own flashing details, and that line is where nearly every deck roof leak starts.",
+        "Inspect the existing ledger at the same time. On older decks it was sometimes nailed instead of bolted, installed without flashing behind it, or fastened through siding. A new roof increases the load on that connection, so a weak ledger gets replaced."
+      ]
+    },
+    {
+      "heading": "Roof styles, ceilings and drainage",
+      "paragraphs": [
+        "A shed roof is the most economical and fits under a second-floor window line. A gable gives height and a strong look and lets snow shed off two sides. A hip roof sheds in four directions and stands up well to wind. Whichever style, use ice barrier at the eaves and along any joint with the house roof.",
+        "Underneath, a finished ceiling of beadboard, tongue-and-groove pine or PVC hides the framing and gives a place for a fan and recessed lights; electrical work outside needs wet-rated boxes and GFCI protection. Add gutters and route downspouts away from the deck footings, since water dropping off the roof edge onto the ground erodes the soil around them."
+      ]
+    },
+    {
+      "heading": "Before you build",
+      "paragraphs": [
+        "A covered deck needs a building permit and drawings that show the post, beam and footing sizes. See our [deck roof service](/services/deck-roofs), and the town profile on the [Bellingham page](/service-areas/bellingham). We also work in [Wrentham](/service-areas/wrentham). Ask for a free written estimate through [contact](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Bellingham deck hold a roof?",
+      "answer": "Sometimes, after new footings and posts at the roof supports and a check of the ledger. The deck's original framing was sized for people, not snow on a roof."
+    },
+    {
+      "question": "Is a solid roof or a pergola better over a deck?",
+      "answer": "A solid roof gives rain protection and shade but needs full structural design. A pergola is lighter, gives partial shade and carries far less snow load."
+    },
+    {
+      "question": "Why do deck roofs leak where they meet the house?",
+      "answer": "The flashing at that joint is complex and often skipped or done with caulk. Step flashing, ice barrier and a proper counterflashing prevent it."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

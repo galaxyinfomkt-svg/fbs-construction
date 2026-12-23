@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Charlton, MA: framing for 35 psf flat-roof snow and 118 mph design wind, uplift ties, low-slope roofing and a leak-proof tie-in to the house.",
+  "answer": "A deck roof in Charlton has to resist two forces pulling in opposite directions: snow pressing down and wind lifting up. The state code sets a 35 psf flat-roof snow load and a 118 mph design wind for the town, so the posts, beams, rafters and every connection between them are chosen for both.",
+  "sections": [
+    {
+      "heading": "Wind uplift, the load people forget",
+      "paragraphs": [
+        "An open-sided deck roof behaves like a wing. Wind blowing under it pushes up on the rafters and tries to pull the posts out of their footings, and Charlton's 118 mph design wind under 780 CMR is the number that sizes those connections. The details are simple but easy to skip: rafter ties or hurricane clips at every rafter-to-beam joint, post caps that bolt the beam to the post, and post bases anchored into the concrete rather than a post just sitting on a pier.",
+        "Ask to see which connectors are specified. If the estimate only lists lumber and roofing, the hardware that keeps the roof attached in a storm has not been thought through."
+      ]
+    },
+    {
+      "heading": "Snow on a low roof under a taller one",
+      "paragraphs": [
+        "The 35 psf flat-roof figure is the starting point for a deck roof's snow design, and drifting adds to it. A deck roof tucked under the eave of a two-story house collects snow sliding off the main roof and drifts blown across it. Rafters, the outer beam and the ledger connection all see that load, so a shallow rafter that looks fine in summer can sag after a heavy February.",
+        "Roof shape matters. A shed roof with a decent pitch sheds snow away from the house. A gable roof over the deck can match the main house and gives more headroom, but it creates valleys at the house wall that must be flashed and kept clear. A nearly flat roof under second-floor windows needs a membrane, such as EPDM or TPO, rather than shingles."
+      ]
+    },
+    {
+      "heading": "Ice at the joint with the house",
+      "paragraphs": [
+        "Charlton averages about 38 days a year that stay below freezing, and the joint between the deck roof and the house wall is where ice dams form. Peel-and-stick ice barrier along the full ledger line and up the wall behind the siding, step flashing at each course, and a kickout at the bottom of each roof edge keep meltwater out of the wall. Gutters on the outer edge keep the deck surface from icing under the drip line.",
+        "FBS documented a new [covered deck with white railings in Groton](/projects/groton-siding-windows-deck-and-front-porch), built as part of a whole-house exterior project. No Charlton deck roof is published yet."
+      ]
+    },
+    {
+      "heading": "Planning and permits",
+      "paragraphs": [
+        "A roof over a deck needs a building permit, and the footings under its posts must reach below frost depth. FBS Construction holds CSL CS-117744 and HIC 179686. See the [deck roofs service page](/services/deck-roofs) for options and the [Charlton service area page](/service-areas/charlton) for local context. If the deck itself is due for replacement, read about [custom decks in Charlton](/service-areas/charlton/custom-deck-construction). Start with a free written estimate after a visit on the [contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof be added to my existing Charlton deck?",
+      "answer": "Sometimes, if the footings, posts and beam can be upgraded to carry snow and resist uplift. Often new posts and footings go in at the roof line while the deck boards stay."
+    },
+    {
+      "question": "What roofing goes on a low-pitch deck roof?",
+      "answer": "Below the pitch shingles are rated for, use a membrane such as EPDM or TPO. Steeper roofs can be shingled to match the house."
+    },
+    {
+      "question": "Why do deck roofs leak where they meet the house?",
+      "answer": "The ledger joint collects snowmelt and ice. Ice barrier, step flashing tied into the siding and kickout flashing at the roof edge prevent most of those leaks."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; NOAA 1991-2020"
+}

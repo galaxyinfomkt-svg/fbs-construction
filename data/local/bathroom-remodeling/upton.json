@@ -1,0 +1,48 @@
+{
+  "meta": "Bathroom remodeling in Upton, MA: two-family and condo baths with shared stacks, waterproofing, exhaust fans and wet-area details that last.",
+  "answer": "Most Upton bathrooms are in single-family houses, but 9% of the town's homes sit in two- to four-family buildings and 154 more in larger complexes, where a bathroom shares a drain stack and a wall with a neighbor. Those baths need a different plan for plumbing access, noise and water.",
+  "sections": [
+    {
+      "heading": "Baths that share a stack",
+      "paragraphs": [
+        "Census counts show 142 Upton homes in two-unit buildings and 114 in three- and four-unit buildings, plus 138 attached townhouse units. In those, the bathroom drain usually ties into a stack that serves the unit above or beside it. Replacing a toilet flange or moving a shower drain means cutting into shared piping, so the water has to be shut off for more than one household and the work timed with the neighbors or the association.",
+        "Condominium documents often require written approval before plumbing or framing work, and some call for proof of licensing from the contractor. Get that approval before demolition, not after."
+      ]
+    },
+    {
+      "heading": "Sound and water between units",
+      "paragraphs": [
+        "A bathroom over someone else's living room has to be quieter and drier than one over your own kitchen. Mineral wool in the joist bays and around the drain pipe cuts the noise of a flushing toilet. Under the tile, a bonded waterproof membrane carried up the walls and over the curb keeps a slow leak from showing up as a stain on the ceiling below.",
+        "Flood-test a new shower pan before tile goes down: plug the drain, fill it, and leave it overnight. It is the only way to know the membrane and drain clamp are sealed."
+      ]
+    },
+    {
+      "heading": "Single-family bathrooms in town",
+      "paragraphs": [
+        "In the colonials and ranches that make up most of Upton, a typical project is converting an unused tub into a walk-in shower. That goes more smoothly when the floor framing is checked first; a curbless entry needs the joists lowered or the floor built up so the shower slopes to the drain without a step.",
+        "Moisture control matters in any bathroom. Size the exhaust fan to the room, duct it outdoors through a wall or roof cap, and put it on a humidity sensor or timer so it runs long enough after a shower. A fan that dumps into the attic is one of the most common mistakes found in remodels."
+      ]
+    },
+    {
+      "heading": "What to ask before you sign",
+      "paragraphs": [
+        "Ask which waterproofing system will be used, who is licensed for the plumbing permit, and how the fan will be ducted. For condos, ask whether the estimate includes coordinating with the association. The [bathroom remodeling service page](/services/bathroom-remodeling) explains tub-to-shower, full gut and accessible bathroom options, and the [Upton service area page](/service-areas/upton) has the town's housing profile."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need my condo association's approval to remodel a bathroom in Upton?",
+      "answer": "Usually, yes, when the work touches shared plumbing, the floor structure or exterior walls. Check the master deed and rules and get the approval in writing before the permit is filed."
+    },
+    {
+      "question": "How do you keep a remodeled bathroom from leaking into the unit below?",
+      "answer": "Use a continuous waterproof membrane under the tile, tie it properly to the drain, and flood-test the pan before tiling. Seal every pipe penetration through the floor."
+    },
+    {
+      "question": "Can a bathroom in a two-family house get a curbless shower?",
+      "answer": "Often it can, but the floor framing decides it. If the joists cannot be recessed, a low-profile pan with a small threshold is the practical alternative."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25024)"
+}

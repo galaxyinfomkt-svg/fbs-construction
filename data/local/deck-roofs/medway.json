@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Medway, MA: covered decks framed for a 35 psf flat-roof snow load and 120 mph design wind, with ledger flashing done right.",
+  "answer": "A roof over a deck in Medway has to be framed for the loads 780 CMR sets for the town: 35 psf of snow on a flat or low-slope roof and a 120 mph design wind. That usually means more than adding posts to an existing deck; the footings, beams and the connection to the house are checked and often rebuilt first.",
+  "sections": [
+    {
+      "heading": "Low-slope roofs and snow",
+      "paragraphs": [
+        "Covered decks are often tucked under second-floor windows, which forces a shallow pitch. The state code gives Medway a flat-roof snow load of 35 psf, and on a low-slope roof that snow tends to stay put instead of sliding off. Rafters, the beam that carries them and the posts below all have to be sized for it. Snow sliding off the main house roof onto a lower deck roof adds more, so the junction between the two roofs is where an engineer or experienced framer looks first.",
+        "On a shallow pitch, shingles are not appropriate below the manufacturer's minimum slope. A membrane roof, standing seam metal or a low-slope rated product is the right covering there, and the drawing should name it."
+      ]
+    },
+    {
+      "heading": "Wind uplift and posts",
+      "paragraphs": [
+        "An open deck roof catches wind from below as well as above. With a 120 mph design wind for Medway, every rafter needs a hurricane tie or equivalent at the beam, the beam needs a positive connection to each post, and each post needs a connector to its footing. Toenailed rafters and posts sitting loose on a pier are not adequate under a roof.",
+        "Posts in a covered deck carry far more than they did under an open one. Expect footings to be enlarged or new ones added, placed below the frost depth set by code, and tied to the post bases with hardware rather than embedded wood."
+      ]
+    },
+    {
+      "heading": "Where the roof meets the house",
+      "paragraphs": [
+        "Leaks on covered decks almost always start at the house wall. The new roof should be supported on a ledger bolted through the rim joist, not hung from the siding. Siding is removed along that line, the ledger is flashed, and step flashing or a counterflashed membrane carries water down and out. Gutters on the low edge keep the deck from being soaked where the roof drains.",
+        "Ask for a finished ceiling with beadboard or PVC soffit and wiring for a fan and lights. Bare framing collects dirt and wasps, and a ceiling hides the hardware."
+      ]
+    },
+    {
+      "heading": "Next steps",
+      "paragraphs": [
+        "A deck roof is structural and needs a building permit; the drawing should show rafter, beam and footing sizes. FBS Construction works under CSL CS-117744. Our [deck roof service](/services/deck-roofs) explains the options, the [Medway service area page](/service-areas/medway) covers the town, and the [covered deck in Groton](/projects/groton-siding-windows-deck-and-front-porch) shows a finished example. We also serve [Bellingham](/service-areas/bellingham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I add a roof to my existing Medway deck?",
+      "answer": "Possibly. The existing footings, beam and ledger have to be evaluated for roof loads. Often new footings and posts are added under the roof while the deck floor framing stays."
+    },
+    {
+      "question": "Should the deck roof match the house roof?",
+      "answer": "Matching the pitch and material looks right when the slope allows it. Where the pitch has to be shallow, a metal or membrane roof is the correct choice even if the house has shingles."
+    },
+    {
+      "question": "Do covered decks need gutters?",
+      "answer": "Usually, yes. A gutter on the low edge keeps runoff away from the deck steps and the foundation, and a downspout should discharge away from the house."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

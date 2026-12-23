@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Dudley, MA: two- to four-unit buildings, gas vs propane vs electric ranges, venting and layout. FBS Construction, licensed MA contractor.",
+  "answer": "About 21% of Dudley homes sit in two- to four-unit buildings, and in those houses a kitchen remodel means stacked plumbing, shared walls and a range fuel that may not be piped gas. FBS Construction remodels kitchens in Dudley single-family homes and small multi-family buildings, from cabinet swaps to full layout changes.",
+  "sections": [
+    {
+      "heading": "Kitchens in Dudley's two-family and triple-decker stock",
+      "paragraphs": [
+        "The Census counts 369 Dudley homes in two-unit buildings and 574 in buildings with three or four units. Kitchens in those buildings are usually stacked one above the other, sharing a drain line and often a chase. Moving a sink across the room in an upstairs unit means running a new drain with proper slope through floor joists that also carry the unit below, so the plan should show the route before the cabinet layout is final.",
+        "Owners remodeling one unit at a time should think about sound and fire separation too. Opening a ceiling between units brings in the code requirements for the floor assembly, and resilient channel or added insulation during the job is easier than trying to quiet a kitchen afterward. If one unit is rented, schedule the work so the tenant still has water and power, and check whether the remodel triggers smoke and carbon monoxide alarm updates."
+      ]
+    },
+    {
+      "heading": "Gas, propane or electric at the range",
+      "paragraphs": [
+        "National Grid gas reaches only part of town. Utility gas is the main heating fuel in 786 Dudley homes, and another 180 run on bottled gas, which usually means a propane tank outside. A kitchen in a house without a gas main has three choices: a propane line from that tank, an electric range, or induction. Induction needs a dedicated circuit and sometimes a panel upgrade, so ask for the electrical load to be checked before you buy the appliance.",
+        "If you switch from gas to electric, the old line should be capped properly by a licensed gas fitter. If you go the other way, the propane supplier and the plumber both have to sign off on the new piping."
+      ]
+    },
+    {
+      "heading": "Venting, layout and the order of work",
+      "paragraphs": [
+        "A range hood is only as good as its duct. Run it outside through the shortest path with smooth metal duct, a damper and a sealed wall or roof cap. Large hoods pull enough air that Massachusetts code can call for makeup air, which matters in a tight older house with a chimney-vented boiler.",
+        "Settle the work triangle and the landing space beside the range and sink first, then cabinets, then counters, then backsplash. Countertop templates are cut after the cabinets are set, so the counter step has its own lead time. The [kitchen remodeling service page](/services/kitchen-remodeling) lists what a full job includes, and the [Dudley town page](/service-areas/dudley) covers the local housing mix."
+      ]
+    },
+    {
+      "heading": "Before you call",
+      "paragraphs": [
+        "Measure the room, note where the water, drain and gas come up, and photograph the electrical panel. Those three things let a contractor tell you on the first visit whether the layout you want is a simple refresh or a rebuild. FBS works under CSL CS-117744 and HIC 179686."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move the sink in an upstairs unit of a Dudley two-family?",
+      "answer": "Often, if a drain can reach the stack with proper slope without cutting too deep into the floor joists. Sometimes the answer is a short raised platform or a new vent, which the plumber should confirm."
+    },
+    {
+      "question": "My house has no gas main. Can I still have a gas range?",
+      "answer": "Yes, with propane. The supplier sets or enlarges the tank and a licensed fitter runs the line. Many owners compare that to an induction range before deciding."
+    },
+    {
+      "question": "Does a new range hood need makeup air?",
+      "answer": "Larger hoods can. Ask for the hood's airflow rating and have the contractor check it against the code threshold and against any appliance that vents up a chimney."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024, B25040); MassGIS utility layers"
+}

@@ -1,0 +1,47 @@
+{
+  "meta": "Home additions in Blackstone, MA: second stories on 1960s ranches, framing for a 40 psf ground snow load, and the CSL-supervised permit path.",
+  "answer": "Most home additions in Blackstone start from a house built around 1967, the town's typical year, and the structural question is whether that frame and foundation can carry more house plus a 40 psf ground snow load. A second story, a rear bump-out or a suite over the garage are all workable once an engineer and the building inspector agree on the load path.",
+  "sections": [
+    {
+      "heading": "Going up on a postwar ranch",
+      "paragraphs": [
+        "Census data puts 17% of Blackstone homes in the 1960s alone. A ranch from that decade usually has ceiling joists sized only for an attic, a roof framed with rafters or early trusses, and a poured or block foundation that was never asked to hold a second floor. Before anyone draws bedrooms upstairs, the footing width and the condition of the sill plate have to be confirmed, often by digging a test hole at one corner.",
+        "If the footings are adequate, the old roof comes off, new floor joists go in at the depth the span requires, and the walls are framed and sheathed quickly so the house is weather-tight again. The stair is the part people underestimate: it needs a footprint on the first floor, and in a compact ranch that usually costs a bedroom closet or a slice of the living room."
+      ]
+    },
+    {
+      "heading": "Snow and wind numbers the plans must show",
+      "paragraphs": [
+        "Under 780 CMR, Blackstone's design ground snow load is 40 psf and the design wind speed is 121 mph. Those two values drive rafter or truss sizing, the header over every new window, and the hold-downs that tie a taller wall to the floor below. Where a new roof meets an old one, drifting snow piles up in the valley, so the framing there is often heavier than the rest of the roof. Ask to see these values printed on the drawings submitted for the permit."
+      ]
+    },
+    {
+      "heading": "Rear bump-outs and in-law space",
+      "paragraphs": [
+        "Not every lot allows a full second floor, and some families need space on one level. A bump-out off the kitchen or a suite at the back needs its own foundation, set below frost depth, and a careful tie-in where the new roof meets the old eave. For an in-law layout, plan the bathroom near the existing drain line and think about a separate entry early, because it shapes the whole floor plan.",
+        "The closest documented FBS addition is in Groton: [a second story built over a garage](/projects/second-story-addition-over-garage), shown from winter framing to finished bedrooms, a walk-in closet and a laundry room. It is a useful reference for how the stages look on a real job."
+      ]
+    },
+    {
+      "heading": "Before the first drawing",
+      "paragraphs": [
+        "Bring a plot plan, past permits and any survey you have. Check zoning setbacks and lot coverage with the town before investing in design, since an addition that fits the house may not fit the lot. In Massachusetts, structural work on a home falls under a licensed Construction Supervisor, and FBS holds CSL CS-117744 and HIC 179686. More on how additions are framed and finished is on the [home additions service page](/services/home-additions), and local housing and climate notes are on the [Blackstone service area page](/service-areas/blackstone)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a 1960s Blackstone ranch take a full second story?",
+      "answer": "Often, but only after the footings, sill and bearing walls are checked. Some need wider footings or new interior posts before the extra floor goes on."
+    },
+    {
+      "question": "Is an addition over the garage easier than going up on the main house?",
+      "answer": "It can be, because the living spaces below stay untouched. The garage slab and footings still need review, and the floor over the garage needs proper fire separation and insulation."
+    },
+    {
+      "question": "What should a written addition estimate break out?",
+      "answer": "Foundation or structural tie-in, framing, roofing, windows, siding, insulation, mechanical extensions, drywall and finishes, plus who pulls each permit and books each inspection."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034, B25035); 780 CMR Table 301.2(2)"
+}

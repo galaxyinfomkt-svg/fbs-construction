@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Webster, MA: covered decks framed for 119 mph design wind and 35 psf roof snow, with flashing where they meet the house. Free estimate.",
+  "answer": "A roof over a deck in Webster, MA has to resist the 119 mph design wind speed and the 35 psf flat-roof snow load listed for the town in 780 CMR. An open roof catches wind from underneath, so the posts, beams and connections matter as much as the shingles.",
+  "sections": [
+    {
+      "heading": "Uplift on an open structure",
+      "paragraphs": [
+        "A house roof sits on walls that resist wind. A deck roof sits on a few posts with open air below, and wind blowing under it pushes up as well as sideways. At a 119 mph design wind, that uplift has to be resisted by hurricane ties or rated connectors at each rafter, post bases and caps that lock posts to beams and footings, and enough footing weight to keep the whole frame from lifting.",
+        "Bracing matters for the same reason. Knee braces or a framed connection to the house stop the roof from racking. A covered deck that sways when you push on a post is missing that piece."
+      ]
+    },
+    {
+      "heading": "The snow side of the design",
+      "paragraphs": [
+        "The 35 psf flat-roof snow figure is the load a low-slope deck roof is designed to carry. A shed roof with a gentle pitch holds more snow than a steeper gable, and where a deck roof ties in below the main roof, sliding snow from above can land on it. Rafter size, spacing and the beam across the front posts are chosen for that weight, not for summer use.",
+        "Before any roof is promised, the existing deck has to be evaluated. Most decks were built to carry people and furniture, with footings spaced for that. Roof posts bring point loads that often need new footings directly below them."
+      ]
+    },
+    {
+      "heading": "Where the new roof meets the house",
+      "paragraphs": [
+        "Leaks on covered decks almost always start at the connection to the house. If the new roof ties into the wall, siding is removed so a ledger can be bolted to framing and step or counter flashing can run behind the siding. If it ties into the existing roof, the shingles are opened, the new framing is set on the old roof deck or rafters, and ice and water membrane runs across the valley before new shingles go back.",
+        "Match the roofing to the house where possible. Asphalt shingles need a minimum slope; a very low deck roof may need a membrane or standing-seam metal instead."
+      ]
+    },
+    {
+      "heading": "Finishing underneath",
+      "paragraphs": [
+        "A finished ceiling hides framing, holds lights and a fan, and keeps wasps from nesting in rafter bays. Tongue-and-groove pine, PVC beadboard or vented soffit panels all work. Decide on wiring before the ceiling goes up, and use outdoor-rated fixtures and GFCI receptacles.",
+        "A deck roof is a structural addition and needs a building permit in Massachusetts. See FBS [deck roofs](/services/deck-roofs), the [Webster service page](/service-areas/webster), or [Auburn](/service-areas/auburn)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof be added to my existing Webster deck?",
+      "answer": "Often, after the framing and footings are checked. Many decks need new footings under the roof posts, and the ledger needs to be bolted and flashed before a roof goes on."
+    },
+    {
+      "question": "Gable or shed roof over a deck?",
+      "answer": "A shed roof is simpler and fits under second-floor windows. A gable sheds snow better and gives a taller ceiling, but needs more height at the house wall."
+    },
+    {
+      "question": "Why do covered decks leak at the house?",
+      "answer": "Because the joint between new roof and old wall or roof is hard to flash. It needs flashing tucked behind the siding or shingles, not caulk on the surface."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

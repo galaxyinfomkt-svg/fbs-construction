@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Upton, MA: 40 psf ground snow load, stretch energy code since 2015, oil or gas for the new zone, and over-garage options.",
+  "answer": "An addition in Upton is designed around two local numbers: a ground snow load of 40 pounds per square foot under the Massachusetts building code, and the stretch energy code the town adopted in 2015. Both are settled on paper before framing, together with how the new rooms will be heated.",
+  "sections": [
+    {
+      "heading": "Snow load sets the roof and the headers",
+      "paragraphs": [
+        "780 CMR assigns Upton a ground snow load of 40 psf. That figure drives rafter or truss size on the new roof, and it matters even more where the addition roof meets the old one. A valley or a lower roof tucked against a taller wall collects drifting snow, so the framing there carries more than the open field of the roof. Ask the designer to show the drift area on the framing plan, not just a uniform load.",
+        "The same load runs down through the walls. Wide openings for a slider or a bank of windows need headers sized for it, and the point loads under those headers need solid blocking all the way to the foundation. On an over-garage addition, the existing garage header is usually the weak link and is often replaced, because it was sized for a roof, not a floor full of bedrooms."
+      ]
+    },
+    {
+      "heading": "Stretch code in a town that adopted it early",
+      "paragraphs": [
+        "Upton has been on the Massachusetts stretch energy code since January 1, 2015. For an addition, that means continuous air sealing, insulation levels that push wall and roof assemblies thicker than older framing, and documentation the building inspector will want to see. Exterior rigid foam or a taped sheathing system is a common way to get there without shrinking the rooms.",
+        "Where the new walls meet the old house, the air barrier has to be carried across the joint. That detail is where additions most often fail a blower test or end up with a cold corner."
+      ]
+    },
+    {
+      "heading": "Heating the new rooms when the house runs on oil",
+      "paragraphs": [
+        "Census figures show 1,616 occupied Upton homes heating with oil, more than any other fuel. Extending an oil boiler to a new zone is possible, but the boiler has to have capacity to spare, and the piping run to a far end of the house can be long. A ducted or ductless heat pump for the addition alone is often the cleaner answer, with National Grid supplying the power. If the street has an Eversource gas main, a high-efficiency gas unit is a third route. The estimate should say which one it assumes.",
+        "Before drawings start, also confirm whether the lot is on a septic system, since in Massachusetts a design that adds bedrooms can trigger a Title 5 check of that system."
+      ]
+    },
+    {
+      "heading": "Up, out or over the garage",
+      "paragraphs": [
+        "With 2,507 detached homes in town, most Upton owners have room to build out or over a garage. Our documented [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage) shows the sequence from winter framing to finished bedrooms, a walk-in closet and laundry. The options are laid out on our [home additions service page](/services/home-additions), and the town profile is on the [Upton service area page](/service-areas/upton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can an existing Upton garage carry a second story?",
+      "answer": "Sometimes. The footings, the foundation walls and the header over the garage door all have to be checked for the new load. Many garages need a new header and some need added footings before the floor framing goes on."
+    },
+    {
+      "question": "Does the stretch code change what an addition in Upton looks like?",
+      "answer": "Mostly it changes what is inside the walls: thicker insulation, continuous air sealing and better windows. From the outside the main sign is deeper window and door jambs."
+    },
+    {
+      "question": "Who pulls the permit for an addition in Upton?",
+      "answer": "The contractor running the structural work should. FBS Construction holds Construction Supervisor License CS-117744 and HIC registration 179686 and files with the Upton building department."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; Mass. DOER; ACS 2020-2024; MassGIS"
+}

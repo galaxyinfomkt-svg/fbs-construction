@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Hopedale, MA, where oil heats 1,430 homes: planning around the tank and boiler, about 50 inches of yearly rain, and egress bedrooms.",
+  "answer": "Finishing a basement in Hopedale, MA usually means working around an oil system: the Census counts 1,430 occupied homes, 65%, heating with oil, and the tank and boiler typically sit downstairs. NOAA averages about 50 inches of precipitation a year here, so water control comes before framing. FBS Construction works 18 minutes away.",
+  "sections": [
+    {
+      "heading": "Plan the room around the tank and boiler",
+      "paragraphs": [
+        "An oil tank, a boiler and a water heater take up more space than most people expect once clearances are counted. The burner needs combustion air, the service technician needs room to work, and the tank needs access for inspection and eventual replacement. Enclosing the mechanical area is normal, but the walls, door and any louvers have to leave the equipment breathing and reachable.",
+        "If the tank is old or in the middle of the space you want, this is the moment to price moving or replacing it, or to talk with the oil company about a smaller tank against an outside wall. Ask also where the fill and vent pipes exit, because a finished wall cannot cover them."
+      ]
+    },
+    {
+      "heading": "Water first, framing second",
+      "paragraphs": [
+        "With roughly 50 inches of rain and snowmelt a year, a basement that looks dry in August may not be dry in March. Before any stud goes up, walk the outside: gutters and downspouts should discharge well away from the foundation, and the soil should slope away from the walls. Inside, look for efflorescence, rust on the bottom of the tank legs or water lines on stored boxes.",
+        "If there is any history of water, an interior drain with a sump pump is usually installed before finishing. Stone or older block foundations, common in houses from the first half of the last century, wick moisture and should never be covered with fiberglass batts and plastic."
+      ]
+    },
+    {
+      "heading": "Insulate the walls the right way",
+      "paragraphs": [
+        "The approach that lasts in a Massachusetts basement is rigid foam board glued and taped directly to the concrete, with a stud wall built inside it and the bottom plate on a moisture break. The foam keeps the cold concrete from causing condensation on the wall cavity. Fiberglass against bare concrete traps moisture and grows mold behind the drywall.",
+        "Floors can be left as sealed concrete with area rugs, or covered with a dimpled underlayment and a floating floor that tolerates some moisture. Carpet straight on a slab is a poor choice in most local basements."
+      ]
+    },
+    {
+      "heading": "Bedrooms, ceilings and permits",
+      "paragraphs": [
+        "A basement bedroom in Massachusetts needs an emergency escape opening, either a code-sized egress window with a well or a door to the outside, plus smoke and carbon monoxide alarms; plan the window location early because it means cutting the foundation. Ceilings can be drywall for a finished look or a drop ceiling where valves and cleanouts need access.",
+        "See how FBS approaches lower-level work on the [basement finishing service page](/services/basement-finishing), and the [Hopedale service area page](/service-areas/hopedale) for the rest of the town's housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish the basement if my oil tank is in the middle of it?",
+      "answer": "Yes, but plan for it. The tank can be enclosed with access, or relocated or replaced with a smaller unit against a wall. Decide before framing."
+    },
+    {
+      "question": "My Hopedale basement only gets damp in spring. Is that a problem?",
+      "answer": "It is a sign to fix grading, gutters and possibly add a sump before finishing. Seasonal water will find a finished wall."
+    },
+    {
+      "question": "Do I need a permit to finish my basement?",
+      "answer": "Yes. Framing, electrical and any plumbing are permitted and inspected, and a bedroom adds egress and alarm requirements."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); NOAA 1991-2020"
+}

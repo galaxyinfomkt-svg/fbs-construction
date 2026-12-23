@@ -1,0 +1,49 @@
+{
+  "meta": "Interior remodeling in Webster, MA: moving walls in balloon-framed Victorians and postwar homes, plaster, wiring and beams handled under a CSL license.",
+  "answer": "Interior remodeling in Webster, MA often means opening walls in a house built long before modern framing rules. MACRIS records 237 inventoried Webster buildings dated to the 1800s and 101 more from 1900 to 1949, so plaster, balloon framing and old wiring are part of the job, not surprises.",
+  "sections": [
+    {
+      "heading": "Behind the plaster in a Webster Victorian",
+      "paragraphs": [
+        "Italianate and Victorian Eclectic houses each account for 22 entries in the Webster inventory, and they share a building method: balloon framing, where wall studs run from the sill to the roof with no break at the second floor. That open channel lets fire, and cold air, travel the full height of the wall. Any interior remodel that opens those walls should add fire blocking at each floor line before the new drywall goes up.",
+        "Plaster on wood lath is the other constant. It is heavy, it cracks when nearby walls come down, and it hides surprises: abandoned gas pipe, knob-and-tube wiring still live in a ceiling, or a header that was never there. A careful demo plan opens one test section first, then decides how much plaster to remove and how much to keep and repair."
+      ]
+    },
+    {
+      "heading": "Taking out a wall the right way",
+      "paragraphs": [
+        "The most requested interior change is joining a closed kitchen to the dining or living room. Before that wall comes out, someone has to trace what it carries: joists above, a second-floor partition, or a point load from a roof post. In older houses the answer is often all three. A sized beam, flush or dropped, and posts that carry the load down to a footing in the basement are what make the opening permanent.",
+        "Removing a bearing wall is structural work, so in Massachusetts the permit sits under a licensed Construction Supervisor and the framing is inspected before it is covered. FBS works under CSL CS-117744."
+      ]
+    },
+    {
+      "heading": "Postwar floor plans and later houses",
+      "paragraphs": [
+        "Not every Webster interior is a century old. Census data shows the housing stock spread across every decade, with 11% from the 1990s and 8% from the 2000s. Those houses have stud walls on a platform frame, drywall instead of plaster, and trusses that sometimes span the full width, which can make a non-bearing kitchen wall easy to remove. The reverse also happens: a truss roof that was modified during an earlier renovation can put load where the plans never expected it.",
+        "Ask for a whole-floor drawing before choosing finishes. Flooring heights change when two rooms become one, heating registers or baseboard often sit on the wall being removed, and a new opening may need a three-way switch at each end."
+      ]
+    },
+    {
+      "heading": "Lead paint, dust and occupied rooms",
+      "paragraphs": [
+        "Paint in houses of this age almost always includes lead somewhere in the layers. Renovators disturbing it must follow lead-safe work practices: containment, plastic sheeting, HEPA vacuums and careful cleanup. On a remodel where you stay in the house, ask how the work area will be sealed from the rooms you are living in.",
+        "Read more on FBS [interior remodeling](/services/interior-remodeling), or go back to the [Webster town page](/service-areas/webster). The same work is available in [Dudley](/service-areas/dudley) and [Auburn](/service-areas/auburn)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I keep the plaster walls in my Webster house?",
+      "answer": "Keep sound plaster where you can, because it is dense and quiet. Remove it where the wall is being moved, rewired or insulated, and plan the patch so the joint between old plaster and new drywall stays flat."
+    },
+    {
+      "question": "How do I know if a wall is load-bearing?",
+      "answer": "Look at what sits above it: joist direction, a wall on the floor above, or a post in the attic. In old houses that is not enough, so the framing should be opened and checked before the wall is removed."
+    },
+    {
+      "question": "Is knob-and-tube wiring a problem in a remodel?",
+      "answer": "Yes. It has no ground and was never meant to be buried in insulation. Any circuit found in the remodel area should be replaced by a licensed electrician while the walls are open."
+    }
+  ],
+  "sources": "MHC MACRIS; US Census ACS 2020-2024"
+}

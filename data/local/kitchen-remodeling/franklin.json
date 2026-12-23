@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Franklin, MA: gas, propane or induction cooking, hood ducts, panel capacity and layouts for subdivision-era kitchens.",
+  "answer": "In Franklin most kitchens can cook on Eversource natural gas, but some streets rely on propane and many homes run on electricity. Settling the fuel, the hood duct and the electrical panel first makes the rest of a Franklin kitchen remodel straightforward.",
+  "sections": [
+    {
+      "heading": "Which fuel the new range will use",
+      "paragraphs": [
+        "Census heating data counts 7,435 Franklin homes on utility gas, 402 on bottled gas and 1,981 on electricity. Eversource Energy (EGMA) operates the gas mains, so a house that heats with gas can usually feed a gas range with a short branch line. A house on propane needs the appliance set up for it, and switching between propane and natural gas takes a conversion kit and a licensed gas fitter.",
+        "Induction is the other route, and it is common in homes without gas. It needs a dedicated circuit sized for the cooktop. Electric service here comes from National Grid, and an older panel may need a breaker rearrangement or an upgrade to fit the range, a microwave circuit, a dishwasher and the countertop circuits a new kitchen calls for. Ask for a load check before ordering appliances."
+      ]
+    },
+    {
+      "heading": "The hood duct decides more than you think",
+      "paragraphs": [
+        "A range hood that actually removes grease and moisture must vent outside. On an island, the duct climbs through the ceiling joists to an exterior wall or the roof; on a perimeter wall it can often go straight out. Large hoods may require makeup air so they do not pull exhaust from a gas water heater or furnace.",
+        "Plan the duct route on paper before choosing the hood. Recirculating hoods are a last resort for condos where no exterior penetration is allowed."
+      ]
+    },
+    {
+      "heading": "Layout in a subdivision-era kitchen",
+      "paragraphs": [
+        "Kitchens from the 1980s and 1990s in Franklin typically sit at the back of the house beside a family room and a slider to the deck. Common changes are moving the sink to an island, adding a pantry wall where a desk alcove used to be, and relocating the slider so cabinets can run unbroken. Moving a sink means a new drain with proper slope and a vent, which may route through the basement ceiling.",
+        "Work in this order: layout and utilities, then cabinets, then counters templated after the cabinets are set, then backsplash and paint. Our [kitchen remodeling service](/services/kitchen-remodeling) explains what is included; for the town itself see the [Franklin service area page](/service-areas/franklin)."
+      ]
+    },
+    {
+      "heading": "What a clear proposal lists",
+      "paragraphs": [
+        "Expect line items for demolition, framing changes, electrical circuits, gas or plumbing work, hood and duct, cabinets and who supplies them, countertops, flooring, drywall and paint. Electrical, plumbing and gas permits are pulled by the licensed trades who do that work.",
+        "FBS is based in Whitinsville, about 30 min from Franklin, and also works in [Norfolk](/service-areas/norfolk) and [Milford](/service-areas/milford). Start with a site visit and a free written estimate at [our contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I add a gas range if my Franklin house heats with oil?",
+      "answer": "Only if a gas main runs on your street or you install a propane tank. Ask Eversource whether service is available at your address before designing around a gas range."
+    },
+    {
+      "question": "Is induction worth it in a Franklin kitchen remodel?",
+      "answer": "It heats fast, the surface stays cooler and no gas line is needed. The tradeoff is a dedicated circuit and cookware that works with a magnet."
+    },
+    {
+      "question": "Do I need makeup air for my new hood?",
+      "answer": "It depends on the hood's airflow and the house. A high-capacity hood in a tight house can backdraft gas appliances, so the installer should check before it goes in."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS"
+}

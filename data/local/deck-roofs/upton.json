@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Upton, MA: framing for a 35 psf flat-roof snow load and 119 mph design wind, posts, footings, uplift ties and flashing to the house.",
+  "answer": "A roof over a deck in Upton is framed for a flat-roof snow load of 35 pounds per square foot and a design wind speed of 119 mph under the Massachusetts building code. Those two numbers set the size of the rafters, beams and posts and how the whole frame is tied down.",
+  "sections": [
+    {
+      "heading": "Snow on a low-slope roof",
+      "paragraphs": [
+        "Deck roofs often have a shallow pitch so they fit under a second-floor window. A low slope holds snow instead of shedding it, which is why the 35 psf flat-roof figure matters here. Where the deck roof sits below the main roof, snow sliding off the house lands on it and drifts against the wall. The designer should account for that extra load at the house side of the roof.",
+        "Shallow roofs also need the right covering. Below a certain pitch, standard shingles leak; a membrane or standing-seam metal roof handles low slopes and drops snow more cleanly."
+      ]
+    },
+    {
+      "heading": "Wind and uplift",
+      "paragraphs": [
+        "An open deck roof catches wind from below like a sail. At a 119 mph design wind, rafters need hurricane ties at the beam, beams need post caps that are bolted or strapped, and posts need base connectors anchored to the footing. Toenailed rafters and posts simply sitting in a bracket are a common failure on older covered decks.",
+        "Near the woods, also plan for falling limbs. Trimming overhanging branches before construction protects both the roof and the gutter."
+      ]
+    },
+    {
+      "heading": "Where the roof meets the house",
+      "paragraphs": [
+        "A roof attached to the house wall needs a ledger fastened into the framing and step or counter flashing under the siding. On a gable connection, the new roof is framed into the main roof with a valley. Either way, water and ice cannot be allowed behind the siding, so ice and water membrane goes on at the joint and up the wall.",
+        "Our documented [Groton project](/projects/groton-siding-windows-deck-and-front-porch) includes a new covered deck with white railings, built along with new siding and a rebuilt front portico."
+      ]
+    },
+    {
+      "heading": "Can the existing deck carry it",
+      "paragraphs": [
+        "Roof posts concentrate load on a few footings. If the deck footings are shallow or small, new footings below frost depth are poured for the roof posts. The estimate should show whether posts land on new footings or existing ones. The [deck roofs service page](/services/deck-roofs) explains roof styles and tie-in options, and the [Upton service area page](/service-areas/upton) has the town's climate and building data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What roofing goes on a low-pitch deck roof in Upton?",
+      "answer": "A rubber or modified-bitumen membrane, or standing-seam metal. Standard asphalt shingles are only suited to steeper pitches."
+    },
+    {
+      "question": "Can a deck roof in Upton have skylights?",
+      "answer": "Yes, but each skylight needs a framed curb and careful flashing, and it adds a place for snow to build up. A ceiling light and fan is often more practical."
+    },
+    {
+      "question": "Do gutters belong on a deck roof?",
+      "answer": "Usually, so roof runoff does not splash onto the deck or wash out the soil around the footings. On wooded lots add guards."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

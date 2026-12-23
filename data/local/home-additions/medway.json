@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Medway, MA: rear wings, garage-top rooms and in-law suites on 1980s and 1990s colonials, framed for a 40 psf ground snow load.",
+  "answer": "Most Medway addition projects start from a house built in the 1980s or 1990s, the two decades that produced more than a third of the town's homes. Adding on to one of those colonials means matching its framing, roof pitch and heating system, and sizing the new roof for the 40 psf ground snow load that 780 CMR assigns to Medway.",
+  "sections": [
+    {
+      "heading": "The house you are adding to",
+      "paragraphs": [
+        "Census figures put the typical Medway home's construction year at 1976, with 20% of the housing stock from the 1980s and 16% from the 1990s. Many of those are two-story colonials or raised ranches on lots that still have room behind them. That age matters for an addition: the original framing is usually dimensional lumber at regular spacing, the attic is often vented with ridge and soffit vents, and the foundation is poured concrete that a new footing can be doweled into.",
+        "Before any drawing, three things on the existing house should be measured: the height of the first-floor deck above grade, the roof pitch and overhang, and the location of the main electrical panel and heating plant. Those three decide whether the new wing lines up cleanly or ends up with a step in the floor and an awkward valley in the roof."
+      ]
+    },
+    {
+      "heading": "Snow, wind and the new roof",
+      "paragraphs": [
+        "Medway's design values in the state building code are a 40 psf ground snow load and a 120 mph design wind. Where a new roof meets an existing one, snow drifts into the valley and sits there, so rafters or trusses at that junction often need more capacity than the open field of the roof. Ask the designer to show the load path on the drawing: rafter or truss size, header sizes over new openings, and how the new walls are tied down against uplift.",
+        "Ice dams form most often where a warm addition ceiling meets a cold eave. Continuous insulation at the top plate, baffles that keep the soffit vent open and a self-adhered membrane along the lower edge of the new roof are the details that prevent them."
+      ]
+    },
+    {
+      "heading": "Which kind of addition fits",
+      "paragraphs": [
+        "A rear family room or first-floor bedroom suite is the most common request on a colonial, because it adds living space without changing the street view. Building over an attached garage works when the garage walls and slab can carry a second floor; the [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage) shows that sequence from winter framing to finished bedrooms. An in-law suite adds a bath and often a separate entry, which brings plumbing and fire separation into the plan.",
+        "The full range of addition types we build is on the [home additions service page](/services/home-additions)."
+      ]
+    },
+    {
+      "heading": "Permits and the estimate",
+      "paragraphs": [
+        "Structural work in Massachusetts has to be supervised by a licensed Construction Supervisor; FBS Construction holds CSL CS-117744 and HIC registration 179686. The written estimate should separate foundation, framing, roofing, exterior finish, insulation, mechanical and interior finish, so you can see where each part of the work sits.",
+        "Town details for permits and housing are on our [Medway service area page](/service-areas/medway). We also work in nearby [Holliston](/service-areas/holliston) and [Norfolk](/service-areas/norfolk), and the estimate is free and written after a visit to the house."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Medway raised ranch take a second story?",
+      "answer": "Sometimes. The existing walls, headers and foundation have to be checked for the added floor and roof load, and the stair location has to work on both levels. An engineer's review of the foundation is a reasonable first step."
+    },
+    {
+      "question": "Should the addition match my existing siding or contrast with it?",
+      "answer": "On a colonial, matching profile and color usually reads more naturally from the street. If the original siding is faded, plan for some fading difference or consider residing the whole elevation at the same time."
+    },
+    {
+      "question": "Where does the electrical service come from for a new wing?",
+      "answer": "Usually a subpanel fed from the main panel, if the main has capacity. Eversource serves Medway, and if a service upgrade is needed, the utility's scheduling becomes part of the project plan."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034, B25035); 780 CMR Table 301.2(2)"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Window replacement in Charlton, MA: insert vs full-frame, low-E glass for electric- and oil-heated homes, condensation and old wood sash before 1960.",
+  "answer": "Replacing windows in Charlton matters most in houses that heat with electricity or oil, which is most of the town. The real decisions are whether to use insert or full-frame units, what glass package suits each side of the house, and whether old wood sash on pre-1960 homes should be replaced or restored.",
+  "sections": [
+    {
+      "heading": "Why heating fuel changes the window conversation",
+      "paragraphs": [
+        "Of Charlton's 5,007 occupied homes, the Census counts 871 heated mainly by electricity. In a house with electric baseboard, every drafty sash shows up directly on the National Grid bill, and the coldest rooms are almost always the ones with the oldest windows. Oil-heated homes feel it too, as longer burner run times on the coldest nights.",
+        "That is why air leakage deserves as much attention as glass. A new window with good glass but loose installation still leaks. The rough opening should be sealed with low-expansion foam or backer rod and sealant, not stuffed with fiberglass, and the interior trim reinstalled over an air seal."
+      ]
+    },
+    {
+      "heading": "Insert or full-frame",
+      "paragraphs": [
+        "An insert window fits inside the existing frame. It keeps interior trim and exterior casing intact, which suits a house whose frames are sound and square. Full-frame replacement removes everything down to the rough opening, which lets the installer inspect the framing, flash the opening properly and insulate the gaps around the old frame. If the sill is soft, the exterior trim is rotted, or the house is being re-sided at the same time, full-frame is the right call.",
+        "Many Charlton houses from the 1980s and 1990s still have their original builder-grade double-hung units, with failed seals that fog between the panes and balances that no longer hold the sash. Those frames are often sound enough for inserts, but check the sills before deciding."
+      ]
+    },
+    {
+      "heading": "Glass, condensation and the stretch code",
+      "paragraphs": [
+        "Double-pane low-E glass with argon is the standard; triple-pane makes sense on north walls and in rooms that feel cold. Low-E coatings are tuned differently: a high solar gain coating helps south windows collect winter sun, while a lower one limits summer heat on west walls. Ask the supplier for the U-factor and solar heat gain on each unit, not just the brand.",
+        "Winter condensation on the inside of new windows usually means indoor humidity is high, not that the windows are bad. Tighter windows reduce air exchange, so bath and kitchen fans matter more after a replacement. Charlton has used the stretch energy code since January 2017, and replacement windows must meet the energy code's efficiency requirements."
+      ]
+    },
+    {
+      "heading": "Older sash and getting started",
+      "paragraphs": [
+        "About 17% of Charlton homes were built before 1960, and some still have wood sash with wavy glass. On those houses, restoring the sash and adding tight interior or exterior storm windows can match a replacement's performance while keeping the original look. FBS Construction holds CSL CS-117744 and HIC 179686. See the [window replacement service page](/services/window-replacement) and the [Charlton overview](/service-areas/charlton), or nearby [Leicester](/service-areas/leicester). Request a free written estimate after a visit on the [contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are insert windows a good choice for a 1980s Charlton colonial?",
+      "answer": "Often, if the original frames and sills are solid and square. If the sills are soft or the siding is coming off anyway, full-frame replacement allows proper flashing and insulation."
+    },
+    {
+      "question": "Why are my new windows fogging on the inside in winter?",
+      "answer": "Indoor humidity is condensing on the cold glass. Run bath and kitchen fans, check humidifier settings, and keep curtains open enough for air to reach the glass."
+    },
+    {
+      "question": "Should I replace old wood windows on a house built before 1960?",
+      "answer": "Not always. Restored sash with good storm windows can perform well and keeps original glass and trim. Replace when the frames or sills are badly decayed."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; Mass. DOER; MassGIS utilities"
+}

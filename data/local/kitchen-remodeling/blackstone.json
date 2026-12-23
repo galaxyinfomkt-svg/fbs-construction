@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Blackstone, MA: gas ranges on Liberty Utilities lines, propane or induction elsewhere, cabinet layouts, venting and permits.",
+  "answer": "In Blackstone, 1,213 occupied homes use utility gas from Liberty Utilities and another 79 use bottled propane, so the cooking fuel question shapes many kitchen remodels before cabinets are picked. Layout, venting, electrical capacity and the floor under the old cabinets are the other decisions that set the scope.",
+  "sections": [
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "If the house already has a Liberty Utilities gas line, moving the range is mostly a matter of extending the pipe and confirming the meter can supply a larger cooktop. Gas piping work needs a licensed gas fitter and its own permit. Houses on oil heat usually have no gas line at all, and the choice becomes a propane tank outside or an induction range on a dedicated circuit.",
+        "Induction is fast, easy to clean and adds no combustion byproducts to the kitchen air. It needs compatible cookware and enough panel capacity. Smaller electrical services in older homes may need an upgrade once a range, dishwasher, microwave and countertop circuits are added up, so have an electrician check the panel during design."
+      ]
+    },
+    {
+      "heading": "Layouts that fit the house",
+      "paragraphs": [
+        "Mill-village homes in town often have narrow kitchens with doors on three walls and a chimney chase in one corner. A galley with continuous counters on both sides usually works better than forcing an island. In ranches and capes, removing the wall between kitchen and dining room is the common request; whether that wall carries the ceiling joists decides if a beam is needed.",
+        "Measure what matters: the distance between counters, door swings, the window sill height over the sink and where the refrigerator door opens. A drawing with real dimensions avoids most surprises at install."
+      ]
+    },
+    {
+      "heading": "Venting and what sits behind the cabinets",
+      "paragraphs": [
+        "A gas range adds moisture and combustion gases. Duct the hood outside through a wall or roof, with a damper and the shortest possible run. Very large hoods in a tight house may require makeup air, which should be planned rather than discovered at inspection.",
+        "When old cabinets come off, expect patched plaster, ungrounded outlets and sometimes several layers of flooring. Sheet vinyl and its mastic in older kitchens can contain asbestos, so test before scraping."
+      ]
+    },
+    {
+      "heading": "From estimate to install",
+      "paragraphs": [
+        "A clear estimate breaks out demolition, framing changes, plumbing, gas or electrical work, ventilation, drywall, cabinets, counters, backsplash, flooring and trim, and names who pulls each permit. Counters are templated after base cabinets are set, so plan a stretch with a temporary sink. See the [kitchen remodeling service page](/services/kitchen-remodeling) for scope options and the [Blackstone service area page](/service-areas/blackstone) for local context. FBS also works in neighboring [Uxbridge](/service-areas/uxbridge) and [Mendon](/service-areas/mendon)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I add a gas range if my Blackstone house heats with oil?",
+      "answer": "Yes, with propane from an outdoor tank, or with a new service line if Liberty Utilities has a main on your street. Ask the utility about service availability first."
+    },
+    {
+      "question": "Do I need a permit to replace cabinets and counters?",
+      "answer": "Same-layout cabinet work may not need one; any new circuit, plumbing relocation or gas line does. Check with the building department before demolition."
+    },
+    {
+      "question": "Should the backsplash be tile or slab?",
+      "answer": "Tile offers more patterns and is easy to repair. A slab backsplash matching the counter has no grout lines and suits busy cooking walls behind a range."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Custom decks in Upton, MA: rebuilding 1980s-2000s decks, frost-depth footings, ledger flashing, composite or wood boards and railings that pass.",
+  "answer": "Most deck projects in Upton replace an existing deck rather than start fresh, because only 3% of the town's homes were built in the 2010s and 1% since 2020. The decks on the 1980s to 2000s houses that make up much of Upton have reached the age when ledgers, footings and railings need rebuilding.",
+  "sections": [
+    {
+      "heading": "What fails on a deck of that age",
+      "paragraphs": [
+        "The ledger, where the deck attaches to the house, is the first place to look. Decks from those decades were often nailed through the siding with no flashing, letting water rot the house rim behind it. A new deck should have the siding removed at the ledger, flashing installed, and the ledger bolted or lagged through the rim joist.",
+        "Footings are the second weak point. Shallow blocks or short piers heave in Upton's freeze-thaw winters. New footings should go below frost depth on undisturbed soil, with posts on connectors rather than buried in concrete where they will rot."
+      ]
+    },
+    {
+      "heading": "Boards, fasteners and railings",
+      "paragraphs": [
+        "Composite and capped polymer boards resist moisture and need no staining; pressure-treated pine costs less but needs sealing and will check and warp. Hidden clip fasteners give a clean surface on composite, and stainless or coated screws prevent rust streaks. Joists under composite should be spaced to the manufacturer's spec, which can be closer than for wood.",
+        "Railings must be strong enough to resist a person leaning on them and have balusters spaced to code. Our documented [North Andover deck replacement](/projects/north-andover-deck-renovation) shows the kind of rebuild involved: an old stained deck removed and replaced with composite boards, white rails with black balusters and wide steps."
+      ]
+    },
+    {
+      "heading": "Designing for the lot",
+      "paragraphs": [
+        "Where an Upton lot slopes toward wetlands or woods, the outer edge of a deck ends up high off the ground. Taller decks need bracing, larger posts and sometimes a mid-span beam. Stairs on a slope may need a landing. Plan the layout so the grill sits away from windows and the deck steps land on firm ground.",
+        "Neighboring [Mendon](/service-areas/mendon) and [Grafton](/service-areas/grafton) are also in the FBS service area."
+      ]
+    },
+    {
+      "heading": "Permit and estimate",
+      "paragraphs": [
+        "A new or rebuilt deck needs a building permit and footing inspection in Upton. The estimate should list board and railing materials, footing count and depth, and whether the existing frame is reused. The [custom deck construction service page](/services/custom-deck-construction) covers materials and layouts, and the [Upton service area page](/service-areas/upton) has the town's climate data."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the frame of my old Upton deck be reused under new boards?",
+      "answer": "Only if the joists, beams, posts and ledger are sound and properly attached. Probe for soft wood and check the ledger connection before deciding."
+    },
+    {
+      "question": "How deep do deck footings go in Upton?",
+      "answer": "Below the local frost line, which the building department sets. Shallow footings are the main cause of decks heaving and racking over winter."
+    },
+    {
+      "question": "Is composite worth it for a shaded deck?",
+      "answer": "On a shaded, damp lot it usually is. Wood decks under trees grow mildew and need frequent cleaning and sealing; composite holds up better with occasional washing."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034)"
+}

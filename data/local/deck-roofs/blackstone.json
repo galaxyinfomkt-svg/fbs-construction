@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Blackstone, MA: covering an existing deck, posts and footings sized for a 35 psf roof snow load, and flashing where it meets the house.",
+  "answer": "A roof over a Blackstone deck has to be framed for a 35 psf flat-roof snow load under the state code, and it has to carry that weight down through posts and footings the original deck may not have. Checking the existing frame, then detailing the connection to the house, is most of the job.",
+  "sections": [
+    {
+      "heading": "What changes when a deck gets a roof",
+      "paragraphs": [
+        "An open deck is built for people and furniture. A roof adds dead weight that never leaves, plus snow that can sit for days: Blackstone averages about 25 days a year when the temperature never climbs above freezing, so a low-slope cover may hold a full load of snow through a cold spell. That weight lands on a few posts, and each post needs a footing large enough and deep enough to stay put.",
+        "On most existing decks the original posts were sized for the deck alone. Expect the estimate to include new footings at the roof posts, a beam sized for the span, and sometimes a second ledger or a freestanding beam line near the house."
+      ]
+    },
+    {
+      "heading": "Roof styles that suit the house",
+      "paragraphs": [
+        "A shed roof that slopes away from the house is the simplest cover and works under a second-floor window line. A gable roof gives more headroom and a brighter ceiling but needs a taller attachment point. On a low ranch or a cape, the existing eave may be too low for either, and the new roof then ties into the main roof plane itself, which means opening shingles and building a proper valley or saddle.",
+        "Pitch matters for more than looks. Shallow pitches shed snow slowly and call for an underlayment rated for low slopes, while steeper pitches let you use the same shingles as the house so the cover reads as original."
+      ]
+    },
+    {
+      "heading": "Where leaks start",
+      "paragraphs": [
+        "The joint between the new roof and the house wall is the weak point. Step flashing tucked under the siding, a counterflashing or kickout at the lower end, and ice-barrier membrane along the eave keep water out of the wall cavity. If the house has old wood clapboards, the siding around the tie-in may need to be removed and reinstalled to flash it correctly.",
+        "Gutters on a covered deck often discharge right where people walk. Plan downspout locations so meltwater does not freeze on the stairs."
+      ]
+    },
+    {
+      "heading": "Planning a Blackstone deck roof",
+      "paragraphs": [
+        "A covered deck is a structural change and needs a building permit in Massachusetts, with the framing inspected before the ceiling is closed. For a finished example, see the [Groton exterior job with a new covered deck](/projects/groton-siding-windows-deck-and-front-porch) and white railings. The general approach is on the [deck roofs service page](/services/deck-roofs), and town context is on the [Blackstone service area page](/service-areas/blackstone). FBS Construction is based in Whitinsville and provides a free written estimate after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof go on my existing Blackstone deck without rebuilding it?",
+      "answer": "Sometimes. If the joists, beam and ledger are sound, new posts and footings can be added just for the roof. Rotted ledgers or undersized beams have to be fixed first."
+    },
+    {
+      "question": "Should the deck ceiling be finished or left open to the rafters?",
+      "answer": "Either works. A finished ceiling of beadboard or PVC hides wiring for lights and a fan and is easier to clean. Open rafters cost less but collect spider webs and pollen."
+    },
+    {
+      "question": "Will a deck roof make the room behind it darker?",
+      "answer": "It can. A higher roof, a gable end or skylights in the cover help keep daylight reaching the kitchen or living room windows."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); NOAA 1991-2020"
+}

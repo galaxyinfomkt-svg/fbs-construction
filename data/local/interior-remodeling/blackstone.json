@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Blackstone, MA: plaster and lath in pre-1960 homes, Colonial Revival and Craftsman interiors, beams for open layouts.",
+  "answer": "Roughly 39% of Blackstone homes were built before 1960, which means many interior remodels in town open plaster-and-lath walls, balloon framing and wiring from several eras. Moving a wall or opening a floor plan here starts with finding out what each wall carries and what runs inside it.",
+  "sections": [
+    {
+      "heading": "Plaster, lath and balloon framing",
+      "paragraphs": [
+        "Pre-war houses were often balloon-framed, with studs running from sill to roof and open cavities between floors. That speeds fire and air movement through the walls, so any wall opened in such a house should get fire blocking at each floor line before it is closed. Plaster over wood lath is heavy and dusty to remove; when only part of a room is being changed, skim-coating or laminating drywall over sound plaster can save the trim.",
+        "Expect a mix of knob-and-tube, early cloth-sheathed cable and modern wiring in the same house. Live knob-and-tube in a wall that is being insulated has to be replaced, and any opened wall is a chance to do it."
+      ]
+    },
+    {
+      "heading": "Opening up a layout",
+      "paragraphs": [
+        "Removing a bearing wall means carrying its load to the foundation through a new beam, posts and, often, a new footing in the basement. A flush beam hidden in the ceiling looks cleaner but needs the joists hung from it; a dropped beam is simpler and can be cased to look like original trim. Either way, the beam size comes from the spans and loads, not from a rule of thumb, and the work falls under a licensed Construction Supervisor in Massachusetts.",
+        "Before deciding, check what is in the wall: a plumbing vent, a duct or a chimney chase changes the plan fast."
+      ]
+    },
+    {
+      "heading": "Respecting older interiors",
+      "paragraphs": [
+        "MACRIS records 69 Colonial Revival and 21 Craftsman properties in Blackstone. Houses of those styles often carry the details owners want to keep: built-in china cabinets, beamed ceilings, wide casings with back bands, quarter-sawn oak floors. A good renovation salvages trim before demolition, labels it, and reuses or copies it so new rooms match the old ones.",
+        "Old floors can usually be patched where walls come out by weaving in reclaimed boards of the same species and width, then refinishing the whole room together."
+      ]
+    },
+    {
+      "heading": "Planning the work",
+      "paragraphs": [
+        "Paint in houses this age should be tested for lead before sanding or demolition, and the work done with lead-safe methods. Interior jobs run in winter, which is a good time to start in New England. See the [interior remodeling service page](/services/interior-remodeling) for the kinds of changes FBS handles, and the [Blackstone service area page](/service-areas/blackstone) for the town's housing mix. FBS Construction is based in Whitinsville and offers a free written estimate after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I know if a wall in my Blackstone house is load-bearing?",
+      "answer": "Check the basement and attic: walls that sit over a beam or girder, or that carry joists ending on top of them, usually bear load. A contractor or engineer should confirm before any removal."
+    },
+    {
+      "question": "Should old plaster be removed or covered?",
+      "answer": "Sound plaster can stay and be skimmed or covered with thin drywall. Plaster that is loose from the lath or badly cracked is better removed while the wall is open."
+    },
+    {
+      "question": "Can I live in the house during an interior remodel?",
+      "answer": "Usually, if the work is phased and dust is controlled with plastic barriers, negative air and a clean path for the crew. Kitchens and the only bathroom are the hardest rooms to lose."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034); MHC MACRIS"
+}

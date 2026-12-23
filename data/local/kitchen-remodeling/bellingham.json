@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Bellingham, MA: natural gas, propane or induction, range hood ducting, cabinet layouts and the work behind the walls.",
+  "answer": "Before cabinets are chosen for a Bellingham kitchen, settle the cooking fuel. The town is served by two gas companies, Eversource and Liberty Utilities, yet the Census still counts 289 homes heated with bottled gas, so some streets have no main and the range runs on propane or electricity.",
+  "sections": [
+    {
+      "heading": "Gas main, tank or induction",
+      "paragraphs": [
+        "If a gas line already reaches the house, keeping a gas range is mostly a matter of extending a branch to the new range location, with a shutoff valve behind it and a pressure test before the wall closes. Changing a propane appliance to natural gas, or the reverse, takes the manufacturer's conversion kit, because the orifices differ. Gas work in Massachusetts is done and permitted by a licensed gas fitter, separate from the carpentry.",
+        "Induction is the alternative many families weigh now. It needs a dedicated circuit of the size the cooktop's installation sheet calls for, and a panel from the 1960s or 1970s may not have room or capacity. Ask for a load check on the electrical panel as part of the estimate, not after the cabinets arrive. Your electric account will be with Eversource or National Grid depending on the street, which matters if you are pairing the kitchen with an incentive-backed heat pump or panel upgrade."
+      ]
+    },
+    {
+      "heading": "The hood and where its duct goes",
+      "paragraphs": [
+        "A recirculating hood filters grease but leaves heat and moisture in the room. A ducted hood is the better choice for gas cooking, and the duct route is a layout question: straight out an exterior wall is easiest, up through a ceiling into an attic and out the roof is common, and a long run with several elbows weakens even a strong fan. Larger hoods may also trigger a makeup air requirement so the house is not depressurized.",
+        "Seal and insulate the duct where it passes through the attic, and use a damper at the outside cap. Unsealed hood ducts are a frequent source of frost and dripping in a cold attic."
+      ]
+    },
+    {
+      "heading": "Cabinets, counters and the floor under them",
+      "paragraphs": [
+        "Measure after demolition, not before. Walls in older kitchens are seldom flat or square, and a cabinet run set against a bowed wall will show it at the countertop. Shims, scribe strips and filler pieces solve that if the layout leaves room for them. Stone and quartz counters are templated only after base cabinets are set and level, and the sink and cooktop models have to be chosen by then.",
+        "Strip the floor back to the subfloor when you can. Layers of old vinyl and underlayment add height, which can trap a dishwasher. Check the subfloor around the sink base for soft spots from past leaks and replace those sections before anything new goes down."
+      ]
+    },
+    {
+      "heading": "Planning the estimate",
+      "paragraphs": [
+        "A thorough written proposal names the cabinet line and who orders it, counter material, the plumbing and gas changes, new circuits and lighting, the hood and its duct path, drywall, paint, backsplash and flooring. Our [kitchen remodeling page](/services/kitchen-remodeling) explains what we handle, and the [Bellingham service area](/service-areas/bellingham) page covers the town as a whole. We also work in [Milford](/service-areas/milford) and [Wrentham](/service-areas/wrentham), and the estimate is free and written after a visit through [contact](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Bellingham kitchen switch from propane to natural gas?",
+      "answer": "Only if a gas main runs on your street and the utility can extend a service line. Then the range needs a conversion kit and a licensed fitter to connect it."
+    },
+    {
+      "question": "Does an induction cooktop need a new electrical panel?",
+      "answer": "Not always. It needs a dedicated circuit, and whether the existing panel can carry it depends on its size and what else is on it. A load calculation answers that."
+    },
+    {
+      "question": "Where should the range hood vent in a ranch-style house?",
+      "answer": "The shortest path outside, usually through the nearest exterior wall. If the range sits on an interior wall, the duct goes up through the attic to a roof cap, sealed and insulated along the way."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utility layers"
+}

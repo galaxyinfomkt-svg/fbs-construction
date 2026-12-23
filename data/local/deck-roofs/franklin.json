@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Franklin, MA: designing a covered deck for 35 psf roof snow and 121 mph design wind, posts, footings, flashing at the house.",
+  "answer": "A roof over a Franklin deck has to be designed for the numbers in the state code: 35 pounds per square foot of roof snow and a 121 mph design wind. Those loads, more than the look, decide the posts, footings and how the roof is tied to the house.",
+  "sections": [
+    {
+      "heading": "Two loads that pull in opposite directions",
+      "paragraphs": [
+        "780 CMR sets Franklin's flat-roof snow load at 35 psf. A covered deck has to carry that weight down through rafters, a beam, posts and footings to undisturbed soil below frost. The other force is uplift: with a 121 mph design wind, an open-sided roof acts like a wing, and the wind can lift it off its posts if the connections only resist downward load.",
+        "That is why hurricane ties or engineered connectors belong at every rafter-to-beam and beam-to-post joint, and why posts need a hold-down at the base. Ask the proposal to name the connectors. A roof that is only toe-nailed to its beam is a common shortcut and a weak one."
+      ]
+    },
+    {
+      "heading": "Fitting the roof to the house",
+      "paragraphs": [
+        "A shed roof off a colonial's back wall is simplest, but it must stay below second-floor windows and still drain. A gable roof gives more headroom and a brighter ceiling, with valleys where it meets the main roof that need careful flashing. On a ranch or split, the deck roof often extends the existing eave line.",
+        "Where the new roof meets siding, step flashing behind the siding and a kick-out at the bottom edge keep water out of the wall. Where it ties into an existing roof, new underlayment and ice barrier overlap the old shingles. Snow sliding off the main roof also lands on the deck roof, so the valley and the lower edge carry extra load."
+      ]
+    },
+    {
+      "heading": "Checking the deck underneath",
+      "paragraphs": [
+        "Most covered-deck requests in Franklin are for existing decks. The question is whether the frame can take point loads from new posts. Usually the posts get their own footings, sized for the roof, set through or beside the deck rather than landing on joists. The ledger at the house should be bolted and flashed.",
+        "Finished ceilings with beadboard or tongue-and-groove, recessed lights and a fan box rated for a ceiling fan are easiest to add while the framing is still open. See our [deck roofs service page](/services/deck-roofs) for options, and the [Franklin service area page](/service-areas/franklin) for local background."
+      ]
+    },
+    {
+      "heading": "Distance from the coast and permits",
+      "paragraphs": [
+        "Franklin sits about 27 miles from the coast, far enough inland to miss salt spray, but not far enough to escape strong storm winds, which is why the code still assigns it the 121 mph figure. A building permit is required for a deck roof, with footing and framing inspections.",
+        "FBS works from Whitinsville, about 30 min from Franklin, and also serves [Medway](/service-areas/medway) and [Wrentham](/service-areas/wrentham). The next step is a site visit and a free written estimate through [our contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a roof on my existing Franklin deck without new footings?",
+      "answer": "Rarely. The roof concentrates its weight at a few posts, and deck footings are seldom sized for that. New footings under the posts are the usual answer."
+    },
+    {
+      "question": "Shed or gable roof for a covered deck?",
+      "answer": "A shed roof is simpler and fits under second-floor windows. A gable gives more height and light but adds valleys that must be flashed into the main roof."
+    },
+    {
+      "question": "Why does wind matter for an open deck roof?",
+      "answer": "With open sides, wind can push up under the roof. Metal ties at each joint and hold-downs at the posts keep it attached."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

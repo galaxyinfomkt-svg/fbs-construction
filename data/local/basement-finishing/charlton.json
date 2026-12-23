@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Charlton, MA: working around oil tanks and boilers, controlling water from 49 inches of yearly precipitation, egress and insulation.",
+  "answer": "Finishing a basement in Charlton usually means building around the heating plant. Oil heats 58% of the town's occupied homes, so the tank, the boiler and the chimney flue often sit in the very space an owner wants to finish, and with about 49 inches of precipitation a year, water control comes before any framing.",
+  "sections": [
+    {
+      "heading": "Planning around the oil tank and boiler",
+      "paragraphs": [
+        "Census data counts 2,926 Charlton homes heated by fuel oil. In most of them, a steel tank sits against the foundation wall and the boiler stands near the center of the basement. A finished plan has to leave a proper mechanical room: clearance around the boiler for service, combustion air the burner can actually draw, a fire-rated enclosure where the code calls for it, and a clear path for the oil delivery fill and vent pipes outside.",
+        "An older single-wall tank is worth looking at before finishing. Replacing a tank is far easier while the room is still open concrete than after carpet and drywall are down. Some owners use the remodel to move to a double-wall tank, or to a heat pump and remove the tank entirely; either way, decide before the walls go up."
+      ]
+    },
+    {
+      "heading": "Water first, then insulation",
+      "paragraphs": [
+        "NOAA normals for the town center show about 49 inches of rain and melted snow a year. Spring thaw and heavy summer storms are when Charlton basements show their weak spots: efflorescence on the block, a damp corner by the bulkhead, a wet line where the slab meets the wall. Gutters that dump at the foundation and grading that slopes toward the house cause more basement water than any other single problem, and they are easy to fix first.",
+        "Once the space stays dry, the wall assembly matters. Rigid foam glued directly to the foundation, seams taped, with a stud wall in front of it keeps warm, humid air off the cold concrete. Fiberglass batts pressed against bare foundation trap moisture and grow mold. On the floor, a dimpled membrane or insulated subfloor panels make a slab feel warmer and handle minor dampness."
+      ]
+    },
+    {
+      "heading": "Cold snaps and the plumbing in the walls",
+      "paragraphs": [
+        "Charlton averages about 5 nights a year at or below zero Fahrenheit. Water lines and heating loops near the rim joist or the bulkhead are the first to freeze once a finished ceiling hides them. Insulate and air-seal the rim joist with closed-cell foam or cut-and-sealed rigid board, and keep any pipe on the warm side of the insulation.",
+        "Before finishing, test the basement for radon, since a mitigation fan and pipe are simpler to run while the framing is open."
+      ]
+    },
+    {
+      "heading": "Bedrooms, permits and an estimate",
+      "paragraphs": [
+        "Under the Massachusetts building code, a basement bedroom needs an emergency escape opening, a window or door large enough to climb out of. FBS Construction holds CSL CS-117744 and HIC 179686. See the [basement finishing service page](/services/basement-finishing) for scope and the [Charlton overview](/service-areas/charlton) for other work in town. We also serve [Oxford](/service-areas/oxford). Schedule a visit and free written estimate on the [contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the oil tank stay in a finished basement in Charlton?",
+      "answer": "Yes, inside a mechanical room with service clearance and access for the fill and vent pipes. An old single-wall tank should be replaced or removed before the room is finished."
+    },
+    {
+      "question": "How do I know my Charlton basement is dry enough to finish?",
+      "answer": "Watch it through a spring thaw and a heavy rain, tape plastic sheets to the wall and slab to check for moisture, and fix gutters and grading first."
+    },
+    {
+      "question": "What insulation works on a basement foundation wall?",
+      "answer": "Rigid foam board adhered to the concrete with taped seams, or closed-cell spray foam, with a stud wall in front. Avoid fiberglass directly against the foundation."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; NOAA 1991-2020; 780 CMR"
+}

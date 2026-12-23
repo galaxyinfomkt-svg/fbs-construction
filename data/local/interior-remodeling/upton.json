@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Upton, MA: opening walls in 1960s-1990s homes, plaster in the village houses, beams, inspections and winter scheduling.",
+  "answer": "Interior remodeling in Upton mostly means reworking the layout of houses from the 1960s to the 1990s, when roughly half of the town's current homes went up, plus a smaller group of plaster-walled village houses. The first question in either case is which walls carry load and what runs inside them.",
+  "sections": [
+    {
+      "heading": "Three decades of center-hall and split-level plans",
+      "paragraphs": [
+        "Census counts put 9% of Upton homes in the 1960s, 12% in the 1970s, 15% in the 1980s and 17% in the 1990s. Those decades produced the colonial with a formal living room nobody uses, the raised ranch with a kitchen cut off from the stairs, and the split-level with three short flights between rooms. A typical interior project here tries to turn one of those plans into a single open kitchen, dining and family space.",
+        "In a center-hall colonial the wall between kitchen and dining room is often a bearing wall, carrying the second-floor joists. In a raised ranch the center wall usually sits on a steel or built-up wood beam in the lower level, which makes removal easier because the load path below is already there."
+      ]
+    },
+    {
+      "heading": "Taking out a bearing wall correctly",
+      "paragraphs": [
+        "Removing a bearing wall means temporary shoring on both sides, a new beam sized by a designer or engineer, posts at each end and a continuous load path down to footings that can take the point load. A flush beam hidden in the ceiling looks better but needs hangers on every joist; a dropped beam is simpler and can be cased with trim.",
+        "Before demolition, check what the wall hides. Plumbing vents, a supply duct from the furnace or a run of wiring to the second floor can turn a clean opening into a reroute. The estimate should name those as allowances, not surprises."
+      ]
+    },
+    {
+      "heading": "Plaster, lath and balloon framing in the village",
+      "paragraphs": [
+        "About 26% of Upton homes were built before 1960, many of them in the village. Those rooms usually have plaster on wood lath, balloon framing with open stud bays from basement to attic, and trim that cannot be bought off a shelf. Fire blocking should go into those open bays whenever a wall is opened, and the original casing can be removed, numbered and reinstalled instead of replaced.",
+        "Plaster in these houses can contain older materials, so test before sanding or demolition. Patching plaster to drywall needs a setting compound and a shim so the new surface lands flush."
+      ]
+    },
+    {
+      "heading": "Planning the job",
+      "paragraphs": [
+        "Interior work is a good winter project because it does not wait for frozen ground. Settle the layout, the beam design and the permit first, then order flooring and trim so materials are on site before walls come down. Our [interior remodeling service page](/services/interior-remodeling) covers open-concept work, whole-floor renovations and finish carpentry. For Upton housing and climate data, see the [Upton service area page](/service-areas/upton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I tell if a wall in my Upton colonial is load-bearing?",
+      "answer": "Look at the joists above it from the attic or basement. If they run perpendicular to the wall and break or overlap on top of it, it is almost certainly bearing. A contractor should confirm before any planning goes further."
+    },
+    {
+      "question": "Does removing an interior wall in Upton need a permit?",
+      "answer": "A bearing wall does, because it is structural work under the state building code. Even a partition removal usually brings electrical work that needs its own permit."
+    },
+    {
+      "question": "Can old plaster walls be kept during a remodel?",
+      "answer": "Yes, when they are sound. Cracks can be reattached with plaster washers and skimmed, and only the walls that are opened for structure or wiring need to be patched or replaced."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024"
+}

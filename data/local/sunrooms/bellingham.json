@@ -1,0 +1,48 @@
+{
+  "meta": "Sunrooms in Bellingham, MA: three-season or four-season, real footings, glazing and heat, and how the stretch energy code applies to a heated room.",
+  "answer": "In Bellingham, the choice between a three-season and a four-season sunroom is also a code choice. The town adopted the Massachusetts stretch energy code in January 2020, so a sunroom that will be heated is treated as conditioned space and its walls, roof, glass and heating have to meet that standard.",
+  "sections": [
+    {
+      "heading": "Three-season or four-season",
+      "paragraphs": [
+        "A three-season room is separated from the house by an exterior-grade door and is not heated as part of the home. It can use single-pane or basic insulated glass, lighter insulation and a simpler floor. It is comfortable from spring through fall and cold in January. A four-season room is part of the house: insulated floor, walls and roof, high-performance glazing, and a permanent heat source.",
+        "Be honest about how you will use it. A three-season room that ends up with a space heater running all winter wastes energy and collects condensation on cold glass. If you want to read there in February, build it as a four-season room from the start; converting later usually means replacing the glass and opening the roof."
+      ]
+    },
+    {
+      "heading": "Glass, heat and the energy code",
+      "paragraphs": [
+        "Glazing is the largest share of a sunroom's wall area, and under the stretch code that glass has to meet performance limits. In practice that means low-e insulated units with warm-edge spacers, and roof glazing limited or replaced with an insulated roof and skylights. A solid insulated roof also keeps the room from overheating on summer afternoons.",
+        "For heat, a ductless mini-split heat pump is a common fit because extending ductwork from the main system into a mostly glass room rarely works well. The Census counts 846 Bellingham homes already heated primarily with electricity. If your house runs on oil or gas, a single mini-split head for the sunroom is still a simple addition, and it cools in summer too. Ask the estimate to show how the room's envelope and heating will be documented for the inspector."
+      ]
+    },
+    {
+      "heading": "The foundation question",
+      "paragraphs": [
+        "A sunroom is a room, and it needs footings and framing designed to carry a roof, snow and occupants. Setting one on top of an old deck frame is a frequent shortcut and a frequent failure: deck footings and joists were not sized for walls and a roof. Options are frost-depth piers with a framed floor, a full foundation wall, or a slab on grade with insulation under and around it.",
+        "Our documented [sun room rebuild in Pepperell](/projects/pepperell-sun-room-siding-and-windows) shows a tired deck-side sun room reopened and rebuilt with new sliding doors, windows, house wrap and siding. That job is in Pepperell, not Bellingham, but the sequence applies to any older sunroom that leaks or sweats."
+      ]
+    },
+    {
+      "heading": "Plan and estimate",
+      "paragraphs": [
+        "Our [sunroom construction service](/services/sunrooms) outlines what we build. Town context is on the [Bellingham service area page](/service-areas/bellingham), and we also serve [Franklin](/service-areas/franklin). Book a visit for a free written estimate through [contact](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a three-season room in Bellingham need a building permit?",
+      "answer": "Yes. Any enclosed room with a roof is a structure, and the town building department reviews footings, framing and the connection to the house."
+    },
+    {
+      "question": "Can I convert my existing deck into a sunroom?",
+      "answer": "Only if the footings and framing can carry walls, a roof and snow. Most deck frames need new footings and heavier beams, so the check comes first."
+    },
+    {
+      "question": "Why does my sunroom glass fog up in winter?",
+      "answer": "Moist indoor air meets cold glass. Better insulated glazing, steady heat and a little ventilation reduce it; a room never meant to be heated will keep fogging."
+    }
+  ],
+  "sources": "Mass. DOER stretch code list; ACS 2020-2024 (B25040)"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Blackstone, MA: working around oil tanks and boilers, 1940s-1950s foundations, moisture control, egress and below-grade insulation.",
+  "answer": "In Blackstone, 2,077 occupied homes heat with oil, and in most of them the boiler and tank sit in the basement you want to finish. A good basement plan in town starts by deciding where the mechanicals stay, how they are separated and vented, and whether the walls stay dry, before any framing.",
+  "sections": [
+    {
+      "heading": "Planning around the oil tank and boiler",
+      "paragraphs": [
+        "An oil burner needs combustion air, clearance for service and a path for the fill and vent pipes to reach the outside. Enclosing it in a small closet with a solid door can starve it of air. The usual answer is a mechanical room with louvered or ducted air supply, framed with fire-resistant drywall where the code calls for it and large enough for a technician to replace the tank one day.",
+        "Look hard at the tank itself. A steel tank with weeping seams, rust at the legs or a fill pipe that has been capped and abandoned should be dealt with before a finished room goes up next to it. Some owners use the remodel as the moment to switch fuels, which frees space, but that decision belongs to the heating contractor and the homeowner, not the carpenter."
+      ]
+    },
+    {
+      "heading": "Foundations from the 1940s and 1950s",
+      "paragraphs": [
+        "About 6% of Blackstone homes date from the 1940s and 11% from the 1950s. Foundations from that era are often concrete block or early poured walls with no exterior damp-proofing worth the name, sometimes with a low ceiling height and steel lally columns at random spacing. Measure the clear height under ducts and beams first; habitable rooms need enough of it, and lowering a slab is a major job.",
+        "Efflorescence, a white powder on block, means water is passing through. Fix gutters, downspout extensions and grading, then watch the walls through a wet season. If water still comes in, an interior perimeter drain to a sump is the next step."
+      ]
+    },
+    {
+      "heading": "Building the finished space",
+      "paragraphs": [
+        "Below grade, rigid foam board glued or fastened directly to the concrete, seams taped, gives a warm surface that will not grow mold, with a stud wall inside it for wiring. Avoid fiberglass batts against bare masonry behind plastic sheeting. For floors, a dimpled membrane or insulated subfloor panel under luxury vinyl plank handles minor dampness better than carpet on bare slab.",
+        "Any basement bedroom needs an emergency escape opening that meets the state building code, which often means cutting a larger window and digging a well outside. Smoke and carbon monoxide alarms near a fuel-burning appliance are part of the inspection."
+      ]
+    },
+    {
+      "heading": "Getting started",
+      "paragraphs": [
+        "Take photos of the walls after a heavy rain and note where water shows. The [basement finishing service page](/services/basement-finishing) covers room options, and the [Blackstone service area page](/service-areas/blackstone) explains local housing and climate. FBS Construction works from Whitinsville under CSL CS-117744 and writes a free estimate after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a basement that still has an oil tank in it?",
+      "answer": "Yes, if the tank is sound and gets its own ventilated mechanical room with service access. A leaking or corroded tank should be replaced or removed first."
+    },
+    {
+      "question": "My Blackstone basement ceiling is low. Can it still be finished?",
+      "answer": "Measure from slab to the lowest beam or duct. Rerouting ducts or boxing them neatly often gains usable height; very low basements may suit storage or a workshop rather than a bedroom."
+    },
+    {
+      "question": "Is a dehumidifier enough to keep a finished basement dry?",
+      "answer": "It handles humidity, not liquid water. Seepage through walls or the floor needs drainage work before finishing, and the dehumidifier then keeps the air in range."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034, B25040)"
+}

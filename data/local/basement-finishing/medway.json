@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Medway, MA: working around oil tanks and boilers, moisture control near the Charles River, egress and below-grade insulation.",
+  "answer": "In Medway, 1,777 occupied homes heat with fuel oil, according to the Census, and in most of them the tank and boiler sit in the basement. Finishing that basement starts with planning around the heating equipment and with keeping water out, before framing, insulation or flooring are chosen.",
+  "sections": [
+    {
+      "heading": "Planning around the oil tank and boiler",
+      "paragraphs": [
+        "An indoor oil tank needs clear access for filling, inspection and eventual replacement, and the boiler needs combustion air and service clearance on the sides the manufacturer specifies. Walling them into a closet that is too small is the most common mistake in finished basements. Leave a mechanical room with a door wide enough to remove the tank in one piece, a floor that can be cleaned if there is a drip, and no carpet near the burner.",
+        "If the tank is old, consider replacing or relocating it before the finish work. Once a room is built around it, swapping a tank becomes a demolition job. Some owners use the project to plan a future switch to a heat pump, which frees the space entirely; even then, the old tank must be removed and the fill and vent pipes capped by the right trades."
+      ]
+    },
+    {
+      "heading": "Water before walls",
+      "paragraphs": [
+        "Medway lies along the Charles River, and lots near the river or low-lying wetlands can see seasonal groundwater close to the slab. Before finishing, watch the basement through a wet spring: efflorescence on the walls, a damp line at the floor joint or a sump pump that runs often are signs that drainage needs attention first. Grading away from the foundation, extended downspouts and an interior perimeter drain to a sump are the usual fixes.",
+        "Frame walls with pressure-treated bottom plates, keep them off the concrete with a gap or foam, and use rigid foam board against the foundation rather than fiberglass batts. Foam does not hold water and keeps the warm side of the wall above the dew point."
+      ]
+    },
+    {
+      "heading": "Bedrooms, ceilings and floors",
+      "paragraphs": [
+        "A basement bedroom must have an emergency escape opening that meets the building code, either an egress window with a well or a door to the outside. Ceiling height is checked at ducts and beams, not just in the open field. Flooring rated for below grade, such as luxury vinyl plank or tile over a vapor-tolerant underlayment, survives a minor leak; wood and carpet often do not.",
+        "Leave access panels for every shutoff valve, cleanout and junction box, and plan soffits around ducts and drain lines before the drywall order."
+      ]
+    },
+    {
+      "heading": "Next step",
+      "paragraphs": [
+        "The scope is on our [basement finishing service page](/services/basement-finishing), and town facts are on the [Medway service area page](/service-areas/medway). We also work in [Holliston](/service-areas/holliston) and [Millis](/service-areas/millis). FBS Construction, licensed under CSL CS-117744, gives a free written estimate after seeing the space."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish around my oil tank instead of moving it?",
+      "answer": "Yes, as long as it stays accessible and the fill and vent lines are not boxed in. A separate mechanical room with a solid door and a non-combustible floor area around the tank is the typical approach."
+    },
+    {
+      "question": "How do I tell if my Medway basement is dry enough to finish?",
+      "answer": "Tape a square of plastic sheeting to the slab and the wall for a few days. Moisture under the plastic points to vapor coming through the concrete; a damp line at the floor joint points to water from outside."
+    },
+    {
+      "question": "Does a basement need its own heat?",
+      "answer": "Usually, yes. Options include a new zone off the boiler, baseboard radiation, or a ductless mini-split. Insulating the walls with foam reduces how much heat the space needs."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040)"
+}

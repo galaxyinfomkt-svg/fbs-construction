@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Hopedale, MA: scoping against a $466,100 median home value, gas versus electric cooking, range hoods and the permits behind it.",
+  "answer": "In Hopedale, MA, a kitchen remodel starts with scope: the Census median home value here is $466,100, which frames how far a kitchen should go. Cooking fuel comes next, since only 17% of occupied homes use Eversource gas for heat. FBS Construction, 18 minutes away, plans kitchens from layout to final trim.",
+  "sections": [
+    {
+      "heading": "Three levels of kitchen work",
+      "paragraphs": [
+        "Every kitchen falls into one of three scopes. A refresh keeps the footprint and the plumbing where it is and replaces cabinets, counters, backsplash and lighting. A layout change moves the sink, range or refrigerator, which means new supply and drain lines, new circuits and usually a new floor. A full gut strips the room to the studs and often takes a wall with it.",
+        "With a median home value of $466,100, many Hopedale owners land in the middle: a new layout inside the existing room. Ask for the estimate to price each scope separately so you can see what moving the sink across the room really adds, instead of a single number that hides the choices."
+      ]
+    },
+    {
+      "heading": "Gas line, propane or induction",
+      "paragraphs": [
+        "Eversource supplies natural gas in Hopedale, but the Census counts only 17% of occupied homes heating with it, so many houses have no gas service at all. If your street has a main, running a range line is ordinary work for a licensed gas fitter. If not, the choice is a propane tank outside or an electric range. Induction has become the common answer because it needs only a dedicated circuit, but that circuit has to fit in the panel, and older National Grid services may need an upgrade first.",
+        "Electric heat in about 15% of homes is a hint that the panel was sized for it; even so, have the electrician confirm capacity before you order appliances."
+      ]
+    },
+    {
+      "heading": "Ventilation and the tight house problem",
+      "paragraphs": [
+        "A powerful range hood pulls a lot of air out of the house. In a home that has been air sealed or newly insulated, that air has to come back from somewhere, and the easiest path can be the chimney of an oil boiler or water heater. Large hoods may require a make-up air damper. Duct the hood to the outside in the shortest run possible, and never into the attic.",
+        "Recirculating hoods avoid the issue but do little for moisture and grease. The plans should name the hood, its duct route and whether make-up air is needed."
+      ]
+    },
+    {
+      "heading": "Floors, walls and cabinet install",
+      "paragraphs": [
+        "Older Hopedale kitchens often sit on floors that are out of level and walls that are not square. Cabinets set on an uneven floor rack, doors stop lining up and stone counters can crack. Plan for leveling the subfloor and shimming the base run before anything is attached, and for blocking in the walls where upper cabinets hang.",
+        "In Massachusetts, the plumbing, gas and electrical portions of a kitchen are each permitted and inspected separately, and the tradespeople doing them must hold their own state licenses. See how FBS sequences that work on the [kitchen remodeling service page](/services/kitchen-remodeling), or read about the town on the [Hopedale page](/service-areas/hopedale)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I get a gas range in Hopedale if my house heats with oil?",
+      "answer": "Only if an Eversource main runs on your street or you install propane. Ask Eversource first, then decide between a gas line, a propane tank or induction."
+    },
+    {
+      "question": "Do I need make-up air for a new range hood?",
+      "answer": "Large hoods can require it, especially in a well sealed house with a fuel-burning boiler. The hood size and the house determine it, so it belongs in the plans."
+    },
+    {
+      "question": "How do I compare kitchen estimates fairly?",
+      "answer": "Ask each contractor to price the same scope, list the cabinet line and counter material, and state who pulls each trade permit. FBS writes its estimate after a free site visit."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS utilities"
+}

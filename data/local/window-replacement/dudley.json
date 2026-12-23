@@ -1,0 +1,48 @@
+{
+  "meta": "Window replacement in Dudley, MA: 1970s and 1980s windows with failed seals, U-factor for zero-degree nights, insert or full-frame. FBS Construction.",
+  "answer": "In Dudley 67% of homes were built before 1980, and many still have the first double-pane windows of the 1970s and 1980s, now fogged, drafty and hard to open. FBS Construction replaces windows in Dudley with insert or full-frame units chosen after measuring each opening, with glass rated for the town's coldest nights.",
+  "sections": [
+    {
+      "heading": "The windows from the 1970s and 1980s",
+      "paragraphs": [
+        "Census figures put 13% of Dudley's homes in the 1970s and 11% in the 1980s, and in all 67% were built before 1980. Houses from those years were often built with early insulated glass in wood or aluminum frames. The seals between the panes have failed by now, which shows up as fog or streaks inside the glass, and the balances that hold the sash up have worn out.",
+        "Some of these windows were already replaced once, in the 1990s, with builder-grade vinyl. Check those too: cracked welds at the corners, sash that no longer lock tight and frames that were foamed in without flashing are reasons to replace again rather than repair."
+      ]
+    },
+    {
+      "heading": "Glass ratings for six nights below zero",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals show Dudley reaching zero or colder on about 6 nights a year. On those nights a window with a poor U-factor feels cold from across the room, and moisture condenses at the bottom of the glass and runs onto the sill. Look at the NFRC label for each window: a lower U-factor means less heat lost. Low-E coatings and argon fill are standard. Warm-edge spacers between the panes cut condensation at the edge of the glass, which is where it usually starts.",
+        "Triple-pane units are worth considering on the north side and on rooms where people sit close to the glass. On other walls a good double-pane unit is usually enough."
+      ]
+    },
+    {
+      "heading": "Insert or full-frame",
+      "paragraphs": [
+        "An insert fits inside the existing frame. It saves the interior trim and the exterior casing, and it works when the old frame is square, dry and solid. It does give up some glass area. A full-frame replacement removes the window down to the rough opening, so the sill can be checked for rot, the opening flashed properly and the gap between window and framing insulated with low-expansion foam.",
+        "If the siding is being replaced at the same time, full-frame is almost always the right call, because the flashing can be lapped correctly into the new weather barrier. On older painted frames, the work follows lead-safe rules."
+      ]
+    },
+    {
+      "heading": "What the quote should list",
+      "paragraphs": [
+        "Each opening measured separately, the window type and frame material, the U-factor and solar heat gain on each unit, insert or full-frame for each, how the sill and flashing are handled and how interior trim is finished. The [window replacement service page](/services/window-replacement) shows the styles available, and the [Dudley area page](/service-areas/dudley) covers the town's housing ages."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Dudley windows are fogged between the panes. Can the glass be replaced alone?",
+      "answer": "Sometimes the sealed glass unit can be swapped. If the sash is worn or the frame leaks air, replacing the whole window makes more sense."
+    },
+    {
+      "question": "What U-factor should I look for?",
+      "answer": "Lower is better. Compare the NFRC labels of the windows you are quoted and check them against the federal efficiency criteria for the northern climate zone."
+    },
+    {
+      "question": "Why does water collect on my window sills in winter?",
+      "answer": "Warm, humid indoor air hits cold glass and condenses. Better glass with warm-edge spacers helps, and so does running bath and kitchen fans to lower indoor humidity."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034); NOAA 1991-2020; NFRC"
+}

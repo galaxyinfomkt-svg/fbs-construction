@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Bellingham, MA: rear wings, garage suites and second floors on 1970s houses, framed for a 40 psf ground snow load.",
+  "answer": "A home addition in Bellingham usually means adding to a house built around 1973, the town's typical year built, so the plan starts with what that foundation and roof framing can carry. Code here sets a 40 psf ground snow load, and the new roof, the valley where it meets the old one and the beams under it all get sized for that number.",
+  "sections": [
+    {
+      "heading": "Reading a 1970s house before adding to it",
+      "paragraphs": [
+        "Most Bellingham houses that come up for an addition are detached; the Census counts 4,946 of them. A freestanding house gives you a choice of directions: back toward the yard, sideways over a driveway, or up. The lot decides first. Setbacks, the septic system or sewer line, a private well and any wetland buffer near the brooks feeding the Charles River can each take a direction off the table.",
+        "The structure decides second. Builders in that era used engineered roof trusses widely, and a truss is designed as a whole: you cannot cut a web member to open the attic, and you cannot stack a floor on a ceiling framed only to hold drywall. A careful assessment opens a few spots: the footing at a corner, the rim board, the floor joist size and span, and how the trusses bear on the walls."
+      ]
+    },
+    {
+      "heading": "Snow where the new roof meets the old one",
+      "paragraphs": [
+        "The 40 psf ground snow figure in 780 CMR is the starting point, and an addition creates exactly the geometry where snow piles deeper. A one-story wing against a two-story wall collects drift off the higher roof, and a new gable crossing the old one forms a valley that holds meltwater. Both call for heavier rafters or closer spacing near the junction, a sized header where the old wall is opened, and ice barrier membrane through the valley.",
+        "Ask the designer to show the drift load on the framing plan for any lower roof that sits beside a taller one. If the plan only lists the uniform snow load, the most stressed part of the roof has not been checked."
+      ]
+    },
+    {
+      "heading": "Second floors and over-garage rooms",
+      "paragraphs": [
+        "Going up keeps the yard and avoids a new foundation, but it loads walls and footings sized for one story of roof. An engineer reviews them, the old trusses typically come off, and the house is decked and dried in quickly so the rooms below stay dry.",
+        "Our documented [second story built over a garage in Groton](/projects/second-story-addition-over-garage) shows that path from winter framing to finished bedrooms, closet and laundry. A garage suite in Bellingham faces the same questions plus one more: the fire separation between the garage and the living space above has to be built into the ceiling, not added later."
+      ]
+    },
+    {
+      "heading": "Scope, value and the paperwork",
+      "paragraphs": [
+        "The Census puts the median owner-estimated home value in Bellingham at $450,700, a useful reference for how much finish the new rooms should get: match the street and the rest of the house. An addition is structural work, so Massachusetts requires a building permit and a licensed construction supervisor. FBS works under CSL CS-117744 and HIC 179686.",
+        "The scope we take on is described on our [home additions service page](/services/home-additions), and the broader town profile is on the [Bellingham service area page](/service-areas/bellingham). We are about 25 min away in Whitinsville and also work in [Franklin](/service-areas/franklin). Request a visit and a free written estimate on [our contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the attic of a Bellingham ranch become a bedroom without an addition?",
+      "answer": "Only if the roof is stick-framed with enough height, or if the trusses are replaced. Truss attics cannot be cut open, and the ceiling joists below usually need reinforcing to carry a floor."
+    },
+    {
+      "question": "Which direction should an addition go on a small lot?",
+      "answer": "Start with the setbacks and the septic or sewer location on your plot plan. Those two items rule out more options than budget or style does."
+    },
+    {
+      "question": "Does a new wing have to match the old siding and windows?",
+      "answer": "Not by code, but it should line up with the existing eaves, window heights and trim so it reads as part of the house."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024, B25035); 780 CMR"
+}

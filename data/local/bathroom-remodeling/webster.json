@@ -1,0 +1,49 @@
+{
+  "meta": "Bathroom remodeling in Webster, MA for two-family homes, condos and single houses: waterproofing, venting, stacked plumbing and permits. Free estimate.",
+  "answer": "Bathroom remodeling in Webster, MA often happens inside a shared building. The Census counts 1,068 Webster homes in two-unit buildings, 1,087 in buildings of five or more and 265 attached units, so a new shower is frequently planned around a neighbor's ceiling, a shared stack and, for condos, an association.",
+  "sections": [
+    {
+      "heading": "A shower over someone else's ceiling",
+      "paragraphs": [
+        "In a two-family house the second-floor bath usually sits right over the first-floor bath or kitchen. That raises the stakes on waterproofing. A tiled shower needs a continuous membrane on the walls and pan, sloped to the drain, with the membrane lapped into the drain flange. Cement board alone is not waterproof, and grout is not a barrier. A flood test on the pan before tile is cheap insurance against a leak that shows up downstairs months later.",
+        "Ask how the shower drain will be set. A linear drain or a curbless entry needs the floor framing lowered or built up, and in an older two-family the joists under the bath have often been notched by earlier plumbers. Sistering or replacing damaged joists belongs in the scope before the new floor goes down."
+      ]
+    },
+    {
+      "heading": "Condos and attached units",
+      "paragraphs": [
+        "Owners in Webster's larger buildings and attached units usually need association approval before demolition, and many associations require proof of license, work hours and a plan for protecting common hallways. Check the master deed for who owns the pipes inside the walls: often the unit owner owns fixtures and branch lines, while the riser belongs to the association.",
+        "Sound is the other condo issue. Replacing a tub with tile on a slab or subfloor transmits footsteps and drain noise to the unit below. An acoustic underlayment under the tile, and insulated drain lines in the floor, keep that complaint off the table."
+      ]
+    },
+    {
+      "heading": "Ventilation that actually leaves the building",
+      "paragraphs": [
+        "Bathroom fans in older Webster buildings were often ducted into an attic, a soffit or nowhere at all. A remodel is the time to run the duct to an exterior cap, insulated where it passes through cold space, with a fan sized for the room and a timer or humidity switch so it runs long enough to clear the air. Without that, mold returns to the ceiling no matter how good the tile is.",
+        "Plumbing and electrical work in the bath need their own permits and licensed trades in Massachusetts, separate from the building permit. Bathrooms also get GFCI protection on every receptacle near water."
+      ]
+    },
+    {
+      "heading": "Choosing the scope",
+      "paragraphs": [
+        "Three scopes cover most Webster bathrooms: a tub-to-shower conversion in the existing footprint, a full gut back to the studs with new layout and fixtures, and an accessible bath with a curbless entry, blocking for grab bars and comfort-height fixtures. The estimate should state which one you are buying and what happens if rot or old plumbing is found behind the walls.",
+        "Read about FBS [bathroom remodeling](/services/bathroom-remodeling), go to the main [Webster page](/service-areas/webster), or compare work in [Sutton](/service-areas/sutton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need condo association approval for a Webster bathroom remodel?",
+      "answer": "Most associations require it for anything beyond fixtures and paint, especially when walls, floors or plumbing risers are opened. Get the approval in writing before the start date is set."
+    },
+    {
+      "question": "How do you prevent leaks into the unit below?",
+      "answer": "A continuous waterproof membrane, a properly sloped pan, a flood test before tile, and new shutoffs and supply lines. The joists under the bath should also be checked while the floor is open."
+    },
+    {
+      "question": "Can a tub be replaced with a curbless shower?",
+      "answer": "Often, if the floor framing can be lowered or the bathroom floor built up around the drain. In older two-family houses that depends on joist depth and condition, which a site visit confirms."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25024)"
+}

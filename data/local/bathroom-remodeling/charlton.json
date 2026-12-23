@@ -1,0 +1,48 @@
+{
+  "meta": "Bathroom remodeling in Charlton, MA: single-family baths, two- to four-unit buildings and condos, with waterproofing, venting and hot water planned right.",
+  "answer": "Bathroom remodeling in Charlton covers two different jobs. Most homes are owner-occupied single-family houses, where the work is about layout, waterproofing and hot water, but the town also has hundreds of units in two- to four-family and larger buildings, where a bathroom sits over someone else's ceiling.",
+  "sections": [
+    {
+      "heading": "Single-family baths in an owner-occupied town",
+      "paragraphs": [
+        "The Census puts owner occupancy in Charlton at 85%. Owners planning to stay tend to ask for a curbless or low-curb shower, a second sink in the primary bath, and grab-bar blocking in the walls even if the bars come later. Blocking takes minutes during framing and saves opening finished tile years from now.",
+        "Hot water is a real design input here. Many Charlton homes heat domestic water off an oil boiler, either with a tankless coil or an indirect tank. A tankless coil can struggle with a large rain head or a soaking tub. If the remodel adds a big shower, ask whether the existing system can keep up or whether an indirect tank or a separate water heater should be part of the scope."
+      ]
+    },
+    {
+      "heading": "Bathrooms stacked over a neighbor",
+      "paragraphs": [
+        "Charlton has 154 homes in two-unit buildings, 299 in three- and four-unit buildings and 351 in buildings of five or more units. In those buildings, a leak does not stay in your unit. The shower pan, the toilet flange and the drain connections need extra care, and a flood test of the pan before tile goes down is a sensible step.",
+        "Condominium associations commonly require approval, a certificate of insurance from the contractor and set working hours before a bathroom remodel starts. Ask the property manager for the rules first, since they can affect when water risers are shut off and how debris leaves the building."
+      ]
+    },
+    {
+      "heading": "Waterproofing and air: the parts you never see",
+      "paragraphs": [
+        "Tile and grout are not waterproof. Behind a tiled shower there should be a continuous membrane, either a liquid-applied coating or a sheet system, lapped into the pan and the niche. Cement board alone, or green drywall, is the shortcut that produces soft walls and mold a few years later.",
+        "Ventilation is the second hidden item. In a cold climate, a fan that dumps into the attic causes frost on the roof sheathing in winter and wet insulation in spring. The duct should be insulated and run to a roof or wall cap, and a humidity-sensing fan clears moisture without relying on anyone to flip a switch."
+      ]
+    },
+    {
+      "heading": "Permits and estimate",
+      "paragraphs": [
+        "Plumbing in a Massachusetts bathroom is done by a licensed plumber under a plumbing permit, separate from the building permit. FBS Construction holds CSL CS-117744 and HIC 179686. Scope details are on the [bathroom remodeling service page](/services/bathroom-remodeling), and the [Charlton service area page](/service-areas/charlton) explains the town's housing. We also serve [Auburn](/service-areas/auburn). For a free written estimate after a visit, use the [contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need association approval to remodel a condo bathroom in Charlton?",
+      "answer": "Usually yes. Most associations require a written request, proof of contractor coverage and set work hours, and they control when shared water lines can be shut off."
+    },
+    {
+      "question": "Will my oil boiler supply enough hot water for a bigger shower?",
+      "answer": "It depends on how it makes hot water. A tankless coil may fall short with a rain head or large tub; an indirect tank fed by the boiler usually keeps up better."
+    },
+    {
+      "question": "What goes behind the tile in a new shower?",
+      "answer": "A continuous waterproof membrane over cement board or foam board, tied into the pan, the niche and the valve openings. Tile and grout alone let water through."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; 248 CMR"
+}
