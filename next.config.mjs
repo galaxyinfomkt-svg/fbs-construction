@@ -16,6 +16,7 @@ const nextConfig = {
       moved('/portfolio', '/projects'),
       // Same house and same addition as the second-story page; merged into it.
       moved('/portfolio/groton-home-renovation', '/projects/second-story-addition-over-garage'),
+      moved('/projects/groton-home-renovation', '/projects/second-story-addition-over-garage'),
       moved('/portfolio/:slug', '/projects/:slug'),
     ];
   },
