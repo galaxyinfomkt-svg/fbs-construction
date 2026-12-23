@@ -1,0 +1,48 @@
+{
+  "meta": "Window replacement in Framingham, MA: electric-heated homes, inserts or full-frame units, rough-opening flashing and Federal-era houses in local districts.",
+  "answer": "In Framingham 29% of occupied homes heat with electricity, so drafty windows show up directly on the Eversource bill. Replacing them well means choosing between an insert and a full-frame unit, sealing and flashing the opening, and on the oldest houses deciding whether the sash should be replaced at all.",
+  "sections": [
+    {
+      "heading": "Why electric heat raises the stakes",
+      "paragraphs": [
+        "The Census counts 7,677 Framingham homes heated with electricity, from baseboard resistance heaters to newer heat pumps. In a house heated that way, every leaky sash and uninsulated weight pocket is paid for at electric rates. When comparing windows, read the NFRC label: a lower U-factor means less heat loss through the glass and frame, and a low air-leakage rating matters as much as the glass in a windy spot.",
+        "Low-E double glazing with argon is the common choice. Triple glazing costs more and weighs more but helps on north walls and in rooms with large windows. Make sure the frame material, whether vinyl, fiberglass or wood clad, comes with sash that seal tight when locked."
+      ]
+    },
+    {
+      "heading": "Insert or full-frame",
+      "paragraphs": [
+        "An insert sits inside the existing frame and keeps the interior casing and exterior trim. It is quicker and less disruptive but gives up some glass area, and it only works when the old frame and sill are sound. A full-frame replacement removes everything down to the rough opening, which allows a sill pan, flashing tape lapped shingle-style, new insulation around the unit and a fresh look at the framing.",
+        "Whichever method is used, the gap between window and opening should be filled with low-expansion foam or backer rod and sealant, and the exterior trim should shed water away from the head of the window."
+      ]
+    },
+    {
+      "heading": "The oldest houses and local districts",
+      "paragraphs": [
+        "MACRIS lists 56 Framingham buildings dated before 1800 and records 57 in the Federal style, whose thin muntins and tall sash are part of the design. Inside local historic districts such as the Col. David Brewer House and the Jonathan Maynard district, window changes seen from the street go to the local commission first. Restoring the original sash and adding interior or exterior storm windows is often approved where replacement is not, and it can come close to the performance of a new unit.",
+        "Sash and trim in any house of that age should be treated as containing lead paint until tested. Removal should follow federal lead-safe work practices, with containment and cleanup verification."
+      ]
+    },
+    {
+      "heading": "Measuring and the estimate",
+      "paragraphs": [
+        "Each opening is measured on its own, because older openings are rarely square. The estimate should list each window by room, size, type and method, along with trim, sill repairs, lead-safe steps and disposal. Bedroom windows must keep a code-compliant egress opening, and glass near tubs, stairs and doors may need to be tempered. FBS holds CSL CS-117744 and HIC 179686 and is about 35 minutes from Framingham. See the [window replacement service](/services/window-replacement) and the [Framingham service area page](/service-areas/framingham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will new windows cut the heating bill in an electrically heated Framingham house?",
+      "answer": "Tighter windows reduce drafts and heat loss, which matters most when heat is electric. How much depends on the old windows, the rest of the house and how you heat, so no honest contractor can promise a number."
+    },
+    {
+      "question": "Are storm windows allowed on a house in a Framingham historic district?",
+      "answer": "Often they are the preferred route, especially interior storms, which do not change the facade. The commission confirms what it accepts."
+    },
+    {
+      "question": "Does a replacement bedroom window have to meet egress size?",
+      "answer": "Yes. The new unit should keep a clear opening large enough for escape, which can rule out some inserts in small openings."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25040); MHC MACRIS"
+}

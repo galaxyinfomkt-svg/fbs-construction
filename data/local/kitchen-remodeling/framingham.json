@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Framingham, MA: gas or induction, range hood ducting, gas line moves, layouts for single-family homes and an itemized estimate.",
+  "answer": "Nearly half of Framingham homes (46%) heat with utility gas, so most kitchen remodels in the city begin with a gas line already in the room and one early decision: keep cooking with gas or switch to induction. That choice drives the electrical work, the hood and where the range can sit.",
+  "sections": [
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "The Census counts 12,270 Framingham homes heated by Eversource gas and another 2% on bottled propane. Where gas is already in the house, moving the range to an island or another wall is a job for a licensed gas fitter on its own permit, and the pipe has to be sized for every appliance on the line, not just the new cooktop. A pressure test and inspection come before the cabinets close it in.",
+        "Induction removes the gas question but needs a dedicated high-amperage circuit, and on an older panel that can tip the decision toward a service upgrade. Ask the electrician for a load calculation before choosing appliances, because a wall oven, an induction top and a heat pump on the same service add up quickly."
+      ]
+    },
+    {
+      "heading": "Getting the hood air outside",
+      "paragraphs": [
+        "A recirculating hood traps some grease but leaves heat and moisture in the room. The better path is smooth metal duct, as short and straight as the framing allows, through an exterior wall or the roof, ending in a cap with a backdraft damper. Flexible foil duct and long runs through a cold attic lose most of a fan's capacity and collect condensation.",
+        "Large commercial-style hoods can trigger a makeup-air requirement under the mechanical code, especially in a house that has been air sealed. Size the hood to the cooktop and to how you cook, and confirm whether makeup air applies before the ceiling is framed."
+      ]
+    },
+    {
+      "heading": "Layouts in Framingham single-family houses",
+      "paragraphs": [
+        "Single-family houses make up 52% of Framingham's housing, and their original kitchens are usually galley or U-shaped rooms at the back, closed off from the dining room by a wall that may carry the floor above. Opening that wall is often what makes an island possible. Keep working aisles generous, put the dishwasher next to the sink, and leave landing space on both sides of the range and beside the refrigerator.",
+        "Before demolition, test old floor tile and its adhesive for asbestos; sheet vinyl and small square tiles from the mid-century era sometimes contain it, and removal then follows state rules. Cabinets should go on a flat, solid subfloor, so plan floor leveling or new underlayment into the scope rather than shimming every box."
+      ]
+    },
+    {
+      "heading": "Reading the kitchen estimate",
+      "paragraphs": [
+        "An itemized estimate names the cabinet line and box construction, the countertop material and when it is templated (after base cabinets are set), backsplash, plumbing, gas, electrical, hood duct, flooring, drywall, paint and permits, with any allowances marked as allowances. FBS works under CSL CS-117744 and HIC 179686, about 35 minutes from Framingham, and the written estimate is free after a visit. The [kitchen remodeling service](/services/kitchen-remodeling) explains the scope options, and the [Framingham service area page](/service-areas/framingham) covers the city in general."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I switch from a gas range to induction without a panel upgrade?",
+      "answer": "Sometimes. It depends on panel size and what else is already on the service. A load calculation by the electrician answers it before you buy the cooktop."
+    },
+    {
+      "question": "Does running gas to a new island need a separate permit?",
+      "answer": "Yes. Gas piping is permitted and inspected separately from the building work and is done by a licensed gas fitter, including the pressure test."
+    },
+    {
+      "question": "Should the new floor go down before or after the cabinets?",
+      "answer": "Tile and hardwood often run under the cabinets so a future layout change is easier; floating floors usually stop at the cabinet base. Either way, the appliance openings need the finished floor height planned in."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25040, B25024); MassGIS"
+}

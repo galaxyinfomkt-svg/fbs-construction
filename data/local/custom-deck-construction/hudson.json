@@ -1,0 +1,48 @@
+{
+  "meta": "Custom deck construction in Hudson, MA: footings below frost, a flashed and bolted ledger, composite or treated boards, and railings built to code.",
+  "answer": "A custom deck in Hudson starts underground, with footings deep enough that frost cannot lift them, then a flashed ledger and railings built to code. FBS Construction designs and builds decks in pressure-treated wood or composite, with a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Footings for ground that freezes hard",
+      "paragraphs": [
+        "NOAA normals record about 5 nights a year in Hudson at or below zero Fahrenheit. Cold like that drives frost deep into the soil, and a footing that stops short of it will rise and settle each season, racking the frame and pulling at the ledger. Footings should reach the frost depth the building department requires, bear on undisturbed soil and be sized for the load on each post. Helical piles are an option where digging is difficult or where roots and ledge sit close to the surface.",
+        "Posts belong on metal bases set on top of the concrete, not buried in it, so the end grain stays dry."
+      ]
+    },
+    {
+      "heading": "The ledger is the part that fails",
+      "paragraphs": [
+        "The census counts 4,769 detached single-family houses in Hudson, and most decks in town hang off one side of them. The ledger, the board fastened to the house, carries roughly half the deck's weight. It needs through-bolts or structural screws in a set pattern into the house rim, never nails alone, and flashing above and behind so water running down the wall cannot rot the rim joist. On a house with masonry veneer or a cantilevered floor at that wall, the deck should be freestanding on its own beam and posts.",
+        "Decks on Hudson's newer houses, the 12% built in the 2000s and 8% in the 2010s, are reaching the age when boards and stairs wear first. The framing may be fine, but check joist tops under the boards and the stair stringers where they meet the ground."
+      ]
+    },
+    {
+      "heading": "Boards, hardware, rails and stairs",
+      "paragraphs": [
+        "Pressure-treated pine is the familiar choice and takes stain well, but it asks for regular upkeep. Composite and PVC boards resist rot and splinters, use hidden clips or matched screws, and some products require closer joist spacing, so the framing plan depends on the board you choose. Sitting 31 miles inland, Hudson decks escape salt air, so hardware choice is driven by the chemistry of treated lumber: hot-dip galvanized or stainless connectors rated for contact with it.",
+        "Guards are required once the deck surface is high enough above grade, with balusters close enough that a small child cannot slip through. Stairs need uniform risers, solid landings at the bottom and a handrail you can actually grip."
+      ]
+    },
+    {
+      "heading": "A documented deck project",
+      "paragraphs": [
+        "We have no published Hudson deck yet. The closest example is a [North Andover deck replacement](/projects/north-andover-deck-renovation): a weathered stained deck torn out and rebuilt with composite boards, white rails, black balusters and wide steps. The [custom deck construction service page](/services/custom-deck-construction) covers materials and layouts, and the [Hudson service area page](/service-areas/hudson) covers the town. We also build decks in [Marlborough](/service-areas/marlborough) and [Berlin](/service-areas/berlin)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How deep do deck footings go in Hudson?",
+      "answer": "To the frost depth set by the local building department, on undisturbed soil. The inspector checks the holes before concrete is poured, so the depth is confirmed on site."
+    },
+    {
+      "question": "Composite or pressure-treated boards?",
+      "answer": "Treated pine is familiar and easy to stain but needs regular care. Composite needs less upkeep and resists rot, though some brands call for tighter joist spacing, which changes the frame."
+    },
+    {
+      "question": "Can my new deck attach to the house?",
+      "answer": "Usually, with a bolted and flashed ledger into a sound rim joist. Over brick or stone veneer or a cantilevered floor, a freestanding deck on its own beam is the safer design."
+    }
+  ],
+  "sources": "NOAA 1991-2020; ACS 2020-2024"
+}

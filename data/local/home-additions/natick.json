@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Natick, MA: second stories, family-room bump-outs and in-law suites framed for a 40 psf ground snow load and Natick's energy code.",
+  "answer": "A home addition in Natick is drawn around two local requirements: the 40 psf ground snow load the state building code assigns to the town, and the specialized energy code Natick has followed since July 2025. FBS Construction plans second stories, rear bump-outs and in-law suites here and writes a free estimate after walking the house.",
+  "sections": [
+    {
+      "heading": "What a 40 psf snow load does to the framing plan",
+      "paragraphs": [
+        "780 CMR lists Natick at 40 pounds per square foot of ground snow. On an addition that number sizes the rafters or trusses, the headers over every new window and slider, and the beams that pick up a wall you are removing between the old house and the new room. Where a lower addition roof meets the taller main roof, snow drifts into the corner, and the plan should show that area framed heavier.",
+        "A second story adds a different question: can the house underneath carry it? The ceiling joists of the first floor become floor joists, the basement posts and girder take the new weight, and the footings have to be checked. An engineer's letter on those three items is a normal part of a second-story permit set."
+      ]
+    },
+    {
+      "heading": "Matching the addition to the house type",
+      "paragraphs": [
+        "The Census puts the typical Natick home at 1968, with heavy building in the 1950s and again in the 1980s (15% of the stock in each decade). That produces three common starting points. A 1950s ranch often grows up, with a full second floor or a large dormer, because the lot setbacks leave little room to grow out. A 1960s or 1970s raised ranch usually gains space over the garage or in a rear family room at the upper level. A 1980s colonial tends to need one big room off the kitchen, which means a bump-out with its own foundation and a wide opening in the old back wall.",
+        "Raised ranches have two floor heights to reconcile, 1980s colonials may have engineered joists that cannot simply be cut, and ranches often hide light ceiling joists under blown-in insulation. The estimate should name how new framing meets old."
+      ]
+    },
+    {
+      "heading": "The energy code, decided at the design stage",
+      "paragraphs": [
+        "Natick moved onto the stretch code in January 2011 and onto the specialized code in July 2025, according to the state DOER list. For an addition, the practical effect is that wall and roof assemblies, window performance and the heating plan get set before framing, not adjusted at inspection. Ask which compliance path applies, whether a HERS rating is needed, and whether the new rooms will run off the existing boiler or furnace or get their own heat pump zone."
+      ]
+    },
+    {
+      "heading": "A documented example, and how to start",
+      "paragraphs": [
+        "Natick is not yet among our published jobs. The closest documented project is the [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), shown from winter framing to finished bedrooms, closet and laundry.",
+        "FBS Construction works from Whitinsville, about 40 minutes away, under Construction Supervisor License CS-117744 and HIC registration 179686, which Massachusetts requires for structural work on a one- or two-family home. Read the full scope on our [home additions page](/services/home-additions), see what else we handle on the [Natick service area page](/service-areas/natick), or see nearby [Wayland](/service-areas/wayland)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need an engineer for a second story on a Natick ranch?",
+      "answer": "For a full second floor, plan on it. The building department will want to see that the existing foundation, girder and first-floor walls can carry the new load, and an engineer's letter or stamped drawing is how that is shown."
+    },
+    {
+      "question": "Can my current heating system handle the new rooms?",
+      "answer": "Sometimes. It depends on the spare capacity of the boiler or furnace and whether ducts or pipes can reach the addition. A heat load calculation answers it; a separate ductless heat pump zone is the common fallback when the existing system is maxed out."
+    },
+    {
+      "question": "What is the difference between a bump-out and a full addition?",
+      "answer": "A bump-out stretches one room outward on a small foundation or cantilever. A full addition is a new room or wing with its own roof, foundation and usually its own heat."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; Mass. DOER; ACS 2020-2024"
+}

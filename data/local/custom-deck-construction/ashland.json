@@ -1,0 +1,47 @@
+{
+  "meta": "Custom deck construction in Ashland, MA: composite and wood decks on footings set below frost, ledgers flashed, railings and stairs to code.",
+  "answer": "A custom deck in Ashland has to cope with a long freeze season: NOAA records for 1991-2020 show Ashland logging between 120 and 158 frost nights a year. FBS Construction designs and builds composite and wood decks in Ashland on footings below frost depth, with flashed ledgers, code railings and stairs, and a free written estimate.",
+  "sections": [
+    {
+      "heading": "Why frost decides the foundation",
+      "paragraphs": [
+        "With frost on that many nights, soil freezes and thaws repeatedly from late fall into spring. A footing that sits above the frost line gets pushed up and dropped back each cycle, which is why so many older decks have a sag at one corner or stairs pulling away from the landing. Footings for a new deck should go below local frost depth on undisturbed soil, sized for the deck's load and any future roof. Helical piles are an alternative on rocky or wet sites.",
+        "Ashland has about 4,500 detached single-family houses, and many of their backyards slope away from the house, so posts can get tall. Tall posts need proper bracing and connectors, not just a toenail into a beam."
+      ]
+    },
+    {
+      "heading": "Ledger and framing details",
+      "paragraphs": [
+        "The ledger, where the deck attaches to the house, is the most common failure point. It should be fastened with through-bolts or structural screws into the house rim, never nails, and flashed with a membrane and metal cap so water does not get behind it. On some houses, a freestanding deck with its own beam near the wall avoids the ledger entirely.",
+        "Joist spacing depends on the decking material; composite usually wants closer spacing than wood, especially on diagonal layouts. Joist tape on the top edges protects pressure-treated framing under composite boards. Our standard design and material choices are on the [custom deck construction service page](/services/custom-deck-construction)."
+      ]
+    },
+    {
+      "heading": "Composite or wood",
+      "paragraphs": [
+        "Pressure-treated pine is the most economical and can be stained; it needs refinishing every few years. Cedar looks and smells better but is softer. Composite and PVC boards resist rot and fading with occasional washing, which is why they dominate replacements. For a documented example, see the [North Andover deck replacement](/projects/north-andover-deck-renovation), where a weathered stained deck was rebuilt with composite decking, white rails with black balusters and wide steps."
+      ]
+    },
+    {
+      "heading": "Railings, stairs and the permit",
+      "paragraphs": [
+        "Massachusetts requires guards on decks above a set height, with baluster spacing tight enough that a child cannot slip through, and stairs with consistent rise and run plus a graspable handrail. Lighting on stairs is a small addition that prevents falls. The deck needs a building permit, and the inspector will look at the footings before they are filled. Town context is on our [Ashland service area page](/service-areas/ashland); we also build decks in [Framingham](/service-areas/framingham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How deep should deck footings be in Ashland?",
+      "answer": "Below the local frost depth set by the building department, on undisturbed soil. The inspector checks footing holes before concrete is placed."
+    },
+    {
+      "question": "Is composite decking worth it over pressure-treated wood?",
+      "answer": "For many owners, yes, because it does not need staining and resists rot. It costs more up front and needs closer joist spacing, so the framing must be designed for it."
+    },
+    {
+      "question": "Can a deck be built without attaching to the house?",
+      "answer": "Yes. A freestanding deck uses its own beam and posts near the house wall, which avoids the ledger connection and its leak risk."
+    }
+  ],
+  "sources": "NOAA 1991-2020; US Census ACS 2020-2024"
+}

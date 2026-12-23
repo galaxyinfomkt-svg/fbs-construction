@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Framingham, MA: second stories and bump-outs framed for a 40 psf ground snow load, load paths, Eversource service and tie-in details.",
+  "answer": "A home addition in Framingham is framed for a 40 psf ground snow load set by the state building code, and it usually needs a larger electrical service from Eversource. With a median home value of $627,300, many owners choose to add rooms to the house they have rather than buy a bigger one.",
+  "sections": [
+    {
+      "heading": "Carrying a second story to the footings",
+      "paragraphs": [
+        "The tenth edition of 780 CMR puts Framingham's ground snow load at 40 pounds per square foot. That number sizes the rafters or trusses of the new roof, but on a second-story addition it also travels downward: the new floor, walls and snow-loaded roof all bear on the existing first-floor walls, the girder in the basement and the footings under each column.",
+        "Before anyone draws rooms, have a few test openings cut in the ceiling to measure the existing joists, confirm that the upstairs bearing walls will land over the basement beam, and look at the pads under the lally columns that will pick up more weight. The drawings should trace that load path from ridge to footing. Finding a weak girder after the roof comes off is what wrecks a schedule."
+      ]
+    },
+    {
+      "heading": "Going out instead of up on a detached lot",
+      "paragraphs": [
+        "The Census counts 14,534 detached houses in Framingham, and on many of those lots a one-story rear or side addition is simpler than a new floor. Setbacks, lot coverage and any recorded easement decide how far the house can grow, so start with the plot plan rather than a sketch. A small bump-out can sit on piers; a family room or primary suite usually gets a full frost wall.",
+        "The joint between old and new is where additions show their quality. Look for ice-and-water membrane in the valley where the roofs meet, step flashing and a kickout wherever the new roof runs into a wall, and siding courses woven into the existing wall instead of butted against a vertical trim board."
+      ]
+    },
+    {
+      "heading": "Electrical service, heat and insulation",
+      "paragraphs": [
+        "New rooms often push an older panel past its capacity. Eversource serves Framingham for both electricity and gas, and a service upgrade involves a utility work order, a new meter socket and a wiring inspection, so it belongs near the top of the schedule. Heat for the new space is its own decision: extending a boiler loop, adding a ducted system or setting a ductless heat pump. Insulation depth, window ratings and the air-leakage test at the end all come from the energy-code path the drawings are based on."
+      ]
+    },
+    {
+      "heading": "Permits, supervision and a useful estimate",
+      "paragraphs": [
+        "In Massachusetts an addition is structural work that must run under a licensed Construction Supervisor; FBS holds CSL CS-117744 and HIC 179686. A clear estimate separates foundation, framing, roofing, windows, exterior finish, mechanical, electrical, insulation, drywall and trim, and it says who pulls each permit. The [second-story addition in Groton](/projects/second-story-addition-over-garage) shows that sequence on a house in Groton, from winter framing to finished bedrooms, closet and laundry.",
+        "The [home additions service page](/services/home-additions) lists the addition types FBS builds, and the [Framingham service area page](/service-areas/framingham) covers the city's housing stock and code background. FBS is about 35 minutes away in Whitinsville, and the estimate is written and free after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a one-story Framingham house take a second floor without new footings?",
+      "answer": "Often, but only after a check. The engineer looks at footing size, the basement girder and the first-floor walls. Reinforcing columns and the girder is common; replacing whole footings is less common."
+    },
+    {
+      "question": "Is building over the garage easier than adding a floor to the main house?",
+      "answer": "It avoids living through a roof tear-off, but garage walls and slab edges were rarely built to hold a room above. They need the same structural review as the house."
+    },
+    {
+      "question": "Who arranges the Eversource upgrade for an addition?",
+      "answer": "The electrician files with the utility and pulls the wiring permit, and the general contractor times it so the new panel is live before insulation and drywall. Ask for it as a separate line in the estimate."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; Census ACS 2020-2024; MassGIS"
+}

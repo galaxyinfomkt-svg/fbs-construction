@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Hudson, MA built for 35 psf of flat-roof snow and a 117 mph design wind: posts, footings, uplift ties and flashing at the house.",
+  "answer": "A roof over a Hudson deck has to carry the 35 psf flat-roof snow load in the state code and hold down against a 117 mph design wind on an open-sided frame. FBS Construction checks the posts and footings, ties the roof into the house and flashes that joint, with a free written estimate after a visit.",
+  "sections": [
+    {
+      "heading": "An open roof needs more holding down than a closed room",
+      "paragraphs": [
+        "780 CMR lists Hudson's design wind speed at 117 mph. Wind that gets under an open deck roof pushes up on it like a wing, and only the connections keep it in place. Each rafter needs a metal tie to the beam, each beam a post cap, and each post a base connector anchored to its footing. The attachment at the house carries uplift as well, which is why a roof hung on nails through the siding is the one that lifts in a hard storm.",
+        "Snow is the downward half. With a 35 psf flat-roof figure, a low-slope deck roof carries a real load through a wet February, and the rafters, beam and footings are sized to that, not to the deck boards below."
+      ]
+    },
+    {
+      "heading": "Picking the roof shape",
+      "paragraphs": [
+        "A shed roof hung below the existing eave is simplest when there is room for enough pitch under the gutter line. If the eave is low, the shed flattens out and needs a membrane instead of shingles. A gable with its own ridge looks like part of the house and sheds snow well, but its rafters meet the main roof in valleys or at a wall and need careful flashing. A hip roof reads as a porch and handles wind from every side.",
+        "Ask where the water goes. Runoff from the main roof often lands on the deck roof, so its gutter has to handle both and discharge away from the footings."
+      ]
+    },
+    {
+      "heading": "Keep the existing deck or start over",
+      "paragraphs": [
+        "Deck boards were never meant to sit under roof posts. When the deck is sound, new posts can often run beside it down to new footings, keeping the roof structure separate from the platform. When the deck is near the end of its life, rebuilding it along with the roof is usually simpler. Either way, the estimate should show where the posts land, how deep the footings go and whether the house wall will be opened to fasten the ledger.",
+        "Ceilings range from exposed rafters stained to match the deck to a vinyl or painted wood ceiling with lights and a fan wired in."
+      ]
+    },
+    {
+      "heading": "The service and a comparable job",
+      "paragraphs": [
+        "Details are on the [deck roofs service page](/services/deck-roofs). A documented covered deck is part of our [Groton whole-house exterior project](/projects/groton-siding-windows-deck-and-front-porch), with white railings under a new roof; there is no Hudson deck roof in our published work yet. For town information see the [Hudson service area page](/service-areas/hudson), and we also serve [Marlborough](/service-areas/marlborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof go over my Hudson deck without rebuilding the deck?",
+      "answer": "Often, if the roof gets its own posts and footings beside the platform. Setting roof posts on the existing deck boards or a small deck footing is the shortcut to avoid."
+    },
+    {
+      "question": "Shed, gable or hip roof over a deck?",
+      "answer": "Shed is simplest when the eave is high enough for pitch. Gable matches the house and sheds snow well. Hip handles wind from all sides and reads as a porch. The eave height and the second-floor windows usually decide it."
+    },
+    {
+      "question": "Does adding a roof to a deck need a permit?",
+      "answer": "Yes. A roof over a deck is a structure with footings and framing, so plans go to the building department and the footings and frame are inspected."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

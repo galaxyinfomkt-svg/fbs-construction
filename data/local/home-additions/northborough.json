@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Northborough, MA: second stories, over-garage suites and bump-outs framed for the town's 50 psf ground snow load.",
+  "answer": "A home addition in Northborough, MA is engineered around a 50 psf ground snow load, the figure 780 CMR assigns the town, and it has to tie cleanly into a house that was most likely framed in the 1970s, 1980s or 1990s. FBS Construction plans, permits and builds second stories, over-garage rooms, bump-outs and in-law suites here, 25 minutes from our Whitinsville office.",
+  "sections": [
+    {
+      "heading": "Framing a new roof for 50 psf",
+      "paragraphs": [
+        "The ground snow number drives almost every structural choice on an addition. It sets rafter or truss size, spacing, the header over a wide window wall and the connection at the ridge. The permit drawings should state the snow load used; if they quote a lower zone borrowed from a town closer to Boston, the roof is undersized for Northborough.",
+        "The trickiest spot is where a lower addition roof meets a taller existing wall. Snow slides off the main roof and drifts against that step, so the lower framing has to carry a drift load on top of the base load. Ice barrier membrane belongs in every new valley and along the eaves, and step flashing has to be woven behind the existing siding rather than caulked onto its face."
+      ]
+    },
+    {
+      "heading": "Up, out or over the garage",
+      "paragraphs": [
+        "Of Northborough's 6,108 homes, 4,566 are detached single-family houses, and the 1980s is the town's busiest building decade at 18%. Those houses usually have an attached garage with a low roof, which makes the space above it the most natural place to add bedrooms: the footprint already exists and the garage foundation can often be verified for the new floor.",
+        "A raised ranch going up a full story needs the lower-level walls and the footing checked, because the original builder never expected a third level of load. A bump-out at the back is the lighter option when a kitchen or bath only needs a few more feet. Our documented [second-story addition over a garage](/projects/second-story-addition-over-garage) in Groton shows the sequence from winter framing to finished bedrooms, a walk-in closet and a laundry room."
+      ]
+    },
+    {
+      "heading": "What decides feasibility before any drawing",
+      "paragraphs": [
+        "Three questions settle whether an addition is realistic. First, zoning: the town bylaw sets setbacks and lot coverage, and a corner lot can lose more room than expected. Second, wastewater: on a private septic system, state rules tie bedroom count to system design, so a new bedroom may require an upgrade. Third, mechanicals: the electrical panel, the heating plant and the ductwork all have to reach the new rooms, and a ducted or ductless heat pump is often simpler than extending an old boiler loop.",
+        "Ask for a site visit that answers all three before you pay for architectural plans. A free written estimate after that visit should separate foundation, framing, roofing, exterior and interior finishes so you can compare bids line by line."
+      ]
+    },
+    {
+      "heading": "Permits and the license on the job",
+      "paragraphs": [
+        "Structural work in Massachusetts has to be supervised by a licensed Construction Supervisor; ours is CS-117744, alongside Home Improvement Contractor registration 179686. You can read how we approach every type of addition on the [home additions service page](/services/home-additions), see the wider picture of local housing on the [Northborough service area page](/service-areas/northborough), or compare with nearby [Shrewsbury](/service-areas/shrewsbury). When you are ready, [request a visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Northborough raised ranch carry a full second story?",
+      "answer": "Often, but only after the lower-level walls, the girder and the footings are checked against the new load. Some need added posts, a larger beam or footing work before framing starts."
+    },
+    {
+      "question": "What happens where my new addition roof meets the old wall?",
+      "answer": "That joint collects drifting snow and running water. It needs framing sized for drift, ice barrier membrane and step flashing tucked behind the existing siding."
+    },
+    {
+      "question": "Is building over my garage easier than adding on at ground level?",
+      "answer": "Frequently, because there is no new foundation to pour. The garage walls and footing still have to be confirmed for a living floor above, and the garage ceiling needs fire separation."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; US Census ACS 2020-2024"
+}

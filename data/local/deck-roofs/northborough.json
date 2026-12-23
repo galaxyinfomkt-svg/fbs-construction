@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Northborough, MA: covered decks framed for 35 psf roof snow and 118 mph design wind, with footings checked before anything is quoted.",
+  "answer": "A deck roof in Northborough, MA is designed to a flat-roof snow load of 35 psf and a 118 mph design wind under 780 CMR, so the posts, beams and footings beneath it matter as much as the roof itself. FBS Construction builds roofs over new and existing decks and checks the existing frame first.",
+  "sections": [
+    {
+      "heading": "Two numbers on the drawing",
+      "paragraphs": [
+        "The state code table gives Northborough a 35 psf flat-roof snow load and a 118 mph design wind. Snow pushes down on the rafters, the beam and every post; wind pushes on the open roof from below and tries to lift it. A covered deck therefore needs rated connectors from rafter to beam, beam to post and post to footing, so the load path is continuous in both directions.",
+        "There is a third load people miss. When the deck roof sits under a taller house roof, snow that slides off the main roof lands on it. The designer should account for that extra weight where the two roofs overlap, or keep the deck roof clear of the drip line entirely."
+      ]
+    },
+    {
+      "heading": "Where an older deck fails the check",
+      "paragraphs": [
+        "Most existing decks were built to carry people, not a roof. The usual problems are footings too small or too shallow, slender posts, a beam spliced between supports and a ledger held to the house with nails or lag screws instead of through-bolts. Any one of those means new footings and heavier posts under the roof line, while the joists and decking can often stay.",
+        "If the deck is old enough that the framing is soft at the ledger or the stair stringers, it is usually smarter to rebuild the deck and roof together so the structure is right from the footings up."
+      ]
+    },
+    {
+      "heading": "Matching the roof to the house",
+      "paragraphs": [
+        "On a two-story garrison or colonial, a shed roof can tuck under the second-floor windows with a ledger and flashing behind the siding. On a one-story ranch or a split-level, there is rarely enough wall height for a shed roof with proper pitch, so a gable or hip roof that ties into the main roof works better, with a cricket or valley to carry water away. Shingles, trim and fascia should match the house so the roof reads as original.",
+        "Our documented [Groton exterior project](/projects/groton-siding-windows-deck-and-front-porch) included a new covered deck with white railings alongside new siding and windows, which shows how the roof, rails and house can be detailed as one piece."
+      ]
+    },
+    {
+      "heading": "Ceiling and next steps",
+      "paragraphs": [
+        "A finished underside in beadboard or vinyl soffit keeps out wasps and dust, and gives a place for recessed lights and a fan box. The roof needs a building permit, and its wiring an electrical permit. See the [deck roofs service page](/services/deck-roofs) for options, the [Northborough service area page](/service-areas/northborough) for the local overview, or our neighbors in [Westborough](/service-areas/westborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I know if my Northborough deck needs new footings for a roof?",
+      "answer": "Dig at one footing and measure its depth and width, then compare with what the roof posts will carry. Most decks need new or larger footings under the roof posts."
+    },
+    {
+      "question": "Will snow sliding off my main roof damage a deck roof?",
+      "answer": "It can if the lower roof was not designed for it. Size the framing for that extra weight, or set the deck roof where sliding snow does not reach it."
+    },
+    {
+      "question": "Can a covered deck have skylights?",
+      "answer": "Yes. Curb-mounted skylights in a shingled roof add light over the table while keeping rain off, and they flash much like skylights on the house."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

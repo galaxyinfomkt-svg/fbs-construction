@@ -1,0 +1,47 @@
+{
+  "meta": "Deck roofs in Framingham, MA: covered decks built for a 119 mph design wind and 35 psf roof snow, footings, uplift ties, ledgers and flashing.",
+  "answer": "A roof over a Framingham deck has to resist a 119 mph design wind and carry a 35 psf flat-roof snow load under the state building code. Those two figures set the post and footing sizes, the hardware between every member and whether the existing deck can carry a roof at all.",
+  "sections": [
+    {
+      "heading": "Uplift is the load people forget",
+      "paragraphs": [
+        "Most owners think about a roof pushing down. On an open covered deck, wind gets under the roof and pulls it up, and the 780 CMR design wind for Framingham is 119 mph. That is why rafters need metal ties to the beam, the beam needs a positive connection to each post, and each post needs a base anchored into concrete instead of sitting on a footing by gravity. Toenails alone do not resist uplift.",
+        "Where the roof meets the house, the rafters bear on a ledger or hang from a header tied into the wall framing. The fasteners for that ledger, and what they bite into, should be shown on the permit drawings."
+      ]
+    },
+    {
+      "heading": "Snow on a low-slope roof",
+      "paragraphs": [
+        "Covered decks often get a shallow shed roof to clear a second-floor window, and low slopes hold snow longer. The code's flat-roof snow figure for Framingham is 35 psf, and where a porch roof sits below a taller main roof, sliding and drifting snow piles up along the wall and adds more. The rafters, beam and posts are sized for that, which is why a covered deck usually needs bigger footings than the deck alone.",
+        "Below a certain pitch, asphalt shingles are not allowed by their makers, so a low roof may need a membrane such as EPDM or a modified bitumen, or standing-seam metal. Ask what slope the design has and what the roofing maker allows at that slope."
+      ]
+    },
+    {
+      "heading": "Tying into the house without leaks",
+      "paragraphs": [
+        "A gable roof can be framed into the house roof with valleys lined in ice-and-water membrane. A shed roof meets a wall and needs step flashing, a kickout where the roof edge ends against siding, and housewrap lapped over the top of the flashing. Siding has to come off along that line to do it properly; flashing sealed on top of siding is a leak waiting for spring."
+      ]
+    },
+    {
+      "heading": "A documented example and the estimate",
+      "paragraphs": [
+        "The [Groton exterior renovation](/projects/groton-siding-windows-deck-and-front-porch) included a new covered deck with white railings, built along with siding and window work on a house in Groton. A good estimate for a deck roof lists footings, posts, beam, connectors, rafters, sheathing, roofing, flashing, ceiling finish, gutters and any lighting or fan wiring. FBS works under CSL CS-117744 and HIC 179686 from Whitinsville, and the estimate is written and free after a visit. The [deck roofs service](/services/deck-roofs) shows the cover options, and the [Framingham service area page](/service-areas/framingham) covers the city."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the footings under my Framingham deck carry a new roof?",
+      "answer": "Often not as built. Deck footings are sized for foot traffic; a roof adds snow and uplift. Digging beside one shows its size, and new or larger footings under the roof posts are common."
+    },
+    {
+      "question": "Shingles or membrane on a low-pitch deck roof?",
+      "answer": "It depends on the slope. Shingles need a minimum pitch set by the maker; below it, a membrane or standing-seam metal is the right choice."
+    },
+    {
+      "question": "Does a covered deck need a building permit?",
+      "answer": "Yes. A roof over a deck is a structural addition to the house in Massachusetts, reviewed for snow, wind and footings before work begins."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

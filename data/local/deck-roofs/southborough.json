@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Southborough, MA: posts, beams and footings for a 40 psf ground snow load, uplift ties for 119 mph design wind and a leak-free tie-in.",
+  "answer": "A roof over a deck in Southborough has to resist two forces at once: a 40 psf ground snow load pressing down and a 119 mph design wind trying to lift an open structure off its posts. Most of the work is in the footings, the beam, the connectors and the way the new roof meets the house.",
+  "sections": [
+    {
+      "heading": "Why an open roof is a wind problem",
+      "paragraphs": [
+        "Under 780 CMR, Southborough's design wind speed is 119 mph. A deck roof has no walls, so wind gets under it and pushes up like a wing. That uplift has to travel from the rafters to the beam, from the beam to the posts and from the posts into the footings, with a metal connector at each joint: hurricane ties at the rafters, post caps at the beam, and post bases anchored into concrete.",
+        "Toenailed rafters and posts set on top of a pier with no anchor are the weak links to look for in older covered decks. The estimate should name the connectors, not just the lumber."
+      ]
+    },
+    {
+      "heading": "Snow and the footings under the posts",
+      "paragraphs": [
+        "The 40 psf ground snow figure becomes a roof load that the beam and posts carry down to a few points. Existing deck piers are often too small for that. Expect new footings at the roof posts, sized and dug below frost, even if the deck itself stays.",
+        "Watch the main roof above, too. If snow can slide off a steep house roof onto the new deck roof, the lower roof sees an extra impact and drift load, and the framing should account for it."
+      ]
+    },
+    {
+      "heading": "Tying into the house without a leak",
+      "paragraphs": [
+        "A shed roof that attaches to the house wall needs its ledger bolted to the framing, a strip of flashing tucked under the siding above it, and step flashing where the slope runs along the wall. A gable roof that ties into the main roof needs proper valleys and ice and water membrane at the joint.",
+        "Low slopes call for a membrane or standing-seam metal rather than shingles. Gutters on the low edge keep water off the deck boards and away from the footings."
+      ]
+    },
+    {
+      "heading": "Finishes under the roof",
+      "paragraphs": [
+        "A finished ceiling of beadboard or tongue-and-groove hides the framing and gives a place for recessed lights and a fan. Leave a vent gap at the top so moisture does not build up under the roof deck. FBS builds roofs over new and existing decks, described on the [deck roofs](/services/deck-roofs) page. For other services near you, see [Southborough](/service-areas/southborough) or neighboring [Northborough](/service-areas/northborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a roof over my existing Southborough deck?",
+      "answer": "Usually, but the roof posts typically need new footings dug below frost, and the ledger must be checked. Decks were rarely built to carry a roof."
+    },
+    {
+      "question": "What roofing works on a low-slope deck roof?",
+      "answer": "Shingles need a minimum pitch to shed water. For flatter roofs, use a membrane or standing-seam metal, with ice and water barrier at the house connection."
+    },
+    {
+      "question": "Does a deck roof need a permit?",
+      "answer": "Yes. It is new structure under the state code, so the town reviews the footings, framing and connections."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

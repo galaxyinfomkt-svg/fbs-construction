@@ -1,0 +1,48 @@
+{
+  "meta": "Sunrooms in Natick, MA: three-season or four-season, glazing, heat and foundations for a town with about 25 days a year that stay below freezing.",
+  "answer": "A Natick sunroom has to be designed for winter as much as summer: NOAA averages show about 25 days a year when the temperature never climbs above freezing, and frost nights range from 114 to 155 in a given year. FBS Construction builds three-season and four-season sunrooms with that range in mind, starting from how many months you expect to use the room.",
+  "sections": [
+    {
+      "heading": "Three-season or four-season: decide by the calendar",
+      "paragraphs": [
+        "A three-season room is really a glazed porch. Single-pane or basic double-pane windows, little insulation and no permanent heat keep construction simple, and the room is closed off from the house by an exterior-grade door. In Natick it is comfortable roughly from late spring to mid-fall, and on a sunny winter afternoon it may be warm for a few hours.",
+        "A four-season room is an addition with a lot of glass. It is insulated like the rest of the house, has its own heat source, is open to the adjacent room and falls under the same energy code as any conditioned space. That last part is where many sunroom plans change, since the glass area has to fit the code's limits or be offset elsewhere in the design."
+      ]
+    },
+    {
+      "heading": "The frost range and what sits under the room",
+      "paragraphs": [
+        "The spread between 114 and 155 frost nights a year tells you two things. First, the soil freezes and thaws many times, so a room on deck-style posts or shallow piers will heave unless the footings go below frost depth. Second, the cold spells are long enough that a slab or framed floor without insulation will feel cold underfoot even in a three-season room.",
+        "Common foundation choices are full-depth frost walls with an insulated crawlspace, helical piles with an insulated floor system, or building over an existing deck frame only after the deck footings and beam have been checked for the new load. The last option is tempting and is where problems start if the deck was never designed for walls and a roof."
+      ]
+    },
+    {
+      "heading": "Glass, shading and heat",
+      "paragraphs": [
+        "Low-e coated, argon-filled double glazing is the baseline for a four-season room. Orientation matters: a south-facing room collects winter sun, while a west-facing room overheats on summer afternoons and needs shades or overhangs. A ceiling with a solid insulated roof, rather than glass panels overhead, keeps the room usable on both ends of the year.",
+        "For heat, a ductless mini-split is the usual answer because it also cools. Extending a baseboard loop from an existing boiler works if the boiler has capacity."
+      ]
+    },
+    {
+      "heading": "A real example and the next step",
+      "paragraphs": [
+        "We have not published a Natick sunroom. Our documented [sun room rebuild in Pepperell](/projects/pepperell-sun-room-siding-and-windows) shows a tired deck-side room opened up and rebuilt with new sliders, windows, house wrap and siding. Details are on the [sunrooms service page](/services/sunrooms), and the rest of our work in town is on the [Natick page](/service-areas/natick). FBS Construction holds CSL CS-117744 and HIC 179686 and writes a free estimate after a visit; we also cover [Wayland](/service-areas/wayland)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I turn my Natick three-season room into a four-season room later?",
+      "answer": "Sometimes, but it often means new windows, insulation in walls, floor and roof, and a heat source. If you think you will want year-round use, building it that way from the start is simpler."
+    },
+    {
+      "question": "Does a sunroom need a building permit in Natick?",
+      "answer": "Yes. Any enclosed room attached to the house needs a permit, plans and inspections, and a four-season room also needs energy code documentation."
+    },
+    {
+      "question": "What heats a sunroom without overheating it in summer?",
+      "answer": "A ductless heat pump handles both. Pair it with low-e glass, shades on west windows and an insulated roof."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS 1991-2020; Mass. energy code"
+}

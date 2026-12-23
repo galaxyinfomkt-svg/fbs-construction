@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Southborough, MA: framing for drifting snow at a 35 psf flat-roof load, below-frost footings and clean tie-ins on 1980s and 1990s colonials.",
+  "answer": "Most home additions in Southborough are built onto colonials and contemporaries from the 1980s and 1990s: a family room off the kitchen, a primary suite, or a full floor over the attached garage. The new roof has to be framed for a 35 psf flat-roof snow load plus the drift that collects where it meets the taller house, and the footings go below frost.",
+  "sections": [
+    {
+      "heading": "Snow drift is the load that sizes the new roof",
+      "paragraphs": [
+        "Massachusetts code lists Southborough at 35 pounds per square foot of flat-roof snow, derived from its 40 psf ground figure. That number is only the starting point for an addition. When a one-story bump-out sits against a two-story wall, wind scours snow off the high roof and dumps it in a wedge on the low one, right where the two meet. The rafters, the ledger and the header over any new opening in the old wall all have to carry that wedge.",
+        "Ask to see the drift load written on the framing plan, with the rafter or engineered-lumber size it produced. The valley against the old wall is also where ice dams form first, so the plan should show how that corner drains."
+      ]
+    },
+    {
+      "heading": "Three ways to add room to a 1980s colonial",
+      "paragraphs": [
+        "A rear bump-out on a new foundation is the most common choice: a full basement that extends the existing one, a crawlspace, or frost walls on a slab, usually decided by what is already under the house and how the yard slopes.",
+        "Building over the attached garage uses a footprint that already exists. The garage walls and footings have to be checked for the second-floor weight, the ceiling needs a fire-rated separation, and the new floor has to line up with the hallway in the main house so nobody steps down into the new rooms. A documented FBS example of this layout is the Groton [second story over a garage](/projects/second-story-addition-over-garage).",
+        "A full second story on a ranch is the biggest step, and the existing walls and footings must be proven able to carry it before design goes far."
+      ]
+    },
+    {
+      "heading": "Septic, setbacks and the permit file",
+      "paragraphs": [
+        "If the house is on a private septic system, adding a bedroom triggers a Title 5 capacity check by the board of health, so count rooms carefully on the plan. Zoning setbacks and lot coverage decide how far a rear or side addition can reach; get the plot plan early instead of after the drawings are finished.",
+        "The building permit for structural work in Massachusetts is pulled by a licensed construction supervisor. FBS holds CS-117744 and HIC registration 179686, and every [home addition](/services/home-additions) starts with a site visit and a written estimate at no charge."
+      ]
+    },
+    {
+      "heading": "Making the new rooms read as part of the house",
+      "paragraphs": [
+        "The details that give an addition away are a mismatched roof pitch, a fascia that does not line up, and window heads at a different height from the rest of the facade. On a typical [Southborough](/service-areas/southborough) colonial, matching the existing eave line and the clapboard or vinyl reveal matters more than any single finish. Inside, plan how the heat reaches the new rooms: a new zone off the existing boiler, a ducted extension, or a ductless heat pump each changes the electrical and mechanical lines of the estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does my Southborough addition need bigger rafters than the main house has?",
+      "answer": "The original roof was designed for uniform snow. A lower addition roof against a taller wall collects drifted snow on top of the 35 psf base load, so its framing near the house is usually heavier."
+    },
+    {
+      "question": "Can I build a room over my attached garage without a new foundation?",
+      "answer": "Often, if the existing garage footings and walls can carry the extra floor. An engineer or the framing plan should confirm that before design, and the garage ceiling needs fire separation from the living space."
+    },
+    {
+      "question": "Does adding a bedroom affect my septic system?",
+      "answer": "On a private system, yes. Bedroom count sets the required septic capacity under state rules, so get the board of health involved before the plans are final."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; US Census ACS 2020-2024"
+}

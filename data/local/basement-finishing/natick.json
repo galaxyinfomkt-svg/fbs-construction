@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Natick, MA: working around oil tanks and boilers, moisture control, egress for bedrooms and insulation of foundation walls.",
+  "answer": "In Natick, 3,465 occupied homes heat with fuel oil, 23% of the town by the Census estimate, and in most of them the tank and boiler sit in the basement you want to finish. FBS Construction plans basement finishing around that equipment first, then deals with moisture, insulation and egress.",
+  "sections": [
+    {
+      "heading": "Planning around the oil tank and boiler",
+      "paragraphs": [
+        "An oil tank is a large steel box with a fill pipe and vent through the foundation, a supply line to the burner and clearance rules around it. You cannot frame a closet tight against it or bury the fuel line in a new slab without protection. Older tanks also deserve inspection before you build a room next to them; replacing a corroded tank after the drywall is up is painful.",
+        "Many owners use the project to decide the heating future. If a heat pump is coming within a few years, the oil system may leave and free up space, which changes the floor plan. If it stays, the boiler room needs combustion air, service access and a fire-rated door where the code calls for one. Settle this before framing."
+      ]
+    },
+    {
+      "heading": "Moisture before drywall",
+      "paragraphs": [
+        "Basements in older Natick houses have poured concrete, block or fieldstone walls, and each handles water differently. Look for efflorescence, a musty smell, water marks after a heavy rain and a working sump if one exists. Fix grading, gutters and downspout extensions outside first; inside, add a sump or interior drain only if the walls actually take water.",
+        "For walls, rigid foam glued directly to the concrete, seams taped, then a stud wall in front, keeps warm indoor air off the cold surface where it would condense. Avoid fiberglass with a plastic sheet against the foundation; it traps moisture. On the floor, a dimpled membrane or insulated subfloor panel under the finish floor helps."
+      ]
+    },
+    {
+      "heading": "Bedrooms, ceilings and code",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape opening, either an egress window with a well or a door to grade, plus smoke and carbon monoxide alarms. Ceiling height is checked at inspection, so measure under ducts, beams and drain pipes before promising a room. Soffits can box in ducts, but plan them so they do not split the ceiling in awkward places.",
+        "Propane appliances are in 613 Natick homes, and some of those have a water heater or dryer in the basement too. Any fuel-burning equipment in a finished space needs its venting and clearances confirmed."
+      ]
+    },
+    {
+      "heading": "Hiring for the job",
+      "paragraphs": [
+        "FBS Construction has worked out of Whitinsville since 2010 under CSL CS-117744 and HIC 179686, and we write the estimate after seeing the basement in person. The scope we offer is on our [basement finishing page](/services/basement-finishing). For other Natick work, start at [our Natick page](/service-areas/natick), or see [Sherborn](/service-areas/sherborn)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a basement around an oil tank in Natick?",
+      "answer": "Yes, with clearances kept, the fill and vent left accessible and the tank inspected first. Many owners wall the tank and boiler into a utility room with a door."
+    },
+    {
+      "question": "Should I seal the basement floor before finishing?",
+      "answer": "Seal cracks and test for moisture first. If the slab stays dry, an insulated subfloor or membrane under the finish floor is usually enough."
+    },
+    {
+      "question": "Is a basement bedroom legal without a window?",
+      "answer": "No. A sleeping room needs an emergency escape opening, which means an egress window or a direct exterior door."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); 780 CMR"
+}

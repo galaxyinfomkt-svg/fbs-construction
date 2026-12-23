@@ -1,0 +1,47 @@
+{
+  "meta": "Deck roofs in Holliston, MA: covered decks framed for a 120 mph design wind and 35 psf roof snow, flashed where they meet the house.",
+  "answer": "A roof over a Holliston deck has to resist uplift as well as carry snow: the state code sets a 120 mph design wind and a 35 psf flat-roof snow load for the town, which sits about 26 miles inland. FBS Construction builds covered decks on new or existing frames and checks posts and footings before quoting, with a free written estimate.",
+  "sections": [
+    {
+      "heading": "Uplift is the load people forget",
+      "paragraphs": [
+        "A deck roof is open underneath, so wind gets below it the way it gets under a wing. That pressure tries to lift rafters off beams and beams off posts. Proper connections use rated hurricane ties at each rafter, post caps and bases that lock beam to post and post to footing, and footings heavy or anchored enough to resist pull. On an existing deck, a post resting on a concrete pier with a toenail does not meet that.",
+        "Snow pushes the other way. A low-slope roof is designed for the 35 psf figure plus any drift or slide-off from the main roof above, which can be substantial under a long eave."
+      ]
+    },
+    {
+      "heading": "Where the new roof joins the house",
+      "paragraphs": [
+        "Most leaks on covered decks start at the tie-in. A shed roof hung on the wall needs a ledger bolted to the rim or wall framing, with siding removed so flashing can lap behind it. Tying into the existing roof instead means opening shingles and weaving a new valley, or building a cricket over the old roof. Either way, the estimate should describe the flashing as carefully as the framing.",
+        "Pitch affects the finish. Below a certain slope shingles are not permitted and a membrane roof is used; matching the house shingles usually needs a steeper pitch, which needs height under the second-floor windows."
+      ]
+    },
+    {
+      "heading": "A documented covered deck",
+      "paragraphs": [
+        "In Groton, FBS built a new covered deck with white railings as part of a whole-house exterior job, after the old deck came out. Photos are in the [Groton exterior project](/projects/groton-siding-windows-deck-and-front-porch). There is no Holliston deck roof in the gallery yet. That job shows a sequence that tends to work: decide on the roof before rebuilding the deck, so the footings are sized once."
+      ]
+    },
+    {
+      "heading": "Ceiling, light and next steps",
+      "paragraphs": [
+        "A finished ceiling hides framing and gives a place for a fan and lights, with wiring run before the boards go up. Options and photos are on the [deck roofs service page](/services/deck-roofs), and the town's code and climate figures are gathered on the [Holliston service area](/service-areas/holliston) page. FBS also covers decks in [Milford](/service-areas/milford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Holliston deck take a roof?",
+      "answer": "Often, if the footings and beam can carry the new posts and the roof's snow and wind loads. If not, the frame is reinforced or rebuilt first."
+    },
+    {
+      "question": "Will a covered deck darken the kitchen?",
+      "answer": "It can. A higher pitch, skylights or a roof that stops short of the windows keeps more daylight inside."
+    },
+    {
+      "question": "Is a permit needed to roof a deck?",
+      "answer": "Yes. A roof is a structural change and goes through the building department with drawings that show footings and connections."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

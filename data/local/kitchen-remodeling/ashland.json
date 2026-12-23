@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Ashland, MA: gas, propane or induction decisions, condo kitchens in larger buildings, and layouts planned before cabinets.",
+  "answer": "Kitchen remodeling in Ashland starts with a fuel decision: most homes here are on Eversource gas, a few hundred run on propane, and induction is a growing third option. FBS Construction plans the layout first, then coordinates plumbing, gas and electrical for Ashland kitchens, from cabinet replacements in the same footprint to full gut renovations.",
+  "sections": [
+    {
+      "heading": "Gas line, propane tank or induction",
+      "paragraphs": [
+        "Natural gas in Ashland comes from Eversource (NSTAR Gas), and the Census counts 313 occupied homes heated with bottled gas, which usually means a propane tank outside. If you plan to move the range, the fuel matters. Extending a natural gas line requires a licensed gas fitter and a separate gas permit. Propane needs the same, plus clearances from the tank. Switching to induction needs neither, but it may call for a heavier circuit and possibly a panel upgrade with Eversource on the electric side.",
+        "Decide this before cabinets are ordered, because it sets where the range sits, how the hood vents and whether the electrician has to touch the main panel. The [kitchen remodeling service page](/services/kitchen-remodeling) describes the full scope we coordinate."
+      ]
+    },
+    {
+      "heading": "Ventilation that leaves the building",
+      "paragraphs": [
+        "A recirculating hood only filters grease. For a gas range, specify a hood ducted outdoors, sized to the cooktop, with the shortest run and fewest elbows the layout allows. Large hoods can pull enough air to need makeup air under the state mechanical rules, which is worth asking about before falling for a commercial-style unit. In a tight house built to recent energy codes, this detail is easy to miss and expensive to fix after the ceiling is closed."
+      ]
+    },
+    {
+      "heading": "Kitchens in condominium buildings",
+      "paragraphs": [
+        "Ashland has 1,331 homes in buildings of five or more units, which makes condo kitchens a real share of the work. Those projects follow different rules than a detached house. Check the master deed for what you own: often it is the finishes and fixtures, while the pipes inside the walls and the shared vent stacks belong to the association. Expect a work-hours window, protection for common hallways, and in many buildings an acoustic underlayment requirement if you replace flooring above another unit. Get the management company's written sign-off and the contractor's certificate on file before demolition."
+      ]
+    },
+    {
+      "heading": "Layout questions worth settling early",
+      "paragraphs": [
+        "Measure what you actually do in the room before choosing a style. How many people cook at once? Where does the grocery bag land? Where do children do homework? An island looks good in a drawing but needs clearance on every side to work, and in a smaller colonial kitchen a peninsula often fits better. If a wall comes down to join the kitchen and family room, it is a structural change handled with a beam and an inspection.",
+        "A good estimate lists cabinets, counters, appliance installation, electrical, plumbing, gas work, drywall, flooring and paint as separate lines, so you can compare bids fairly. Town context is on the [Ashland service area page](/service-areas/ashland); we also work in [Sherborn](/service-areas/sherborn)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I switch my Ashland kitchen from gas to induction?",
+      "answer": "Yes. The work is mostly electrical: a dedicated circuit for the cooktop or range and, in some older homes, a panel or service upgrade arranged with Eversource. The old gas line is capped by a licensed fitter."
+    },
+    {
+      "question": "Who approves a kitchen remodel in an Ashland condo?",
+      "answer": "The association or its management company, under the rules in the master deed. Their approval usually comes first, then the town permits for electrical, plumbing and any gas work."
+    },
+    {
+      "question": "Does a ducted range hood need a permit?",
+      "answer": "Cutting a new exterior vent and wiring the hood are typically covered under the building and electrical permits for the remodel. Large hoods may also trigger a makeup air requirement."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MassGIS utility layers"
+}

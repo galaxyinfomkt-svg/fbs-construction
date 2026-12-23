@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Hopkinton, MA: water management for 49 inches of yearly precipitation, oil tanks and boilers, ceiling height and egress.",
+  "answer": "FBS Construction finishes basements in Hopkinton, MA into family rooms, offices, gyms and guest rooms. The town averages about 49 inches of precipitation a year, so a basement plan here starts with where rain and snowmelt go before a single wall is framed.",
+  "sections": [
+    {
+      "heading": "Rain and snowmelt come first",
+      "paragraphs": [
+        "NOAA normals for 1991-2020 show roughly 49 inches of precipitation at the town center, spread across rain and a winter of snow that melts into saturated spring soil. A basement can look dry in August and show damp corners in April. Walk it after a thaw or a long rain before planning finishes.",
+        "The outside comes before the inside. Grade soil away from the foundation, extend downspouts, and clear window wells. Inside, check whether the house has a perimeter drain and sump, and whether the pump has a working discharge and backup. The wall system should tolerate a little moisture: rigid foam board glued directly to concrete, taped at seams, with framing inside it and no plastic sheeting behind drywall to trap vapor."
+      ]
+    },
+    {
+      "heading": "Working around the oil tank and boiler",
+      "paragraphs": [
+        "Fuel oil still heats 2,166 occupied homes in Hopkinton, according to the ACS, and in most of them the tank sits in the basement next to the boiler. Finishing around that equipment takes planning. The tank needs clear access for inspection and replacement, the fill and vent pipes must stay unobstructed, and a boiler needs enough combustion air once it is enclosed in a mechanical room.",
+        "Many owners use the finish project as a reason to relocate or replace an aging tank, or to plan for a future heat pump. Either way, the mechanical room should have a door wide enough to move a tank or boiler in and out."
+      ]
+    },
+    {
+      "heading": "Ceilings, ducts and the height you have",
+      "paragraphs": [
+        "Measure from the slab to the bottom of the main beam and the supply trunk, not to the joists. Those are the low points, and they decide whether the ceiling is drywall wrapped around soffits or a drop ceiling that keeps pipes and valves accessible. Moving a trunk duct can recover height but adds cost.",
+        "Flooring below grade should handle occasional moisture: luxury vinyl plank, tile, or carpet tile over a dimpled underlayment, never solid hardwood on bare concrete."
+      ]
+    },
+    {
+      "heading": "Bedrooms and the way out",
+      "paragraphs": [
+        "A sleeping room in a basement needs an emergency escape opening under the Massachusetts building code, which usually means cutting the foundation for a larger window with a dug well. Plan it early, since the opening and well are exterior work that is easier to dig before frost.",
+        "Read about our [basement finishing service](/services/basement-finishing), browse our work around [Hopkinton](/service-areas/hopkinton), or [ask for an estimate](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a Hopkinton basement need a dehumidifier after finishing?",
+      "answer": "Most do in summer. A finished basement should have a dehumidifier with a hose to a drain or the sump, or a dedicated dehumidifying system tied into the ductwork."
+    },
+    {
+      "question": "Can a finished basement wall go right against the concrete?",
+      "answer": "Not with bare studs and fiberglass. Put rigid foam against the concrete first, then frame inside it. That keeps the cold, damp surface away from wood and drywall."
+    },
+    {
+      "question": "Should the oil tank be moved before finishing?",
+      "answer": "Not required, but worth considering if the tank is old or sits where the room layout wants to go. Moving or replacing it afterward through a finished space is much harder."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS 1991-2020; ACS 2020-2024 (B25040)"
+}

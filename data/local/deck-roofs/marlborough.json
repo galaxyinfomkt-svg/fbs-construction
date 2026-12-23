@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Marlborough, MA: low-slope roofs sized for 35 psf snow, drifts off the house roof, ledger flashing and a Groton covered deck example.",
+  "answer": "A roof over a Marlborough deck is usually a low-slope shed roof, and 780 CMR puts the flat-roof snow load in the city at 35 psf. That figure, plus the snow that slides or drifts off the main roof above, decides the rafter size, the beam and how many posts the new roof needs.",
+  "sections": [
+    {
+      "heading": "Snow load on a low-slope deck roof",
+      "paragraphs": [
+        "Shed roofs over decks are often pitched low so they fit under the second-floor windows. A low pitch holds snow rather than shedding it, so the roof is designed for the full 35 psf flat-roof figure. When the deck roof sits below a taller main roof, snow sliding off the upper roof adds weight along the edge closest to the house. Ask whether the design accounts for that extra load near the wall, and whether the beam and posts were sized from span tables or an engineer.",
+        "Low slopes also change the roofing. Standard shingles need a minimum pitch to shed water; below that, a membrane roof is the right choice. Match the roofing to the pitch you choose, not to the color of the main roof."
+      ]
+    },
+    {
+      "heading": "Where the roof meets the house",
+      "paragraphs": [
+        "Leaks on covered decks start at the house wall. If the new roof ties under an existing eave, the old roof edge and gutter have to be dealt with. If it attaches to the wall below a window, the siding comes off, a ledger is bolted to the framing, and step flashing and counter-flashing are woven into the weather barrier. Caulk alone does not hold up. The estimate should show which method is planned and what siding work comes with it."
+      ]
+    },
+    {
+      "heading": "Posts, footings and the existing deck",
+      "paragraphs": [
+        "Roof posts carry snow load straight down, so they need footings sized for it. Deck footings often are not. If the roof is going over an existing deck, the inspector will want to see the footings under the new posts, and new ones are often poured beside the old. Check that the deck ledger is bolted and flashed, since a roof adds wind and snow on top of the deck load. A building permit is required for the roof.",
+        "Decide on the ceiling before framing. Exposed rafters are simplest; a finished ceiling of beadboard or vented soffit material hides wiring for a fan and lights and needs ventilation so moisture does not collect."
+      ]
+    },
+    {
+      "heading": "A covered deck we documented",
+      "paragraphs": [
+        "No Marlborough deck roof is published yet. Our [Groton exterior job](/projects/groton-siding-windows-deck-and-front-porch) includes a new covered deck with white railings, built along with new siding, windows and a front portico.",
+        "Details on roof options are on the [deck roofs page](/services/deck-roofs), and housing information is on our [Marlborough page](/service-areas/marlborough). FBS Construction (CSL CS-117744, HIC 179686) gives a written estimate at no charge after a site visit, and also serves [Northborough](/service-areas/northborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What snow load does a deck roof in Marlborough have to carry?",
+      "answer": "The state code lists 35 psf for flat roofs in the city, and low-slope deck roofs are designed for at least that, plus any snow that slides or drifts off a higher roof."
+    },
+    {
+      "question": "Can shingles be used on a low deck roof?",
+      "answer": "Only above the minimum slope the shingle maker lists. Flatter roofs need a membrane, which also handles snow melt better."
+    },
+    {
+      "question": "Should the deck roof tie into my existing roof or the wall?",
+      "answer": "It depends on the height of the eave and the windows above the deck. Either works if it is flashed correctly; the choice affects pitch, roofing and siding work."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

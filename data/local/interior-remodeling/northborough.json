@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Northborough, MA: open floor plans, beamed walls and whole-floor renovations in homes where 49% predate 1980.",
+  "answer": "Interior remodeling in Northborough, MA usually means reworking a layout from the 1960s, 1970s or 1980s: removing a wall between kitchen and living room, opening a split-level stair, or taking a floor back to the studs. Census data shows 49% of the town's homes were built before 1980, so testing for lead paint and old materials comes before demolition.",
+  "sections": [
+    {
+      "heading": "Older finishes come out carefully",
+      "paragraphs": [
+        "With nearly half the housing stock older than 1980 and the typical Northborough home built in 1980 itself, many interiors still carry original painted trim, textured ceilings, vinyl floor tile and duct or pipe wrap. Painted surfaces in homes of that age are presumed to contain lead until tested, and federal renovation rules require lead-safe containment and cleanup when they are disturbed. Ceiling texture, old floor tile and its adhesive can contain asbestos, which has to be sampled before anyone sands, scrapes or tears it out.",
+        "In the 27% of homes built before 1960, walls are often plaster on wood or rock lath rather than drywall. Plaster can be patched and kept, or removed in full when wiring and insulation need replacing anyway. Deciding that room by room keeps the dust and the budget under control."
+      ]
+    },
+    {
+      "heading": "Which walls can actually come out",
+      "paragraphs": [
+        "Houses from the 1960s and 1970s, which make up 9% and 14% of the town, are usually stick-framed: ceiling joists lap over a central bearing wall, and that wall is the one people want gone. It can be removed, but the load has to move to a new beam, either flush in the ceiling for a clean look or dropped below it when joist depth will not allow flush framing. The beam ends need posts that carry the weight continuously down to the foundation, sometimes with a new footing in the basement.",
+        "Many 1980s homes use roof trusses, which can leave interior partitions non-bearing. That is a common reason a wall turns out to be easier to remove than expected, but it has to be confirmed in the attic, not assumed. A split-level adds its own puzzle: the half-walls along the stair often hide a beam or support the upper floor."
+      ]
+    },
+    {
+      "heading": "A house that stays lived in",
+      "paragraphs": [
+        "Most interior projects happen while the family is home. Plastic dust walls with zippered doors, sealed supply and return grilles, floor protection on the path to the exit and a daily cleanup keep the rest of the house usable. In winter, with windows shut, containment matters even more, and it is also the season when interior work keeps moving after exterior jobs pause.",
+        "Ask how the plan handles the kitchen during a first-floor remodel. A temporary sink and counter in another room makes a long project far easier to live with."
+      ]
+    },
+    {
+      "heading": "Reading an interior estimate",
+      "paragraphs": [
+        "A useful estimate lists demolition, structural work, electrical, plumbing, drywall, trim and flooring separately, and names any testing. Structural changes are permitted and inspected; the [interior remodeling service page](/services/interior-remodeling) explains the full scope we handle. For more on local housing types see the [Northborough service area page](/service-areas/northborough), and if you are just over the line, our [Marlborough page](/service-areas/marlborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I tell if a wall in my Northborough house is load-bearing?",
+      "answer": "Look at what sits above and below it. Joists lapping over the wall, a beam or post in the basement directly underneath, or a wall running down the middle of the house all point to bearing. An attic and basement inspection confirms it."
+    },
+    {
+      "question": "Do I need lead or asbestos testing before an interior remodel?",
+      "answer": "For homes built before 1980, plan on lead-safe work for painted surfaces and sampling of ceiling texture, old floor tile and pipe insulation before they are disturbed."
+    },
+    {
+      "question": "Can I stay home during a whole-floor renovation?",
+      "answer": "Usually, if the work zone is sealed with dust walls and the kitchen or one bath stays usable. A full gut of the only bathroom is the case where many families stay elsewhere for part of the job."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024"
+}

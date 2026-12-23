@@ -1,0 +1,47 @@
+{
+  "meta": "Screen porches in Framingham, MA: roofs and gutters for about 48 inches of yearly precipitation, deck conversions, screen systems and floors.",
+  "answer": "Framingham gets about 48 inches of precipitation in an average year, so a screened porch here is mostly a roof and drainage project with screens around it. The gutters, the flashing where the porch meets the house and a floor that tolerates blowing rain decide how long it lasts.",
+  "sections": [
+    {
+      "heading": "Start with the roof and where the water goes",
+      "paragraphs": [
+        "NOAA's normals for the town center show roughly 48 inches of rain and melted snow a year. A porch roof collects all of it and drops it in one place, often right beside the house foundation or onto a walkway. Size the gutters and downspouts to the roof area, carry the water away from the footings, and avoid dumping it on the stairs where it freezes in winter.",
+        "A gable roof matched to the house sheds water and snow well and gives room for a vaulted ceiling. A shed roof is simpler where a second-floor window limits height, but at low pitch it may need a membrane rather than shingles. Either way, the line where the porch roof meets the wall needs step flashing, a kickout at the bottom and housewrap lapped over the flashing above."
+      ]
+    },
+    {
+      "heading": "Turning an existing deck into a porch",
+      "paragraphs": [
+        "Many screened porches start as a deck that gets a roof. That changes the loads completely: the posts and footings now carry roof weight and snow, and the ledger takes more than foot traffic. Dig beside a footing to see its size and depth, check the beam and its connection to the posts, and look at how the ledger is fastened and flashed. Decking that is near the end of its life should be replaced during the conversion, since the roof makes later work harder."
+      ]
+    },
+    {
+      "heading": "Screens, doors and the floor",
+      "paragraphs": [
+        "Screens go on in framed panels or in a track system that holds a spline-mounted screen and lets you replace a torn section without pulling trim. Heavier pet-resistant mesh suits a door or low panel, and a kick rail at the bottom keeps furniture from pushing through. Use a screen door with a closer and a sturdy frame, because it gets more use than any door in the house.",
+        "Rain blows in through screens, so the floor has to handle being wet: composite or properly spaced wood decking that drains, or a tongue-and-groove porch floor with a slight slope away from the house. Under the floor, insect screen across the joists keeps bugs from coming up through the gaps."
+      ]
+    },
+    {
+      "heading": "Planning the porch",
+      "paragraphs": [
+        "Put ceiling boxes for a fan and lights in during framing, and add an outdoor-rated outlet or two. A screened porch is unheated space, so no insulation is needed, but the door into the house still needs flashing and a proper sill. FBS works under CSL CS-117744 and HIC 179686, and the estimate is written and free after a visit. See the [screen porches service](/services/screen-porches) for porch options and the [Framingham service area page](/service-areas/framingham) for local background. FBS also serves [Sudbury](/service-areas/sudbury)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Framingham deck simply be roofed and screened?",
+      "answer": "Only if the footings, posts, beam and ledger can carry the roof and snow. Many older decks need larger footings or new posts first, which is checked before design."
+    },
+    {
+      "question": "Which floor survives a screened porch that gets wet?",
+      "answer": "Composite or spaced wood decking that drains, or a sloped tongue-and-groove porch floor that is primed on all sides. Solid flooring meant for indoors does not belong there."
+    },
+    {
+      "question": "Should screens come down for the winter?",
+      "answer": "Most modern screen systems stay up all year. Snow can load lower panels, so brushing it away after a storm and checking the spline in spring is usually enough."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS, PRISM 1991-2020"
+}

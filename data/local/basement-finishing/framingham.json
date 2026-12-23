@@ -1,0 +1,47 @@
+{
+  "meta": "Basement finishing in Framingham, MA homes with oil heat: tank and boiler clearances, rim joist insulation, headroom, CO alarms and egress.",
+  "answer": "About one in five Framingham homes (21%) still heats with oil, and in most of them the tank, boiler and flue sit in the basement you want to finish. Planning a utility room around that equipment, with service access and combustion air kept, comes before any flooring choice.",
+  "sections": [
+    {
+      "heading": "Planning around the oil tank and boiler",
+      "paragraphs": [
+        "The Census counts 5,678 Framingham homes heated with fuel oil. Before framing, look hard at the tank: its age, rust at the seams and legs, weeping at the filter and the condition of the fill and vent pipes outside. Replacing a tired tank is simple in an open basement and miserable once walls and finished floors surround it. If a switch to gas or a heat pump is likely in the next few years, doing it first can free up a whole corner of the floor plan. Removing a tank is permitted through the local fire department.",
+        "A boiler or furnace boxed into a tight closet can starve for combustion air and becomes hard to service. Give the utility room a door wide enough to swap equipment, louvers or a ducted air supply, clear space in front of the burner, and access to the chimney cleanout."
+      ]
+    },
+    {
+      "heading": "Cold sills, rim joists and frozen pipes",
+      "paragraphs": [
+        "NOAA normals show about 4 nights a year at or below zero in Framingham. Those are the nights when water lines running along the sill or near a bulkhead freeze. The rim joist is usually the leakiest part of a basement, so seal and insulate it with spray foam or fitted rigid board sealed at the edges before stud walls go up, and keep plumbing on the warm side of that insulation.",
+        "Do not bury shutoff valves, cleanouts or junction boxes behind drywall. Plan access panels where they will be needed, and keep the main water shutoff and the oil burner's emergency switch easy to reach."
+      ]
+    },
+    {
+      "heading": "Beams, ducts and the ceiling",
+      "paragraphs": [
+        "Steel or built-up girders and the main duct trunk usually set the finished ceiling height. Boxing them into soffits keeps the rest of the ceiling as high as possible. A drywall ceiling looks finished and helps with fire separation and sound; a suspended ceiling keeps valves and wiring reachable. Many owners use drywall in the main room and an access panel scheme near the mechanicals. Habitable rooms below grade have minimum ceiling heights in the code, so measure under the lowest beam before planning a bedroom."
+      ]
+    },
+    {
+      "heading": "Alarms, egress and the estimate",
+      "paragraphs": [
+        "With fuel-burning equipment in the house, Massachusetts requires working carbon monoxide alarms, and a finished level needs its own smoke and CO protection tied into the rest of the house. A room meant for sleeping also needs an egress window or door. The estimate should show the tank and boiler plan, rim joist insulation, framing, electrical, heat for the new space, ceiling type, flooring rated for below grade and permits under CSL CS-117744. See the [basement finishing service](/services/basement-finishing) and the [Framingham service area page](/service-areas/framingham). FBS also serves [Ashland](/service-areas/ashland) and [Holliston](/service-areas/holliston), and the written estimate is free after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should the oil tank come out before a Framingham basement is finished?",
+      "answer": "Not always, but an old or corroded tank should be replaced first, and if you plan to convert the heating system soon, converting before finishing is far easier."
+    },
+    {
+      "question": "Can the boiler go behind a regular closet door?",
+      "answer": "Only if the space still gives enough combustion air and service clearance. Louvered doors or a ducted air supply are typical, and the equipment maker's clearances apply."
+    },
+    {
+      "question": "Where should the CO alarms go in a finished basement?",
+      "answer": "Each level of the home needs one, and placement near the sleeping areas matters. Interconnected smoke and CO alarms are the usual approach in a renovated basement."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25040); NOAA 1991-2020"
+}

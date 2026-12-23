@@ -1,0 +1,48 @@
+{
+  "meta": "Sunrooms in Hudson, MA: three-season or four-season, glass and heat chosen for a town with 137 frost nights a year, built on real footings.",
+  "answer": "A Hudson sunroom is either a three-season room closed off in winter or a four-season room insulated and heated like the rest of the house, and that choice comes before anything else. FBS Construction builds both on proper footings tied into the house, with a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Three-season or four-season for this climate",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals give Hudson 137 frost nights a year, with single years ranging from 115 to 156. A three-season room with basic insulated glass is pleasant from spring through fall and simply shut off in winter. A four-season room needs an insulated floor, walls and roof, high-performance glazing and its own heat; for code purposes it is part of the house and follows the same energy rules as an addition.",
+        "A simple test helps. If you want to sit in it with coffee on a January morning, plan the four-season room. If spring and autumn evenings are the goal, a three-season room needs lighter structure and glass and avoids heating a glass box through the coldest months."
+      ]
+    },
+    {
+      "heading": "Heating the room without straining the house",
+      "paragraphs": [
+        "Electricity is the main heat in 1,811 Hudson homes, 22% of the census count, and many owners with gas heat still pick a ductless heat pump for a sunroom, since stretching a hot-water loop or a duct run into a room of glass is awkward. The unit needs its own circuit, and in Hudson the service and meter side goes through Hudson Light and Power rather than a regional utility. Electric baseboard is simpler to install but works hard in a room that loses heat through the glass.",
+        "Condensation is the winter test. Humid air from the house meets cold glass and frames, so choose units with warm-edge spacers, keep the room on the same heating schedule as the house, and avoid a door that lets the room cool far below the rest."
+      ]
+    },
+    {
+      "heading": "Footings and the connection to the house",
+      "paragraphs": [
+        "A sunroom set on an old deck frame rarely ends well. Deck footings were sized for people and furniture, not walls, glass and a roof under snow. A sound build uses frost-depth footings or a full foundation wall, a floor system framed like the house, and a roof tied into the existing structure with flashing at the wall line. The estimate should name the footing type and depth and show how the new roof meets the old.",
+        "Our nearest documented example is a [sun room rebuilt in Pepperell](/projects/pepperell-sun-room-siding-and-windows) with new sliding doors, windows, house wrap and siding. We have not published a Hudson sunroom yet."
+      ]
+    },
+    {
+      "heading": "Learn more",
+      "paragraphs": [
+        "Room types and materials are on the [sunrooms service page](/services/sunrooms), and the [Hudson service area page](/service-areas/hudson) covers local housing and utilities. We also build in [Bolton](/service-areas/bolton) and [Berlin](/service-areas/berlin)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a sunroom go on top of my existing Hudson deck?",
+      "answer": "Rarely without rebuilding what holds it up. Deck posts and footings are usually too small and too shallow for walls and a roof. The boards can sometimes be reused; the structure under them generally cannot."
+    },
+    {
+      "question": "Will a four-season sunroom fog up in winter?",
+      "answer": "It can if the glass is basic or the room runs cooler than the house. Good insulated glass, heat on the house schedule and some air movement keep the panes clear."
+    },
+    {
+      "question": "Does a sunroom need a building permit in Hudson?",
+      "answer": "Yes. It is a structural addition with a foundation and roof, so plans go to the building department and the work is inspected in stages."
+    }
+  ],
+  "sources": "NOAA 1991-2020; ACS 2020-2024 (B25040); MassGIS"
+}

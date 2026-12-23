@@ -1,0 +1,48 @@
+{
+  "meta": "Window replacement in Southborough, MA: what to check on pre-1980 sash and 1980s units, DP and U-factor ratings, and how the opening gets flashed.",
+  "answer": "Nearly half of Southborough's homes, 49%, were built before 1980, and most of the rest went up in the 1980s and 1990s with windows that are now well past their seals. Replacing them well comes down to picking the right unit ratings for this climate and treating each rough opening as a water problem, not just a glass swap.",
+  "sections": [
+    {
+      "heading": "Two generations of worn-out windows",
+      "paragraphs": [
+        "In the older half of town, including the 27% of houses built before 1960, you may still find wood double-hungs with rope-and-pulley weights, or aluminum triple-track storms over original sash. Those openings often have rotted sills, empty weight pockets that leak air, and lead paint on the trim. Each detail changes the approach: weight pockets can be filled with insulation, sills replaced, and painted trim handled lead-safe.",
+        "Units from the 1980s and 1990s usually fail differently: fogged insulated glass, cracked vinyl balances, and sash that no longer stay up. The frames may still be sound, which opens the option of an insert."
+      ]
+    },
+    {
+      "heading": "Ratings worth reading on the label",
+      "paragraphs": [
+        "Every window carries a label with a U-factor for heat loss and a design pressure rating for wind and water resistance. Under the stretch energy code Southborough adopted, replacement units need to meet the code's maximum U-factor. The design pressure has to suit the house's exposure, which matters more on an open hilltop than on a sheltered lot.",
+        "Low-e coatings and gas fill are standard on good units. Choose glass for each side of the house: higher solar gain on the south can help in winter, lower gain on the west keeps summer rooms cooler."
+      ]
+    },
+    {
+      "heading": "Insert or full frame, decided per opening",
+      "paragraphs": [
+        "An insert keeps the old frame and interior trim and is faster, but it loses some glass area and depends on a solid frame. A full-frame replacement removes everything down to the rough opening, so the installer can see the sheathing, add a sloped sill pan, tape the flanges into the house wrap and insulate the gap with low-expansion foam.",
+        "Many houses get a mix: inserts where the frames are dry and square, full frames where there is rot or the siding is coming off anyway. Ask the estimate to list the method for each window and how the exterior trim will be finished."
+      ]
+    },
+    {
+      "heading": "Before you order",
+      "paragraphs": [
+        "Window measurements are taken after an interior and exterior check of every opening, because frames in older houses are rarely square. Bedroom windows need to meet egress size if the opening changes. FBS describes its window options on the [window replacement](/services/window-replacement) page, and other work in town is on the [Southborough page](/service-areas/southborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I replace the windows in my older Southborough home with inserts?",
+      "answer": "Inserts work when the original frames and sills are solid and square. If the sills are rotted or the house still has weight pockets, a full-frame replacement fixes the opening properly."
+    },
+    {
+      "question": "What does the design pressure rating on a window mean?",
+      "answer": "It shows how much wind and rain pressure the unit is tested to resist. Higher ratings matter for exposed houses and large windows."
+    },
+    {
+      "question": "Why do my windows fog between the panes?",
+      "answer": "The seal around the insulated glass has failed and moist air got in. The glass unit or the whole window needs replacement; cleaning will not fix it."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; Mass. DOER"
+}

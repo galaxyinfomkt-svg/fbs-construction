@@ -1,0 +1,47 @@
+{
+  "meta": "Window replacement in Holliston, MA: inserts or full-frame units, flashing done right, and glass chosen for the town's coldest days. Free estimate.",
+  "answer": "Holliston averages 23 days a year when the temperature never climbs above freezing and about 4 nights at or below zero, per NOAA's 1991-2020 normals. Those are the days a tired window shows itself through drafts, frost on the glass and water on the sill. FBS Construction replaces windows as inserts or full-frame units, with a free written estimate.",
+  "sections": [
+    {
+      "heading": "Insert or full frame",
+      "paragraphs": [
+        "An insert, sometimes called a pocket replacement, fits a new unit inside the existing frame. It leaves interior trim and exterior casing in place and is the less disruptive route when the old frame is square and dry. The trade-off is glass area: the new frame sits inside the old one, so the opening shrinks. A full-frame replacement strips everything back to the rough opening, which lets rot be found, insulation be added around the unit and new flashing tie into the wall's weather barrier.",
+        "Full frame is the right call when the sill is soft, when the window has leaked, or when siding is coming off anyway. Inserts suit a sound wood frame on a 1960s house where only the sash has failed."
+      ]
+    },
+    {
+      "heading": "Condensation on cold mornings",
+      "paragraphs": [
+        "Water beading on the inside of the glass on the coldest days means the glass surface has dropped below the room's dew point. Better glass raises that surface temperature: double-pane low-E with argon, or triple-pane where comfort near large windows matters. Warm-edge spacers keep the perimeter of the glass from fogging first. If moisture also shows on walls or in the attic, the cause is indoor humidity, and new windows alone will not cure it."
+      ]
+    },
+    {
+      "heading": "Old sash worth a second look",
+      "paragraphs": [
+        "Before replacing original wood windows on an 1800s house, check the sash itself. Old-growth wood with failed glazing putty and loose weights can often be restored and paired with a storm window, keeping the original glass. Where replacement wins, choose a profile with divided lites in the original pattern and keep the exterior casing at its original width.",
+        "Old painted sash and jambs are a common source of lead dust, because the friction surfaces wear every time the window moves, so removal should follow lead-safe practice."
+      ]
+    },
+    {
+      "heading": "Ordering and next steps",
+      "paragraphs": [
+        "Windows are measured after the site visit and ordered to exact size, so the estimate should list each opening, the product line, the glass package, color and grille pattern. Window types are compared on the [window replacement service page](/services/window-replacement), and the [Holliston overview](/service-areas/holliston) covers the town's housing and climate. Eversource customers can ask the utility about efficiency incentives before ordering. FBS also replaces windows in [Hopkinton](/service-areas/hopkinton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is triple-pane glass worth it in Holliston?",
+      "answer": "It helps most on large windows and in rooms where you sit close to the glass. For typical double-hung units, double-pane low-E glass with argon is the common choice."
+    },
+    {
+      "question": "Can windows be replaced without touching the siding?",
+      "answer": "With inserts, yes. Full-frame replacement usually disturbs the exterior trim and nearby siding, which is why it pairs well with a re-siding job."
+    },
+    {
+      "question": "Why do my new windows fog on the inside?",
+      "answer": "Usually indoor humidity on very cold days. Run bath and kitchen fans, and check that a humidifier is not set too high."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS 1991-2020; US Census ACS 2020-2024"
+}

@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Northborough, MA: layout changes, cabinets and islands, plus the gas, propane or induction decision for your range.",
+  "answer": "A kitchen remodel in Northborough, MA often starts with a fuel question: Eversource (NSTAR Gas) mains reach only part of town, so the new range may run on natural gas, a propane tank or an induction cooktop on National Grid power. FBS Construction remodels kitchens here from cabinet swaps to full layout changes, with plumbing and electrical coordinated as part of the job.",
+  "sections": [
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "Census heating data is a good proxy for which fuels a street has. In Northborough, 2,095 occupied homes heat with utility gas and 444 with bottled propane, while 807 use electricity. If a gas main runs past the house, extending a line to a range is straightforward. Without one, a gas cooktop means a propane tank, regulator and dedicated line, and the tank needs a legal spot outside.",
+        "Induction is the third path and needs no flue gas venting, but a full-size induction range wants its own circuit, and an older panel may not have the capacity. Ask for a panel check during the estimate visit, before you choose appliances, so a service upgrade does not surprise you halfway through."
+      ]
+    },
+    {
+      "heading": "Kitchens from the 1990s and 2000s",
+      "paragraphs": [
+        "A good share of Northborough homes are newer than many people assume: 13% were built in the 1990s, 9% in the 2000s and 10% in the 2010s. The 1990s kitchens tend to share the same traits: oak or thermofoil cabinets, a soffit above the uppers, a peninsula that blocks traffic and a breakfast nook nobody eats in. The bones are usually sound, which means the layout can be improved without moving every pipe.",
+        "Taking down soffits often reveals ductwork or a vent stack, so ask the estimator to open a small inspection hole if the plan depends on full-height cabinets. Turning a peninsula into an island usually means running a new circuit and possibly a sink drain through the floor, which is far easier when the basement below is unfinished."
+      ]
+    },
+    {
+      "heading": "Ventilation that leaves the house",
+      "paragraphs": [
+        "A recirculating hood only filters grease; it does not remove moisture or combustion byproducts. A ducted hood should vent through an exterior wall or roof with a backdraft damper, using smooth metal duct and as few elbows as the route allows. Very large hoods can trigger a make-up air requirement, which is worth knowing before the hood is ordered."
+      ]
+    },
+    {
+      "heading": "Order of work",
+      "paragraphs": [
+        "A typical sequence runs demolition, framing changes, rough plumbing and electrical, inspection, insulation and drywall, flooring, cabinets, a template for the countertop, then backsplash and trim. Cabinet lead time is usually the longest wait, so confirm it before demolition starts and set up a temporary kitchen in the dining room or basement. The [kitchen remodeling service page](/services/kitchen-remodeling) lists the options we build, and the [Northborough service area page](/service-areas/northborough) covers the town's housing in general. We also work across the line in [Westborough](/service-areas/westborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I have a gas range in Northborough if my street has no gas main?",
+      "answer": "Yes, with a propane tank outside, a regulator and a dedicated line to the range. Placement rules apply to the tank, and the propane supplier sets it."
+    },
+    {
+      "question": "Will induction work on my existing electrical panel?",
+      "answer": "It depends on spare capacity. Many panels can take a dedicated range circuit; some older ones need a service upgrade arranged with National Grid first."
+    },
+    {
+      "question": "Is it worth keeping my 1990s kitchen layout and only replacing cabinets?",
+      "answer": "If the work triangle is comfortable and the plumbing sits where you want the sink, yes. If a peninsula or nook wastes floor space, changing the layout now costs less than doing it twice."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MassGIS"
+}

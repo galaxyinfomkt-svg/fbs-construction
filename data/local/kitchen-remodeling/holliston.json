@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Holliston, MA: layout changes, the gas or induction decision, cabinets, counters and the trades behind them. Free written estimate.",
+  "answer": "A kitchen remodel in Holliston often starts with a fuel question. 3,277 homes in town heat with gas supplied by Eversource, so a gas line is usually already in the basement, while a move to induction depends on the electric panel. FBS Construction plans the layout, cabinets and trades with a free written estimate after a visit.",
+  "sections": [
+    {
+      "heading": "Gas range, induction, or both on the table",
+      "paragraphs": [
+        "Keeping a gas range is easy when the line is already there; moving it to an island means a new run under the floor and a pressure test before the inspector signs off. Switching to induction removes that line but adds a dedicated heavy circuit, and many mid-century panels have no spare spaces. Before choosing appliances, have someone open the panel, count the free slots and read the service size. A service upgrade through Eversource takes coordination, and it is better to know at the start.",
+        "Ventilation follows the cooktop. A gas range in a tight, newly insulated kitchen needs a hood ducted outdoors, and a large hood can require makeup air. A recirculating hood only filters grease."
+      ]
+    },
+    {
+      "heading": "The closed galley from the sixties and seventies",
+      "paragraphs": [
+        "Holliston built heavily in the 1960s, and another 12% of its homes come from the 1970s, so the typical kitchen being remodeled is a galley or L-shape walled off from the dining room. The usual fix opens one wall, extends the counter run into a peninsula or island and moves the sink under a window. Each of those moves something: the drain, the vent stack, sometimes a heating loop in the exterior wall.",
+        "Plan the work zones around where plumbing can realistically go. A sink in an island needs a venting solution, often an island loop or an air admittance valve where the plumbing code permits it."
+      ]
+    },
+    {
+      "heading": "Cabinets, counters and the order of work",
+      "paragraphs": [
+        "Cabinets are ordered after the layout is final and the room is measured with the walls open, because old walls are rarely plumb. Stone tops are templated only once base cabinets are set and level. Ask the estimate to separate cabinet supply from installation, list the counter material and edge profile, and say who handles the backsplash and the final electrical trim.",
+        "Flooring is decided early: running new floor under the cabinets makes a future layout change easier, while stopping at the toe kick saves material."
+      ]
+    },
+    {
+      "heading": "Getting ready for the site visit",
+      "paragraphs": [
+        "Collect the specs for the appliances you want; they set cutout sizes and circuits. Scope is laid out on the [kitchen remodeling service page](/services/kitchen-remodeling), and local housing and climate data sit on the [Holliston page](/service-areas/holliston). FBS also remodels kitchens in [Medway](/service-areas/medway) and [Sherborn](/service-areas/sherborn)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should a Holliston kitchen go electric during a remodel?",
+      "answer": "It depends on the panel and on how you cook. If the panel needs an upgrade anyway, induction becomes simpler; if a gas line is in place and the panel is full, keeping gas avoids electrical work."
+    },
+    {
+      "question": "Who pulls the gas and plumbing permits?",
+      "answer": "Licensed plumbers and gas fitters pull their own permits in Massachusetts. The general contractor schedules them and lines up inspections with the rest of the job."
+    },
+    {
+      "question": "Can I keep my cabinets and change only the counters?",
+      "answer": "Yes, if the boxes are solid and level. Stone is heavy, so worn or racked cabinets should be replaced rather than topped."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25040, B25034); MassGIS utility layers"
+}

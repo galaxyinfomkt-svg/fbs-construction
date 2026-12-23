@@ -1,0 +1,49 @@
+{
+  "meta": "Interior remodeling in Hopkinton, MA: opening 1990-era colonial floor plans, beams in engineered floors, townhouse and condo renovations.",
+  "answer": "FBS Construction reworks floor plans, removes and beams walls and rebuilds finishes inside Hopkinton, MA homes. The typical house in town was built around 1990, so most interior projects here start from a center-hall colonial with formal rooms that no longer match how the family lives.",
+  "sections": [
+    {
+      "heading": "The formal living room nobody sits in",
+      "paragraphs": [
+        "Census data put the median construction year of Hopkinton housing at 1990. Houses from that era were usually laid out with a formal living room and dining room off the front hall, a kitchen and family room at the back, and a wall or two between them. Thirty-odd years later, the front rooms are often furniture storage while everyone crowds into the back of the house.",
+        "Common fixes are modest: turn the front living room into an office with a door that closes, widen the opening between dining room and kitchen, or move a powder room that sits in the middle of the main traffic path. A whole-floor rework is bigger but follows the same logic. Decide which rooms get used every day, then move walls to serve those rooms."
+      ]
+    },
+    {
+      "heading": "Cutting walls in engineered framing",
+      "paragraphs": [
+        "Many houses of this vintage were framed with engineered I-joists or floor trusses rather than solid lumber. That changes the remodel. An I-joist cannot be notched at the flange, holes in the web have to follow the manufacturer's chart, and a truss cannot be cut at all without an engineer's repair detail. Before anyone opens a ceiling, find out which system the house has, usually by looking from the basement.",
+        "When a bearing wall comes out, the new beam can hang below the ceiling or sit flush within the joist depth. A flush beam looks cleaner but means hangers on every joist and more ceiling demolition. Either way the posts at each end need a continuous path down to the foundation, sometimes with a new footing in the basement slab."
+      ]
+    },
+    {
+      "heading": "Townhouses and condominium units",
+      "paragraphs": [
+        "Not every Hopkinton home is a detached house. The ACS counts 981 attached single-family units and 777 homes in buildings of five or more units. Interior work there runs through an association before it reaches the building department. Expect a written request, the contractor's license details, limits on work hours and rules for dumpsters and elevator or hallway protection.",
+        "The shared walls matter too. A party wall between townhouses is a fire separation, so outlets, recessed lights and plumbing can only penetrate it with rated assemblies, and sound insulation is worth adding whenever a shared wall is open."
+      ]
+    },
+    {
+      "heading": "Living in the house during the work",
+      "paragraphs": [
+        "Ask how dust will be contained: plastic zip walls, sealed HVAC returns in the work zone and a negative-air fan exhausting outside. On an open-plan project the kitchen is often out of service for part of the job, so plan a temporary setup with the refrigerator and microwave elsewhere.",
+        "Read more about our [interior remodeling service](/services/interior-remodeling), see all of our [Hopkinton project pages](/service-areas/hopkinton), or [request a free written estimate](/contact) after a site visit. The work runs under Construction Supervisor License CS-117744."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I tell if a wall in my Hopkinton colonial is load-bearing?",
+      "answer": "Look at what is above and below it. A wall running perpendicular to the floor joists near the center of the house, with a girder or wall directly beneath it in the basement, is usually bearing. A contractor or engineer should confirm before demolition."
+    },
+    {
+      "question": "Do condo owners need a building permit for interior work?",
+      "answer": "Structural, electrical and plumbing work needs a permit whether the home is a condo or a house. The association approval is a separate step and usually comes first."
+    },
+    {
+      "question": "Can a beam be hidden inside the ceiling?",
+      "answer": "Often, by installing a flush beam with joist hangers. It requires opening more ceiling and may need an engineered beam such as LVL. With trusses above, an engineer has to design the change."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25035, B25024)"
+}

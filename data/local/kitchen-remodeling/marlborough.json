@@ -1,0 +1,46 @@
+{
+  "meta": "Kitchen remodeling in Marlborough, MA: propane or induction, National Grid panel upgrades, kitchens stacked in two-unit buildings and cabinet sequence.",
+  "answer": "A Marlborough kitchen remodel has two technical decisions before any cabinet is picked: what fuels the cooking, and whether the electrical service can carry it. The Census counts 559 homes in the city on bottled gas and 3,682 heated by electricity, and many kitchens in two-unit buildings share framing with the unit above or below.",
+  "sections": [
+    {
+      "heading": "Choosing between propane, a gas main and induction",
+      "paragraphs": [
+        "On streets with an Eversource main, extending a branch to the range is routine for a licensed gas fitter. Not every street has one, so ask the utility about service before designing around a gas cooktop. In a propane home, the tank and regulator must support another appliance and the supplier has to sign off. All-electric condos and townhouses usually go to induction: no fuel line, fast boiling, a cooler surface and easier cleanup."
+      ]
+    },
+    {
+      "heading": "Panel capacity and the National Grid connection",
+      "paragraphs": [
+        "Marlborough's electricity comes from National Grid. An induction range, wall oven, dishwasher, disposal, microwave and refrigerator each want their own circuit, plus counter receptacles on separate small-appliance circuits. Older panels in houses from the 1960s and 1970s often have no room left. A service upgrade needs a permit, a licensed electrician and a scheduled disconnect with the utility, so it should be on the calendar before demolition rather than discovered in the middle of it. The estimate should say whether the existing panel stays, gets a subpanel or is replaced."
+      ]
+    },
+    {
+      "heading": "Kitchens in a Marlborough two-family",
+      "paragraphs": [
+        "The Census counts 1,620 Marlborough homes in two-unit buildings, and in most of them one kitchen sits directly over the other. That shapes the job. Opening the lower kitchen ceiling exposes the floor framing and plumbing of the upper unit, and whatever fire-rated ceiling separated the two units has to be rebuilt to the same standard before the job closes. A new sink location may need its own vent instead of tying into a shared one, and a range hood duct cannot run up through the neighbor's cabinets. Plan the upstairs tenant's water shutoffs in advance and give notice for each one."
+      ]
+    },
+    {
+      "heading": "Measuring, ordering and installing in the right order",
+      "paragraphs": [
+        "Floors in older Marlborough houses are rarely level, and walls rarely plumb. Take final cabinet measurements after the old cabinets are out and the walls are opened, so filler strips and scribe moldings are planned rather than improvised. Set and level base cabinets first, then template the counters with the sink and faucet on site. Ventilation goes outside in rigid duct by the shortest route, and lighting under the wall cabinets is wired before drywall.",
+        "Layout choices are described on the [kitchen remodeling page](/services/kitchen-remodeling), and housing and utility details are on the [Marlborough page](/service-areas/marlborough). FBS Construction, licensed CSL CS-117744 and HIC 179686, visits first and then sends a free written estimate. We also work in neighboring [Northborough](/service-areas/northborough) and [Berlin](/service-areas/berlin)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Marlborough condo is all electric. What range makes sense?",
+      "answer": "Induction is the usual pick. Confirm the panel has space for a dedicated range circuit and check whether the association has rules on electrical work or venting through exterior walls."
+    },
+    {
+      "question": "Can I run a gas line to my kitchen if my house uses propane?",
+      "answer": "Yes, if the tank, regulator and supply line can carry the added load. Your propane supplier and a licensed gas fitter decide that together."
+    },
+    {
+      "question": "Will remodeling my first-floor kitchen disturb the unit upstairs?",
+      "answer": "Some. Water shutoffs and ceiling work affect the upper unit, so schedule them, notify the tenant, and restore the fire separation before the ceiling is closed."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25024); MassGIS utilities"
+}

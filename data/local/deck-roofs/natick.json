@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Natick, MA: shed, gable or hip roofs over existing decks, framed for 35 psf of roof snow, with flashing and posts that land on real footings.",
+  "answer": "A roof over a Natick deck has to hold the snow the building code expects on it, 35 pounds per square foot of flat-roof snow under 780 CMR, often on top of a deck that was never designed for a roof. FBS Construction checks the deck's footings and beam first, then designs the roof style, framing and flashing to fit the house.",
+  "sections": [
+    {
+      "heading": "Snow on a deck roof is a structural load",
+      "paragraphs": [
+        "The 35 psf figure is the design snow on a flat roof in Natick. A low-slope deck roof attached under a taller house roof can collect more than that, because snow slides off the main roof and piles up in the corner. That extra load goes down through the rafters, into the beam, into the posts and finally into the footings.",
+        "Old deck footings are often shallow or undersized for a roof. Plan on new footings under each roof post, and expect the beam to be sized for the new load, not the old one. The building inspector looks at both."
+      ]
+    },
+    {
+      "heading": "Choosing a roof style",
+      "paragraphs": [
+        "A shed roof is the simplest: one slope, attached to the house wall, running away from the house. It works under second-floor windows if the pitch is low, but a very low pitch needs a membrane roof instead of shingles. A gable roof adds height and a ceiling that feels like a room; it needs the house roof to accept a new valley. A hip roof looks finished from every side and handles wind well, with more framing.",
+        "Match the material to the house: asphalt shingles matching the main roof, standing-seam metal for a low slope, or a membrane where nothing else drains."
+      ]
+    },
+    {
+      "heading": "Flashing, ledgers and ceilings",
+      "paragraphs": [
+        "Where the new roof meets the house, step flashing goes under the siding and over each shingle course, with counter flashing or a kickout at the bottom so water does not run behind the siding. A ledger board bolted to the house carries one side of the roof, so the rim joist behind it must be sound and flashed.",
+        "Underneath, a finished ceiling of beadboard or tongue and groove hides the framing and can hold a ceiling fan on a rated box. Plan wiring for fans and lights before the ceiling goes on."
+      ]
+    },
+    {
+      "heading": "Next steps",
+      "paragraphs": [
+        "Natick is not one of our published deck roof jobs yet; the scope and job photos are on the [deck roofs service page](/services/deck-roofs). For other work we do in town, see the [Natick page](/service-areas/natick). FBS Construction carries CSL CS-117744 and HIC 179686 and gives a free estimate after a site visit. We also work in [Ashland](/service-areas/ashland)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing deck hold a roof?",
+      "answer": "Only if its footings and beam are sized for the roof weight and snow. Most need at least new footings under the roof posts."
+    },
+    {
+      "question": "What pitch can a deck roof have under second-floor windows?",
+      "answer": "Often a low one, and below a certain pitch shingles are not allowed. A membrane or metal roof handles the flatter slope."
+    },
+    {
+      "question": "Does a deck roof need a permit in Natick?",
+      "answer": "Yes. A roof adds structure and load, so it needs plans, a permit and inspections."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

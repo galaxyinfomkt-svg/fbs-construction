@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Holliston, MA: second floors and over-garage rooms on postwar ranches and capes, framed for a 40 psf ground snow load.",
+  "answer": "Most Holliston houses that run out of room date from the postwar decades, with 1966 as the median year built, and they were framed for one or one-and-a-half stories. FBS Construction designs additions for them around the 40 psf ground snow load in the state code, starting with a free written estimate after a visit.",
+  "sections": [
+    {
+      "heading": "Going up, out or over the garage on a postwar lot",
+      "paragraphs": [
+        "A ranch or cape on a Holliston side street usually has three ways to grow. A second story keeps the yard intact but asks the most of the existing structure: the first-floor walls, the girder in the basement and the footings all become support for a new floor plus a roof. A rear bump-out is simpler structurally but needs its own foundation and has to stay inside the zoning setbacks. Building over an attached garage reuses a footprint that already exists, which is why it is often the first option worth drawing.",
+        "The [Groton over-garage addition](/projects/second-story-addition-over-garage) follows that path on a documented FBS job in another town: framing done in winter, then a hallway, bedrooms, a walk-in closet and a laundry room finished inside the new level. Nothing from Holliston is in the project gallery so far."
+      ]
+    },
+    {
+      "heading": "Snow on the new roof, and on the old one beside it",
+      "paragraphs": [
+        "Under 780 CMR, Holliston's ground snow load is 40 psf and the flat-roof figure is 35 psf. Those numbers drive rafter or truss size on the addition, but the harder question is drift. When a new second floor rises beside a lower roof, wind piles snow against the taller wall, and the lower roof has to be checked for that extra weight. The designer should show drift in the calculations, not just the uniform load.",
+        "The tie-in deserves the same attention. Where new framing meets old, ask how the two roofs will be flashed, whether the new floor will sit level with the existing one, and how the old ceiling joists will be reinforced if they are about to become floor joists. Joists sized for an attic rarely carry bedrooms without help."
+      ]
+    },
+    {
+      "heading": "What the basement tells you before anything is drawn",
+      "paragraphs": [
+        "Holliston has 4,707 detached houses, and a large share stand on block or poured foundations from the 1950s through the 1970s. Before a second story is designed, someone should look for cracks and settlement, measure the girder and its posts, and confirm what the footings bear on. If a column has to be added or a footing enlarged, that work belongs in the written scope rather than in a change order halfway through.",
+        "Mechanicals come next. New rooms need heat, and the existing boiler or furnace may lack the capacity; that answer decides whether the addition gets its own zone, a ductless heat pump or a larger system."
+      ]
+    },
+    {
+      "heading": "Permits and who signs for the structure",
+      "paragraphs": [
+        "Structural work on a Massachusetts house runs under a licensed construction supervisor. FBS holds CSL CS-117744 and HIC 179686 and pulls the building permit itself. Scope and inclusions are described on the [home additions service page](/services/home-additions), and the town's housing and climate figures are collected on the [Holliston overview](/service-areas/holliston). FBS also takes addition work in [Hopkinton](/service-areas/hopkinton) and [Ashland](/service-areas/ashland)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the garage foundation carry rooms above it?",
+      "answer": "Sometimes. Garage frost walls are often built for a light roof only, so the footings are checked and sometimes widened before living space goes on top."
+    },
+    {
+      "question": "Should an addition match the original siding?",
+      "answer": "It should read as one house. That means matching the exposure and trim width of the existing cladding, or re-siding the whole house if the old product is no longer made."
+    },
+    {
+      "question": "Will we have to move out during a second-story job?",
+      "answer": "Often for part of it, because the roof comes off. Bump-outs and over-garage additions usually let a family stay in the house throughout."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); US Census ACS 2020-2024"
+}

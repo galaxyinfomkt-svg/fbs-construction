@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Hudson, MA framed for a 50 psf ground snow load under the stretch energy code the town adopted in 2019. Free written estimate.",
+  "answer": "A Hudson home addition is framed for the 50 psf ground snow load in the state code and documented under the stretch energy code the town has followed since July 1, 2019. FBS Construction plans second-story, over-garage and rear additions in Hudson and gives a free written estimate after walking the house.",
+  "sections": [
+    {
+      "heading": "Where the extra room can go on a Hudson lot",
+      "paragraphs": [
+        "Most additions in town take one of three shapes. A raised ranch or colonial with an attached garage can often take finished rooms above the garage, since the slab and foundation walls already exist; the open question is whether those walls and the header over the garage door were ever meant to hold a floor of bedrooms. A one-story ranch can go up a full level, which keeps the yard intact but turns ceiling joists into floor joists. A rear bump-out on new footings suits a kitchen or primary bath that needs a few more feet and leaves the main roof alone except at the tie-in.",
+        "Lots near Main Street are tighter, so side setbacks often decide the shape before the design does. Our scope from foundation to finish is on the [home additions service page](/services/home-additions)."
+      ]
+    },
+    {
+      "heading": "The snow number that sizes the new roof",
+      "paragraphs": [
+        "780 CMR puts Hudson's ground snow load at 50 psf. That figure sets rafter size and spacing, the ridge beam under any cathedral ceiling, and the headers over wide windows and patio doors. Where the addition's roof sits lower than the original, the real risk is drift: snow slides off the taller roof and piles against the new one, so the framing plan should include a drift check at that step and not just the flat-ground value.",
+        "The joint between old and new is where additions leak. Ask to see how the valley will be lined with ice barrier membrane, how step flashing will be woven into the existing shingles, and whether the old siding will be cut back so the new wall's house wrap laps over the original instead of tucking behind it."
+      ]
+    },
+    {
+      "heading": "Stretch code requirements for new conditioned space",
+      "paragraphs": [
+        "Under the stretch code, an addition counts as new conditioned space with its own envelope targets. The plan set should show insulation levels for walls, roof and floor, the air-sealing method, and how the new rooms get heat and fresh air. Depending on the compliance path, a HERS rater or a blower-door test may be part of the inspection sequence, so settle the route before framing, because it changes how the walls are built.",
+        "Extending the existing gas system, adding a ducted or ductless heat pump, or combining the two all work; the answer depends on how much spare capacity the boiler or furnace has and how much room is left in the electrical panel."
+      ]
+    },
+    {
+      "heading": "Seeing one built before you commit",
+      "paragraphs": [
+        "We have not published a Hudson addition. The closest documented example is a [second story built over a garage in Groton](/projects/second-story-addition-over-garage), shown from winter framing to finished bedrooms, a walk-in closet and a laundry room. Owners in [Stow](/service-areas/stow) and [Bolton](/service-areas/bolton) weigh the same options. For housing and utility facts about the town, see our [Hudson service area page](/service-areas/hudson). FBS Construction holds Massachusetts CSL CS-117744 and HIC 179686."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Hudson garage carry rooms above it?",
+      "answer": "Sometimes as built, often with work. The slab edge, foundation walls and the header over the garage door all need checking, and many garages need new corner footings or a larger beam before a floor of bedrooms goes on top."
+    },
+    {
+      "question": "Will a Hudson addition need an energy rater?",
+      "answer": "That depends on the compliance path chosen under the stretch code. Many additions are documented with a HERS rater or blower-door testing, so confirm the route with the designer before the walls are framed."
+    },
+    {
+      "question": "Should the addition roof match the house roof?",
+      "answer": "Match pitch, overhang and shingle where you can. Where you cannot, a lower roof meeting the house at a wall is easier to flash than a valley cut into the old roof, though it collects drifting snow that the framing must be designed for."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; Mass. DOER stretch code list"
+}

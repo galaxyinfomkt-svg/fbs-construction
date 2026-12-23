@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Milford, MA: stacked kitchens in two- and three-family houses, gas or propane ranges, venting and layout changes.",
+  "answer": "Milford has 1,161 homes in two-unit buildings and 1,379 in three- and four-unit buildings, and in many of them the kitchens are stacked one above another. Remodeling one of those kitchens is mostly about what runs through the floor and walls: shared drains, gas lines, venting and the fire separation between units.",
+  "sections": [
+    {
+      "heading": "Stacked kitchens in a multi-family house",
+      "paragraphs": [
+        "In a classic two-family or triple-decker, the kitchen sink, range and often the bathroom share a wet wall that runs top to bottom. Moving the sink a few feet is usually fine. Moving it across the room means a new drain run with proper slope, and in a stacked building that line may have to tie into a stack that also serves the unit above or below.",
+        "When ceilings are opened, the separation between units has to be kept or restored. Ask how the plan treats the ceiling below your kitchen floor and any penetrations for pipes and ducts, because those are the paths smoke and sound take between apartments. If a tenant lives in the other unit, the schedule should note every planned water or gas shutoff."
+      ]
+    },
+    {
+      "heading": "Gas, propane or electric cooking",
+      "paragraphs": [
+        "Eversource supplies natural gas in Milford, and the Census counts 428 homes heated with bottled gas, so some kitchens sit on streets without a gas main. Switching a propane range to natural gas, or the reverse, requires a conversion kit and a licensed gas fitter. Going all-electric with an induction cooktop needs a dedicated circuit, and an older panel may not have the room.",
+        "Whatever the fuel, plan the range hood early. A hood that vents outside needs a duct path to an exterior wall or the roof, and a powerful hood can call for makeup air. In a unit with neighbors above, that duct path is often the hardest part of the layout."
+      ]
+    },
+    {
+      "heading": "Layout before cabinets",
+      "paragraphs": [
+        "Many older Milford kitchens are narrow rooms with doors on three sides, a radiator under the window and a chimney chase in a corner. Before picking cabinet styles, decide what can move: a doorway closed to gain a run of base cabinets, a radiator swapped for a toe-kick heater, a wall opened to the dining room with a properly sized beam.",
+        "Floors are the other surprise. Several layers of vinyl and plywood over old boards can leave the kitchen floor higher than the hall. Stripping down to the subfloor and checking it for flatness and rot is the way to set new cabinets level."
+      ]
+    },
+    {
+      "heading": "What to have on the estimate",
+      "paragraphs": [
+        "A clear kitchen proposal lists cabinet lines and who supplies them, countertop material and templating, electrical work including new circuits, plumbing changes, the hood and its duct path, drywall and paint, and flooring. Permits for electrical, plumbing and gas work are pulled by the licensed trades who do that work.",
+        "The scope we offer is on the [kitchen remodeling service page](/services/kitchen-remodeling); background on the town is on the [Milford service area page](/service-areas/milford). We also serve nearby [Medway](/service-areas/medway) and [Bellingham](/service-areas/bellingham). Ask for a site visit and a free written estimate through [our contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I remodel my kitchen in a Milford two-family while the other unit is occupied?",
+      "answer": "Yes, with planning. Water and gas shutoffs should be scheduled and announced, dust kept inside your unit, and the separation in the floor or ceiling between units closed back properly before drywall."
+    },
+    {
+      "question": "Can an island go into an older Milford kitchen?",
+      "answer": "If the room is wide enough for clear walkways on each side. An island with a sink needs a drain and a vent, often an air admittance valve where allowed, and the floor framing below may need to be opened."
+    },
+    {
+      "question": "Should cabinets go in before or after the new floor?",
+      "answer": "Usually after. Running flooring under the cabinets makes future layout changes easier and keeps the dishwasher opening at the right height, but it uses more material."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024, B25040); MassGIS"
+}

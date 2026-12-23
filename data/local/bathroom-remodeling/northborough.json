@@ -1,0 +1,54 @@
+{
+  "meta": "Bathroom remodeling in Northborough, MA for single-family homes, townhouses, condos and two- to four-family buildings. Waterproofing and venting done right.",
+  "answer": "Bathroom remodeling in Northborough, MA covers more than single-family homes: the town has 489 attached townhouse units, 584 homes in buildings of five or more units and 8% of its housing in two- to four-family buildings. FBS Construction handles tub-to-shower conversions and full gut renovations in all of them, and in shared buildings the job starts with the association or the neighbors below.",
+  "sections": [
+    {
+      "heading": "Condos and townhouses",
+      "paragraphs": [
+        "In a condominium or townhouse, the bathroom you own often sits on top of someone else's ceiling and next to a shared drain stack. Most associations want a written scope, proof of the contractor's licenses and coverage, and set work hours before any demolition. Some restrict changes to the stack, the subfloor or the exhaust route, and nearly all expect water shutoffs to be scheduled with the building.",
+        "Leaks are the real risk. A shower pan that weeps for months damages the unit below before you notice anything. That is why a flood test of the pan or membrane, done before tile goes down, is worth asking for in a shared building."
+      ]
+    },
+    {
+      "heading": "Two- to four-family buildings",
+      "paragraphs": [
+        "Census counts 147 Northborough homes in two-family buildings and 322 in three- and four-unit buildings. In these, a bathroom is often remodeled between tenants or while an owner lives upstairs. Durable choices pay off: a solid surface or tiled shower over a fiberglass insert, a floor that tolerates water, and a fan on a humidity control so it runs whether or not anyone remembers.",
+        "If a rental unit was built before lead paint was banned and a child under six lives there, Massachusetts lead law applies to the owner, so painted trim and window parts disturbed during the remodel need lead-safe handling."
+      ]
+    },
+    {
+      "heading": "Waterproofing under the tile",
+      "paragraphs": [
+        "Tile and grout are not waterproof. What protects the framing is the layer behind them: a sheet membrane or a liquid-applied coating over cement or foam board, lapped into a sloped pan and sealed at every niche, bench and valve. A curbless shower needs the floor framing recessed or the subfloor built up around it so water falls toward the drain without a step.",
+        "Ask which system will be used and whether the installer follows that maker's instructions start to finish. Mixing products from different systems is one of the common causes of failed showers."
+      ]
+    },
+    {
+      "heading": "A fan that works in winter",
+      "paragraphs": [
+        "Bath fans in New England often fail quietly. A flexible duct lying in a cold attic fills with condensation that runs back into the ceiling. The fix is insulated rigid or semi-rigid duct, a short run sloped toward the outlet and a termination at a roof or wall cap with a damper, never dumped into the attic or a soffit vent."
+      ]
+    },
+    {
+      "heading": "Getting started",
+      "paragraphs": [
+        "Our [bathroom remodeling service page](/services/bathroom-remodeling) describes each type of bathroom project, and the [Northborough service area page](/service-areas/northborough) gives the broader housing picture. We also serve neighboring [Southborough](/service-areas/southborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does my Northborough condo association need to approve a bathroom remodel?",
+      "answer": "Most do, especially when plumbing, the subfloor or the exhaust route changes. Check the master deed and rules, then submit the scope before scheduling."
+    },
+    {
+      "question": "Can a bathtub become a curbless shower on a wood-framed floor?",
+      "answer": "Usually, by lowering the joists locally or building the surrounding floor up. Joist size and what runs through the floor decide which approach works."
+    },
+    {
+      "question": "Where should a bathroom exhaust fan vent?",
+      "answer": "Outdoors, through a roof or wall cap with a damper, using insulated duct sloped so condensation drains out instead of back into the ceiling."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25024)"
+}

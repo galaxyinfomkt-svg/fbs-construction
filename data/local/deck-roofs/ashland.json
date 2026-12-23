@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Ashland, MA: covered decks framed for 35 psf of flat-roof snow, with drift, low-slope roofing and house tie-in planned before quoting.",
+  "answer": "A roof over a deck in Ashland is sized for snow: the state code sets 35 psf for flat and low-slope roofs here, and a deck roof is often both low-pitched and tucked under a taller house wall. FBS Construction builds covered decks in Ashland over new or existing decks, checking posts, footings and the tie-in to the house before anything is promised.",
+  "sections": [
+    {
+      "heading": "Reading the snow numbers correctly",
+      "paragraphs": [
+        "780 CMR lists two snow values for Ashland: a 40 psf ground snow load and a 35 psf flat-roof snow load. The second is the one that governs most deck roofs, because they are usually shallow sheds rather than steep gables. On top of that, snow sliding off the main roof lands on the lower one, and wind piles drifts against the house wall. A designer should account for that extra load at the house side of the roof, which is exactly where the ledger and the first rafters sit.",
+        "This is why an old deck rarely accepts a roof without changes. Posts that were fine holding a deck surface now carry a roof full of snow, and the footings under them need to be sized and set below frost to match."
+      ]
+    },
+    {
+      "heading": "Roof pitch and roofing material",
+      "paragraphs": [
+        "The pitch decides what can go on top. Asphalt shingles need a minimum slope to shed water, and below that the roof needs a low-slope membrane such as EPDM or a modified bitumen system. Where a deck roof meets a second-floor window, pitch is often limited, so expect a membrane or a standing-seam metal roof, which handles shallow slopes and sheds snow well. Metal over a walkway should have snow guards so a sheet of snow does not slide onto the stairs.",
+        "Ask whether the roof will be a shed tied into the wall, a gable with its own ridge, or a hip. Each looks different from the yard and each joins the house in a different way. Our general scope is on the [deck roofs service page](/services/deck-roofs)."
+      ]
+    },
+    {
+      "heading": "Where covered decks leak",
+      "paragraphs": [
+        "Water gets in where the new roof meets the old wall. The siding has to come off along that line so step flashing or a continuous counter-flashing can lap under the house wrap. Ice barrier membrane belongs at the low edge and along the wall. Gutters on a covered deck should discharge away from the posts and the foundation, not onto the deck surface.",
+        "For a documented example, see the [Groton project with a covered deck and front portico](/projects/groton-siding-windows-deck-and-front-porch). The old deck came out, and a new covered deck with white railings went up alongside new siding and a bay window."
+      ]
+    },
+    {
+      "heading": "Finishing the underside",
+      "paragraphs": [
+        "A finished ceiling of tongue-and-groove pine, PVC beadboard or vented soffit material hides the framing and gives a place for recessed lights and a fan. Plan the wiring before the ceiling goes up, use wet-rated fixtures, and leave a ventilation path so moisture does not collect between the ceiling and the roof deck. The town overview is on the [Ashland service area page](/service-areas/ashland); we also build in [Natick](/service-areas/natick)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Ashland deck support a roof?",
+      "answer": "Sometimes, with reinforcement. The footings, post size, beam spans and ledger attachment all need to be checked against the roof's snow and wind loads. Many decks need new posts and footings at least."
+    },
+    {
+      "question": "What roofing goes on a low-pitched deck roof?",
+      "answer": "Below the minimum slope for shingles, use a low-slope membrane or standing-seam metal. Metal sheds snow well but should have snow guards over walkways and stairs."
+    },
+    {
+      "question": "Is a permit needed for a deck roof?",
+      "answer": "Yes. A roof over a deck is a structural addition to the house and needs a building permit with footing and framing inspections."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

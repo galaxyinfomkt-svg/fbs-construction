@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Marlborough, MA: second floors on 1970s and 1980s houses, 50 psf snow framing, stretch code walls and lot checks. FBS Construction.",
+  "answer": "Most home additions in Marlborough start from a house built around 1974, the median construction year in the Census, so the first question is what that frame can carry. Raised ranches, splits and garage-under colonials from the 1970s (11% of homes) and 1980s (16%) are common candidates for a second floor or a wing over the garage.",
+  "sections": [
+    {
+      "heading": "Reading a 1970s or 1980s frame before you draw anything",
+      "paragraphs": [
+        "A raised ranch looks like an easy second story because the roof is simple and the footprint is a rectangle. The catch sits underneath: the lower level is often half below grade, the upper floor rests on a center girder with lally columns, and the footings were sized for one story of living space. An engineer should confirm the footing width, the girder and the column bases before anyone commits to a full floor on top.",
+        "Garage-under and split-level houses add a second issue. The garage ceiling is a fire separation, and a bedroom above it needs that separation kept intact, with the garage door to the house self-closing. Over-garage rooms also tend to run cold, so the floor over the unheated bay needs real insulation and air sealing, not a single batt pushed between joists."
+      ]
+    },
+    {
+      "heading": "The snow and wind the new roof is designed for",
+      "paragraphs": [
+        "Marlborough's figures in 780 CMR are 50 psf of ground snow, 35 psf on a flat roof, and a 118 mph design wind. Those numbers set rafter or truss sizes, the hold-downs that tie the new walls to the old, and the headers over wide windows. Where an addition roof meets the existing one, a valley forms, and valleys collect drifting snow and ice. Ask how that intersection will be framed and covered with ice barrier, since it is the likeliest leak point.",
+        "Massachusetts treats additions as structural work, so the permit has to name a licensed construction supervisor."
+      ]
+    },
+    {
+      "heading": "Energy code for the new walls and roof",
+      "paragraphs": [
+        "Marlborough adopted the stretch energy code in January 2012. For an addition, that means insulation levels, air sealing and window performance are reviewed at the plan stage and inspected again before drywall. Put the assembly in writing: wall cavity and any exterior foam, the roof insulation method, and the window specification. Decide early whether the new rooms will be heated from the existing system or from a separate heat pump, since an older boiler or furnace may not have spare capacity."
+      ]
+    },
+    {
+      "heading": "Fitting the addition to the lot and the value",
+      "paragraphs": [
+        "Setbacks and lot coverage decide whether a rear wing is possible at all, so confirm them with the building department before design work. If the property is on a private septic system, a new bedroom needs Title 5 septic approval. The Census puts the median Marlborough home value at $513,100, a useful reference when weighing a full second floor against a smaller bump-out that solves the actual shortage, such as one bedroom or a laundry room.",
+        "We have not published a Marlborough addition yet. The closest documented job is our [second story built over a garage in Groton](/projects/second-story-addition-over-garage), from winter framing to finished bedrooms and laundry. More on scope is on the [home additions page](/services/home-additions), and local housing details are on the [Marlborough service area page](/service-areas/marlborough). FBS Construction holds CSL CS-117744 and HIC 179686 and writes a free estimate after visiting the house."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Marlborough raised ranch take a full second floor?",
+      "answer": "Often yes, but only after the footings, center girder and columns are checked by an engineer. Some need a new girder or wider footings first, which belongs in the estimate."
+    },
+    {
+      "question": "Does a Marlborough addition have to follow the stretch energy code?",
+      "answer": "Yes. The city has been on the stretch code since January 2012, so the new envelope is reviewed with the permit drawings and inspected before the walls are closed."
+    },
+    {
+      "question": "Is building above the garage simpler than adding a rear wing?",
+      "answer": "It avoids a new foundation, but it needs a sound garage ceiling separation, a well-insulated floor and a roof tie-in that sheds snow. A rear wing needs footings and lot room instead."
+    }
+  ],
+  "sources": "ACS 2020-2024; 780 CMR; Mass. DOER"
+}

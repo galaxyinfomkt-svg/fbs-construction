@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Hopkinton, MA: gas or induction ranges, islands on engineered floors, updates for kitchens built in the 2000s and 2010s.",
+  "answer": "FBS Construction remodels kitchens in Hopkinton, MA, from new cabinets and counters in the same layout to full gut renovations with an island. Natural gas heats 54% of homes in town, so whether the new range burns gas or runs on induction is one of the first decisions in the plan.",
+  "sections": [
+    {
+      "heading": "Gas line, induction circuit, or both",
+      "paragraphs": [
+        "ACS heating data count 3,615 Hopkinton homes on utility gas, supplied by Eversource (NSTAR Gas). If the house already has gas at the range, keeping it is simple as long as the appliance stays near the same spot. Moving the range to an island means a new gas run under the floor, a licensed gas fitter and its own permit and inspection.",
+        "Induction has become a common request, especially for owners thinking about heat pumps later. It needs a dedicated heavy-gauge circuit, and an older or crowded electrical panel may not have room. A sensible middle path is to rough in both: cap the gas line and pull the circuit while the walls are open, then choose the appliance."
+      ]
+    },
+    {
+      "heading": "Remodeling a kitchen that is not old",
+      "paragraphs": [
+        "A large share of the town's housing is recent. The 2010s added 21% of the homes in the Census count and the 2000s another 10%. Kitchens from those years usually have sound plumbing and wiring, so the project is about function: an island that seats people, a real pantry, better task lighting, drawers instead of deep base cabinets, and a layout that keeps the refrigerator out of the cooking path.",
+        "When the cabinet boxes are solid and the layout works, refacing or repainting with new counters can be enough. When the layout is the complaint, replacing cabinets in the old footprint rarely fixes it."
+      ]
+    },
+    {
+      "heading": "Islands, sinks and the floor under them",
+      "paragraphs": [
+        "An island sink needs a drain and a vent, and an island has no wall to hide a vent pipe. The answer is either a loop vent or an air admittance valve, depending on what the plumbing inspector accepts. Joist direction decides how easily the drain reaches the main stack, so check from the basement before committing to a location.",
+        "Stone counters are heavy. On engineered I-joists that is rarely a problem, but a large island with an overhang for seating may need steel supports hidden in the cabinet."
+      ]
+    },
+    {
+      "heading": "What a kitchen estimate should spell out",
+      "paragraphs": [
+        "The written estimate should name the cabinet line and finish, the counter material and who templates it, the appliance list with model numbers, whether flooring runs under the cabinets, and how drywall and paint are handled after demolition. Countertops are templated only after cabinets are set, which is one reason a kitchen is sequenced carefully.",
+        "See our [kitchen remodeling service](/services/kitchen-remodeling), the overview of our work in [Hopkinton](/service-areas/hopkinton), or the related page on [Hopkinton interior remodeling](/service-areas/hopkinton/interior-remodeling) if the kitchen is part of opening up the floor plan."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Hopkinton kitchen switch from a gas range to induction?",
+      "answer": "Yes, if the electrical panel has capacity for a new dedicated circuit. An electrician should confirm the service size first. The gas line can be capped at the wall and left in place."
+    },
+    {
+      "question": "Is it worth replacing a kitchen from the 2000s?",
+      "answer": "It depends on the complaint. Worn finishes can be handled with new counters, paint and hardware. A layout that blocks traffic or lacks storage usually calls for new cabinets in a new arrangement."
+    },
+    {
+      "question": "Does a range hood have to vent outside?",
+      "answer": "A ducted hood that exhausts outdoors removes grease and moisture far better than a recirculating one, and gas ranges benefit most. Very large hoods can trigger a makeup air requirement, so size the hood with the inspector in mind."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25034); MassGIS utility layers"
+}

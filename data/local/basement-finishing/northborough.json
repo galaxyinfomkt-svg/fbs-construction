@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Northborough, MA: water control, oil tank and boiler planning, egress and below-grade flooring before the first wall goes up.",
+  "answer": "Finishing a basement in Northborough, MA means planning around two things before framing: water, in a town that averages 48 inches of precipitation a year, and the heating equipment, since 2,459 occupied homes here burn oil, often with the boiler and tank in the basement. FBS Construction turns those lower levels into family rooms, offices and guest suites once both are solved.",
+  "sections": [
+    {
+      "heading": "Water before walls",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals put Northborough at about 48 inches of rain and melted snow per year. Much of it arrives during thaws, when the ground is still frozen and water runs toward the foundation instead of soaking in. Start outside: downspouts carried well away from the house, soil sloped down from the wall and window wells kept clear. Inside, look for efflorescence, a tide line on the slab or rust at the base of steel posts, all signs that water has visited before.",
+        "If water has entered, an interior perimeter drain to a sump with a battery backup is the usual cure. Finishing over an unresolved leak turns a puddle problem into a mold problem hidden behind drywall."
+      ]
+    },
+    {
+      "heading": "Designing around an oil boiler and tank",
+      "paragraphs": [
+        "With oil the main fuel in so many Northborough homes, the mechanical corner sets the floor plan. The boiler or furnace needs clear service access, a supply of combustion air and the clearances its manufacturer lists; boxing it into a tight closet can starve the burner. The tank needs its fill and vent pipes left accessible outside, and the room around both should be separated from finished space with a door that can be opened for service.",
+        "Some owners use the remodel as the moment to switch heating systems. If that is likely within a few years, decide now: removing the tank frees a large piece of floor, and a heat pump changes where ducts and line sets run. Planning the switch before the ceiling closes avoids cutting into new drywall later."
+      ]
+    },
+    {
+      "heading": "Walls, floors and ceilings below grade",
+      "paragraphs": [
+        "Concrete and block walls should get rigid foam board directly against the masonry, seams taped, with framing inside it. Fiberglass batts pressed against a cold foundation wall collect condensation. On the slab, a dimpled underlayment or a foam-backed subfloor keeps flooring off the concrete; luxury vinyl plank and tile tolerate a damp event far better than carpet or solid hardwood.",
+        "Ceiling height is often tightest under beams and ductwork. Running new soffits along the main trunk line, rather than dropping the entire ceiling, preserves usable headroom."
+      ]
+    },
+    {
+      "heading": "Bedrooms and permits",
+      "paragraphs": [
+        "A basement bedroom needs a code-compliant emergency escape opening and a smoke alarm, and the finished space needs a building permit. The [basement finishing service page](/services/basement-finishing) lays out the room types we build, and the [Northborough service area page](/service-areas/northborough) covers the town as a whole. We also finish basements in [Boylston](/service-areas/boylston)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish my Northborough basement with the oil tank still in it?",
+      "answer": "Yes, if the tank and boiler stay in a separated mechanical room with service access and their fill, vent and combustion air needs are respected. Many owners also price tank removal at the same time."
+    },
+    {
+      "question": "Do I need a sump pump before finishing?",
+      "answer": "Only if water has entered or the slab shows signs of it. A dry basement with good grading may need none, but a damp one should get drainage first."
+    },
+    {
+      "question": "What insulation belongs on a basement wall?",
+      "answer": "Rigid foam board against the concrete or block, seams sealed, with a stud wall inside. It keeps the wall warm enough to avoid condensation behind the drywall."
+    }
+  ],
+  "sources": "NOAA 1991-2020; US Census ACS 2020-2024 (B25040)"
+}

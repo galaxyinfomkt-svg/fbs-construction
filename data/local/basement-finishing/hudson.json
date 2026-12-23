@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Hudson, MA: water control first, oil tanks and boilers kept accessible, egress for bedrooms, and floors built for below grade.",
+  "answer": "A finished basement in Hudson has to solve water first, because much of the town sits low along the Assabet River and takes about 48 inches of precipitation a year. FBS Construction frames, insulates and finishes lower levels around the existing mechanicals, adds egress where a bedroom is planned, and writes a free estimate after a visit.",
+  "sections": [
+    {
+      "heading": "Read the foundation before any framing",
+      "paragraphs": [
+        "At roughly 210 feet above sea level, many Hudson streets lie close to the river and its brooks, and NOAA normals show 48 inches of rain and melted snow each year. A basement that is dry in August can take water during the March thaw. Before framing, look for white mineral bloom on the block, a tide line on the walls, rust at the base of the water heater and mildew on stored boxes. If any of these appear, gutters, downspout extensions and grading outside come first, then an interior perimeter drain and sump if water still finds its way in.",
+        "A poured wall with a weeping crack can often be sealed from inside by injection. Block foundations, common on postwar houses, hold water in their hollow cores and call for a drainage approach rather than waterproof paint."
+      ]
+    },
+    {
+      "heading": "Working around the oil tank and boiler",
+      "paragraphs": [
+        "Oil still heats 918 Hudson homes, about 11% in the census count, and in most of them the tank sits in the basement. A finished plan has to leave clear access to the tank, the fill and vent pipes and the burner for service. Some owners use the project to remove the tank and convert, which frees floor space but has to be sequenced with the heating contractor and the fire department's removal permit.",
+        "Whatever the fuel, the mechanical area needs a partition with a door wide enough to swap equipment, combustion air for anything that burns fuel, and nothing finished stored against the flue."
+      ]
+    },
+    {
+      "heading": "Walls, floor and ceiling for a room below grade",
+      "paragraphs": [
+        "Fiberglass batts pressed against concrete trap moisture. The sounder method is rigid foam board fastened to the foundation with taped seams and a stud wall inside it, so the framing never touches the cold surface. Floors do better over a dimpled membrane or an insulated subfloor panel, finished in vinyl plank or tile rather than solid wood. Ceilings usually mix drywall with access panels at valves and cleanouts, or a drop ceiling where many pipes cross.",
+        "A basement bedroom needs an egress window or door that meets state size and sill-height rules, which usually means cutting the foundation and setting a drained window well outside."
+      ]
+    },
+    {
+      "heading": "More about the service",
+      "paragraphs": [
+        "What a basement finish includes is listed on the [basement finishing service page](/services/basement-finishing). For a broader look at Hudson housing, see the [Hudson service area page](/service-areas/hudson); we also finish lower levels in [Stow](/service-areas/stow) and [Maynard](/service-areas/maynard). FBS Construction is licensed under Massachusetts CSL CS-117744 and HIC 179686."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Hudson basement only gets wet in spring. Can it still be finished?",
+      "answer": "Yes, once the cause is handled. Seasonal water usually traces to gutters, grading or a high water table during snowmelt. Fix the outside first, add an interior drain and sump if needed, and ideally watch it through one wet season."
+    },
+    {
+      "question": "Do I have to remove my oil tank to finish the basement?",
+      "answer": "No. It can stay if it remains reachable for inspection and filling, sits on a stable base and is walled off from the finished room."
+    },
+    {
+      "question": "Can a finished basement count as a bedroom?",
+      "answer": "Only with a code-compliant egress opening, smoke and carbon monoxide alarms and enough ceiling height. Without egress it can be an office or family room, but not a bedroom."
+    }
+  ],
+  "sources": "NOAA 1991-2020; USGS; ACS 2020-2024 (B25040)"
+}

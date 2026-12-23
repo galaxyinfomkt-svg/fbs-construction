@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Natick, MA: removing walls, plaster and lath, lead-safe work in pre-1980 homes, stairs, floors and trim that match the house.",
+  "answer": "Interior remodeling in Natick usually means working inside a house older than its owners expect: the Census puts 61% of the town's homes before 1980. FBS Construction opens walls, rebuilds rooms and replaces floors and trim with that age in mind, from plaster in Natick Center Victorians to the drywall and paneling of 1970s split-levels.",
+  "sections": [
+    {
+      "heading": "Before any wall comes down",
+      "paragraphs": [
+        "The first question on an open-plan request is whether the wall is bearing. In a Natick colonial or cape the wall under the ridge line, or any wall with joists lapping over it, usually is. Removing it means a beam, either dropped below the ceiling or flush in the joist bay, plus posts that carry the load all the way to the foundation. A flush beam looks cleaner but often requires opening the ceiling on both sides.",
+        "Next come the things buried in the wall: a heating supply, a drain or vent pipe from the bathroom above, ducts, and the old wiring that feeds half the house. A good estimate lists what was found during the walk-through and how each item will be rerouted, rather than leaving it as an allowance to discover later."
+      ]
+    },
+    {
+      "heading": "Plaster, paint and dust in older Natick houses",
+      "paragraphs": [
+        "Houses built before the late 1970s may carry lead paint on trim, windows and doors, and in Natick that covers most of the stock. Federal rules require a certified renovator and lead-safe practices whenever that paint is disturbed. In practice that means plastic containment, HEPA vacuuming, no dry sanding, and a cleaning check before the space is reopened.",
+        "Plaster on wood or metal lath shows up in the oldest fifth of the town. It can be patched, skimmed or removed. Full removal is messy but makes rewiring and insulation easier; patching keeps the original trim intact. On a Victorian Eclectic or Colonial Revival house near Natick Center, where the MACRIS inventory records dozens of examples of each style, the original casings and baseboards are often worth more than new ones, so plan the demolition around saving them."
+      ]
+    },
+    {
+      "heading": "Floors, stairs and trim that read as one house",
+      "paragraphs": [
+        "When two rooms become one, the floors rarely match. Oak strip from the 1950s, pine boards in a much older house and plywood under carpet in a 1980s room can all meet at the same opening. Options are weaving new boards into the old, refinishing everything to one color, or a new floor laid over the whole level. Each changes door clearances and stair nosings, which belong in the plan.",
+        "Stair rebuilds deserve their own drawing. Rise, run, headroom and the railing all fall under the building code, and an old stair rarely meets today's numbers. Ask whether the stair is being repaired in place or rebuilt to current rules, since that changes the permit and the scope."
+      ]
+    },
+    {
+      "heading": "Working with FBS Construction",
+      "paragraphs": [
+        "We have been based in Whitinsville since 2010 and carry CSL CS-117744 and HIC 179686. Natick is not one of our published projects yet. Details on rooms, walls and finishes are on our [interior remodeling service page](/services/interior-remodeling), and the [Natick overview](/service-areas/natick) covers the other work we do in town. Owners in [Wellesley](/service-areas/wellesley) and [Framingham](/service-areas/framingham) face the same mix of houses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I tell if a wall in my Natick house is load-bearing?",
+      "answer": "Look in the basement and attic. If a girder or posts sit under the wall, or ceiling joists overlap or splice on top of it, treat it as bearing until someone qualified confirms otherwise."
+    },
+    {
+      "question": "Is it worth keeping old plaster walls?",
+      "answer": "Often, in rooms you are not rewiring. Sound plaster is quieter and more solid than drywall. Where walls must open for wiring, plumbing or insulation, replacing that section with drywall is usually the practical choice."
+    },
+    {
+      "question": "Does lead-safe work apply if I only replace a few doors and trim?",
+      "answer": "Yes. Removing painted trim or doors in a house of that age disturbs paint, so the lead-safe rules apply even to a small job."
+    }
+  ],
+  "sources": "ACS 2020-2024; MHC MACRIS; EPA RRP rule"
+}

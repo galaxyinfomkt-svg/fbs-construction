@@ -1,0 +1,47 @@
+{
+  "meta": "Custom decks in Holliston, MA: composite or wood, footings below frost, bolted and flashed ledgers, railings and stairs built to code.",
+  "answer": "Building a deck in Holliston starts below ground: footings have to sit under the frost line to stop seasonal heave, and the ledger has to be bolted and flashed where it meets the house. FBS Construction builds composite and wood decks with railings and stairs, beginning with a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Footings first",
+      "paragraphs": [
+        "Frost heave lifts shallow footings unevenly, and the result is a deck that rocks or a stair that pulls away from its landing. Footings go below the frost depth set by the local building department, bear on undisturbed soil, and carry a post base that holds the post off the concrete so the end grain stays dry. Helical piles are an option where digging is hard or where the soil beside a foundation is loose backfill.",
+        "A yard can hide ledge or large stones close to the surface. A site walk with a probe bar shows early whether footings will be dug or drilled."
+      ]
+    },
+    {
+      "heading": "The ledger and the house",
+      "paragraphs": [
+        "The ledger is where decks fail. It must be fastened to the rim joist with through-bolts or structural screws in a set pattern, never just nails, and flashed so water runs off rather than into the rim. On a sided house, that means removing siding along the ledger line, applying flashing tape and a metal or vinyl cap, then trimming back. Old decks fastened straight through siding are among the most common items an inspector flags."
+      ]
+    },
+    {
+      "heading": "Composite or wood on top",
+      "paragraphs": [
+        "Pressure-treated pine is the usual framing, sometimes with joist tape to protect the tops. For the walking surface, composite boards keep their color and skip staining, but they need joists spaced to the maker's rule and hidden fasteners or color-matched screws. Cedar and treated wood look natural and need sealing on a schedule.",
+        "In North Andover, FBS tore out a weathered stained deck and rebuilt it with composite boards, white rails with black balusters and wide steps; see the [North Andover deck renovation](/projects/north-andover-deck-renovation). Holliston has no deck in the gallery yet. Houses from the 2010s, 7% of local homes, often came with only a small builder's deck or a slider and a step, so a full deck is a frequent first project."
+      ]
+    },
+    {
+      "heading": "Railings, stairs and next steps",
+      "paragraphs": [
+        "Guards are required once the floor is high enough above grade, with balusters spaced so a small sphere cannot pass, and stairs need graspable handrails and even risers. Deck types and finishes are on the [custom deck construction service page](/services/custom-deck-construction), and climate data for the town is on the [Holliston area page](/service-areas/holliston). FBS also builds decks in [Millis](/service-areas/millis) and [Sherborn](/service-areas/sherborn)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How deep do deck footings go in Holliston?",
+      "answer": "Below the frost depth the building department sets for the town. The permit drawings show footing size and depth, and the inspector checks the holes before concrete."
+    },
+    {
+      "question": "Can composite go over my old deck frame?",
+      "answer": "Only if the joists are sound and spaced closely enough for the board. Old frames often need new joists or sistering."
+    },
+    {
+      "question": "Does a low deck need a railing?",
+      "answer": "Guards are required above a set height off the ground, so a very low deck may not need them, but steps with several risers still need a handrail."
+    }
+  ],
+  "sources": "780 CMR; US Census ACS 2020-2024"
+}

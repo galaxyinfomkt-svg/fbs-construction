@@ -1,0 +1,48 @@
+{
+  "meta": "Sunrooms in Ashland, MA: three-season and four-season rooms, heat options such as heat pumps, and glazing chosen for sub-zero January nights.",
+  "answer": "A sunroom in Ashland has to answer one question first: will you use it in January, when the town averages 5 nights at or below zero? FBS Construction builds three-season rooms and insulated four-season sunrooms in Ashland, on real footings and tied into the house roof, with the heating plan settled before the walls go up.",
+  "sections": [
+    {
+      "heading": "Three seasons or four, decided by the thermometer",
+      "paragraphs": [
+        "A three-season room in Ashland is comfortable from roughly April into late October. It uses single-pane or basic double glazing, no insulation package and no permanent heat, and it is built and inspected as a lighter structure. A four-season room is living space under the energy code, so it needs insulated walls, floor and roof, high-performance windows and a permanent heat source. The difference is not cosmetic. Glass is the weakest part of any wall, and a room that is mostly glass loses heat fast on the coldest nights.",
+        "The general differences between the two types are on the [sunrooms service page](/services/sunrooms)."
+      ]
+    },
+    {
+      "heading": "How to heat the room",
+      "paragraphs": [
+        "Most Ashland houses run on gas, but the Census counts 801 that already heat with electricity. For a sunroom, a ductless mini-split heat pump is often the simplest answer either way: it heats and cools, it does not require extending ductwork or a boiler loop, and it fits the energy code direction the town is heading in. Extending a hot-water baseboard zone works too, if the boiler has spare capacity. Avoid relying on a space heater; a four-season room needs a permanent, code-compliant source.",
+        "Ask the estimator to size the heat to the actual glass area and orientation. A room facing south gains free heat on sunny winter days and overheats in July; a room facing north needs more heat and less shade."
+      ]
+    },
+    {
+      "heading": "The structure under the room",
+      "paragraphs": [
+        "Many Ashland sunroom requests start as a deck that should become a room. Deck framing is rarely designed for walls, a roof and snow, so plan on new footings or reinforcement. The roof has to carry the town's design snow load and tie into the house without creating a valley that dumps meltwater against the wall. Flashing at the house connection is where most sunroom leaks start.",
+        "For a documented example, see the [rebuilt sun room in Pepperell](/projects/pepperell-sun-room-siding-and-windows), where a tired room off a deck was opened up and finished with new sliding doors, windows, house wrap and siding. It is not in Ashland, but the problems were familiar."
+      ]
+    },
+    {
+      "heading": "Glazing choices",
+      "paragraphs": [
+        "For a heated room, look at the whole-window U-factor rather than the glass alone, and favor low-e coatings tuned to the orientation. Tempered glass is required near doors and floors. Operable windows on two walls give cross-ventilation in summer. Town context lives on our [Ashland service area page](/service-areas/ashland), and we also build in [Framingham](/service-areas/framingham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a three-season room in Ashland be heated later?",
+      "answer": "Rarely without major work. The walls, roof and floor would need insulation, the windows replaced and the structure inspected as conditioned space. If winter use is likely, build four-season from the start."
+    },
+    {
+      "question": "Is a heat pump enough for a four-season sunroom?",
+      "answer": "A cold-climate mini-split sized for the room usually is, including on our coldest nights. The installer should base the size on the glass area, insulation and orientation."
+    },
+    {
+      "question": "Does a sunroom need a building permit?",
+      "answer": "Yes. Both three-season and four-season rooms are structures attached to the house and need a permit, with footing and framing inspections."
+    }
+  ],
+  "sources": "NOAA 1991-2020; US Census ACS 2020-2024"
+}

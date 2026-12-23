@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Hudson, MA: gas or induction decisions, stacked kitchens in two- and three-families, cabinets, counters and layout changes.",
+  "answer": "A Hudson kitchen remodel starts with the fuel question, since gas reaches most homes in town, and in a two-family it starts with whatever sits above or below the kitchen. FBS Construction plans cabinets, counters, islands and layout changes, coordinates licensed plumbing, gas and electrical work, and writes the estimate free after a site visit.",
+  "sections": [
+    {
+      "heading": "Gas range, induction, or a plan for both",
+      "paragraphs": [
+        "Gas heats 5,216 Hudson homes, 62% of those counted by the census, so most kitchens already have a gas line within reach. Another 231 homes run on bottled gas, which means an outdoor tank and a regulator the propane supplier must set for any new appliance. If you keep gas cooking, the hood matters more than the burners: one that captures and vents outdoors, sized to the range, with make-up air considered when the fan is large.",
+        "Switching to induction trades the gas question for an electrical one. A dedicated circuit for the cooktop or range and a look at the panel belong in the design, and the estimate should state whether the existing service can carry the load."
+      ]
+    },
+    {
+      "heading": "Kitchens stacked in Hudson multi-family houses",
+      "paragraphs": [
+        "About 14% of Hudson housing is in buildings of two to four units: 487 homes in two-unit houses and 749 in three- and four-unit buildings. Many are older houses near downtown where kitchens sit directly above one another, sharing a drain stack and a chase for vents. Moving a sink to an island in the upper unit means running a drain across joists that earlier work may have notched, and the new trap needs a vent path the plumber and the inspector both accept.",
+        "Sound and fire separation between units also enter the plan. Gutting an upper kitchen is the chance to fill the floor cavity with insulation for sound, and any ceiling work in the lower unit should keep a fire-rated assembly intact. Ask which ceilings and walls form part of a rated separation before demolition begins."
+      ]
+    },
+    {
+      "heading": "Layout first, then the cabinet order",
+      "paragraphs": [
+        "Measure the way you actually cook, not the triangle in a catalog. Older kitchens often hold a radiator under the window, a chimney chase in a corner or a back stair, and settling how the layout works around those fixed pieces prevents a reorder later. Plaster walls in pre-war houses are rarely flat or square, so scribe fillers and leveled base cabinets keep the counter template free of gaps.",
+        "Counters are templated only after the base cabinets are set. Stone needs support at overhangs and around the sink cutout, and a long island top may need a seam location agreed on in advance."
+      ]
+    },
+    {
+      "heading": "Where to go from here",
+      "paragraphs": [
+        "What we build is described on the [kitchen remodeling service page](/services/kitchen-remodeling). For how Hudson's housing breaks down overall, see the [Hudson service area page](/service-areas/hudson); owners in nearby [Maynard](/service-areas/maynard) deal with similar multi-family kitchens. FBS Construction works under Massachusetts CSL CS-117744 and HIC 179686."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move the sink to an island in a Hudson two-family?",
+      "answer": "Usually, if the drain can reach the stack with enough slope and the vent can be resolved. The joists decide it, so the floor or the ceiling below is opened during planning, before cabinets are ordered."
+    },
+    {
+      "question": "What happens to the gas line if I switch to induction?",
+      "answer": "If the range was the only gas appliance in the kitchen, a licensed gas fitter caps the branch that served it. The heating equipment keeps its own supply."
+    },
+    {
+      "question": "Do I need a new hood if I keep my gas range?",
+      "answer": "If the current one recirculates or vents into the attic, yes. A hood ducted to the outside through a proper wall or roof cap is what removes moisture and combustion byproducts from the room."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25024)"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Southborough, MA: opening walls in 1950s and 1960s ranches and capes, testing old materials first, and winter-friendly indoor work.",
+  "answer": "Interior remodeling in Southborough often lands on the houses built in the 1950s and 1960s, which together make up about a quarter of the town's homes: ranches, capes and split-levels with small, closed rooms. The work is mostly walls, layout and finishes, and since it happens indoors it keeps moving through the coldest stretch of a Southborough winter.",
+  "sections": [
+    {
+      "heading": "Midcentury floor plans worth rethinking",
+      "paragraphs": [
+        "Census figures put 13% of Southborough homes in the 1950s and another 13% in the 1960s. The state historic inventory reflects the same layer, with 38 records each for Postwar Traditional and Cape houses. These homes were built well but divided tightly: a galley kitchen, a separate dining room, a living room at the front, and bedrooms off a narrow hall.",
+        "The usual goals are a kitchen that sees the living space, a primary bedroom with a real closet, and a hall bath that is not the only bath. Expect plaster or early drywall, solid-wood doors worth keeping, and wiring that may not have a ground on every circuit."
+      ]
+    },
+    {
+      "heading": "Taking out a wall without guessing",
+      "paragraphs": [
+        "Whether a wall carries load is answered in the attic and the basement, not from the living room. On a ranch, the center wall usually supports the ceiling joists, and sometimes the roof through struts. Removing it means a beam sized for that load, posts that carry it to the foundation, and new footings if nothing solid sits below.",
+        "A flush beam buried in the ceiling looks cleaner but needs hangers and temporary shoring while the old wall comes out. A dropped beam is simpler and can be trimmed as a feature. The estimate should name which one, the material, and who stamps the sizing."
+      ]
+    },
+    {
+      "heading": "Test before demolition",
+      "paragraphs": [
+        "Houses from these decades can hide asbestos in floor tile, mastic, pipe wrap and some ceiling textures, and lead in any original painted trim. A sample sent to a lab before the first wall opens costs far less in delay than stopping halfway. If a test comes back positive, abatement is a separate licensed scope and should appear as its own line, not a surprise change order."
+      ]
+    },
+    {
+      "heading": "Working inside through the cold months",
+      "paragraphs": [
+        "NOAA normals give Southborough 27 days a year that never rise above freezing and about 5 nights at or below zero. Exterior jobs slow down then; interior ones do not, as long as the heat stays on, because drywall compound and paint need warmth to cure. Plan the dust control too: plastic walls with zipper doors, sealed return grilles so the furnace does not spread debris, and a clear path for debris that avoids the finished rooms.",
+        "FBS handles [interior remodeling](/services/interior-remodeling) under Construction Supervisor license CS-117744. For the rest of the town's housing picture, see the [Southborough service page](/service-areas/southborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the center wall in my Southborough ranch load-bearing?",
+      "answer": "Very often, since it usually carries the ceiling joists at mid-span. Look at the attic framing and what sits under the wall in the basement; a beam and posts with proper footings replace it if it comes out."
+    },
+    {
+      "question": "Can a remodel run while we keep living in the house?",
+      "answer": "Yes, if the work is phased and sealed off. Keep a working bathroom and some kitchen function in another part of the house, and agree on the dust barriers and daily cleanup before demolition starts."
+    },
+    {
+      "question": "Should I test for asbestos before opening walls in a 1950s home?",
+      "answer": "Yes. Old floor tile, adhesive, pipe insulation and textured ceilings are the usual suspects. Test first so any abatement is scheduled and priced as its own step."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MHC MACRIS; NOAA 1991-2020"
+}

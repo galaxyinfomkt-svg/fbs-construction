@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Holliston, MA: moisture checked first, oil tanks and boilers planned around, egress for bedrooms. Free written estimate.",
+  "answer": "Finishing a basement in Holliston begins with water and with what already lives down there. In 1,550 homes the heat comes from oil, usually a boiler and a storage tank in the basement, and those set the layout of a family room or office. FBS Construction assesses moisture before framing and gives a free written estimate after a visit.",
+  "sections": [
+    {
+      "heading": "Working around an oil tank and boiler",
+      "paragraphs": [
+        "A tank and boiler cannot be boxed in carelessly. The mechanical room needs clearance on the service side, combustion air for the burner, and a door wide enough to swap the tank someday. An old steel tank sitting on the slab also forces a decision: replace a tank near the end of its life before walls go up around it, or plan the room so it can come out without demolition.",
+        "If the household might change fuels, say so early. A conversion to gas or heat pumps can free most of the mechanical room, and framing it twice is wasteful."
+      ]
+    },
+    {
+      "heading": "Moisture before studs",
+      "paragraphs": [
+        "Signs worth checking: white efflorescence on block walls, a tide line on the slab, a musty smell in late summer, and rust at the base of steel columns. Grading and gutters solve most surface water. Persistent seepage calls for an interior drain to a sump or exterior waterproofing. Once that is settled, rigid foam against the concrete, sealed at the seams, keeps the wall surface warm so moisture does not condense on it, and the stud wall goes inside the foam rather than against bare concrete.",
+        "Flooring belongs to the same plan. Luxury vinyl plank or tile survives a damp event far better than carpet on a pad or solid hardwood."
+      ]
+    },
+    {
+      "heading": "Bedrooms, ceilings and the stairway",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape opening: an egress window with a well, or a door to grade. Ceiling height is measured under ducts and beams, not only between joists, and a stair to a finished level has its own headroom and handrail rules. On a raised ranch the lower level is already partly above ground, which makes egress and daylight much easier than in a full-depth cellar.",
+        "Plan the electrical before framing: a circuit for a dehumidifier near a floor drain, dedicated outlets for a media wall or office, and smoke and carbon monoxide alarms tied into the rest of the house."
+      ]
+    },
+    {
+      "heading": "Next steps",
+      "paragraphs": [
+        "Framing, insulation and egress options are listed on the [basement finishing service page](/services/basement-finishing), and heating and housing data for the town are on the [Holliston service area](/service-areas/holliston) page. FBS works under CSL CS-117744 and also finishes basements in [Hopkinton](/service-areas/hopkinton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish around my oil tank in Holliston?",
+      "answer": "Yes, with proper clearances, combustion air and a path to remove the tank. Many owners replace an aging tank first so it is not trapped behind new walls."
+    },
+    {
+      "question": "Do I need a sump pump before finishing?",
+      "answer": "Only if water actually comes in. Watch the basement through a wet season; if the slab or walls show seepage, a drain and sump come before framing."
+    },
+    {
+      "question": "Is a dehumidifier still needed once the basement is finished?",
+      "answer": "Usually. Below-grade space runs humid in summer, and a unit with a drain line keeps finishes and stored items dry."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25040)"
+}

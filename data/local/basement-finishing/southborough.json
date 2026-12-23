@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Southborough, MA: water control under 48 inches of yearly precipitation, oil equipment rooms, egress and insulated foundation walls.",
+  "answer": "Finishing a basement in Southborough starts with water, since the town averages about 48 inches of precipitation a year, and then with the heating equipment, because 1,963 occupied homes here run on oil. Once those two are settled, the rest is framing, insulation, egress, wiring and finishes.",
+  "sections": [
+    {
+      "heading": "Reading the basement before anything is framed",
+      "paragraphs": [
+        "Spend a wet spring in the space before deciding on finishes. Look for efflorescence on the walls, rust on the bottoms of steel posts, a damp line where the slab meets the foundation, and water stains near the bulkhead. Most moisture in a basement comes from outside the house: gutters that dump next to the wall, downspouts that empty onto a flat yard, and soil sloping toward the foundation instead of away.",
+        "Fix those first. If water still enters, an interior perimeter drain to a sump pump with a backup is the usual answer. A dehumidifier sized for the space stays part of the plan either way."
+      ]
+    },
+    {
+      "heading": "Designing around the boiler and tank",
+      "paragraphs": [
+        "In an oil-heated house the mechanical corner takes more room than people expect. The burner needs service space, the tank needs clearance and a clear fill and vent route, and a closed utility room needs a source of combustion air. Some owners choose this moment to replace an old steel tank or convert the system, which changes how much floor is left to finish.",
+        "Use a solid-core or louvered door on the utility room, keep the shutoff switch reachable, and do not bury cleanouts or valves behind drywall."
+      ]
+    },
+    {
+      "heading": "Walls, floor and ceiling",
+      "paragraphs": [
+        "The sound approach for foundation walls is rigid foam or closed-cell spray foam against the concrete, then a framed wall inside it. Fiberglass batts with plastic sheeting against concrete trap moisture and are a common cause of mold in finished basements. Southborough is on the stretch energy code, so the insulation level is set by that standard and checked at inspection.",
+        "On the floor, a dimpled subfloor panel or an insulated subfloor keeps finish flooring off the cold slab. Plan the ceiling around ducts and drain lines: soffits where they hang low, and access panels at shutoffs and junction boxes."
+      ]
+    },
+    {
+      "heading": "Bedrooms, egress and radon",
+      "paragraphs": [
+        "Any basement bedroom needs an emergency escape opening, either an egress window with a code-sized well or a door to grade, plus smoke and carbon monoxide alarms. A radon test before finishing is cheap and tells you whether a mitigation fan should go in while the walls are open.",
+        "FBS details its process on the [basement finishing](/services/basement-finishing) page. More about local housing is on the [Southborough page](/service-areas/southborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Southborough basement only gets wet in spring. Can I still finish it?",
+      "answer": "Yes, after the source is found and fixed. Start with gutters, downspout extensions and grading; if water still comes in, add an interior drain and sump before any framing."
+    },
+    {
+      "question": "Do I need a permit to finish a basement in Massachusetts?",
+      "answer": "Yes. Framing, electrical, plumbing and any bedroom all fall under the building code and its inspections, and the permit should be pulled before walls go up."
+    },
+    {
+      "question": "Should I test for radon before finishing?",
+      "answer": "It is a smart step. If levels are high, a mitigation system is far easier to install before walls and ceilings are closed."
+    }
+  ],
+  "sources": "NOAA 1991-2020; US Census ACS 2020-2024; Mass. DOER"
+}

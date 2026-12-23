@@ -1,0 +1,47 @@
+{
+  "meta": "Basement finishing in Marlborough, MA: 48 inches of yearly rain, oil tanks and boilers, below-grade wall assemblies and legal egress bedrooms.",
+  "answer": "Basement finishing in Marlborough starts outside and in the mechanical corner. The city averages 48 inches of precipitation a year in NOAA normals, so water control comes first, and 1,860 homes still heat with oil, which often means a tank and boiler that take up the space an owner wants to finish.",
+  "sections": [
+    {
+      "heading": "Water control before framing",
+      "paragraphs": [
+        "With 48 inches of rain and melted snow in an average year, the foundation in a Marlborough basement sees a lot of water against it. Walk the outside first: gutters that empty against the foundation, downspouts without extensions, soil sloping toward the house and window wells without drains are the usual sources, and they are cheaper to fix than anything inside. Then look inside after a heavy rain. Efflorescence lines, rust at the base of steel columns and damp spots at the floor-wall joint tell you where water is getting in.",
+        "If water enters, the fix may be an interior drain to a sump, crack injection or exterior work. Do that before ordering studs and drywall. Finishing over an active leak just hides it."
+      ]
+    },
+    {
+      "heading": "Oil tanks, boilers and the mechanical corner",
+      "paragraphs": [
+        "About 11% of Marlborough homes heat with oil. Basement tanks need room for fill and vent lines, safe clearance from the burner, and space for inspection. Some owners use a finishing project to switch fuels or move to a smaller tank. Whatever stays, the boiler or furnace needs combustion air, service access and a door wide enough to remove the equipment later. Do not close the mechanical room into a small closet without checking the manufacturer's clearances and air requirements."
+      ]
+    },
+    {
+      "heading": "A wall assembly that suits a below-grade wall",
+      "paragraphs": [
+        "Concrete and block foundations stay cool and draw moisture from the soil. The usual approach is rigid foam board glued or fastened directly to the foundation with taped seams, then a stud wall inside it for wiring and drywall. Avoid fiberglass batts against bare concrete with a plastic sheet over them, which traps moisture where you cannot see it. On the floor, a dimpled or insulated subfloor panel under the flooring keeps it warmer and dry, and moisture-tolerant flooring such as vinyl plank is safer than solid hardwood."
+      ]
+    },
+    {
+      "heading": "Bedrooms, egress and headroom",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape opening, either a code-sized egress window with a well or a door to the outside, plus smoke and carbon monoxide alarms. Ceiling height is measured to the lowest beam or duct, so measure before you plan a room around it. Ducts can often be moved into soffits along the walls to keep the middle clear. A building permit is required and the framing is inspected before insulation.",
+        "Details on the service are on the [basement finishing page](/services/basement-finishing), and city housing data is on our [Marlborough page](/service-areas/marlborough). FBS Construction (CSL CS-117744, HIC 179686) writes a free estimate after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Marlborough basement only gets damp in spring. Can I still finish it?",
+      "answer": "Yes, once you know why. Fix grading and downspouts first, run a dehumidifier through a wet season, and build with materials that tolerate occasional moisture."
+    },
+    {
+      "question": "Do I have to remove my oil tank to finish the basement?",
+      "answer": "No, but it needs access, ventilation and clearance kept open. Many owners take the chance to relocate it, downsize it or change fuel."
+    },
+    {
+      "question": "What makes a basement room count as a legal bedroom?",
+      "answer": "An emergency escape opening of the size code requires, enough ceiling height, smoke and CO alarms, and a permit with inspections."
+    }
+  ],
+  "sources": "NOAA 1991-2020; ACS 2020-2024 (B25040)"
+}

@@ -1,0 +1,47 @@
+{
+  "meta": "Interior remodeling in Framingham, MA: opening walls in plaster-era houses and 1970s raised ranches, beams, lead-safe demolition and sequencing.",
+  "answer": "Interior remodeling in Framingham usually happens in one of two kinds of houses: the 40% built before 1960, with plaster walls and older wiring, or the raised ranches and garrisons of the 1970s (15%) and 1980s (9%). In both, the job starts by finding out what a wall carries and what runs inside it.",
+  "sections": [
+    {
+      "heading": "Plaster, lath and what hides in the wall",
+      "paragraphs": [
+        "Houses built before 1960 usually have plaster over wood lath or over gypsum lath board. It is heavier and dustier to remove than drywall, and where a removed wall meets plaster that stays, the patch needs a skim coat or veneer plaster so the line does not telegraph through the paint. Plan dust walls and a negative-air fan before the first hammer swing.",
+        "Inside those walls you can find cloth-sheathed cable, ungrounded circuits, galvanized supply pipe and abandoned gas lines. Once a wall is open the electrician and plumber can say what may stay and what has to be replaced, and that answer belongs in the scope, not in a surprise change order. Painted trim and plaster of that age may carry lead, so demolition should follow lead-safe practices with containment, HEPA cleanup and a final wipe test; ask whether the firm doing the work is lead-safe certified."
+      ]
+    },
+    {
+      "heading": "Raised ranches and garrisons from the 1970s and 1980s",
+      "paragraphs": [
+        "A raised ranch puts the kitchen, dining and living rooms one half-flight up, with a center bearing wall holding the ceiling joists and often a duct trunk or plumbing vent. Opening that wall usually means a flush engineered beam inside the ceiling plane, or a dropped beam if the span is long, with posts carried down through the lower level to proper footings. A garrison colonial has a similar bearing line on the first floor under the bedrooms.",
+        "If a vent stack runs in the wall you want gone, rerouting it may mean a new path through the attic to the roof. Supply ducts hidden in that wall can often be moved into a soffit or the floor system, but that decision changes the ceiling plan, so settle it before the beam is ordered."
+      ]
+    },
+    {
+      "heading": "The order of a whole-floor renovation",
+      "paragraphs": [
+        "A sound sequence runs demolition, structural work, rough plumbing, electrical and HVAC, rough inspections, insulation in any exterior wall that was opened, drywall, flooring, cabinets and built-ins, trim, then paint. Where a wall comes out of an oak or maple floor, new strips should be woven into the existing boards and the whole room refinished together; a patch sanded on its own rarely matches. Interior work like this keeps moving through a Massachusetts winter."
+      ]
+    },
+    {
+      "heading": "Putting the scope on paper",
+      "paragraphs": [
+        "Removing or altering a bearing wall is structural work in Massachusetts and needs a building permit and a supervisor's license on it; FBS works under CSL CS-117744 and HIC 179686. The estimate should list the beam size and who specified it, the post and footing work below it, each trade's rough-in, the plaster or drywall repair method and the flooring plan. See the [interior remodeling service](/services/interior-remodeling) for the kinds of reconfiguration FBS handles, and the [Framingham service area page](/service-areas/framingham) for local background. FBS also serves [Sudbury](/service-areas/sudbury) and [Wayland](/service-areas/wayland), and the written estimate is free after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I tell if a wall in my Framingham house is load-bearing?",
+      "answer": "Look at what sits above and below it: joists that end or lap over the wall, a beam or wall directly beneath in the basement, or a wall running down the middle of the house. A contractor or engineer should confirm from the attic and basement before any demolition."
+    },
+    {
+      "question": "Can old hardwood be matched where a wall used to stand?",
+      "answer": "Usually, if the species and board width are matched and the new pieces are woven in rather than butted in a straight line. Refinishing the whole room afterward blends the color."
+    },
+    {
+      "question": "Does taking out a non-bearing partition need a permit?",
+      "answer": "The building department decides, but moving outlets, switches or ducts in that wall usually brings electrical or mechanical permits even when the framing itself is not structural."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034); 780 CMR"
+}

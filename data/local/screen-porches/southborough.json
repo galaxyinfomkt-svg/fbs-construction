@@ -1,0 +1,48 @@
+{
+  "meta": "Screen porches in Southborough, MA: converting the deck off a newer colonial, checking footings before adding a roof, and screen systems that last.",
+  "answer": "Southborough has a steady stock of newer houses, with 9% built in the 2000s and 7% in the 2010s, and most of them came with an open deck off the kitchen. A screen porch turns that deck into a covered room for the bug season, but only after the footings and framing are confirmed able to carry a roof.",
+  "sections": [
+    {
+      "heading": "From open deck to screened room",
+      "paragraphs": [
+        "A deck built with the house was designed for foot traffic. Adding posts, a beam and a roof puts concentrated loads on a few footings, and those footings may be shallow concrete piers that were never meant for it. The first visit should include digging beside one or two piers to see their depth and size, and checking the ledger: is it bolted through the rim joist, and is it flashed?",
+        "If the deck passes, the conversion keeps the floor and adds structure above it. If it does not, the usual fix is new footings at the roof posts and a new beam, while some decking may be saved. Either way, settle this before choosing screens or ceiling finishes."
+      ]
+    },
+    {
+      "heading": "Roof shape and the house behind it",
+      "paragraphs": [
+        "On a two-story colonial, a gable roof over the porch often fits under the second-floor windows; on a lower house, a shed roof may be the only shape that clears them. The roof pitch should match the main roof where possible, with step flashing where it meets the wall and a cricket if the slopes create a pocket.",
+        "Southborough sits 29 miles inland at about 295 feet of elevation, so the wear on a porch here comes mostly from freeze, thaw and wet leaves rather than salt air. Pick sealed or capped trim boards and stainless or coated fasteners rated for treated lumber."
+      ]
+    },
+    {
+      "heading": "Screens, floors and the details that matter",
+      "paragraphs": [
+        "Screen panels come in three main forms: screen stapled and battened to the framing, removable framed panels, and track systems that let a single screen be replaced. Panel and track systems cost more but make repair simple when a dog or a branch goes through. Fiberglass screen is the standard; heavier pet-resistant mesh is an option on low panels.",
+        "For the floor, gaps between boards let water drain but also let bugs in, so many porches add screen under the decking or switch to a tongue-and-groove porch floor sloped away from the house. A ceiling fan and outlets need wiring planned before the ceiling goes up."
+      ]
+    },
+    {
+      "heading": "Getting the project started",
+      "paragraphs": [
+        "A roof over a deck is new structure, so it needs a building permit and inspections. FBS describes new builds and deck conversions on its [screen porches](/services/screen-porches) page, and other local work is on the [Southborough page](/service-areas/southborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Southborough deck hold a screen porch roof?",
+      "answer": "Only if its footings and ledger can take the extra load. Dig beside a pier to check depth and size, and confirm the ledger is through-bolted and flashed before designing the roof."
+    },
+    {
+      "question": "Are removable screen panels worth it?",
+      "answer": "They make repairs and seasonal cleaning easier, and some owners swap them for glass panels in cooler months. Stapled screen is simpler up front but harder to fix neatly."
+    },
+    {
+      "question": "How do I keep bugs from coming up through the porch floor?",
+      "answer": "Either lay screen under the deck boards before they go down, or build a tight porch floor sloped for drainage instead of spaced decking."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; USGS elevation"
+}
