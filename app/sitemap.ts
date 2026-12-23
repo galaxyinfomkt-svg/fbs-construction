@@ -3,6 +3,7 @@ import { site, services, remodelingServices, cities } from '@/lib/site';
 import { allServices } from '@/lib/all-services';
 import { jobs } from '@/lib/jobs';
 import { blogPosts } from '@/lib/blog';
+import { isKeptCityService } from '@/lib/kept-city-services';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date('2026-06-16');
@@ -63,8 +64,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
+  // Only the kept town x service pages; the others 301 to the town page.
   const cityServiceRoutes: MetadataRoute.Sitemap = cities.flatMap((c) =>
-    allServices.map((s) => ({
+    allServices.filter((s) => isKeptCityService(c.slug, s.slug)).map((s) => ({
       url: `${site.url}/service-areas/${c.slug}/${s.slug}`,
       lastModified: homeModified,
       changeFrequency: 'monthly' as const,

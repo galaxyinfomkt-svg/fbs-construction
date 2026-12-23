@@ -5,6 +5,7 @@ import { cities, getCity } from '@/lib/cities';
 import { site } from '@/lib/site';
 import { allServices, getService } from '@/lib/all-services';
 import { buildCityServicePage } from '@/lib/local-copy';
+import { isKeptCityService } from '@/lib/kept-city-services';
 import { HomeHero } from '@/components/home/HomeHero';
 import { QuoteSection } from '@/components/home/QuoteSection';
 import { Credentials } from '@/components/home/Credentials';
@@ -19,7 +20,10 @@ const geist = Geist({ subsets: ['latin'], display: 'swap', variable: '--font-gei
 type Params = { params: Promise<{ city: string; slug: string }> };
 
 export function generateStaticParams() {
-  return cities.flatMap((c) => allServices.map((s) => ({ city: c.slug, slug: s.slug })));
+  // Only the kept town x service pages are built; the rest 301 to the town page (next.config.mjs).
+  return cities.flatMap((c) =>
+    allServices.filter((s) => isKeptCityService(c.slug, s.slug)).map((s) => ({ city: c.slug, slug: s.slug })),
+  );
 }
 
 function build(citySlug: string, serviceSlug: string) {
