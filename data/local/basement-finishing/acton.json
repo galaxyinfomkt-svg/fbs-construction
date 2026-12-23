@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Acton, MA: working around oil tanks and boilers, raised ranch lower levels, egress for bedrooms and dry, insulated walls.",
+  "answer": "Finishing a basement in Acton usually means working around the mechanicals: 2,230 occupied homes in town heat with oil, and in most of them the tank and boiler sit in the space you want to use. FBS Construction frames, insulates and finishes lower levels in raised ranches, split-levels and colonials, starting with a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Planning the room around the tank and boiler",
+      "paragraphs": [
+        "An oil tank needs clear access for filling and inspection, and the burner needs combustion air; boxing either into a closet without louvers or a ducted air supply is a common error. Measure clearances before drawing any walls. Some owners use the project to replace an aging tank, or to retire oil for a heat pump, which frees the floor entirely. That choice changes the layout, so make it first.",
+        "Leave an access panel at every shutoff, cleanout and junction box you would otherwise bury, and keep finished walls well back from the boiler and its flue."
+      ]
+    },
+    {
+      "heading": "Raised ranches and split-levels: half a basement already",
+      "paragraphs": [
+        "The raised ranch and split-level that Acton built in quantity in the 1960s and 1970s put the lower level partly above grade, with full-size windows on one side. That makes a bedroom or family room realistic, provided headroom under ducts and beams works out. The Massachusetts building code requires an emergency escape and rescue opening for any basement sleeping room.",
+        "These lower levels often share a floor with the garage. The wall and door between garage and living space need fire separation and a self-closing door, a detail that is easy to miss when finishing around it."
+      ]
+    },
+    {
+      "heading": "Keeping water and cold out of the finished space",
+      "paragraphs": [
+        "Before framing, look at the walls after a heavy rain and again in late winter. White mineral deposits, a tide line on the slab or a musty smell point to grading, gutters or a crack that should be fixed from outside first. Then insulate the foundation with rigid foam fastened directly to the concrete, seams taped, and build the stud wall inside it so no fiberglass touches cold masonry. A plastic sheet behind fiberglass on a basement wall traps moisture and should be left out.",
+        "Over the slab, a dimpled or foam-backed subfloor panel keeps carpet or vinyl plank off the concrete. A radon test before the work is a sensible step in any New England basement, and a passive vent pipe is easy to run while the space is still open."
+      ]
+    },
+    {
+      "heading": "An office for the days away from the train",
+      "paragraphs": [
+        "For households that ride in from the Acton commuter rail station, a basement office for the days worked at home is a frequent request. Plan two separate circuits, a hard-wired data line and more light than a single ceiling fixture, and keep the desk away from the burner's noise. The [basement finishing service page](/services/basement-finishing) describes the full scope, and the [Acton service area page](/service-areas/acton) has the town context. We also finish basements in [Westford](/service-areas/westford) and [Littleton](/service-areas/littleton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish my Acton basement around an oil tank?",
+      "answer": "Yes, if the tank keeps clear access for filling and inspection and the burner gets enough combustion air. Decide whether to replace or remove the tank before the walls go up."
+    },
+    {
+      "question": "Is the lower level of an Acton raised ranch treated as a basement?",
+      "answer": "For layout it behaves like a walkout. For code purposes the building official decides from the grade heights, which affects egress and insulation, so ask before design is final."
+    },
+    {
+      "question": "What insulation works on a poured concrete basement wall?",
+      "answer": "Rigid foam directly on the concrete with taped seams, then a stud wall inside it. That keeps the moisture-sensitive materials off the cold surface."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25034)"
+}

@@ -1,0 +1,47 @@
+{
+  "meta": "Deck roofs in Brookline, MA: covered decks built for a 120 mph design wind and 30 psf flat-roof snow, tied into older house walls. Free estimate.",
+  "answer": "A roof over a Brookline deck has to stay put in coastal storms: the state code assigns the town a 120 mph design wind, and low-slope deck roofs are checked against 30 psf of snow. FBS Construction builds covered decks in Brookline with uplift connectors, footings sized for the roof and a flashed connection to the house.",
+  "sections": [
+    {
+      "heading": "Storm exposure close to the shore",
+      "paragraphs": [
+        "Brookline is about 8 miles from the coast, and nor'easters arrive here with more wind than they carry to the inland towns we serve. A deck roof is an open structure, a wing that wind can push up from underneath. Every rafter needs a metal tie to its beam, every beam a connector to its post, and every post an anchor into its footing, so the load path stays continuous down to the ground.",
+        "Footings grow when a roof is added, because the posts now carry snow and roofing as well as the deck. An old deck on small piers often needs new footings even when its framing looks fine."
+      ]
+    },
+    {
+      "heading": "Shed, gable or hip",
+      "paragraphs": [
+        "A shed roof is the simplest and can slip under a second-floor window line, but its low pitch calls for a membrane or standing-seam metal rather than shingles. A gable gives a tall ceiling and sheds snow better, and on a Colonial Revival or Shingle Style house it can read as part of the original design. A hip roof resists wind well from every side but takes the most framing."
+      ]
+    },
+    {
+      "heading": "Meeting an old wall",
+      "paragraphs": [
+        "Hanging a ledger on an older wall means opening the shingles or clapboards, finding solid framing behind and flashing the joint so water stays out. On brick or stucco, a beam on its own posts at the house side is often cleaner than anchoring into masonry. Stucco and half-timbered English Revival walls need special care, since a crack lets water behind the finish.",
+        "The underside can be finished in beadboard or tongue-and-groove, which hides the connectors and leaves room for recessed lights and a fan."
+      ]
+    },
+    {
+      "heading": "Before asking for an estimate",
+      "paragraphs": [
+        "Have the survey, photos of the existing deck from below and a note on how you want to use the space. Inside a local historic district, a new roof seen from the street adds preservation review. See the [deck roofs service page](/services/deck-roofs) and the [Brookline area page](/service-areas/brookline). FBS gives a free written estimate after the visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does a Brookline deck roof need metal connectors?",
+      "answer": "Uplift in a strong storm can lift a light open roof off its beams. Ties at every rafter and post bases at each footing keep the whole frame connected."
+    },
+    {
+      "question": "Can a roof go over my second-floor back porch?",
+      "answer": "Often, if the posts below can carry it to the ground and the roof clears the windows above. The exit path from the porch must stay open."
+    },
+    {
+      "question": "What roofing works on a low shed roof over a deck?",
+      "answer": "A membrane such as EPDM or TPO, or standing-seam metal. Asphalt shingles need more slope than most shed deck roofs have."
+    }
+  ],
+  "sources": "780 CMR"
+}

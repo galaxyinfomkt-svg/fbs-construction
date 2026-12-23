@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Acton, MA: gas, propane or induction, ducted hoods and layouts for 1960s and 1970s colonials and split-levels.",
+  "answer": "A kitchen remodel in Acton often starts at the range. The Census counts 4,896 homes here heating with gas, so a National Grid line is usually already in the house, while 412 run on bottled propane and others are all-electric on Eversource. FBS Construction plans layout, cabinets, counters and the trades behind them, beginning with a free written estimate after a visit.",
+  "sections": [
+    {
+      "heading": "Gas, propane or induction at the cooktop",
+      "paragraphs": [
+        "If the house has a gas service, keeping a gas range is the simplest route, though moving it more than a short distance means a new run from the meter or manifold and a pressure test before the walls close. On a propane house, check that the tank and regulator suit a larger range or a second appliance. Induction avoids both, but it needs its own heavy circuit, and panels from the 1960s and 1970s often have no spare space. Ask for a load calculation before ordering the appliance.",
+        "In Massachusetts, gas piping and electrical work each go under a separate trade permit pulled by a licensed plumber, gas fitter or electrician."
+      ]
+    },
+    {
+      "heading": "Venting the hood outdoors",
+      "paragraphs": [
+        "A recirculating hood moves grease and moisture around the room. A ducted hood carries it outside through a wall or the roof, and in a tight, newly insulated house a powerful one may need makeup air so it does not pull exhaust back down a water heater or boiler flue. Plan the duct route together with the cabinet layout: the shortest straight path to an exterior wall, a damper at the outlet and sealed joints all the way."
+      ]
+    },
+    {
+      "heading": "Layouts in houses of the 1960s and 1970s",
+      "paragraphs": [
+        "Garrison colonials and split-levels in town typically put a galley or U-shaped kitchen at the back, beside a dining room. The usual fixes are opening that wall for a peninsula or island, moving the sink under a window and pulling the refrigerator out of the cooking path. Each move carries a hidden item: drain slope for a relocated sink, a beam for the wall, and leveling where two floors join.",
+        "With a median home value of $807,300 in the Census figures, kitchens here are judged closely at resale, so finishes that age well matter more than trends. Plywood cabinet boxes, quartz or granite tops laid out to avoid a seam beside the sink, and a backsplash carried up to the underside of the wall cabinets are choices that hold up."
+      ]
+    },
+    {
+      "heading": "Questions for the kitchen estimate",
+      "paragraphs": [
+        "Ask whether the figure includes the cabinets themselves or only their installation, who handles appliance delivery and hookup, how long the kitchen will be out of use as a plan, and what the temporary sink and microwave setup will look like. The [kitchen remodeling service page](/services/kitchen-remodeling) shows the scope we take on, and the [Acton service area page](/service-areas/acton) gives the wider picture of the town's houses. Owners in [Boxborough](/service-areas/boxborough) and [Maynard](/service-areas/maynard) face the same questions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move my Acton gas range onto a new island?",
+      "answer": "Usually, if the gas line can run up through the floor from the basement. Over a slab or a finished ceiling it gets harder. An island range also needs a ceiling hood or downdraft, which changes the venting plan."
+    },
+    {
+      "question": "My house in Acton uses propane. Does that limit the appliances I can buy?",
+      "answer": "Most ranges and cooktops ship with a propane conversion kit. Confirm with the supplier that the tank, regulator and line size can handle the added demand."
+    },
+    {
+      "question": "Is a 1970s electrical panel enough for an induction range?",
+      "answer": "Sometimes. An electrician should run a load calculation. If the panel is full or close to its limit, budget the upgrade into the kitchen from the start rather than discovering it at rough-in."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25077); MassGIS"
+}

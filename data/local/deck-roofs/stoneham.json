@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Stoneham, MA: covered decks framed for 30 psf of roof snow and 119 mph design wind, flashing at the house wall and finished ceilings.",
+  "answer": "A roof over a deck in Stoneham is engineered for two opposite forces: snow pressing down, which the state code sets at 30 psf for flat and low-slope roofs here, and wind trying to lift it, with a design speed of 119 mph. Posts, beams, connectors and the tie to the house all follow from those numbers.",
+  "sections": [
+    {
+      "heading": "Snow from above, wind from below",
+      "paragraphs": [
+        "A covered deck is open underneath, so wind gets under the roof and pushes up as well as sideways. Ten miles from the ocean, coastal storms reach Stoneham with real force. That is why rafters need hurricane ties at the beam, posts need uplift-rated bases, and the beam should be bolted, not just toenailed, to the posts.",
+        "Snow is the other load. Low-pitched deck roofs hold snow longer than steep house roofs, and drift can pile up where the deck roof sits below a higher wall. Ask that the framing sizes be based on the town's 30 psf roof figure plus any drift, not copied from the existing deck."
+      ]
+    },
+    {
+      "heading": "Shed roof, gable or tying into the main roof",
+      "paragraphs": [
+        "A shed roof that slopes away from the house is the simplest and fits under a second-floor window line on most colonials and capes. A gable roof gives a taller, airier ceiling and suits a deck that projects well out from the house. Extending the existing roofline over the deck looks the most built-in but involves the most carpentry and flashing.",
+        "Low-slope shed roofs need roofing made for low pitch, such as a membrane or standing-seam metal, because asphalt shingles leak below their minimum slope. On a steeper gable, shingles matched to the house blend in."
+      ]
+    },
+    {
+      "heading": "Where the roof meets the house",
+      "paragraphs": [
+        "Most covered-deck leaks start at the house wall. The new roof needs a ledger fastened through the sheathing into the house framing, step or counter flashing behind the siding, and an ice barrier membrane at the joint. Caulk alone does not last a winter of freeze and thaw.",
+        "FBS documented a [covered deck with white railings in Groton](/projects/groton-siding-windows-deck-and-front-porch), built as part of a whole-house exterior job, which shows a roof tied into the main house along with new siding."
+      ]
+    },
+    {
+      "heading": "Finishing underneath and getting started",
+      "paragraphs": [
+        "A finished ceiling of beadboard or tongue-and-groove hides the framing and holds lights and a fan. Leave an access path for the wiring and keep the ceiling vented if the roof above is solid. For options and the difference from a screened porch, see the [deck roofs service](/services/deck-roofs).",
+        "A deck roof needs a building permit with structural details. The [Stoneham page](/service-areas/stoneham) covers the town's houses and other projects."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does wind matter so much for a covered deck in Stoneham?",
+      "answer": "An open-sided roof catches wind from below. With a 119 mph design wind speed in the code for the town, the connections from rafters down to the footings have to resist uplift, not just weight."
+    },
+    {
+      "question": "Can a roof be added over only part of my deck?",
+      "answer": "Yes. A partial cover over the grill or dining area is common. The posts still need proper footings, and the roof edge should drain away from the open part of the deck."
+    },
+    {
+      "question": "Will a covered deck darken the kitchen behind it?",
+      "answer": "It can. A higher gable, a light-colored ceiling or a couple of skylights in the roof keeps more daylight reaching the windows behind it."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

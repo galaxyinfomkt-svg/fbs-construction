@@ -1,0 +1,49 @@
+{
+  "meta": "Custom deck construction in Stoneham, MA: decks on detached homes and sloped yards, ledger flashing, footings below frost, composite or wood, permits.",
+  "answer": "Stoneham has 5,531 detached houses, and most new decks in town are built off the back of one of them, often on a yard that drops toward the street or the woods. A deck that lasts starts with footings below frost, a ledger flashed and bolted to the house, and decking chosen for how much shade the yard gets.",
+  "sections": [
+    {
+      "heading": "Footings on sloped and rocky yards",
+      "paragraphs": [
+        "Back yards near the Fells are often sloped, and some hit ledge a short way down. A sloped yard means tall posts on the low side and short ones near the house, and tall posts need bracing so the deck does not sway. Footings must go below the frost line so freeze and thaw cannot lift them; where ledge is shallow, footings may be pinned to rock instead.",
+        "Helical piles are another option on difficult ground. They screw into the soil without digging large holes, which saves roots and patios, and are tested for load as they go in."
+      ]
+    },
+    {
+      "heading": "The ledger: where decks fail",
+      "paragraphs": [
+        "An attached deck hangs off a ledger board fastened to the house rim joist. It should be through-bolted or secured with structural screws, never just nailed, and flashed so water runs past it rather than into the house framing. Siding is removed behind the ledger, not left in place to trap water.",
+        "On older houses the rim may be rotted or the framing may not line up with where the deck needs to attach. A freestanding deck with its own beam near the house avoids the ledger entirely."
+      ]
+    },
+    {
+      "heading": "Composite or wood in a shady yard",
+      "paragraphs": [
+        "Newer houses from the 2010s, about 7% of Stoneham's homes, often came with a small builder deck that owners now want to enlarge. Older houses typically have a pressure-treated deck rebuilt more than once. On shaded lots under tall trees, wood stays damp longer and grows mildew; composite or PVC boards resist that better, though they still need cleaning.",
+        "FBS documented a [deck replacement in North Andover](/projects/north-andover-deck-renovation), where a weathered stained deck was rebuilt with composite decking, white rails, black balusters and wide steps. Read more on the [custom deck construction service](/services/custom-deck-construction)."
+      ]
+    },
+    {
+      "heading": "Railings, stairs and permits",
+      "paragraphs": [
+        "Guards, stair rise and run, and handrails are all set by the state building code, and a deck permit in Stoneham includes a framing plan and footing details for inspection. Plan stairs to land on a solid pad, not soft lawn.",
+        "Ask whether the deck should be framed to carry a roof later. Adding a roof to a deck not designed for it usually means new footings. The [Stoneham page](/service-areas/stoneham) covers other outdoor projects in town."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What if my Stoneham yard has ledge where the footings go?",
+      "answer": "Footings can bear on solid rock, usually pinned with steel into the ledge. The inspector checks that the rock is sound and that the footing sits on it rather than on loose fill."
+    },
+    {
+      "question": "Can I enlarge the small builder deck on my newer home?",
+      "answer": "Often, yes, but the old framing and footings may not match the new size. Many owners rebuild the whole deck so the beam, footings and ledger are designed together."
+    },
+    {
+      "question": "Does a ground-level deck in Stoneham need a permit?",
+      "answer": "Many low decks still do, especially if attached to the house. Check with the Stoneham building department before building, since the rules depend on height, size and attachment."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024, B25034); 780 CMR"
+}

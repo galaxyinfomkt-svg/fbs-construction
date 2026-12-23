@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Berlin, MA: opening plans, rebuilding stairs and trim in older homes and reworking builder interiors from the 1990s on.",
+  "answer": "Interior remodeling in Berlin splits between two kinds of house. In the 43% of homes built before 1980, walls, floors and wiring hide decades of earlier changes; in the newer ones, the work is usually about layout. FBS Construction writes a free estimate after walking the house with you.",
+  "sections": [
+    {
+      "heading": "A gap in the building record",
+      "paragraphs": [
+        "Census figures show how unevenly Berlin was built. Homes from the 1940s make up only 3% of the stock, the 1950s 6% and the 1960s 3%, so the postwar ranch that fills many Worcester County towns is not the usual interior job here. Instead the work tends to come from either side of that gap: an older house with plaster on wood lath and floors that have settled, or a colonial from the 1990s or later with drywall, engineered joists and a plan that no longer suits how the family lives.",
+        "That difference changes the first visit. In the older house, the questions are what is load-bearing, how many times the wiring has been extended, and whether the floor framing was cut for plumbing at some point. In the newer house, the questions are where the ductwork runs and which walls the engineered floor system depends on."
+      ]
+    },
+    {
+      "heading": "Taking out a wall without regretting it",
+      "paragraphs": [
+        "Removing a wall between kitchen and dining room is the most requested interior change, and the most often underestimated. A bearing wall needs a beam sized for the load above and posts that carry that load to a footing, not just to the subfloor. In older Berlin houses, the beam often ends up flush in the ceiling, which means cutting into joists and hanging them from the beam with hangers.",
+        "Look up before you decide: a wall under the middle of a span, or one that lines up with a wall on the floor above, is probably carrying something. Heating runs, a plumbing vent or a return duct inside the wall can also change the plan."
+      ]
+    },
+    {
+      "heading": "Lead, plaster and what can be saved",
+      "paragraphs": [
+        "Any house painted before the late 1970s should be treated as having lead paint until a test says otherwise. Federal rules require lead-safe work practices for renovation in that housing, which means containment, plastic and careful cleanup, and the estimate should say so. Sound plaster is worth keeping in rooms that are not being reworked; it is dense and quiet. Where it is failing, a skim coat or new drywall over the lath are both reasonable, and the choice affects trim depth at doors and windows.",
+        "Original trim, stair balusters and wide-board floors in pre-1940 homes are usually the details owners regret losing. Ask for them to be removed, labeled and reinstalled rather than replaced."
+      ]
+    },
+    {
+      "heading": "What to bring to the estimate",
+      "paragraphs": [
+        "Mark the walls you want gone and the rooms you want joined, and bring any old permit drawings. Interior work that moves a structural wall needs a building permit and a licensed construction supervisor; FBS holds CSL CS-117744. More about the work itself is on the [interior remodeling service page](/services/interior-remodeling), and the wider picture of the town's housing is on the [Berlin service area page](/service-areas/berlin)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is my Berlin colonial built with engineered floor joists?",
+      "answer": "Many houses from the 1990s onward use I-joists. Their webs should not be notched or drilled except where the manufacturer allows, so check the basement ceiling before planning a new drain or duct."
+    },
+    {
+      "question": "Can I keep the plaster walls in an older Berlin house?",
+      "answer": "Yes, if it is bonded to the lath. Press gently near cracks: plaster that moves has lost its keys and should be reattached with plaster washers or replaced."
+    },
+    {
+      "question": "How long will the house be unusable during an interior remodel?",
+      "answer": "That depends on which rooms are involved and what the walls reveal. A plan that keeps one bathroom and a cooking area working makes it possible to stay in the house."
+    }
+  ],
+  "sources": "ACS 2020-2024; EPA RRP rule"
+}

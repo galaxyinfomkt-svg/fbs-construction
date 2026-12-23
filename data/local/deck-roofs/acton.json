@@ -1,0 +1,47 @@
+{
+  "meta": "Deck roofs in Acton, MA: framing for a 35 psf flat-roof snow load plus drift, pitch and roofing choices, ledger flashing and new footings.",
+  "answer": "A roof over a deck in Acton is sized for snow before anything else: the state building code sets a 35 psf flat-roof snow load for the town, and most deck roofs are low-pitched and tucked against the house, where drifts pile up. FBS Construction builds shed, gable and hip roofs over new and existing decks, after a free written estimate at the house.",
+  "sections": [
+    {
+      "heading": "What the snow figures mean for a low roof",
+      "paragraphs": [
+        "The code starts from a ground snow load, 50 psf in Acton, and converts it to a design load on the roof; for flat and low-slope roofs that figure is 35 psf. A shed roof running off the house wall also catches snow sliding from the main roof above, so the designer should add drift load where the two meet. That is the part of the calculation that kit plans tend to leave out.",
+        "Rafters, beam and posts are sized from that load, and the posts need footings below frost. Footings poured for a deck alone are often too small to carry a roof. Massachusetts treats a new deck roof as structural work that needs a building permit."
+      ]
+    },
+    {
+      "heading": "Pitch, roofing and the ledger",
+      "paragraphs": [
+        "A shed roof under a second-floor window may only get a shallow pitch. Below the shingle maker's minimum slope, asphalt is not allowed, and a membrane or standing-seam metal roof is the right material. A gable roof gives more pitch and headroom but needs a valley or cricket where it meets the house.",
+        "The new roof attaches to the house through a ledger or by tying into the existing rafters. Either way the joint needs step flashing, counter-flashing and a kickout at the bottom, and the siding in that area usually has to come off to install them properly."
+      ]
+    },
+    {
+      "heading": "Ceilings, lights and fans",
+      "paragraphs": [
+        "Leaving rafters exposed is simplest. A tongue-and-groove or beadboard ceiling hides wiring and looks finished, but the cavity above it should be vented so it dries. Damp-rated ceiling fans, recessed lights and an outlet on a post are easiest to add while the framing is still open."
+      ]
+    },
+    {
+      "heading": "Putting a roof on an existing deck",
+      "paragraphs": [
+        "A deck built in the 1980s or 1990s is often framed with joists and beams that were never meant to carry posts. Expect new footings at the post locations and possibly a new beam under them. The [deck roofs service page](/services/deck-roofs) explains the options, and the [Acton service area page](/service-areas/acton) covers the town's houses. For a finished example, see the [covered deck built in Groton](/projects/groton-siding-windows-deck-and-front-porch) as part of a whole-house exterior job. We also build deck roofs in [Stow](/service-areas/stow) and [Littleton](/service-areas/littleton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does a deck roof against an Acton house need extra snow capacity?",
+      "answer": "Snow slides off the main roof and drifts onto the lower one. The design should add that drift on top of the base flat-roof load where the two roofs meet."
+    },
+    {
+      "question": "Can shingles go on a nearly flat roof over my deck?",
+      "answer": "Not below the manufacturer's minimum slope. On very low pitches, use a membrane or standing-seam metal instead."
+    },
+    {
+      "question": "Will the posts on my existing deck hold a new roof?",
+      "answer": "Often not. Footings sized for a deck alone are usually too small and may not reach below frost. Plan on checking or replacing them."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

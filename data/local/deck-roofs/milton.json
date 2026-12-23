@@ -1,0 +1,47 @@
+{
+  "meta": "Deck roofs in Milton, MA: framed for a 30 psf flat-roof snow load, tied to the house without leaks, with roofing suited to a low pitch.",
+  "answer": "A roof over a deck in Milton is framed for snow: 780 CMR sets a flat-roof snow load of 30 psf for the town, and a low-pitched deck roof behaves much like a flat one. FBS Construction designs the posts, beams and rafters for that load and for wind lifting an open structure from below.",
+  "sections": [
+    {
+      "heading": "What 30 psf means for the frame",
+      "paragraphs": [
+        "The flat-roof figure applies most directly to the shallow slopes typical of a roof added over a deck. It sets rafter size and spacing, the beam carrying those rafters, and the posts and footings beneath. Existing deck footings are often too small for the added weight; new roof posts usually need footings of their own, sized from the load path.",
+        "Snow sliding off the main house roof onto a lower deck roof adds load well beyond the code figure along that strip. Where the house roof sheds onto the new roof, plan heavier framing at that edge and consider snow guards on the upper roof."
+      ]
+    },
+    {
+      "heading": "An open roof catches wind underneath",
+      "paragraphs": [
+        "A deck roof is a lid with open sides, so wind pushes up on its underside as well as down on top. Fasten each rafter to the beam with a rated connector and anchor posts to footings with hardware that resists lift, not toenails. The coastal wind that shapes siding work in Milton acts on this roof too."
+      ]
+    },
+    {
+      "heading": "Pitch, roofing and the house wall",
+      "paragraphs": [
+        "Below the shingle maker's minimum slope, asphalt shingles leak; use EPDM or TPO membrane, or standing-seam metal, which also sheds snow. Where the roof meets the house, remove siding to set a ledger with proper flashing and lap the house wrap over it. On a two-story wall, the deck roof can hang from the house framing only where an engineer confirms the studs and rim can take it; otherwise it stands on its own posts.",
+        "Gutters along the low edge keep water away from deck stairs and the foundation. Size them for the roof area plus anything draining onto it from above."
+      ]
+    },
+    {
+      "heading": "Finishing the underside, and a documented example",
+      "paragraphs": [
+        "Most owners close the rafters with a beadboard or vinyl soffit ceiling and add a fan rated for damp locations. Our [Groton whole-house exterior job](/projects/groton-siding-windows-deck-and-front-porch) included a new covered deck with white railings; it is in Groton, not Milton, but it shows how a covered deck can match the house trim. Massachusetts treats a deck roof as structural work that needs a building permit and framing drawings. Details are on the [deck roofs service page](/services/deck-roofs), and town context on the [Milton page](/service-areas/milton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Milton deck carry a roof?",
+      "answer": "Rarely as built. The deck framing may be fine for people, but roof load comes down through a few posts that need their own footings and often new beams. Inspecting the ledger and footings comes first."
+    },
+    {
+      "question": "Metal or membrane for a low deck roof?",
+      "answer": "Both work. Standing-seam metal sheds snow quickly and lasts a long time; a fully adhered membrane is quieter in rain and suits very low pitches. Skip asphalt shingles below the manufacturer's minimum slope."
+    },
+    {
+      "question": "Will a deck roof darken the kitchen next to it?",
+      "answer": "It can. Raising the roof as high as the upper windows allow, using a pale ceiling finish, or adding skylights or translucent panels keeps more daylight reaching the house."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

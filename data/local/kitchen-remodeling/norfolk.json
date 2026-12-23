@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Norfolk, MA: Eversource gas, propane or induction, hood venting and layouts for 1980s and 1990s colonials.",
+  "answer": "A Norfolk kitchen remodel has a fuel question most towns closer to Boston do not: only 648 occupied homes here heat with Eversource gas, 368 use bottled gas and the rest mostly burn oil. Whether the new range runs on a gas line, a propane tank or induction decides the hood, the panel and the layout before cabinets are chosen.",
+  "sections": [
+    {
+      "heading": "Three ways to cook, three different rough-ins",
+      "paragraphs": [
+        "Census figures show 19% of Norfolk homes on utility gas and 11% on propane. If the street has an Eversource main and the house already has a meter, a gas range is a short pipe run plus a shutoff and a permit. If the house heats with oil and has no gas service, getting gas means an application to Eversource for a new service line, which runs on the utility's schedule, not the remodeler's.",
+        "Propane is the usual workaround on streets without a main. The range needs an orifice conversion kit, the tank needs a regulator sized for the new appliance, and the supplier sets the tank location. Induction skips fuel entirely but usually wants a dedicated heavy-gauge circuit, so check the panel first. Only 177 Norfolk homes heat with electricity, and a panel in an oil-heated house was rarely planned around a large cooking load."
+      ]
+    },
+    {
+      "heading": "Venting that actually leaves the house",
+      "paragraphs": [
+        "Gas and propane ranges produce combustion byproducts as well as grease and steam. A hood ducted outside, with a smooth metal duct of the size the manufacturer specifies, does the job; a recirculating hood or a microwave over the range mostly moves the air around. On a colonial with the kitchen at the back, the easiest route is usually straight through the rear wall above the cabinets.",
+        "Large hoods pull enough air to need makeup air in a tight house. Ask whether the hood you like crosses that threshold, and where the replacement air will come from."
+      ]
+    },
+    {
+      "heading": "Reworking a 1980s or 1990s kitchen",
+      "paragraphs": [
+        "Many Norfolk kitchens are original to houses built in those decades: an L of oak or laminate cabinets, a peninsula toward the family room, and a small window over the sink. The common changes are trading the peninsula for an island, moving the refrigerator out of the main path, and adding task lighting under the uppers. An island sink needs a vent strategy, either a loop vent or an air admittance valve where the inspector allows it.",
+        "Floor structure matters too. Stone counters and a large island add weight in the middle of a joist span, and a sagging floor near the old peninsula should be stiffened before tile goes down. For wall removal between kitchen and dining room, see [interior remodeling in Norfolk](/service-areas/norfolk/interior-remodeling)."
+      ]
+    },
+    {
+      "heading": "What to ask for in the proposal",
+      "paragraphs": [
+        "The written estimate should list the fuel and appliance rough-ins, the hood duct route, electrical circuits added, cabinet line and finish, counter material, flooring and who handles plumbing and gas permits. Licensed plumbers and gas fitters do that work in Massachusetts, and it belongs on the schedule from the start.",
+        "The full range of work is on the [kitchen remodeling service page](/services/kitchen-remodeling), and local context is on [our Norfolk page](/service-areas/norfolk). FBS gives a free written estimate after a site visit. [Book one here](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Norfolk house heats with oil. Can I still have a gas range?",
+      "answer": "Yes, through propane or, if a main runs on your street, a new Eversource gas service. Propane is faster to set up; a utility line depends on the gas company's schedule and may also let you convert the heating later."
+    },
+    {
+      "question": "Is induction a good choice for a Norfolk kitchen without gas?",
+      "answer": "It is a strong one. It needs no venting for combustion, heats fast and cleans easily. The main check is whether the electrical panel has room for a dedicated range circuit."
+    },
+    {
+      "question": "Can my kitchen peninsula become an island?",
+      "answer": "Usually. The questions are clearance on all sides, how power and any sink reach the island through the floor, and whether the joists below need stiffening for the added weight."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25040); MassGIS utility layers"
+}

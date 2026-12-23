@@ -1,0 +1,49 @@
+{
+  "meta": "Bathroom remodeling in Norfolk, MA: rebuilding 1980s primary baths and hall baths in detached homes, plus townhouse units with shared walls.",
+  "answer": "Most bathroom remodels in Norfolk happen in detached single-family houses, which the Census counts at 3,231 of the town's 3,557 homes. The typical project replaces a builder-grade primary bath from the 1980s or 1990s, and the work that matters most is behind the tile: subfloor, waterproofing and a fan that vents outdoors.",
+  "sections": [
+    {
+      "heading": "The builder-grade primary bath",
+      "paragraphs": [
+        "A Norfolk colonial from the 1980s often has a primary bath with a deck-mounted garden tub under a window, a one-piece fiberglass shower and a single vanity on a laminate top. The usual request is to lose the tub, build a larger tiled shower and add a second sink. That works well in most of these rooms, but the drain for a shower is smaller and placed differently from a tub drain, so the floor joists under it need to be checked before the layout is final.",
+        "A tub set under a window is also where rot hides. Water runs down the glass onto the sill and into the wall, and the subfloor around the deck tub is often soft. Plan on replacing that section of subfloor and on a window with a solid sill, or moving the window out of the wet zone."
+      ]
+    },
+    {
+      "heading": "Waterproofing and ventilation",
+      "paragraphs": [
+        "A tiled shower needs a continuous waterproof layer, either a bonded membrane over cement board or a foam board system with sealed seams, and a sloped floor that drains to a properly clamped or bonded drain. Grout is not waterproof. Ask the estimate to name the system and the brand.",
+        "Fans in older Norfolk houses often dump into the attic or stop at a soffit vent. That moisture ends up on the roof sheathing in winter. The new fan should duct to an exterior hood with an insulated duct, and a humidity sensor or timer helps it run long enough to clear the room."
+      ]
+    },
+    {
+      "heading": "Townhouses and small multi-unit buildings",
+      "paragraphs": [
+        "Norfolk is not all detached houses. The Census counts 198 attached single-family homes, plus 62 homes in two-unit buildings, 32 in three- and four-unit buildings and 34 in buildings of five or more. In those, the bath shares walls, a stack and sometimes a ceiling with a neighbor. Association approval, access hours and the risk of a leak into the unit below shape the plan as much as the finishes do.",
+        "In an attached unit, a leak test of the shower pan before tile and a clear record of the waterproofing are worth asking for, both for you and for the association."
+      ]
+    },
+    {
+      "heading": "Getting a Norfolk bathroom started",
+      "paragraphs": [
+        "Plumbing in Massachusetts is permitted and performed by a licensed plumber, and the remodel schedule is built around those inspections. Choose the tile, fixtures and vanity before demolition so rough-in heights match what you bought.",
+        "The [bathroom remodeling service page](/services/bathroom-remodeling) describes what FBS handles, and [our Norfolk page](/service-areas/norfolk) covers the town as a whole. A free written estimate follows the site visit. [Contact us](/contact) to set one up."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I replace the garden tub in my Norfolk primary bath with a walk-in shower?",
+      "answer": "Usually, and it is the most common change in these rooms. The drain moves, so the joists below and the waste line route get checked first. If a window sits where the tub was, plan how it will be protected or relocated."
+    },
+    {
+      "question": "Why is the floor soft next to my tub?",
+      "answer": "Water has likely been getting past the tub edge or the window above it for years. The fix is to open the floor, replace the damaged subfloor and anything rotted below, then waterproof before new finishes go in."
+    },
+    {
+      "question": "What does a Norfolk townhouse owner need before remodeling a bath?",
+      "answer": "Read the association rules, get written approval if required, and confirm where shutoffs and the shared stack are. Many associations also ask for the contractor's license details before work starts."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25024)"
+}

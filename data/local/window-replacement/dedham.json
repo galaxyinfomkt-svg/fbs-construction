@@ -1,0 +1,48 @@
+{
+  "meta": "Window replacement in Dedham, MA: old wood sash, lead paint in homes built before 1980, inserts or full frames, glass for cold nights and heat pumps.",
+  "answer": "About 76% of Dedham homes were built before 1980, so most window jobs here start with lead-safe removal of painted wood sash and a decision about whether the old frames are sound enough to keep. Glass choice comes after that, matched to how the house is heated.",
+  "sections": [
+    {
+      "heading": "Lead paint and old sash",
+      "paragraphs": [
+        "Window parts are where lead paint does the most harm, because sliding sash grinds painted surfaces into dust. Federal rules require a contractor certified in lead-safe practices to replace or repair windows in a house of this age, with containment, plastic sheeting and a cleaning check at the end. Ask to see the certification and how the work area will be sealed.",
+        "Original sash in a house from the early 1900s, the period of 261 inventoried Dedham buildings, is often old-growth wood worth restoring. If you keep it, a tight exterior or interior storm window adds much of the efficiency of a new unit."
+      ]
+    },
+    {
+      "heading": "Insert or full-frame",
+      "paragraphs": [
+        "An insert window slides into the existing frame after the old sash, weights and stops are removed. It keeps the interior trim and plaster, but it shrinks the glass area and depends on the old sill and jambs being dry and solid. Fill the empty weight pockets with insulation before closing them up.",
+        "A full-frame replacement removes everything down to the rough opening. It is more work but lets the installer fix rot, flash the opening with tape and a sill pan, and set the new unit straight. On a house where the sills are soft, it is the right choice."
+      ]
+    },
+    {
+      "heading": "Glass for the way the house is heated",
+      "paragraphs": [
+        "About 15% of Dedham homes heat with electricity, a share that grows as owners add heat pumps. In a heat pump house, cold glass is felt directly, because the system runs low and steady instead of blasting heat. Low-E double glazing with argon and warm-edge spacers is the usual baseline; triple glazing helps on the north side and in bedrooms.",
+        "NOAA's normals record a few nights a year at or below zero in Dedham. Interior condensation on those nights usually means indoor humidity is high or the glass edge is cold, so ask about the spacer and the frame material, not only the U-factor."
+      ]
+    },
+    {
+      "heading": "Permits and estimates",
+      "paragraphs": [
+        "Window replacement in Massachusetts generally needs a building permit, and inside a local historic district the street-facing windows also go to the commission. The [window replacement page](/services/window-replacement) lists the window types FBS installs; the [Dedham page](/service-areas/dedham) covers the town's historic districts. FBS works in [Norwood](/service-areas/norwood) and [Walpole](/service-areas/walpole) too. [Request a free written estimate](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does my window installer need lead certification in Dedham?",
+      "answer": "Yes, for most Dedham homes built before 1980, under the federal lead rule. The firm and the person on site should be certified, and the work area contained."
+    },
+    {
+      "question": "Can I keep my original wood windows and still save energy?",
+      "answer": "Often. Repair the sash, add weatherstripping and install good storm windows. That combination can come close to a new double-pane unit."
+    },
+    {
+      "question": "Why does frost form inside my windows on the coldest nights?",
+      "answer": "Warm, moist indoor air meets cold glass or a cold edge. Lower humidity, better ventilation and windows with warm-edge spacers all reduce it."
+    }
+  ],
+  "sources": "ACS 2020-2024; NOAA 1991-2020; MHC MACRIS"
+}

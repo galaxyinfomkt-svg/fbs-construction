@@ -1,0 +1,49 @@
+{
+  "meta": "Window replacement in Newton, MA: sash kits, inserts or full-frame units for old balloon-framed walls, storms in historic districts. Free estimate.",
+  "answer": "Electricity is the main heat source in 4,311 occupied Newton homes, and in those houses a leaky window shows up on the Eversource bill each winter. FBS Construction replaces windows across Newton with the right method for the house, from sash kits in original frames to full-frame units in renovated walls.",
+  "sections": [
+    {
+      "heading": "Sash kit, insert or full frame",
+      "paragraphs": [
+        "A sash replacement kit fits new sashes into the existing jambs and keeps the original trim inside and out. An insert unit sits inside the old frame and loses a little glass. A full-frame replacement removes everything to the rough opening, which allows new flashing, insulation and a fresh sill but disturbs the interior and exterior trim.",
+        "In Newton's older houses, the choice often depends on the trim. If the casings are wide original moldings worth keeping, a sash kit or insert leaves them alone. If the walls are being opened anyway, full frame is the better job."
+      ]
+    },
+    {
+      "heading": "Sealing an old balloon-framed opening",
+      "paragraphs": [
+        "Weight pockets next to old double-hung windows are hollow cavities that let cold air run up the wall. When the sash weights come out, fill the pockets with insulation and seal the gap between the new unit and the frame with low-expansion foam or backer rod and sealant. Skipping this step is the most common reason new windows still feel drafty.",
+        "Old sills often hold rot. Ask the installer to probe them and price a sill replacement before the windows are ordered."
+      ]
+    },
+    {
+      "heading": "Glass, frames and Newton's specialized code",
+      "paragraphs": [
+        "Newton follows the specialized opt-in energy code, so replacement units should carry a rated U-factor on the NFRC label that the building department can check. Double-pane low-e glass with argon fill is the usual baseline; triple-pane makes sense on north walls, at bedrooms facing a busy road, or where an electric baseboard sits right under the sill.",
+        "Frame material matters as much as glass. Vinyl is economical and stable, fiberglass expands with the wall and takes paint, and wood or clad-wood units keep the narrow profiles that suit Newton's Queen Anne and Colonial Revival facades."
+      ]
+    },
+    {
+      "heading": "Lead paint, historic districts and egress",
+      "paragraphs": [
+        "Original sashes and trim in Newton houses of this age almost always carry lead paint, so removal must follow the EPA lead-safe rule. In local historic districts, the commission may prefer repairing original windows and adding storm windows. Ask before choosing a product.",
+        "Bedroom windows that are replaced need to keep or meet egress size. Options and the process are on the [window replacement service page](/services/window-replacement), and the city overview is on [our Newton page](/service-areas/newton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do new windows help much in an electrically heated Newton house?",
+      "answer": "They help most when the old units are single-pane or badly fitted. Air sealing the frame and weight pockets matters as much as the glass itself."
+    },
+    {
+      "question": "Are interior storm windows an option for a Newton historic house?",
+      "answer": "Yes. They leave the exterior untouched, which commissions favor, and they cut drafts and noise. They suit owners who want to keep original sashes."
+    },
+    {
+      "question": "What does a Newton window estimate need to list?",
+      "answer": "Unit type, glass, frame material, the installation method, how the frame is sealed, rot repair allowance, lead-safe work and who files the building permit."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MassGIS; EPA RRP"
+}

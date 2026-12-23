@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Millis, MA: adding on versus moving, framing for a 40 psf ground snow load, stretch code energy testing and the permit path.",
+  "answer": "In Millis, where the Census puts the median owner-occupied home value at $603,500, many families weigh an addition against selling and buying bigger. An addition here has to carry the 40 psf ground snow load set by 780 CMR, pass the stretch energy code the town adopted on July 1, 2016, and tie cleanly into a house that is usually from the 1970s or 1980s.",
+  "sections": [
+    {
+      "heading": "Adding on instead of moving",
+      "paragraphs": [
+        "Of the 3,471 homes counted in Millis, 2,355 are detached single-family houses, and most sit on lots with room to grow to the side, the rear or straight up over a garage. That is the usual starting point: a family that likes the street and the schools but has run out of bedrooms, a home office or a place for a parent to live.",
+        "Before any drawing, three questions decide which kind of addition makes sense. Where are the setback lines on your lot? Can the existing foundation and first-floor walls take a second story, or does the new load need its own footings? And can the current heating system and electrical service handle the new rooms, or will each need an upgrade? A good first visit answers all three in writing."
+      ]
+    },
+    {
+      "heading": "Snow load and the new roof",
+      "paragraphs": [
+        "The state code assigns Millis a ground snow load of 40 psf. That figure drives rafter or truss size, header spans over wide openings, and the beam that carries a second floor over a garage. Where a new roof meets the old one, drifting snow piles up in the valley, so that valley needs ice-and-water membrane well up both slopes and framing sized for the extra weight.",
+        "Matching the existing roof pitch keeps the addition from looking tacked on, but it is not always possible over a low ranch. A shed dormer or a full second story with a new ridge is sometimes the cleaner answer, and the drawings should show both options before you commit."
+      ]
+    },
+    {
+      "heading": "Energy rules for new square footage",
+      "paragraphs": [
+        "Because Millis follows the stretch code, an addition is treated as new conditioned space. Expect continuous insulation or deeper wall cavities, a sealed attic plane, and blower-door or HERS testing before the final inspection. Ask whether the estimate includes the energy rater, because that fee is easy to leave out and painful to add later.",
+        "Heat for the new rooms is the other decision. Extending an old boiler loop into an addition often leaves the far bedroom cold. A ducted or ductless heat pump sized for the addition alone usually runs better and keeps the main system untouched."
+      ]
+    },
+    {
+      "heading": "Plans, permits and a real example",
+      "paragraphs": [
+        "Structural work on a Massachusetts home requires a building permit pulled under a licensed construction supervisor. FBS holds CSL CS-117744 and HIC 179686. The closest documented job is in Groton, where FBS framed a [second story over the garage](/projects/second-story-addition-over-garage) through winter and finished it into bedrooms, a walk-in closet and laundry.",
+        "Read how FBS plans and builds [home additions](/services/home-additions), or go back to the [Millis service area page](/service-areas/millis) for the town overview. To have someone measure the house and write up the options, [book a visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Millis garage hold a second-story addition?",
+      "answer": "Sometimes. Garage slabs and short perimeter footings were rarely built for a floor of living space above. An engineer checks the footings and specifies a beam or new posts before framing starts."
+    },
+    {
+      "question": "Will an addition change my property taxes in Millis?",
+      "answer": "Added finished area is reassessed once the permit closes, so expect the assessed value to rise. The town assessor can tell you how new space is valued."
+    },
+    {
+      "question": "Do I need an architect for a Millis addition?",
+      "answer": "For a simple bump-out, stamped framing plans are often enough. A second story or an in-law suite usually benefits from a designer, because layout, stairs and roof lines all change at once."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; 780 CMR; Mass. DOER"
+}

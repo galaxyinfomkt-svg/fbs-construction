@@ -1,0 +1,42 @@
+{
+  "meta": "Basement finishing in Newton, MA: water control near the Charles River, oil tanks, low ceilings and egress in old foundations. CSL licensed, free estimate.",
+  "answer": "Newton averages 48 inches of precipitation a year, and much of the city sits low along the Charles River at an elevation near 99 feet, so a finished basement here starts with moving water away. FBS Construction finishes Newton basements once the foundation is dry, the heating equipment is planned around and the exits meet code.",
+  "sections": [
+    {
+      "heading": "Rubble, block and poured walls",
+      "paragraphs": [
+        "Basements under Newton's nineteenth-century houses are often fieldstone or brick set in lime mortar, which breathes and seeps. Postwar houses usually have block or poured concrete. Each needs a different treatment, and none should get fiberglass batts pressed straight against the wall.",
+        "Start with gutters, downspout extensions and grading. If water still comes in, an interior perimeter drain to a sump pump is the usual next step. Then rigid foam or a closed-cell spray foam layer on the wall keeps warm, damp air off the cold masonry where mold starts."
+      ]
+    },
+    {
+      "heading": "Oil tanks and the furnace room",
+      "paragraphs": [
+        "4,082 occupied Newton homes still heat with oil, and in most of them the tank sits in the basement. A finished room cannot box the tank in. The fill and vent pipes, the filter and the burner need clear access, and many owners decide to replace an aging steel tank or remove it during the project if they convert to gas or a heat pump.",
+        "Plan the mechanical room before anything else. Combustion air for the boiler, a service path to the water heater and a door wide enough to change either one are code issues, not afterthoughts."
+      ]
+    },
+    {
+      "heading": "Headroom, egress and the inspection",
+      "paragraphs": [
+        "Older basements often have low beams and ducts. Measure the clear height under the lowest obstruction before drawing rooms, because a bedroom or living space has minimum ceiling heights. A bedroom also needs an egress window or door, which in a stone foundation means cutting and framing an opening with a window well.",
+        "The finishing steps, moisture work and rooms we build are on the [basement finishing service page](/services/basement-finishing). For more about Newton housing and services, see [our Newton page](/service-areas/newton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a Newton basement near the river too wet to finish?",
+      "answer": "Not necessarily. Many can be dried with gutter and grading work and a perimeter drain with a sump. If water rises through the floor in spring, the drainage has to be solved first and the floor finish chosen to tolerate it."
+    },
+    {
+      "question": "What happens to my oil tank if I finish the basement?",
+      "answer": "It stays accessible behind a wall with a door, or it is replaced or removed. Removal is often paired with switching fuels. Either way the fill and vent lines stay clear."
+    },
+    {
+      "question": "Can a basement bedroom in Newton use a window well for egress?",
+      "answer": "Yes, if the opening and the well meet the size and height rules and the well has a ladder where it is deep. The window and well should be on the permit drawings."
+    }
+  ],
+  "sources": "NOAA 1991-2020; USGS; US Census ACS 2020-2024"
+}

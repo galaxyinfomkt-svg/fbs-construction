@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Dedham, MA: oil tanks and boilers, damp foundations near the Charles River, insulation, egress and the permit path.",
+  "answer": "In Dedham 1,390 occupied homes still heat with oil, and in most of them the tank and boiler sit in the basement you want to finish. Deciding what happens to that equipment, and drying out the foundation walls, come before any framing.",
+  "sections": [
+    {
+      "heading": "Oil tanks, propane and the mechanical room",
+      "paragraphs": [
+        "An indoor oil tank can stay in a finished basement if it sits in an enclosed, ventilated mechanical room with clearances kept and the fill and vent pipes intact. Many owners use the project to convert to gas, since Eversource gas service reaches most streets in town. Removing an old tank requires a fire department permit and proper cleaning and disposal of the tank.",
+        "About 257 Dedham homes burn bottled gas. A propane appliance in a basement needs its own combustion air and a clear path for the vent, and those requirements shape where the finished walls can go."
+      ]
+    },
+    {
+      "heading": "Groundwater in a river town",
+      "paragraphs": [
+        "Dedham sits at about 108 feet above sea level, and much of the town drains toward the Charles River and Mother Brook. Basements in low areas see a high water table in spring, and older fieldstone or block walls let moisture through. Before finishing, watch the basement through a wet season: efflorescence, a musty smell or a line on the floor tells you water arrives.",
+        "The usual fixes run from simple to involved: extend downspouts and grade soil away from the house, seal and coat the walls, then add an interior drain and sump pump if water still comes in. Insulation goes in only after the walls stay dry."
+      ]
+    },
+    {
+      "heading": "Walls, floors and egress",
+      "paragraphs": [
+        "Rigid foam glued directly to the foundation, with framed walls inside it, keeps warm air from touching cold concrete. Fiberglass batts against the bare wall trap moisture and often mold. On the floor, a dimpled underlayment or a raised subfloor keeps flooring off the slab.",
+        "A basement bedroom needs an egress window or door that meets the state building code. On a low lot near the river, an egress well has to drain, or it fills like a bucket in a storm."
+      ]
+    },
+    {
+      "heading": "Permits and scheduling a visit",
+      "paragraphs": [
+        "Finishing a basement in Massachusetts needs a building permit, with separate electrical and plumbing permits if you add circuits or a bathroom. The [basement finishing page](/services/basement-finishing) describes the work FBS does, and the [Dedham page](/service-areas/dedham) covers the town's housing ages. FBS serves [Needham](/service-areas/needham) as well. [Request a free written estimate](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I keep my oil tank in a finished Dedham basement?",
+      "answer": "Yes, if it is enclosed in a ventilated room with the required clearances and access for service and deliveries. Many owners convert to gas at the same time instead."
+    },
+    {
+      "question": "My basement only gets wet in spring. Is it safe to finish?",
+      "answer": "Not until the water is managed. Seasonal water from a high water table is common near the Charles, and finished walls hide it until mold or rot shows."
+    },
+    {
+      "question": "Does a basement bedroom need a special window?",
+      "answer": "Yes. Sleeping rooms need an emergency escape opening sized under the building code, and the window well must drain and have a way to climb out."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); USGS; MassGIS"
+}

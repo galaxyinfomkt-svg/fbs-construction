@@ -1,0 +1,50 @@
+{
+  "meta": "Home additions in Stoneham, MA: dormers and second floors on postwar capes, rear wings framed for 40 psf of ground snow, and zoning checks on tight lots.",
+  "answer": "Most Stoneham additions go up, not out, because lots between the Fells and the Square are small. Framing has to be sized for the 40 psf ground snow load the state code assigns the town, and the existing walls, footings and roof have to be checked before anyone draws a new floor.",
+  "sections": [
+    {
+      "heading": "Why Stoneham owners build on instead of moving",
+      "paragraphs": [
+        "The Census puts the median owner-occupied home value in Stoneham at $671,900. At that level, selling a small cape to buy a bigger house in the same school district is a large step, and many families decide the lot they already own is the better asset. An addition keeps the address and adds the bedroom, office or family room the house never had.",
+        "The houses most often expanded date from the 1940s, which left 5% of today's housing, and the 1960s, which left 12%. Wartime and early postwar capes have a usable but cramped upper floor, and 1960s ranches and split-levels have a long, low roof that invites a second story or a rear wing. For what each type of project includes, see the [home additions service](/services/home-additions)."
+      ]
+    },
+    {
+      "heading": "Dormer, second story or rear wing",
+      "paragraphs": [
+        "A full shed dormer across the back of a cape is often the most space for the least disruption. It turns sloped knee-wall rooms into full-height bedrooms and can make room for a second bath. The front roof usually stays untouched, which keeps the street view familiar.",
+        "A second floor over a ranch or a garage needs proof that the walls and footings below can take the extra load. On older foundations that may mean new footings under bearing points, or a new beam line through the first floor. FBS documented a [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), from winter framing to finished bedrooms, which shows the sequence well.",
+        "A rear wing on a slab or crawl space works when there is yard to spare, but Stoneham's zoning setbacks and lot coverage limits can rule it out. Ask early whether the plan needs a special permit or a variance, because that step can come before the building permit."
+      ]
+    },
+    {
+      "heading": "Snow and the connection between old and new roofs",
+      "paragraphs": [
+        "Snow drifts against the higher wall wherever a new roof meets an old one at a different height. That drift load is added on top of the town's 40 psf ground snow figure, so rafters, headers and any valley where the roofs join should be designed for it, not borrowed from the old framing.",
+        "Flashing at the tie-in is the other weak point. The estimate should show step flashing, an ice barrier membrane along eaves and valleys, and how the new siding laps the old. Matching shingles and trim profiles closely is what keeps an addition from looking bolted on."
+      ]
+    },
+    {
+      "heading": "Preparing for the first visit",
+      "paragraphs": [
+        "Bring a plot plan or mortgage survey showing the lot lines, any old permits for the house, and a list of what the new space must hold. Note where the electrical panel is and how much capacity is left, since new bedrooms and a bath add circuits.",
+        "Structural work like this runs under a Massachusetts Construction Supervisor License; FBS holds CS-117744. For the town's housing at a glance and the other services offered here, see the [Stoneham service area page](/service-areas/stoneham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a shed dormer on my Stoneham cape count as an addition?",
+      "answer": "For permitting it is treated as new habitable space, with framing, insulation and egress reviewed like any addition. It may still avoid zoning relief because it stays inside the existing footprint."
+    },
+    {
+      "question": "Will a second floor on my ranch need new footings?",
+      "answer": "Sometimes. An engineer or the designer checks the existing footing size and wall framing against the added floor and roof load. Where they fall short, footings are enlarged or posts are added before framing starts."
+    },
+    {
+      "question": "Can we keep living in the house during the addition?",
+      "answer": "Usually, yes. The tough weeks are when the roof opens and when the new space is tied into the old rooms. Ask how the opening will be protected from weather overnight."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25077, B25034); 780 CMR"
+}

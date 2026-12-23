@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Millis, MA: oil tanks and boilers, water history near the Charles River, insulated walls, egress and the permit.",
+  "answer": "Finishing a Millis basement usually starts with the equipment already down there. Census data shows 1,281 Millis homes heated with oil, so many lower levels hold a tank, a boiler and a chimney flue that the new layout has to work around or replace, along with the usual question of how dry the space stays.",
+  "sections": [
+    {
+      "heading": "Planning around an oil system",
+      "paragraphs": [
+        "An oil tank needs clear access for filling lines and inspection, and a boiler needs its own combustion air and service clearance. Boxing them into a closet is possible, but the closet needs a louvered or ducted air supply and a door wide enough to remove the equipment someday.",
+        "Some owners use the project to retire oil. An old tank that is removed needs proper draining and disposal and a fire department permit in Massachusetts, and the freed floor area can change the whole layout. If the house switches to a heat pump or gas, decide that first, because it moves pipes, ducts and the flue that runs through the room."
+      ]
+    },
+    {
+      "heading": "Reading the water history",
+      "paragraphs": [
+        "Millis is low and flat along the Charles River, and some lots have a high water table in spring. Before framing, look for efflorescence on the walls, a sump pit, stains along the floor joint and rust at the base of the steel posts. Ask previous owners or neighbors whether the space ever took water during heavy rain or snowmelt.",
+        "Gutters that dump at the foundation and soil sloping toward the house cause most basement dampness, and both are cheaper to fix than an interior drain. If water does come in, an interior perimeter drain to a sump with a battery backup is the standard fix, and it goes in before any finish."
+      ]
+    },
+    {
+      "heading": "Walls, floor and air",
+      "paragraphs": [
+        "Foundation walls should be insulated with rigid foam or closed-cell spray foam against the concrete, then framed and finished. Fiberglass batts pressed directly on the foundation trap moisture and are the most common mistake in finished basements. On the floor, a dimpled membrane or an insulated subfloor panel keeps finished flooring off cold, damp slab.",
+        "A dehumidifier with a drain line, plus supply and return air if the house has ducts, keeps the room from smelling like a basement in August."
+      ]
+    },
+    {
+      "heading": "Bedrooms, egress and the permit",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape opening, either an egress window with a well or a door to the outside, plus smoke and carbon monoxide alarms. Ceiling height and stair dimensions also get checked at inspection, so measure under the ducts and beams, not between them.",
+        "See the [basement finishing service page](/services/basement-finishing) for the full scope and the [Millis service area page](/service-areas/millis) for the town's heating mix and housing data. FBS Construction, in business since 2010 and licensed under CSL CS-117744, puts the plan and estimate in writing after a visit. [Request one](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish my Millis basement around an oil tank?",
+      "answer": "Yes. The tank and boiler get a ventilated, accessible room with clearances that meet code and the manufacturer's instructions. Many owners still choose to remove the tank if they plan to switch fuels soon."
+    },
+    {
+      "question": "Does a basement in Millis need a sump pump before finishing?",
+      "answer": "Only if there is evidence of water. A basement that has stayed dry through wet springs may need only grading and gutter fixes. One with past flooding should get a drain and sump first."
+    },
+    {
+      "question": "What flooring holds up in a finished basement?",
+      "answer": "Luxury vinyl plank or tile handles occasional moisture. Carpet and solid hardwood do poorly on concrete unless the slab is sealed and insulated."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25040); 527 CMR; 780 CMR"
+}

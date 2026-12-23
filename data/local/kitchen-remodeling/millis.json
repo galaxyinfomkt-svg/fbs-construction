@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Millis, MA: natural gas, propane or induction, range hood makeup air, layouts for 1970s and 1980s colonials and what the bid should list.",
+  "answer": "Before choosing cabinets for a Millis kitchen, settle the cooking fuel. Census data counts 1,449 Millis homes heated by Eversource natural gas and 152 on bottled propane, while homes with neither usually cook on electricity, and each starting point changes the gas piping, the circuits and the ventilation a new kitchen needs.",
+  "sections": [
+    {
+      "heading": "Natural gas, propane or induction",
+      "paragraphs": [
+        "If the house already has a gas meter, a gas range is a short run from the existing piping, though a larger range or a second appliance may need the line upsized. The 152 homes on bottled gas can run a propane range too, but the appliance needs the propane orifice kit and the tank regulator must handle the load.",
+        "Induction is the other path, and many owners in all-electric homes choose it. It needs a dedicated circuit sized to the cooktop's nameplate, so the panel gets checked for space and capacity at the start, not after the cabinets arrive. In Massachusetts, any new gas piping has to be installed by a licensed gas fitter under its own permit."
+      ]
+    },
+    {
+      "heading": "A hood that actually vents",
+      "paragraphs": [
+        "Recirculating microwave hoods are common in kitchens of this age and do little for grease or moisture. A ducted hood exhausting outdoors, with a smooth metal duct and a damper at the wall cap, is the standard to ask for. Large hoods can pull enough air to backdraft a gas water heater or boiler, so a powerful fan may need makeup air, and the plan should say how that is handled.",
+        "Route the duct through an exterior wall or the roof with the fewest bends possible, and seal it where it passes the building envelope so the hood does not become a cold-air leak in winter."
+      ]
+    },
+    {
+      "heading": "Reworking a colonial kitchen",
+      "paragraphs": [
+        "Most Millis kitchens up for remodeling sit in a colonial or split-level from the 1970s or 1980s: a galley or U-shape, a peninsula, and a wall separating the kitchen from the family room. Taking that wall out to fit an island is the most common request, and the details that decide it are whether the wall is bearing and whether plumbing or ducts run through it.",
+        "Islands with a sink need a vent solution, either a loop vent or an air admittance valve where the plumbing code allows it, plus a drain path through the floor framing. Moving the sink is easy on paper and often expensive in a finished basement ceiling, so check below before you commit."
+      ]
+    },
+    {
+      "heading": "What a complete proposal includes",
+      "paragraphs": [
+        "A kitchen bid you can compare should list cabinet line and construction, counter material and edge, backsplash, flooring, lighting layout, new circuits, plumbing moves, the hood and its ducting, drywall repair and paint, and who handles appliance hookup. Missing lines are where surprises come from.",
+        "See the [kitchen remodeling service page](/services/kitchen-remodeling) for how FBS runs a kitchen from demolition to final trim, and the [Millis area page](/service-areas/millis) for the town's housing and climate data. FBS Construction, in business since 2010, writes the estimate after measuring the room. [Schedule a measure](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I switch my Millis kitchen from electric to gas cooking?",
+      "answer": "Only if gas is available. Homes on a street with an Eversource main can add a service line; otherwise propane is the option. Ask the utility about service to your address before designing around a gas range."
+    },
+    {
+      "question": "Does an induction cooktop need a panel upgrade?",
+      "answer": "Not always. Many panels have room for one more large circuit. Older or crowded panels may need a subpanel or replacement, which an electrician confirms by load calculation."
+    },
+    {
+      "question": "Can kitchen cabinets go in before the floor?",
+      "answer": "Either order works if planned. Installing flooring first under the full kitchen makes later layout changes easier, while setting cabinets first saves material. The estimate should state which approach is used."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25040); MassGIS"
+}

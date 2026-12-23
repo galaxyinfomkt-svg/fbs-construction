@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Norfolk, MA: water control for 49 inches of yearly rain, working around oil tanks, egress and septic bedroom counts.",
+  "answer": "Finishing a basement in Norfolk begins with water. The town averages 49 inches of precipitation a year, and lots on low ground near the Stop River can have a high water table in spring. Once the space stays dry, the plan works around the oil tank and boiler found in many Norfolk basements and the rules for any room used as a bedroom.",
+  "sections": [
+    {
+      "heading": "Proving the space is dry",
+      "paragraphs": [
+        "Norfolk center sits at about 211 ft, and the town's lower areas drain toward the Stop River and its wetlands. Houses near those areas can see water rise through the slab or at the wall-floor joint after long spring rains, while houses on higher ground mostly deal with surface water from gutters and grading.",
+        "Before any framing, watch the basement through a wet season. Tape a square of plastic to the slab and to a wall for a few days; moisture under it means the concrete is passing water. Fix gutters and downspout extensions and regrade where soil slopes toward the house. If water still comes in, an interior perimeter drain to a sump with a battery backup is the usual answer, and it goes in before the first stud."
+      ]
+    },
+    {
+      "heading": "Living with the oil system",
+      "paragraphs": [
+        "Oil is the main heating fuel in Norfolk, and in most houses the tank and boiler sit in the basement. The mechanical area needs a clear path for oil delivery lines and service, combustion air for the burner, and walls rated for the location. An older steel tank on the floor of a room you are about to finish is worth inspecting, and some owners replace it with a double-wall tank before the walls close in.",
+        "Heat for the new rooms can come from a new zone off the boiler or from a ductless unit. A boiler that is near replacement is a good reason to look at the second option."
+      ]
+    },
+    {
+      "heading": "Walls, floors and ceilings",
+      "paragraphs": [
+        "Against a poured foundation, rigid foam board goes on first, sealed at the seams, then a framed wall with no plastic vapor barrier behind the drywall. That keeps the wall from trapping moisture. For the floor, a dimpled underlayment or an insulated subfloor panel under vinyl plank handles a cool slab well; carpet directly on concrete does not.",
+        "Ceilings in houses from the 1970s and 1980s often have ducts and pipes hung below the joists. A drywall ceiling with soffits is quieter and cleaner; a drop ceiling keeps the valves and junctions reachable."
+      ]
+    },
+    {
+      "heading": "Bedrooms, septic and permits",
+      "paragraphs": [
+        "A finished basement used for sleeping needs an egress window or door that meets the building code. If the house is on septic, Title 5 counts bedrooms against the system's design, so check the septic permit before calling a room a bedroom.",
+        "Finishing a basement in Norfolk requires a building permit, with framing, electrical and insulation inspections. The [basement finishing service page](/services/basement-finishing) lists what FBS takes on, and the town overview is on [our Norfolk page](/service-areas/norfolk). FBS holds CSL CS-117744 and HIC 179686. [Ask for a free written estimate](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Norfolk basement only gets damp in spring. Can it still be finished?",
+      "answer": "Often yes, once the cause is fixed. Gutters, grading and, where needed, an interior drain with a sump handle seasonal water. Finish only after a full spring passes with the floor and walls dry."
+    },
+    {
+      "question": "Can I add a bedroom in the basement of a Norfolk house on septic?",
+      "answer": "Possibly, but check first. The septic design limits the number of bedrooms, and the room also needs a code-compliant egress opening. The board of health has the septic records for your lot."
+    },
+    {
+      "question": "Do I need to move the oil tank to finish my basement?",
+      "answer": "Not always. It can stay in a separate mechanical room with service access and proper clearances. An older single-wall tank is often replaced while the area is open."
+    }
+  ],
+  "sources": "NOAA 1991-2020; USGS; US Census ACS 2020-2024; Mass. Title 5"
+}

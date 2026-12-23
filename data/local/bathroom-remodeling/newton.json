@@ -1,0 +1,47 @@
+{
+  "meta": "Bathroom remodeling in Newton, MA for condos, three-deckers and two-families: waterproofing over a neighbor, association rules, venting. Free estimate.",
+  "answer": "In Newton, 5,783 homes sit in buildings with five or more units and another 1,703 in three- and four-unit buildings, so many bathroom remodels here happen above someone else's ceiling. FBS Construction remodels Newton bathrooms in houses, multi-families and condominiums, with the waterproofing and access that shared buildings demand.",
+  "sections": [
+    {
+      "heading": "Condominiums and the association",
+      "paragraphs": [
+        "Before any demolition in a Newton condo, read the master deed and the bylaws. Many associations require written approval for plumbing changes, a certificate of insurance from the contractor, set work hours and protection for common hallways and elevators. Some forbid moving a toilet or shower drain because the line serves units below.",
+        "Ask the property manager for the building's shutoff locations and whether shutting a riser affects neighbors. That one question decides how a plumbing day is scheduled."
+      ]
+    },
+    {
+      "heading": "Waterproofing when the room sits over a neighbor",
+      "paragraphs": [
+        "A leak in a single-family house damages your own ceiling. In a three-family or condo it damages someone else's. A sheet or liquid membrane behind the tile, tied into the shower pan and carried up the walls, is the standard to ask for, and a flood test of the pan before tile goes on is a sensible checkpoint.",
+        "Fit an access panel for the tub or shower valve where the wall allows it, ideally from a closet. It saves the tile the next time a cartridge fails."
+      ]
+    },
+    {
+      "heading": "Venting and sound in shared buildings",
+      "paragraphs": [
+        "Bath fans in older multi-unit buildings often blow into the attic or a shared chase. A new fan should be ducted to the outside with a damper and sized for the room. In a stacked layout, insulation in the joist bay and resilient mounting under the floor tile cut the noise of the drain and the fan reaching the unit below."
+      ]
+    },
+    {
+      "heading": "Plan the work and check the scope",
+      "paragraphs": [
+        "The tile, fixtures and the steps we follow are described on the [bathroom remodeling service page](/services/bathroom-remodeling). The broader overview of Newton, its villages and its housing is on [our Newton service area page](/service-areas/newton). Plumbing work needs its own permit pulled by a licensed plumber, and the estimate should say whose name is on it."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does my Newton condo association have to approve a bathroom remodel?",
+      "answer": "Most do, at least for plumbing, structural or flooring changes. Submit the scope in writing and get approval before materials are ordered, since some boards meet only monthly."
+    },
+    {
+      "question": "Can a bathroom in a Newton three-family be moved to another part of the unit?",
+      "answer": "Sometimes, but the drain has to reach the existing stack with proper slope, and new penetrations through a fire-rated floor need to be sealed. The plumber should confirm the route before layout is final."
+    },
+    {
+      "question": "What floor works over a wood subfloor in an older Newton building?",
+      "answer": "Tile needs a stiff base: an uncoupling membrane or cement board over a sound subfloor, with any springy joists sistered first. Luxury vinyl plank is lighter and more forgiving where the floor cannot be stiffened."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024"
+}

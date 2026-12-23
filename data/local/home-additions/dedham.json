@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Dedham, MA: going up over a postwar cape or out behind a pre-war colonial, with the 40 psf ground snow load and the permit steps.",
+  "answer": "Most Dedham additions answer the same problem: a small 1950s cape or an older colonial on a lot with little yard to spare. Building up is often the only direction left, and the roof, the walls below it and the foundation all have to be checked for the new weight before a drawing is final.",
+  "sections": [
+    {
+      "heading": "Up or out on a Dedham lot",
+      "paragraphs": [
+        "Of the 10,828 homes the Census counts in town, 7,075 are detached houses, and a good share sit on narrow streets laid out long before anyone owned two cars. Setbacks from the side lot lines and the rear yard decide quickly whether a footprint addition fits at all. When it does not, the choices are a full second story, a shed or gable dormer across the back of a cape, or a second floor over an attached garage.",
+        "Going out behind the house keeps the existing bedrooms livable during construction and avoids opening the roof. Going up saves yard and usually needs less foundation work, but the family lives under a tarp for part of the job and the stair has to land somewhere sensible on both floors. Ask the designer to sketch both before you commit."
+      ]
+    },
+    {
+      "heading": "What the existing frame has to carry",
+      "paragraphs": [
+        "A cape built in the 1950s usually has ceiling joists sized for drywall and storage, not for bedrooms. A second floor means new floor joists or sistered ones, posts carried down through the first floor to new footings, and a check of the sill and the block or fieldstone foundation under those posts. On a pre-war colonial the question shifts to balloon framing: the open stud bays have to be fire-blocked where the new floor ties in.",
+        "The roof is sized by snow. The state building code puts Dedham's ground snow load at 40 psf, and an addition that steps down from the main house will catch drifting snow at that step. The framing plan should show rafter size, spacing and the drift load, not just a generic span table."
+      ]
+    },
+    {
+      "heading": "A second floor built over a garage",
+      "paragraphs": [
+        "FBS has documented this kind of job in Groton, not Dedham: a new second story framed over the garage in winter and carried through to finished bedrooms, a walk-in closet, a hallway and a laundry room. The [Groton addition project](/projects/second-story-addition-over-garage) shows the sequence from bare framing to paint, which is a useful picture of what happens on a Dedham garage of similar size.",
+        "Over-garage rooms need extra attention to the floor between them and the car bay: an insulated, air-sealed floor assembly and a fire-rated separation, plus a plan for heat, since the garage below stays cold."
+      ]
+    },
+    {
+      "heading": "Permits and the paperwork trail",
+      "paragraphs": [
+        "In Massachusetts an addition needs a building permit pulled by a licensed construction supervisor, along with separate electrical and plumbing permits. Inside one of Dedham's local historic districts, the exterior design also goes before the district commission. The [home additions service page](/services/home-additions) lists the kinds of additions FBS builds, and the [Dedham service area page](/service-areas/dedham) covers the town's housing as a whole.",
+        "FBS holds Construction Supervisor License CS-117744 and Home Improvement Contractor registration 179686, and gives a free written estimate after walking the house. [Ask for a visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Dedham cape take a full second story without new footings?",
+      "answer": "Sometimes, but it has to be proven. The engineer traces each new load down to the foundation; where posts land on an old slab or a spot with no footing, new footings go in before framing starts."
+    },
+    {
+      "question": "Is a dormer easier to permit than a whole new floor?",
+      "answer": "Both need a building permit and drawings. A dormer changes less of the roof and structure, so the plan review is usually simpler, but the paperwork itself is the same type."
+    },
+    {
+      "question": "Where does heat for a Dedham addition usually come from?",
+      "answer": "Often a ductless heat pump, since extending an old gas or oil system to a new floor can overload it. The estimate should say which, and whether the electrical service needs an upgrade."
+    }
+  ],
+  "sources": "ACS 2020-2024; 780 CMR"
+}

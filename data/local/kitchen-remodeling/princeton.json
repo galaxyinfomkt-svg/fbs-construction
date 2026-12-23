@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Princeton, MA, a town with no gas main: propane or induction cooking, cabinets, islands and layout changes, estimated in writing.",
+  "answer": "A kitchen remodel in Princeton, MA starts with a question most towns never ask: what will the range run on? There is no natural gas utility here, so cooking means a propane tank or electric service from the municipal light plant. FBS Construction plans that choice together with cabinets, counters and layout, and puts it all in a written estimate after a visit.",
+  "sections": [
+    {
+      "heading": "Propane, induction or both",
+      "paragraphs": [
+        "The Census counts 107 Princeton homes heating with bottled gas, and many more keep a small tank just for the stove or a dryer. If you love cooking on flame, a propane range is the usual route. The tank location, the regulator and the line into the house are installed by a licensed gas fitter, and the kitchen layout should keep the range near the exterior wall where the line enters.",
+        "Induction is the other strong option. It heats fast, the cooktop stays cooler, and it needs no tank or flue. It does need a dedicated circuit, so check panel capacity and talk with the Princeton Municipal Light Department if a service upgrade is on the table. Only 40 homes in town heat with electricity, which means many panels were sized without big electric loads in mind."
+      ]
+    },
+    {
+      "heading": "The range hood problem in a tight house",
+      "paragraphs": [
+        "A powerful hood pulls air out of the house, and that air has to come back from somewhere. In a well-sealed home with an oil boiler or a wood stove, a strong hood can pull smoke or exhaust back down a chimney. Larger hoods may need a make-up air damper that opens when the fan runs.",
+        "Duct the hood straight outside, through the shortest route, with rigid pipe. Recirculating hoods filter grease but leave moisture and combustion byproducts in the room."
+      ]
+    },
+    {
+      "heading": "Opening a farmhouse kitchen or a 1980s one",
+      "paragraphs": [
+        "Older kitchens in town were often tucked into a back ell or a former summer kitchen, with sloped floors and a ceiling lower than the rest of the house. Leveling the floor and straightening walls comes before cabinets, or the boxes will never sit square. In a 1980s colonial the issue is more often the wall between the kitchen and the family room, which may carry joists.",
+        "Islands need power by code, and a sink in the island needs a drain and vent path through the floor. On a slab or over a crawl space that route takes planning."
+      ]
+    },
+    {
+      "heading": "What a kitchen estimate should break out",
+      "paragraphs": [
+        "Ask for cabinets, counters, flooring, electrical, plumbing, gas or induction work and drywall to be listed as separate lines, so you can see where choices change the scope. Plumbing and gas fitting in Massachusetts are done by state-licensed trades under their own permits.",
+        "The full list of layout and cabinet options is on our [kitchen remodeling page](/services/kitchen-remodeling). For heating, power and house age across town, see the [Princeton service area page](/service-areas/princeton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I add a propane range to my Princeton kitchen if the house heats with oil?",
+      "answer": "Yes. A small propane tank can serve only the range, set outside at the distances the supplier requires. A licensed gas fitter runs the line and pulls the gas permit."
+    },
+    {
+      "question": "Will induction work with my existing pots?",
+      "answer": "Only if a magnet sticks to the bottom. Cast iron and most stainless pans work. Aluminum, copper and glass do not unless they have a magnetic base."
+    },
+    {
+      "question": "Should the wall between my kitchen and family room come out?",
+      "answer": "If it blocks light and sightlines, often yes, but check whether it carries the floor above. A bearing wall can still go, with a properly sized beam and posts down to a footing."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS"
+}

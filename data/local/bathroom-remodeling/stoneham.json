@@ -1,0 +1,49 @@
+{
+  "meta": "Bathroom remodeling in Stoneham, MA: townhouse and condo baths, frozen supply lines on outside walls, shower waterproofing and a fan that vents outdoors.",
+  "answer": "Many Stoneham bathrooms sit in townhouses and condominium buildings, where a leak becomes a neighbor's problem and the association has a say. In single-family houses the common trouble is a supply line in a cold outside wall, which the town's coldest nights find quickly.",
+  "sections": [
+    {
+      "heading": "Townhouses and condominium baths",
+      "paragraphs": [
+        "The Census counts 412 single-family attached homes in Stoneham, mostly townhouses that share a side wall, plus a large stock of condominium units. Before planning a new shower, read the master deed or bylaws. Many associations require approval for plumbing work, insurance certificates from the contractor and set working hours.",
+        "In a shared building, a waterproofing failure can damage the unit below or beside you. That raises the stakes on the shower pan and the floor, and it is a good reason to ask for a flood test of the pan before tile goes down."
+      ]
+    },
+    {
+      "heading": "Pipes in cold outside walls",
+      "paragraphs": [
+        "NOAA averages for the town show about 2 nights a year at or below zero. That is not many, but one is enough to freeze a supply line run in an exterior wall with thin insulation behind it, which is common in older bathrooms where the tub sits under a window.",
+        "A remodel is the moment to move supply lines to an interior wall, or at least to keep them on the warm side of the insulation. Rigid foam behind the pipes, sealed gaps around the window and a closed rim joist below help. PEX piping tolerates a freeze better than copper but is not a reason to leave a pipe in a cold cavity."
+      ]
+    },
+    {
+      "heading": "Waterproofing and venting",
+      "paragraphs": [
+        "Cement board alone is not waterproof. A modern shower needs a membrane, either sheet or liquid applied, continuous from the pan up the walls and into the niche. Ask the estimate to name the system and to show how the curb, niche and bench are sealed.",
+        "Exhaust fans must vent to the outside, not into the attic or a soffit, and should be sized for the room. A humidity-sensing switch or timer makes sure the fan runs long enough after a shower to dry the room."
+      ]
+    },
+    {
+      "heading": "Permits and planning the scope",
+      "paragraphs": [
+        "Plumbing changes in Massachusetts are done by a licensed plumber who pulls the plumbing permit; the electrical work has its own permit. Simple fixture swaps in the same spot may need less paperwork, but moving a toilet or a drain does not.",
+        "For tile, vanity and layout options, see the [bathroom remodeling service](/services/bathroom-remodeling). The [Stoneham service area page](/service-areas/stoneham) covers the housing types in town and the other projects FBS handles there."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does my Stoneham condo association need to approve a bathroom remodel?",
+      "answer": "Most do when plumbing is touched. Expect to submit a scope, the contractor's license and insurance certificate, and a schedule before the town permit is filed."
+    },
+    {
+      "question": "Can I turn a tub into a walk-in shower in a townhouse?",
+      "answer": "Usually, yes. The drain may need to move or be enlarged, and the floor framing has to allow the slope for the pan. A flood test before tile protects the neighbor next door."
+    },
+    {
+      "question": "Why does my bathroom pipe freeze only some winters?",
+      "answer": "It usually runs in an outside wall with little insulation behind it. In a mild winter it survives, then a very cold night with wind against that wall freezes it. Moving or insulating the line fixes the cause."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024); NOAA 1991-2020"
+}

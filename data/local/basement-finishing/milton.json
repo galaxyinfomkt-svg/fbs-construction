@@ -1,0 +1,47 @@
+{
+  "meta": "Basement finishing in Milton, MA: planning around oil tanks and boilers, damp old foundations, headroom, and egress for a basement bedroom.",
+  "answer": "Basement finishing in Milton has to plan around the heating plant: 1,997 occupied Milton homes still heat with oil, so many basements hold a tank, a boiler and a chimney flue. FBS Construction lays out the finished rooms so that equipment stays serviceable while the rest of the basement becomes usable space.",
+  "sections": [
+    {
+      "heading": "The oil tank, the boiler and the room around them",
+      "paragraphs": [
+        "An oil tank needs clear access to its fill and vent pipes, room to inspect its legs and bottom, and a path to be carried out whole someday. Before finishing, decide whether the tank stays, gets replaced with a double-wall unit, or leaves with a change of fuel. Once walls are framed around a tank, replacing it turns into demolition.",
+        "Keep the boiler in a separate unfinished room with combustion air, a fire-rated door where required, and working clearance around the burner. A handful of Milton homes (19 in the Census count) still burn coal; that flue and its cleanout must stay reachable, and any finish near it needs the fire separation checked first."
+      ]
+    },
+    {
+      "heading": "Old foundations and water",
+      "paragraphs": [
+        "Pre-war Milton houses often stand on fieldstone, brick or early block that was never meant to be dry. Watch the walls through a spring thaw and a heavy rain before framing. Efflorescence, a tide line or damp sill plates mean water comes first: gutters and grading outside and, if needed, an interior drain and sump. Lots on low ground toward the Neponset River deserve a look at the flood map before money goes into a finished floor.",
+        "Insulate foundation walls with rigid foam adhered and taped to the masonry, then frame inside it. Fiberglass batts pressed against cold stone trap moisture and grow mold. On the slab, a dimpled membrane or insulated subfloor panels keep flooring off the cold concrete."
+      ]
+    },
+    {
+      "heading": "Headroom, egress and bedrooms",
+      "paragraphs": [
+        "Many older Milton basements have low beams, ducts and drain lines hanging below the joists. Measure clear height under the lowest obstruction, not the joists, before planning a room. In Massachusetts a basement room used for sleeping needs an emergency escape opening, either a code-size window with a well or an exterior door, plus smoke and carbon monoxide alarms. A radon test before finishing settles whether a mitigation fan belongs in the plan."
+      ]
+    },
+    {
+      "heading": "Scope and estimate",
+      "paragraphs": [
+        "The estimate should separate water management, insulation, framing, electrical, ceiling work around ducts and the finishes, so each piece can be judged on its own. Scope details are on the [basement finishing service page](/services/basement-finishing), Milton's heating and housing profile is on the [Milton overview](/service-areas/milton), and FBS also finishes basements in [Braintree](/service-areas/braintree)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I have to remove my oil tank before finishing the basement in Milton?",
+      "answer": "No, but the tank has to stay accessible and inspectable, and finished walls should not box it in. If the tank is old or the household is weighing a heat pump, decide before the finish work so new walls are not torn out later."
+    },
+    {
+      "question": "Can a fieldstone foundation be finished?",
+      "answer": "Yes, once it stays dry through the wet season. Repoint loose mortar, handle surface water outside, add an interior drain if needed, and insulate with rigid foam that does not trap moisture against the stone."
+    },
+    {
+      "question": "What ceiling works under low ducts and pipes?",
+      "answer": "A drop ceiling keeps valves and cleanouts reachable but costs headroom. Drywall with soffits boxed around the ducts gains height in the open areas. Many owners combine them: drywall in the main room, access panels at every shutoff."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040)"
+}

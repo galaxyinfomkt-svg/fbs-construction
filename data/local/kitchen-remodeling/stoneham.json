@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Stoneham, MA: two-family and three-decker units, National Grid gas ranges, propane, induction and the hood that must vent outside.",
+  "answer": "A Stoneham kitchen remodel is often one of two or three kitchens in the same building: the Census counts 785 homes in two-unit buildings and 413 in three- and four-unit buildings. Gas is the most common fuel in town, so the range connection, the hood and the shared walls shape the plan before cabinets do.",
+  "sections": [
+    {
+      "heading": "Remodeling one kitchen in a multi-unit house",
+      "paragraphs": [
+        "In a two-family or a three-decker, the kitchens usually stack, with supply and drain lines running in the same wall from floor to floor. Moving a sink to a new wall in one unit can mean opening the ceiling of the unit below. Keeping the sink near the existing stack is the single decision that most simplifies the job.",
+        "If the other unit is rented or owned by someone else, agree in writing on access days and on water shutoffs, since valves on older buildings sometimes control more than one apartment. Fire separation between units matters too: walls and ceilings that are part of the separation must be restored to the same rating after the work."
+      ]
+    },
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "About 4,320 occupied Stoneham homes heat with utility gas, delivered by National Grid, so many kitchens already have a gas line nearby. Moving a gas range is usually a short pipe extension done by a licensed gas fitter under a separate permit. Another 292 homes use bottled gas, where the tank location outside decides how the line reaches the kitchen.",
+        "Induction is the third option and needs a dedicated circuit rather than gas piping. Check the electrical panel before choosing; in older multi-family buildings each unit may have a small service that cannot take a new range circuit without an upgrade through Eversource."
+      ]
+    },
+    {
+      "heading": "Ventilation that actually leaves the house",
+      "paragraphs": [
+        "A recirculating hood only filters grease. A ducted hood moves smoke, moisture and combustion byproducts outside, which matters most with a gas range. In a stacked unit the duct path is the puzzle: an exterior wall behind the range is ideal, while an interior range may need a duct run through a soffit.",
+        "Powerful hoods can pull air out of a tight kitchen faster than it leaks back in. Ask whether the hood size calls for makeup air under the code, and how the duct will be sealed and insulated where it passes through cold framing."
+      ]
+    },
+    {
+      "heading": "Layout and what the estimate should show",
+      "paragraphs": [
+        "Narrow kitchens in older Stoneham houses often have a door on three walls, a chimney chase, or a back stair. Closing an unused door or swapping a swing door for a pocket door can free a full run of base cabinets. Put that on the drawing before ordering cabinets.",
+        "The estimate should break out demolition, plumbing, gas or electrical work, cabinets, counters, flooring and patching of adjacent rooms. For the full range of kitchen work, see the [kitchen remodeling service](/services/kitchen-remodeling), and for the town's housing mix, the [Stoneham page](/service-areas/stoneham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move the sink in my Stoneham two-family kitchen?",
+      "answer": "Yes, but moving it away from the shared stack may require opening the unit below for the drain. A short move along the same wall is usually far simpler."
+    },
+    {
+      "question": "Who connects a new gas range in Stoneham?",
+      "answer": "A Massachusetts licensed gas fitter, under a gas permit from the town. The fitter also tests the line for leaks before the range goes into service."
+    },
+    {
+      "question": "Does a ducted hood need an outside wall?",
+      "answer": "Not always. The duct can run through a soffit or the ceiling to an exterior wall or the roof, as long as it is sealed, sized for the hood and kept short with few turns."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024, B25040); MassGIS"
+}

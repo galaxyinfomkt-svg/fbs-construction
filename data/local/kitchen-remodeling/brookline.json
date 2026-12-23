@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Brookline, MA: gas or induction, venting a hood from a condo or two-family, and leveling pre-war floors. Free written estimate.",
+  "answer": "About 60% of Brookline homes heat with gas from National Grid, so most kitchens in town already have a gas line, and an early decision is whether to keep cooking on it or switch to induction. FBS Construction remodels Brookline kitchens in condos, two-families and single houses, settling fuel, ventilation and the condition of the floor before cabinets are chosen.",
+  "sections": [
+    {
+      "heading": "Keeping the gas range or moving to induction",
+      "paragraphs": [
+        "Staying with gas is the simpler path in an existing kitchen, although moving the range across the room means a new run and a pressure test by a licensed gas fitter. Induction needs a dedicated circuit of the right size, and in an older condo or two-family the panel or the service feeding the unit is often the constraint. Ask early for a load calculation: it tells you whether induction is a small electrical job or a service upgrade coordinated with Eversource.",
+        "High-output gas ranges also raise the bar for the hood, which matters in a building where the duct route outdoors is long."
+      ]
+    },
+    {
+      "heading": "Getting the hood air outside",
+      "paragraphs": [
+        "Recirculating hoods are common in older Brookline apartment buildings, where no exterior duct route was planned. If a duct can reach an outside wall, it handles moisture and cooking byproducts far better. Look at the wall first: brick and stucco need a core drill and a sealed wall cap, and on a visible elevation in a local historic district a new cap may need preservation sign-off. A large hood can also trigger a makeup-air requirement, which is easier to plan now than to retrofit."
+      ]
+    },
+    {
+      "heading": "What a pre-war kitchen hides",
+      "paragraphs": [
+        "In a house or two-family from the era when most of the town was built, expect the floor to slope toward the middle of the house, old cast-iron or galvanized waste lines, and several layers of old flooring under the current one. Sheet goods and mastic from those decades may contain asbestos, so test before removal. Leveling with sleepers or a self-leveling underlayment before the cabinets go in keeps countertops straight; skipping that step shows up later as gaps at the backsplash.",
+        "Original windows also shape the layout. A tall cabinet run often fights a window that sits low on the wall, and on a street-facing elevation keeping that window intact is usually the right call."
+      ]
+    },
+    {
+      "heading": "Stacked kitchens and association logistics",
+      "paragraphs": [
+        "In a two-family the upstairs kitchen often sits right over the downstairs one, on a shared stack. Replacing a section of drain may mean opening a ceiling in the other unit, so arrange access and give the other household written notice. Condo associations commonly limit work hours, require floor protection in common halls and ask to review plumbing changes. See the [kitchen remodeling service](/services/kitchen-remodeling) for scope and the [Brookline area page](/service-areas/brookline) for other work in town. The estimate is written and free after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does my Brookline condo kitchen need a ducted hood?",
+      "answer": "Not in every case, but a ducted hood removes moisture and fumes that a recirculating unit only filters. The deciding factors are the duct route and the association's rules on wall penetrations."
+    },
+    {
+      "question": "Can the sink move to an island in a pre-war Brookline house?",
+      "answer": "Usually, if the joists let a drain reach the stack with proper slope. Island sinks need a loop vent or an air admittance valve, and the plumbing inspector reviews the method."
+    },
+    {
+      "question": "Should old kitchen flooring be tested before demolition?",
+      "answer": "Yes. Older sheet flooring, tile and adhesive can contain asbestos. A lab test of a sample decides whether removal needs a licensed abatement contractor."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS"
+}

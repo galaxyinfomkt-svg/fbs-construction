@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Berlin, MA: covered decks framed for 35 psf low-slope snow and 117 mph design wind, flashed into the house and finished underneath.",
+  "answer": "A roof over a deck in Berlin has to handle two loads: the state code's 35 psf figure for flat and low-slope roofs here, and a 117 mph design wind that pulls up on an open-sided roof across exposed fields. FBS Construction designs the posts, beam, rafters and connection to the house for both, and writes a free estimate after seeing the deck.",
+  "sections": [
+    {
+      "heading": "An open roof catches the wind from below",
+      "paragraphs": [
+        "A closed room has walls that resist wind on all sides. A deck roof is a lid on posts, and wind sweeping across Berlin's open orchard and farm land gets underneath it and lifts. That is why the connections matter more than the lumber: hurricane ties at each rafter, rated post caps and bases, and a beam bolted or strapped to the posts rather than toenailed. Ask the drawing to show each connector by type.",
+        "The posts also carry the snow down. A roof that looks overbuilt in July is right for a February with wet, heavy snow sitting on a shallow pitch."
+      ]
+    },
+    {
+      "heading": "Pitch decides the roofing",
+      "paragraphs": [
+        "Where the house eave is high enough, a gable or hip roof with a real pitch takes shingles and sheds snow well. Under a low second-floor window or a short eave, the deck roof often becomes a shallow shed. Asphalt shingles are not made for very low pitches; a fully adhered membrane, or standing-seam metal, is the right choice there. Metal also drops snow quickly, so plan where it will land and keep stairs out of that line.",
+        "Skylights or a translucent section can offset the shade a roof throws into the rooms behind the deck. Think about which windows will lose daylight before settling the roof's depth."
+      ]
+    },
+    {
+      "heading": "The joint with the house",
+      "paragraphs": [
+        "Most deck-roof leaks come from the ledger where the new roof meets the wall. The siding should be removed at the connection, the ledger bolted to the house framing, and flashing lapped behind the siding and over the roof so water runs out, not in. On a vinyl-sided house this usually means taking down a strip of siding and reinstalling it, which the estimate should include.",
+        "If the deck below is old, its footings and frame were sized for a floor, not for a roof. New post footings are commonly poured even when the decking stays."
+      ]
+    },
+    {
+      "heading": "Finishing and paperwork",
+      "paragraphs": [
+        "The underside can be left as exposed rafters, closed with tongue-and-groove pine or covered with vinyl soffit. Wiring for a fan or lights goes in before it is closed. A deck roof needs a building permit and is built under a licensed construction supervisor; FBS holds CSL CS-117744. See the [deck roofs service page](/services/deck-roofs) for how we approach these, and [our Berlin page](/service-areas/berlin) for other work in town."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does a Berlin deck roof need so many metal connectors?",
+      "answer": "Because wind lifts an open roof as well as pushing on it. Each rafter, beam and post joint needs a connector rated for uplift, or the roof relies on nails pulling out."
+    },
+    {
+      "question": "Can I use shingles on a low deck roof under my bedroom windows?",
+      "answer": "Not on a very shallow pitch. A fully adhered membrane or standing-seam metal is the safer surface where water drains slowly."
+    },
+    {
+      "question": "Will a roof over the deck darken my kitchen?",
+      "answer": "It can. A higher roof, skylights or a shorter depth near the kitchen windows limits the loss of light."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

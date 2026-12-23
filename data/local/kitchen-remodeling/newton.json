@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Newton, MA: gas or induction, hood ducting in old walls, and finishes that hold up in a high-value housing market. Free estimate.",
+  "answer": "Newton's median owner-occupied home is valued at $1,264,900, and in a market like that the kitchen is the room buyers and appraisers judge first. FBS Construction remodels Newton kitchens with a plan that settles fuel, ventilation and structure before cabinets are chosen.",
+  "sections": [
+    {
+      "heading": "Gas lines, induction and the electric panel",
+      "paragraphs": [
+        "Utility gas reaches 22,758 occupied Newton homes, so most kitchens already have a gas range fed from the basement. Keeping gas is the simple path: the line is extended or moved by a licensed gas fitter and the range is pressure tested. Switching to induction removes combustion from the room but usually needs a dedicated heavy circuit, and on an older Eversource service that can mean a panel upgrade.",
+        "Decide this first. Cabinet sizes, the hood, the island and the outlet layout all follow from which way the range goes, and changing your mind after rough-in is expensive and slow."
+      ]
+    },
+    {
+      "heading": "Venting a hood through an old Newton wall",
+      "paragraphs": [
+        "A hood that recirculates into the room does little for a gas range. Ducting it outside through a balloon-framed exterior wall or up through a second-floor closet takes planning: the run should be short, rigid and sloped, with a damper at the wall cap. Large hoods can also require a makeup air path, which belongs on the drawings, not discovered at inspection.",
+        "In a kitchen under a bedroom, check the joist direction before choosing the hood location. Cutting a joist for a duct is a common mistake and needs a header to correct."
+      ]
+    },
+    {
+      "heading": "Layout in a Victorian or Colonial Revival kitchen",
+      "paragraphs": [
+        "Older Newton kitchens were often a back room with a pantry, a back stair and too many doors. Removing the pantry wall or closing a little-used door can gain a full run of base cabinets. Windows set high above old soapstone sinks rarely suit modern counters, so window changes may be part of the plan.",
+        "What we cover in every kitchen, from layout to final trim, is on the [kitchen remodeling service page](/services/kitchen-remodeling). The city overview and the other services are on [our Newton page](/service-areas/newton)."
+      ]
+    },
+    {
+      "heading": "What the kitchen estimate should spell out",
+      "paragraphs": [
+        "Ask for cabinets, counters, appliances and lighting as separate lines, with the electrical and gas work listed on their own. The estimate should also say who handles the plumbing and gas permits and whether flooring is laid before or after the cabinets."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will switching my Newton kitchen to induction overload the panel?",
+      "answer": "It depends on the service size and what else is on it. A heat pump, an EV charger and an induction range together often push an older panel past its limit. Have the load calculated before ordering the range."
+    },
+    {
+      "question": "Does a kitchen hood in Newton have to vent outdoors?",
+      "answer": "For a gas range it should, to remove moisture and combustion byproducts. Code also triggers makeup air for larger exhaust fans, so the fan size you pick changes the scope."
+    },
+    {
+      "question": "Is it worth moving the sink in an older Newton kitchen?",
+      "answer": "Only if the drain can reach the stack with proper slope. In balloon-framed houses a sink on an outside wall also needs its supply lines kept inside the insulation to avoid freezing."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MassGIS"
+}

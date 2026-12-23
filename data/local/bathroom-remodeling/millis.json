@@ -1,0 +1,49 @@
+{
+  "meta": "Bathroom remodeling in Millis, MA: two-family and condo units, drains over a neighbor's ceiling, waterproofing, exhaust fans and pipes on cold walls.",
+  "answer": "A Millis bathroom remodel is not always in a detached house. Census data counts 87 units in two-family buildings and 273 in buildings with five or more units, and in those the bathroom sits over or beside a neighbor. The plan has to cover waterproofing, drain routing and sound as carefully as tile and fixtures.",
+  "sections": [
+    {
+      "heading": "Bathrooms in shared buildings",
+      "paragraphs": [
+        "In a two-family or a condo building, the floor under your tub is often the ceiling of the unit below. A slow leak from a failed shower pan shows up as a stain next door, and that is a conversation nobody wants. A sheet or liquid waterproofing membrane under the tile, carried up the walls and tied into the drain, is the protection to ask for, with a flood test before tile goes down.",
+        "Check the master deed before planning. Many associations require notice before plumbing work, set quiet hours, and ask for the contractor's license numbers. Pipes in shared chases may belong to the association, so a fixture move can need board approval."
+      ]
+    },
+    {
+      "heading": "Drains, vents and the floor framing",
+      "paragraphs": [
+        "Moving a toilet or converting a tub to a curbless shower changes the drain under the floor. In wood framing, that means cutting or notching joists, which is limited by code, or reframing a section. In a building with a concrete deck, it may mean core drilling, which needs association and engineering sign-off.",
+        "Every fixture needs a vent. If the existing stack is far from the new layout, ask how venting is solved before agreeing to move fixtures, and know that Massachusetts plumbing work must be done and permitted by a licensed plumber."
+      ]
+    },
+    {
+      "heading": "Cold walls and frozen supply lines",
+      "paragraphs": [
+        "NOAA averages show Millis gets about 4 nights a year at or below zero, the nights that find any supply line run in a poorly insulated exterior wall. During a remodel, keep water lines on interior walls where possible. Where a vanity or shower valve has to sit on an outside wall, insulate behind the pipe, not in front of it, and air-seal the cavity.",
+        "Moisture is the other winter problem. A quiet fan ducted to the outdoors, with a timer or humidity switch, keeps steam from condensing in the ceiling. Venting into the attic is a common shortcut that leads to mold on the roof sheathing."
+      ]
+    },
+    {
+      "heading": "Getting the job priced and built",
+      "paragraphs": [
+        "A thorough bathroom estimate names the tile and its layout, the waterproofing system, the shower valve brand, the vanity and counter, the fan model and its duct route, lighting, and what happens if rotten subfloor turns up. In a shared building, it should also say how the common areas and the neighbor's ceiling will be protected.",
+        "Read the [bathroom remodeling service page](/services/bathroom-remodeling) for scope and fixture options, and the [Millis service area page](/service-areas/millis) for how the town's condos and townhouses fit in. FBS Construction works under HIC 179686 and gives a written estimate once the room is measured. [Get in touch](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need my condo association's approval to remodel a bathroom in Millis?",
+      "answer": "Usually you need to notify them, and if plumbing lines or the floor structure change, written approval is common. Read the bylaws and rules before signing a contract."
+    },
+    {
+      "question": "Can a tub be converted to a walk-in shower in a second-floor unit?",
+      "answer": "Yes, but a curbless shower needs the floor lowered or built up to slope to the drain. In a stacked unit that often means a raised floor and a short step, unless the framing below can be modified."
+    },
+    {
+      "question": "Why does my bathroom ceiling grow mold every winter?",
+      "answer": "Warm, wet air is reaching a cold surface. A properly sized fan ducted outdoors, run long enough after a shower, and insulation above the ceiling usually solve it."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; NOAA 1991-2020; 248 CMR"
+}

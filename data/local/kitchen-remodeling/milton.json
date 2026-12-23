@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Milton, MA: gas, propane or induction, condo association rules in larger buildings, and layouts for Postwar Traditional homes.",
+  "answer": "Kitchen remodeling in Milton starts with the cooking fuel and the building type. National Grid supplies piped gas in town, 141 homes rely on bottled gas, and 679 homes sit in buildings of five or more units where an association has a say. FBS Construction settles those constraints first, then the cabinets.",
+  "sections": [
+    {
+      "heading": "Gas line, tank or induction",
+      "paragraphs": [
+        "Where a house already has a National Grid gas service, moving the range means rerouting pipe and having the gas fitter pressure-test the new line. A propane kitchen adds questions about tank location and regulator clearance from windows. Induction takes combustion out of the room entirely but needs a dedicated circuit, and in an older Milton house that can mean a larger Eversource service or a new panel. Ask for a load calculation before choosing the range, not after it is delivered.",
+        "Ventilation follows the fuel. A gas range wants a hood ducted outdoors and sized to the cooktop, with makeup air considered if the hood is large. Recirculating hoods do little for moisture or combustion byproducts. Run the duct through the nearest exterior wall or the roof and seal it, so the duct does not become a cold-air leak in January."
+      ]
+    },
+    {
+      "heading": "Kitchens inside condominium buildings",
+      "paragraphs": [
+        "In buildings of five or more units the association usually controls shared walls, plumbing risers and the floor-ceiling assembly. Before design, get the board's renovation rules in writing: working hours, elevator protection, whether hard flooring needs an acoustic underlayment, and whether fixtures may move away from the existing stack. A sink relocation that is routine in a house can be ruled out in a condo."
+      ]
+    },
+    {
+      "heading": "Postwar Traditional kitchens and how they open up",
+      "paragraphs": [
+        "MACRIS records 371 Postwar Traditional houses in Milton. Their kitchens tend to be narrow galleys or small rooms at a back corner, with one window over the sink and a door to the yard. The usual upgrades are removing the partition to a breakfast nook, shifting the back door to free a full wall for cabinets, and adding an island only where the aisle allows it. Check whether a chimney or plumbing chase sits inside the wall slated for removal; in these houses it often does.",
+        "Under the finish, look at the floor. Old linoleum or sheet vinyl may hide several underlayment layers, and some older tiles and adhesives contain asbestos, so test before sanding or scraping. Stone and tile counters need a stiff floor and level cabinet bases; a floor that bounces will crack grout and loosen seams."
+      ]
+    },
+    {
+      "heading": "Putting the scope on paper",
+      "paragraphs": [
+        "A kitchen estimate should list cabinets, counters, appliances and lighting by model or allowance, then the trades separately: gas, plumbing, electrical and ventilation. In Massachusetts each of those trades works under its own permit pulled by a licensed tradesperson. More on scope is on the [kitchen remodeling service page](/services/kitchen-remodeling), Milton housing background is on the [Milton page](/service-areas/milton), and FBS also remodels kitchens in [Quincy](/service-areas/quincy)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Milton condo owner switch from an electric range to gas?",
+      "answer": "Only if the building already has a gas supply that can reach the unit and the association allows it. A new line through common areas usually needs board approval and a utility review. Induction is often the simpler route in a condo."
+    },
+    {
+      "question": "Does a propane range need anything different from a natural gas one?",
+      "answer": "Yes. The appliance must be converted for propane with the correct orifices, the tank and regulator have placement rules, and the supply line is sized differently. The gas fitter handles the conversion and the permit."
+    },
+    {
+      "question": "Where should an island go in a small Postwar Traditional kitchen?",
+      "answer": "Only where two people can pass comfortably and the dishwasher and oven doors open fully. In many of these kitchens a peninsula off the existing counter run fits better than a freestanding island."
+    }
+  ],
+  "sources": "MassGIS utilities; ACS 2020-2024; MHC MACRIS"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Dedham, MA: gas lines and range hoods, small postwar kitchens, condo approvals and what a full remodel estimate should list.",
+  "answer": "A Dedham kitchen remodel almost always involves a gas line: natural gas heats 7,184 homes in town, and most of those houses cook with it too. That puts the range location, the hood and its exhaust route at the center of the layout, alongside the cabinets and counters people usually think about first.",
+  "sections": [
+    {
+      "heading": "Gas cooking, hoods and makeup air",
+      "paragraphs": [
+        "Eversource supplies natural gas across Dedham, so moving a range usually means extending a gas line, which a licensed gas fitter must permit and pressure-test. Moving the range to an island adds a vented island hood or a downdraft unit, and the duct has to reach outside without crossing a joist the wrong way.",
+        "A powerful hood in a tight, well-sealed house can pull air back down the water heater flue. Larger hoods may require makeup air under the mechanical code, so the estimate should state the hood size and how replacement air gets in. Some owners take the remodel as the moment to switch to induction, which needs a dedicated circuit and a check of the panel."
+      ]
+    },
+    {
+      "heading": "Small kitchens in postwar houses",
+      "paragraphs": [
+        "Many Dedham kitchens sit in houses from the 1940s and 1950s, where the room was built as a narrow workspace with a window over the sink and a door at each end. Adding space usually means borrowing from a pantry, a back hall or the dining room. Before choosing, find out what is inside each wall: a vent stack, a gas pipe or a bearing post can decide the layout.",
+        "Upper cabinets in these houses often hang below a soffit that hides ducts or pipes. Taking the soffit out gives taller cabinets, but only if whatever is inside can be rerouted."
+      ]
+    },
+    {
+      "heading": "Kitchens in condos and multifamily buildings",
+      "paragraphs": [
+        "Dedham has a large stock of condominiums in mid-size and larger buildings. In a condominium the association typically controls the plumbing risers, the exhaust route and work hours, and may require proof of license and a certificate of liability coverage on file. Ask for the master deed and the renovation policy before design, since a hood that cannot vent outside changes the appliance plan.",
+        "Noise and dust travel between units through ductwork and floors, so the plan should include sealed openings and a cleanup routine at the end of each day."
+      ]
+    },
+    {
+      "heading": "What a thorough kitchen estimate shows",
+      "paragraphs": [
+        "Ask for the order of work: demolition, rough plumbing, gas and electrical, inspection, insulation, drywall, cabinets, template and counters, backsplash, final connections. Electrical work should list new small-appliance circuits and GFCI protection near the sink. The [kitchen remodeling page](/services/kitchen-remodeling) covers the scope FBS handles; the [Dedham page](/service-areas/dedham) describes the town's houses. FBS gives a free written estimate after a site visit, and works in [Canton](/service-areas/canton) and [Walpole](/service-areas/walpole) too. [Request a visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Dedham gas range move to an island?",
+      "answer": "Usually, if a gas line and a duct route can reach it through the floor. The gas fitter's permit and the hood exhaust path are the two items to confirm before cabinets are ordered."
+    },
+    {
+      "question": "Does my condo board have to approve a kitchen remodel?",
+      "answer": "In most Dedham condominiums yes, especially when plumbing, exhaust or flooring changes. The renovation policy will say what drawings and insurance papers the board wants."
+    },
+    {
+      "question": "Is switching from gas to induction worth considering?",
+      "answer": "It removes combustion from the kitchen and makes hood sizing easier. It also needs a dedicated circuit, so have the electrical panel checked before deciding."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS"
+}

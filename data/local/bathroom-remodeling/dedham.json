@@ -1,0 +1,48 @@
+{
+  "meta": "Bathroom remodeling in Dedham, MA: two-families and triple-deckers, shared drain stacks, waterproofing behind tile and venting moisture outdoors.",
+  "answer": "About one Dedham home in ten sits in a building with two to four units, and in those houses the bathroom usually stacks over another family's bathroom. A remodel there is planned around the shared drain stack and water lines as much as around tile and fixtures.",
+  "sections": [
+    {
+      "heading": "Stacked baths in two-families and three-deckers",
+      "paragraphs": [
+        "The Census counts 323 Dedham homes in three- and four-unit buildings, on top of the two-family houses. Their bathrooms line up floor over floor on one cast iron stack. Old cast iron cracks along the bottom and rusts at the hubs; once the wall is open, replacing the section serving your unit with PVC or new no-hub iron is often worth doing, but the connection to the stack below has to be planned so another tenant's plumbing is not disturbed.",
+        "Ask for separate shutoff valves for your unit before the job begins. Many older multifamily houses share one main shutoff, and a remodel that cuts water to the whole building for days will not be welcome downstairs."
+      ]
+    },
+    {
+      "heading": "Waterproofing under the tile",
+      "paragraphs": [
+        "Tile and grout are not waterproof. A durable shower has a sloped mortar bed or foam tray, a sheet or liquid membrane over the walls and pan, and sealed seams at the niche, the bench and the valve. In older bathrooms the floor framing may have rotted near the tub, so check under the old floor before ordering tile.",
+        "Curbless showers need the floor framing lowered or a recessed pan, which is easier in a house with exposed joists below and harder over a finished ceiling in the unit beneath."
+      ]
+    },
+    {
+      "heading": "Getting moisture out of the house",
+      "paragraphs": [
+        "A fan that dumps into the attic causes frost and mold on the roof sheathing in winter. The duct should run to a roof or wall cap with a damper, and the fan should be sized to the room and placed near the shower. A humidity-sensing switch keeps it running long enough to clear the air.",
+        "Window-only ventilation was normal in old Dedham baths, but a window is not opened in January, so a mechanical fan is needed even where a window stays."
+      ]
+    },
+    {
+      "heading": "Fixtures, permits and next steps",
+      "paragraphs": [
+        "Plumbing work requires a permit pulled by a licensed plumber in Massachusetts, and new circuits need an electrical permit. Pressure-balancing or thermostatic shower valves protect against scalding when someone flushes elsewhere in the building. The [bathroom remodeling page](/services/bathroom-remodeling) lists the work FBS handles, and the [Dedham page](/service-areas/dedham) covers the town's mix of owners and renters. FBS also serves [Brookline](/service-areas/brookline). [Book a free estimate visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I redo my bathroom in a Dedham two-family without affecting my tenant?",
+      "answer": "Mostly, if your unit has its own shutoffs and the stack connection is planned. Expect brief water interruptions during the tie-in, and give the tenant notice of those times."
+    },
+    {
+      "question": "Should the old cast iron drain be replaced while the wall is open?",
+      "answer": "If it shows cracks, scaling or rust at the joints, yes. Replacing it with the wall open is far simpler than chasing a leak later through finished tile."
+    },
+    {
+      "question": "Where should the bathroom fan vent in an old Dedham house?",
+      "answer": "Outdoors, through a roof or wall cap with a damper. Never into the attic or a soffit, where the warm, wet air condenses on cold wood."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024)"
+}

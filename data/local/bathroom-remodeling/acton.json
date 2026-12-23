@@ -1,0 +1,48 @@
+{
+  "meta": "Bathroom remodeling in Acton, MA: stacked baths in two-family houses, shower waterproofing, venting and keeping pipes warm on outside walls.",
+  "answer": "Bathroom remodeling in Acton is mostly single-family work, but not entirely: the Census counts 248 homes in two-family houses and 178 in three- and four-unit buildings, where a new shower sits over a neighbor's ceiling. FBS Construction plans the waterproofing, plumbing and tile for both kinds of house, starting with a free written estimate after seeing the room.",
+  "sections": [
+    {
+      "heading": "Stacked bathrooms in two-family and small multi-unit houses",
+      "paragraphs": [
+        "In a two-family or small multi-unit building the bathrooms often stack, sharing one drain and vent. Replacing a toilet flange or moving a tub drain can mean opening the ceiling below, so the household downstairs needs notice and a plan for patching. A cast-iron stack of that age is worth a camera inspection while the floor is open.",
+        "Sound is part of the job too. Mineral wool in the joist bays and a resilient channel ceiling below cut the noise of a shower running late at night."
+      ]
+    },
+    {
+      "heading": "The membrane behind the tile",
+      "paragraphs": [
+        "Tile and grout are not waterproof. A durable shower has a continuous membrane behind and under them, either a sheet product lapped at the seams or a liquid coating built to its rated thickness, tied into a sloped pan and a drain made to receive it. Ask how the estimate treats the niche, the bench and a curbless entry if you want one, because those are where leaks begin. A flood test of the pan before tile goes down is a fair request.",
+        "Plumbing in Massachusetts is done by a licensed plumber under a plumbing permit, separate from the carpentry."
+      ]
+    },
+    {
+      "heading": "Fans, heat and the cold exterior wall",
+      "paragraphs": [
+        "Many 1960s and 1970s baths in town have a window and no fan, or a fan that empties into the attic. A new fan should duct outside through a roof or wall cap, with insulated duct across an unheated attic so condensation does not run back into the housing. If the shower sits on an outside wall, keep the supply pipes on the warm side of the insulation; a cold Acton January will find any pipe left in an empty bay.",
+        "An electric radiant mat under the floor tile is a modest addition that makes a cold bathroom pleasant, and it runs on its own GFCI-protected circuit with a floor-sensing thermostat."
+      ]
+    },
+    {
+      "heading": "Choosing what to keep",
+      "paragraphs": [
+        "An original cast-iron tub in good condition can be reglazed and kept; a fiberglass tub surround usually cannot. If this is the only full bath, think twice before converting the tub to a shower, since families with small children look for one at resale. See the [bathroom remodeling service page](/services/bathroom-remodeling) for scope and the [Acton service area page](/service-areas/acton) for local context. We take on the same work in [Westford](/service-areas/westford) and [Stow](/service-areas/stow)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Who needs to know before I redo the upstairs bath in an Acton two-family?",
+      "answer": "Whoever lives below, and the other owner if the building is a condo. Agree on access to their ceiling, working hours and when the water will be shut off."
+    },
+    {
+      "question": "Can my old cast-iron tub stay when the bathroom is remodeled?",
+      "answer": "Yes, if the enamel is intact or can be reglazed and the drain fittings come apart cleanly. It is very heavy to move, so decide before demolition starts."
+    },
+    {
+      "question": "Does a heated floor mat work under any tile?",
+      "answer": "It works under ceramic, porcelain and most stone set in thinset. It needs a dedicated protected circuit and a thermostat with a floor sensor."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024)"
+}

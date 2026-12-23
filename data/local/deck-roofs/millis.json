@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Millis, MA: framing for a 35 psf flat-roof snow load, gable, hip or shed styles, ledger flashing and footings under the new posts.",
+  "answer": "A roof over a Millis deck has to be framed for the snow the state code expects to sit on it: 780 CMR lists a 35 psf flat-roof snow load for the town, derived from its 40 psf ground figure. That load, plus how the new roof joins the house, decides the rafter size, the beam and the footings under each post.",
+  "sections": [
+    {
+      "heading": "Why the snow figure matters",
+      "paragraphs": [
+        "Low-slope deck roofs hold snow longer than steep ones, which is why the flat-roof value applies to many shed-style covers. Drifting is the second issue. Snow sliding off the main roof lands on a lower deck roof and piles against the house wall, so the framing near the wall often needs more capacity than the open edge.",
+        "Ask the builder which load the rafters and beam were sized for and whether drift was considered. A clear answer, ideally on the plans, is a better sign than a promise that the roof is overbuilt."
+      ]
+    },
+    {
+      "heading": "Gable, hip or shed",
+      "paragraphs": [
+        "A shed roof attaches to the house wall and slopes away. It is the simplest to frame on a two-story house, but the low pitch needs a membrane or standing-seam metal, not regular shingles. A gable roof gives height and a bright ceiling and sheds snow faster. A hip roof suits a ranch or a long cape and carries wind well, though it takes more framing.",
+        "On a split-level or raised ranch common in Millis, the deck is often high off the ground. The new roof has to clear the upper-floor windows, which sometimes pushes the design toward a shallow shed or a separate gable that ties in at the roof edge."
+      ]
+    },
+    {
+      "heading": "The connection to the house",
+      "paragraphs": [
+        "Most deck roof failures start where the structure meets the existing wall. The ledger needs through-bolts or structural screws into the rim joist or wall framing, flashing tucked under the siding above it, and a gap or spacer that lets water drain. If the house has vinyl siding, the siding comes off at the ledger line so flashing can be installed properly, then goes back on.",
+        "New posts carry roof load to the ground, so each one needs a footing below frost depth. Existing deck footings are rarely sized for a roof, and adding one usually means new footings beside or under the old posts. The [Groton covered deck](/projects/groton-siding-windows-deck-and-front-porch), part of a whole-house exterior job, is an example of a roofed deck with new railings."
+      ]
+    },
+    {
+      "heading": "Finishes and next steps",
+      "paragraphs": [
+        "Ceilings in beadboard, tongue-and-groove pine or vented vinyl soffit change the feel of the space. Recessed lights and a fan rated for damp locations need wiring planned before the ceiling closes.",
+        "The [deck roofs service page](/services/deck-roofs) shows the roof types FBS builds, with photos of real work, and the [Millis service area page](/service-areas/millis) gives the town's housing and climate background. FBS Construction holds CSL CS-117744 for structural work and gives a written estimate after looking at the deck. [Book it](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a roof on my existing Millis deck?",
+      "answer": "Often, but the deck's posts, beam and footings were usually designed only for foot traffic. Expect new footings and possibly a new beam to carry the roof and its snow."
+    },
+    {
+      "question": "Do deck roofs cause ice dams?",
+      "answer": "They can where a low roof meets a wall or the main roof edge. Ice-and-water membrane along that joint and a pitch that sheds snow reduce the risk."
+    },
+    {
+      "question": "Is a permit needed for a deck roof in Massachusetts?",
+      "answer": "Yes. A roof over a deck is a structural addition, and the building department reviews framing and footings before construction."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

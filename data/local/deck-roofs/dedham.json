@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Dedham, MA: 120 mph design wind, 35 psf flat-roof snow, posts and footings, flashing at the house and choosing a roof shape.",
+  "answer": "Putting a roof over a Dedham deck means designing for wind lifting it as much as snow pressing on it. The state code assigns the town a 120 mph design wind and a 35 psf flat-roof snow load, and an open-sided roof has to handle both with posts, beams and connectors that the old deck was never built for.",
+  "sections": [
+    {
+      "heading": "Uplift on a roof with open sides",
+      "paragraphs": [
+        "Wind blowing under an open porch roof pushes it up like a wing. That load goes into the rafters, then the beam, then the posts and down to the footings, and every joint needs a rated metal connector: hurricane ties at the rafters, post caps and post bases. Toenails alone are not enough at a design wind of that size.",
+        "Dedham is about 13 miles from the coast, close enough for nor'easters to bring hard, wind-driven rain. Gable ends on a deck roof catch the most wind, so a hip or a shed roof can be the calmer shape on an exposed lot."
+      ]
+    },
+    {
+      "heading": "From deck to covered deck",
+      "paragraphs": [
+        "The deck under the new roof has to be checked first. Its posts were sized for people and furniture, not for a roof. Most projects need new, larger footings at each new post and a beam sized for the snow on the roof above, and the deck ledger has to be fastened and flashed properly if it is not already.",
+        "Where the new roof meets the house, the ledger for the rafters is bolted through the rim or into the wall framing, with step flashing up the roof edges and counterflashing under the siding. Most leaks on covered decks start at this joint."
+      ]
+    },
+    {
+      "heading": "Roof shapes, ceilings and gutters",
+      "paragraphs": [
+        "A shed roof is the simplest and fits under a second-floor window; a gable gives height and light; a hip handles wind most calmly. Low slopes need a membrane or standing-seam metal rather than shingles. A finished ceiling of beadboard or PVC soffit hides the rafters and gives a place for a fan and lights.",
+        "Gutters on the low edge, with downspouts carried away from the footings, keep water from undermining the posts you just set."
+      ]
+    },
+    {
+      "heading": "Permit and estimate",
+      "paragraphs": [
+        "A deck roof needs a building permit with framing drawings, and the building department will look closely at the footings and the ledger. See the [deck roofs page](/services/deck-roofs) for the work FBS does, and the [Dedham page](/service-areas/dedham) for the town's housing. FBS also serves [Walpole](/service-areas/walpole). [Ask for a free written estimate](/contact) after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will my existing Dedham deck hold a new roof?",
+      "answer": "Rarely without changes. Expect new footings and posts at the roof supports and a check of the ledger and beam, since the roof adds snow and wind loads the deck was not designed for."
+    },
+    {
+      "question": "Which deck roof shape holds up in a Dedham windstorm?",
+      "answer": "A hip roof, because it has no tall flat gable end to catch the wind. A low shed roof is also stable when it is tied well to the house."
+    },
+    {
+      "question": "Can shingles go on a low-slope deck roof?",
+      "answer": "Only above the minimum pitch the shingle maker allows. Below that, use a membrane or standing-seam metal, which shed water at shallow slopes."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Norfolk, MA framed for a 121 mph design wind and 40 psf ground snow: posts, uplift ties, ledger flashing and roof shape.",
+  "answer": "A roof over a Norfolk deck is designed for two state-code numbers: a 121 mph design wind and a 40 psf ground snow load. At 23 miles from the coast the wind figure is still significant, and an open roof catches air from below, so the posts, footings and every connection have to hold it down as well as hold it up.",
+  "sections": [
+    {
+      "heading": "Uplift is the load people forget",
+      "paragraphs": [
+        "An enclosed room has walls that brace the roof. A deck roof has open sides, so wind pushes under the eaves and tries to lift the whole frame. The design should show hurricane ties or straps at each rafter, post bases and post caps rated for uplift, and footings heavy enough that the post cannot pull out of the ground.",
+        "Posts that look slender on a drawing are often the first thing to grow once the loads are run. Ask for the post size and spacing to come from calculations, not from what looks right."
+      ]
+    },
+    {
+      "heading": "Snow and the shape of the roof",
+      "paragraphs": [
+        "The 40 psf ground snow value sets how much the roof must carry. A shallow shed roof tucked under a second-floor window holds snow longer and gets drifts sliding off the main roof above it. A gable roof sheds more easily and gives a taller ceiling, but it needs more height on the house wall and a more careful tie-in.",
+        "Whatever the shape, the roof deck should carry ice and water barrier at the eaves and at the wall line, and the gutter should be sized for the area it drains so water does not sheet onto the steps."
+      ]
+    },
+    {
+      "heading": "The ledger and the deck below",
+      "paragraphs": [
+        "Where the roof attaches to the house, the ledger is bolted through to the rim or wall framing, never just to sheathing, and the siding is cut back so step flashing and a head flashing can lap correctly. Leaks at this joint rot the house rim, which is far harder to fix than the deck.",
+        "The deck itself has to be checked before a roof goes on. Footings under a typical deck were sized for foot traffic. New roof posts usually need their own footings below frost, even when the deck boards stay."
+      ]
+    },
+    {
+      "heading": "A documented example and permits",
+      "paragraphs": [
+        "FBS has no published Norfolk deck roof yet. The closest documented work is the new covered deck with white railings on the [Groton exterior renovation](/projects/groton-siding-windows-deck-and-front-porch). Real job photos are on the [deck roofs service page](/services/deck-roofs).",
+        "A roof over a deck needs a building permit in Norfolk, with framing and footing inspections. More about the town is on [our Norfolk page](/service-areas/norfolk), and if you want screens under the roof, see [screen porches in Norfolk](/service-areas/norfolk/screen-porches). [Request a free written estimate](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does wind matter so much for a Norfolk deck roof?",
+      "answer": "With open sides, wind gets under the roof and lifts it. Norfolk's 121 mph design wind means every rafter, post and footing needs a rated connection that resists uplift, not just gravity."
+    },
+    {
+      "question": "Can the existing deck posts carry a new roof?",
+      "answer": "Rarely as they are. Deck posts and footings are sized for floor loads. A roof concentrates snow and wind at a few posts, which usually need larger footings below frost."
+    },
+    {
+      "question": "Shed roof or gable roof over a Norfolk deck?",
+      "answer": "A shed roof is simpler and fits under second-floor windows. A gable roof sheds snow better and feels more open but needs more wall height and a more involved tie-in to the house roof."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

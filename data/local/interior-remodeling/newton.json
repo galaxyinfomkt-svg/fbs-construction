@@ -1,0 +1,42 @@
+{
+  "meta": "Interior remodeling in Newton, MA: postwar Colonials and ranches opened up, plaster walls handled, bearing walls beamed. CSL licensed, free estimate.",
+  "answer": "Behind the Victorian streets, Newton has a large postwar layer: 6% of its homes went up in the 1940s and 12% in the 1950s. FBS Construction remodels Newton interiors of every age, and those mid-century houses are where requests to open the kitchen, dining and living rooms into one space come up most.",
+  "sections": [
+    {
+      "heading": "The postwar house hiding in plain sight",
+      "paragraphs": [
+        "The state inventory records 704 Newton properties as Postwar Traditional and 522 as Ranch. Many sit on the side streets off Newton Centre and toward the Needham and Waltham lines. They were built as compartments: a closed kitchen at the back, a formal dining room, a living room with a fireplace wall, and often a center hallway carrying a bearing partition.",
+        "Opening that plan is mostly a structural question. The ceiling joists usually lap over the center wall, so removing it means a beam, a post at each end and a load path down to the basement girder. A flush beam disappears into the ceiling but needs joist hangers on every joist; a dropped beam is simpler and can be cased to look like original trim."
+      ]
+    },
+    {
+      "heading": "Plaster, lath and what comes out of the wall",
+      "paragraphs": [
+        "Most of these houses still have plaster, either three-coat on wood lath or the gypsum lath board common after the war. Cutting into it creates fine dust, so the scope should name a containment method and say whether damaged plaster gets patched or the room is skimmed or rocked over.",
+        "Opening a wall in a house of this age often turns up knob-and-tube wiring, old ungrounded cable or a gas line abandoned in place. Ask that the estimate carry an allowance for electrical work found behind the plaster, and that the electrician walks the job before demolition, not after."
+      ]
+    },
+    {
+      "heading": "Floors, heat and the finished look",
+      "paragraphs": [
+        "Oak strip flooring runs under many postwar walls only to the partition line. When the wall goes, the gap has to be laced in with matching strips and the whole room refinished, or the patch shows forever. Radiators and baseboard loops on an outside wall also limit where cabinets and built-ins can go, so mark them on the plan first.",
+        "Our general approach to layout, permits and structure is on the [interior remodeling service page](/services/interior-remodeling). For the city overview and the other services FBS offers here, see [our Newton service area page](/service-areas/newton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does removing a wall in a Newton ranch need a building permit?",
+      "answer": "Yes when the wall carries load, and in practice the building department will want framing details for the new beam. Work under a building permit in Massachusetts has to be supervised by a licensed construction supervisor; FBS holds CSL CS-117744."
+    },
+    {
+      "question": "How do I know if the wall between my kitchen and dining room is bearing?",
+      "answer": "Look at the joists from the basement and the attic. If they break or lap over the wall, or a girder or posts sit directly under it, treat it as bearing until someone checks the spans on site."
+    },
+    {
+      "question": "Can the original plaster be kept when a Newton room is reworked?",
+      "answer": "Often. Sound plaster can stay and be patched where walls change. Where cracks are widespread or the lath has let go, a skim coat or new drywall over the old surface is usually the cleaner result."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MHC MACRIS"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Custom deck construction in Dedham, MA: footings below frost, ledgers on old and newer houses, composite or wood boards and railings that meet code.",
+  "answer": "A new deck in Dedham is built for a long freeze: the town averages about 125 frost nights a year, so footings must sit below frost depth and the ledger must be attached and flashed so water never reaches the house rim. Board and railing choices come after the structure is right.",
+  "sections": [
+    {
+      "heading": "Footings that do not heave",
+      "paragraphs": [
+        "Frost heave lifts shallow footings and racks the deck. Concrete piers or helical piles below the frost line, with post bases holding posts off the concrete, prevent that. In a yard with ledge or roots, helical piles avoid digging and can be installed close to the house foundation.",
+        "Dedham gets about 50 inches of precipitation a year, so the soil around footings stays wet. Gravel at the bottom of the hole and grading that sheds water away from the posts help them last."
+      ]
+    },
+    {
+      "heading": "Ledger on older and newer houses",
+      "paragraphs": [
+        "The ledger is the board that ties the deck to the house, and it is the most common failure point. It should be bolted or lagged through the rim joist, never nailed or hung on siding, with flashing tape and a metal cap over it.",
+        "Older houses in Dedham may have a rim of irregular old lumber or a stone foundation at the deck line, where a freestanding deck with its own beam near the house is safer. Houses built in the 2000s and 2010s usually have engineered rims that need specific fasteners."
+      ]
+    },
+    {
+      "heading": "Boards, railings and a documented deck",
+      "paragraphs": [
+        "Composite and PVC boards hold color and resist rot, but they need closer joist spacing and hidden fasteners; pressure-treated or cedar boards are easier to replace board by board and need regular sealing. Railings must meet the building code for height and baluster spacing, and stairs need proper risers and a graspable handrail.",
+        "FBS's [North Andover deck renovation](/projects/north-andover-deck-renovation) shows one example outside Dedham: a weathered stained deck torn out and rebuilt with composite decking, white rails with black balusters and wide steps."
+      ]
+    },
+    {
+      "heading": "Permit and getting started",
+      "paragraphs": [
+        "Most decks above grade or attached to the house need a building permit in Massachusetts, with framing and footing details. The [custom deck construction page](/services/custom-deck-construction) describes the decks FBS builds, and the [Dedham page](/service-areas/dedham) covers the town's homes. FBS also serves [Needham](/service-areas/needham) and [Brookline](/service-areas/brookline). [Book a site visit](/contact) for a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How deep do deck footings go in Dedham?",
+      "answer": "Below the frost depth set by the building department, which you can confirm with the permit. Helical piles are an alternative where digging is hard."
+    },
+    {
+      "question": "Can a deck attach to an old stone foundation in Dedham?",
+      "answer": "Usually not safely. A freestanding design with its own beam and posts next to the house avoids anchoring into stone or old rim boards."
+    },
+    {
+      "question": "Do composite boards need different framing?",
+      "answer": "Often yes. Most composite makers call for closer joist spacing than wood, especially on diagonal layouts, and specific hidden fasteners."
+    }
+  ],
+  "sources": "NOAA 1991-2020"
+}

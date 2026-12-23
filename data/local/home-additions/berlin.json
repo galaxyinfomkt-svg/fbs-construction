@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Berlin, MA: bump-outs, family rooms and second stories on 1990s-2010s colonials, framed for a 50 psf ground snow load.",
+  "answer": "A home addition in Berlin usually means more room on a colonial or contemporary built in the last thirty years, where the lot has space but the floor plan has run out. Berlin's median home value is $616,600 according to the Census, and many owners choose to build on rather than trade up. FBS Construction plans the structure for Berlin's 50 psf ground snow load and writes a free estimate after seeing the house.",
+  "sections": [
+    {
+      "heading": "Building on instead of moving out",
+      "paragraphs": [
+        "The typical Berlin house dates from 1992, and 787 of the town's homes are detached single-family houses. Those are the candidates for an addition: a garage with a weak-floored bonus room above it, a kitchen that ends at the back wall, a primary bedroom that is too small for the family that now lives there. Before drawing anything, the useful question is which daily problem the new space solves, because a mudroom, a first-floor bedroom and a family room each attach to the house in a different place.",
+        "Many Berlin lots are on private wells and septic, which shapes the design early. Adding a bedroom can trigger a review of septic capacity under state Title 5 rules, so check the design flow listed for your system before settling on a bedroom count. A family room or office does not raise the same issue."
+      ]
+    },
+    {
+      "heading": "Snow on the new roof and the valley it creates",
+      "paragraphs": [
+        "Under 780 CMR, the ground snow load in Berlin is 50 psf. The engineering point people miss is drift: when a lower addition roof sits against a taller wall, wind piles snow in that corner well beyond the even load, and rafters, headers and the beam at the junction have to be sized for it. Ask the designer to show where drift was considered and how the new roof ties into the old one.",
+        "The valley where the two roofs meet is also where most addition leaks start. Ice-and-water membrane should run up the old roof and down the new one before shingles go on, with step flashing at every course along the sidewall."
+      ]
+    },
+    {
+      "heading": "Second story over a garage",
+      "paragraphs": [
+        "A 1990s or 2000s garage often looks like a ready-made base for a second floor, but its footings and slab were poured for a car, not a bedroom. The first check is footing width and the size of the header over the overhead door. Our [Groton project](/projects/second-story-addition-over-garage) shows a second story built over a garage from winter framing to finished bedrooms, a walk-in closet and laundry. It is in Groton, not Berlin, but the sequence is the same.",
+        "Stairs, a heating zone and how the new floor meets the existing hallway decide whether the space feels like part of the house or an apartment bolted on top."
+      ]
+    },
+    {
+      "heading": "Getting the addition on paper",
+      "paragraphs": [
+        "Structural additions in Massachusetts are built under a licensed construction supervisor; FBS holds CSL CS-117744 and HIC registration 179686. Bring your plot plan, septic records and any photos of the original framing to the visit. The estimate should list foundation type, framing, roofing tie-in, insulation and how the siding will be matched, line by line. The general picture of what we build is on the [home additions service page](/services/home-additions), and the town overview is on [our Berlin page](/service-areas/berlin)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Berlin septic system limit how many bedrooms I add?",
+      "answer": "It can. Septic approval is tied to bedroom count, so a new bedroom may require the Board of Health to review the system. A den or sunroom without a closet is treated differently, so settle the room's use first."
+    },
+    {
+      "question": "Why does the junction between old and new roofs need extra framing?",
+      "answer": "Wind drifts snow against the taller wall and loads the lower roof unevenly. The framing at that corner should be designed for drift, not just the flat ground load."
+    },
+    {
+      "question": "Will the new siding match my 1990s colonial?",
+      "answer": "Vinyl colors from that era fade and are often discontinued. Expect to compare samples against a sun-faded wall, or plan to re-side one full elevation so the change falls at a corner."
+    }
+  ],
+  "sources": "ACS 2020-2024; 780 CMR; Mass. Title 5"
+}

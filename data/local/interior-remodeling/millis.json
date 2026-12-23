@@ -1,0 +1,49 @@
+{
+  "meta": "Interior remodeling in Millis, MA: opening up 1950s and 1960s ranches and capes, plaster walls, load-bearing partitions and older wiring.",
+  "answer": "A large share of Millis interior remodels happen in the houses built in the 1950s and 1960s, a group Census data puts at 16% and 13% of the town's homes. Those ranches and capes have small rooms, plaster or early drywall, and wiring that predates modern circuits, so the plan has to account for what sits inside the walls before a layout is drawn.",
+  "sections": [
+    {
+      "heading": "The postwar house behind the walls",
+      "paragraphs": [
+        "Counting everything older, 31% of Millis was built before 1960, while the 1940s added only 2%. Houses from that stretch were framed well but finished for a different way of living: a closed kitchen, a formal living room nobody uses, and narrow hallways to small bedrooms.",
+        "Open one wall and the usual findings are plaster on wood or rock lath, cloth-wrapped or early plastic-sheathed cable, ungrounded outlets, galvanized water lines, and little or no insulation in the exterior walls. None of that is a reason to stop. It is a reason to open a test area first and price the job on what is actually there."
+      ]
+    },
+    {
+      "heading": "Taking out a wall the right way",
+      "paragraphs": [
+        "In a ranch, the center partition almost always carries the ceiling joists, and in a cape it often holds up the floor above. Removing it means a beam, flush or dropped, with posts that carry the load down to proper footings in the basement. The estimate should name the beam size from an engineer or the span tables, not leave it as a field decision.",
+        "Check what runs through the wall before it comes down. Heating pipes, a bathroom vent stack or ductwork can force the beam lower or require a reroute, and those changes belong in the scope, not in a change order."
+      ]
+    },
+    {
+      "heading": "Finishes that suit a mid-century house",
+      "paragraphs": [
+        "Hardwood under old carpet is common in Millis houses from these decades. Refinishing it and weaving in new boards where a wall came out usually looks better than covering everything with new flooring. Where plaster is sound, skim coating keeps the solid feel and sound control that drywall lacks; where it is cracked off the lath, strip it and use the open walls to add insulation and new wiring.",
+        "Disturbing painted trim or plaster in a house of this age falls under federal lead-safe rules, so ask how dust will be contained and how the space will be cleaned before you move back in."
+      ]
+    },
+    {
+      "heading": "Scope, sequence and who to call",
+      "paragraphs": [
+        "A Massachusetts remodel of this kind needs a building permit and, for the electrical and plumbing parts, licensed trades pulling their own permits. Ask the contractor to sequence demolition, rough-in, inspection and insulation so walls are not closed before the inspector sees them.",
+        "The [interior remodeling service page](/services/interior-remodeling) lists what FBS takes on, from layout changes to trim and paint. For town-wide housing, heating and climate data, see the [Millis service area overview](/service-areas/millis). FBS Construction, licensed under CSL CS-117744 and HIC 179686, prepares a written scope after seeing the rooms. [Ask for a walk-through](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the plaster in my Millis ranch worth saving?",
+      "answer": "If it is firmly attached and the cracks are cosmetic, yes. Skim coating is cheaper than demolition and keeps the walls quieter. Loose plaster that sags from the lath should come out."
+    },
+    {
+      "question": "How can I tell if a wall in my 1960s house is load-bearing?",
+      "answer": "Look at the attic or basement. If joists or rafters land on top of the wall, or a beam below lines up with it, treat it as bearing until an engineer or experienced framer says otherwise."
+    },
+    {
+      "question": "Should I replace old wiring during a Millis remodel?",
+      "answer": "Any circuit you expose is easiest to replace while walls are open. Ungrounded or cloth-wrapped cable in remodeled rooms is usually rewired, and the panel is checked for capacity at the same time."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; EPA RRP rule"
+}

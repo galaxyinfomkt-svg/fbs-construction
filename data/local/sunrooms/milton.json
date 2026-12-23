@@ -1,0 +1,46 @@
+{
+  "meta": "Sunrooms in Milton, MA: three-season or heated four-season rooms, ductless heat pumps on Eversource service, glass choices and a real foundation.",
+  "answer": "A sunroom in Milton can be a three-season room or a heated four-season space. Milton averages only about 2 nights a year at or below zero, yet freezing weather lasts for months, so the choice depends on how you want to use the room in winter. FBS Construction builds sunrooms as framed rooms on footings, tied into the house.",
+  "sections": [
+    {
+      "heading": "Deciding how many months the room will be used",
+      "paragraphs": [
+        "A three-season room has lighter insulation and simpler glass and closes for the coldest weeks. A four-season room is part of the heated house: insulated floor, walls and roof, high-performance glazing and its own heat. In a town where deep cold is rare but the cold season is long, owners who want to read in the room on a sunny February afternoon usually end up with four-season construction. Decide this first, because it changes the foundation, the glass and the energy code paperwork."
+      ]
+    },
+    {
+      "heading": "Heating a room that is mostly glass",
+      "paragraphs": [
+        "766 Milton homes already heat with electricity, and a ductless heat pump is the usual way to heat a sunroom without extending old ductwork or boiler piping. It also cools the room in July, when south-facing glass can overheat it. Ask whether the existing Eversource service has room for the new circuit. The Census also counts 50 Milton homes heated by solar; if your roof carries panels, plan the sunroom roof so it does not shade them."
+      ]
+    },
+    {
+      "heading": "Glass, roof and orientation",
+      "paragraphs": [
+        "Low-emissivity, argon-filled glass is standard for a four-season room. A south wall brings winter sun and summer heat; east light suits morning use and stays cooler. A solid roof with a few skylights controls heat better than an all-glass roof, which runs hot in summer and loses heat at night.",
+        "Long runs of windows and a roof meeting the house wall need careful flashing, with the house wrap lapped over the new roof flashing rather than tucked under it. That joint is where most sunroom leaks start."
+      ]
+    },
+    {
+      "heading": "A foundation, not a deck with walls",
+      "paragraphs": [
+        "Many sunroom ideas start with an existing deck. Deck framing is rarely built for a room's weight or for an insulated floor, and its footings may be shallow. Our documented [Pepperell sun room rebuild](/projects/pepperell-sun-room-siding-and-windows) opened up a tired deck-side room and rebuilt it with new sliders, windows, wrap and siding; it is in Pepperell, not Milton, but it shows the order of work. A sunroom needs a Massachusetts building permit, and a heated one must meet the town's energy code like any addition. See the [sunrooms service page](/services/sunrooms) for scope and the [Milton page](/service-areas/milton) for local housing background."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I start with a three-season room in Milton and heat it later?",
+      "answer": "Only if it was built with an insulated floor, walls and roof and glass able to hold heat. Adding a heater to a room built for three seasons tends to bring fogged glass, cold floors and a high electric bill, so build to the four-season standard if heat is likely."
+    },
+    {
+      "question": "Is a ductless heat pump enough for a Milton sunroom?",
+      "answer": "For most rooms, yes, when the room is well insulated and the unit is sized from a heat-loss calculation that accounts for the glass. Cold-climate models keep working through the few very cold nights."
+    },
+    {
+      "question": "Which side of the house suits a sunroom?",
+      "answer": "South for winter sun, east for mornings and less summer heat, west only with shading. Roof design and glass coatings can offset some drawbacks of each side."
+    }
+  ],
+  "sources": "NOAA 1991-2020; ACS 2020-2024; MassGIS"
+}

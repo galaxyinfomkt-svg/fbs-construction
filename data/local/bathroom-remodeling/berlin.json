@@ -1,0 +1,48 @@
+{
+  "meta": "Bathroom remodeling in Berlin, MA: single-family baths, two-family units and condo bathrooms, with waterproofing, venting and well-water details.",
+  "answer": "Bathroom remodeling in Berlin is not only a single-family job: 163 Berlin homes are in two-unit buildings and 215 in buildings of five or more units, where the bathroom sits above or beside a neighbor. FBS Construction plans the shower, the drain and the fan around who lives next to the wall, and writes a free estimate after a visit.",
+  "sections": [
+    {
+      "heading": "When there is a unit below",
+      "paragraphs": [
+        "In a two-family or a condominium, a leak in your shower becomes damage in someone else's ceiling. That raises the standard for waterproofing: a membrane system that is continuous across the shower floor and up the walls, sealed at every corner and around the valve and niche, and flood-tested before tile goes down. A flood test means plugging the drain, filling the pan and checking the level the next day.",
+        "In condo buildings, the association usually controls the main stack, the shutoffs and sometimes the exhaust path. Ask for the association's rules before the estimate, because they may require a certificate of insurance on file, set working hours or need notice before the water is shut off."
+      ]
+    },
+    {
+      "heading": "Single-family baths on private wells",
+      "paragraphs": [
+        "Many Berlin houses outside the center draw from private wells. Well water often carries minerals that leave scale on glass and fixtures and shorten the life of a thermostatic valve cartridge. If the house has a softener or filter, find out whether the new bathroom's lines run downstream of it. Pick fixtures whose cartridges are easy to buy and replace.",
+        "A point of attention in houses on wells is pressure. A pressure tank that cycles hard will be felt in a rain head or a body-spray setup, so ask how many fixtures will run at once before choosing them."
+      ]
+    },
+    {
+      "heading": "Moisture has to leave the room",
+      "paragraphs": [
+        "A bath fan must vent to the outside through a duct, never into the attic, and the duct should be insulated where it crosses a cold attic so the moisture does not condense and drip back down. Size the fan to the room and put it on a timer or humidity switch so it keeps running after the shower ends. In a unit in a larger building, the fan may need to tie into a shared shaft that the association maintains.",
+        "Cement board or a foam board system belongs behind tile in wet areas. Moisture-resistant drywall is fine on the rest of the walls, but not inside the shower."
+      ]
+    },
+    {
+      "heading": "Planning the work",
+      "paragraphs": [
+        "Plumbing and electrical work in a bath each need permits pulled by licensed trades in Massachusetts. Bring the association's rules or the deed to the visit if the unit is in a shared building. For our general approach, read the [bathroom remodeling service page](/services/bathroom-remodeling); for the town overview, the [Berlin service area page](/service-areas/berlin)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does my Berlin condo association have to approve a bathroom remodel?",
+      "answer": "Usually, when the work touches plumbing risers, shutoffs, the floor structure or the exhaust. Ask the manager for the alteration form before you choose fixtures, since some approvals take a board meeting."
+    },
+    {
+      "question": "How do I know the new shower will not leak into the unit below?",
+      "answer": "Ask for a flood test of the membrane before tile and for photos of it. A dry ceiling below the next day is the evidence."
+    },
+    {
+      "question": "Will hard well water damage new fixtures?",
+      "answer": "It wears cartridges and leaves scale. A softener or sediment filter upstream, and fixtures with easy-to-find replacement cartridges, keep the bathroom working longer."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024)"
+}

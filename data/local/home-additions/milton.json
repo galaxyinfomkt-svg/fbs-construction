@@ -1,0 +1,47 @@
+{
+  "meta": "Home additions in Milton, MA: framing for a 40 psf ground snow load, the specialized energy code in force since 2025, and tie-ins to older houses.",
+  "answer": "A home addition in Milton is framed for a 40 psf ground snow load under 780 CMR and, since January 1, 2025, permitted under the specialized opt-in energy code the town adopted. FBS Construction plans the new rooms so the roof, walls and foundation join a pre-war or postwar house without fighting it.",
+  "sections": [
+    {
+      "heading": "Up, out or over the garage: matching the shape to the house",
+      "paragraphs": [
+        "Milton's recorded house styles point to a few common addition shapes. A Cape (MACRIS counts 168 in town) usually gains space through a full shed dormer or a rear two-story wing, because its short knee walls leave little usable room upstairs. A Ranch (196 recorded) can go up only after the existing walls, footings and ceiling joists are checked; many were framed to carry an attic, not a bedroom floor. Rooms over an existing garage, like our documented [second-story addition in Groton](/projects/second-story-addition-over-garage), are often the least disruptive option because the family keeps using the main house while the frame goes up.",
+        "Colonials are the hardest to extend gracefully. The roof pitch, eave height and window rhythm of the original front need to carry into the new wing, or the addition reads as a box bolted to the back."
+      ]
+    },
+    {
+      "heading": "Snow on the new roof, and on the old one beside it",
+      "paragraphs": [
+        "780 CMR assigns Milton a ground snow load of 40 psf. That figure drives rafter or truss sizing on the addition, but the overlooked load is drift: where a lower addition roof sits against a taller existing wall, wind piles snow into the corner, and the framing there must be heavier than the rest. Valleys where new roof meets old need ice barrier membrane run well up both slopes, since Milton winters swing between freeze and thaw.",
+        "Below grade, the new foundation must reach frost depth and be tied to the existing fieldstone, brick or block so the two parts do not settle at different rates."
+      ]
+    },
+    {
+      "heading": "The specialized code follows the addition",
+      "paragraphs": [
+        "Under the specialized code, the new walls, roof and windows are typically modeled or rated before a permit is issued, and fossil-fuel equipment serving the new space draws extra scrutiny. Decide early whether the addition will be heated by extending the existing system or by its own heat pump, because that choice changes the electrical service, the wall depth and the paperwork. Massachusetts requires structural work like an addition to run under a licensed construction supervisor, and that license number (ours is CS-117744) goes on the permit application."
+      ]
+    },
+    {
+      "heading": "Before the first drawing",
+      "paragraphs": [
+        "Pull the plot plan and confirm setbacks with the building department; a lot that looks generous can lose its buildable edge to a side-yard limit. Note where the sewer or septic line, the oil fill pipe and the electric service enter the house, since an addition can land on top of any of them. The written estimate should separate foundation, framing, envelope and interior finish so each part can be compared. The [home additions service page](/services/home-additions) lists the scope FBS covers, the [Milton town overview](/service-areas/milton) has the housing background, and FBS also builds additions in nearby [Dedham](/service-areas/dedham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I know whether my Milton Ranch can take a second story?",
+      "answer": "Someone qualified checks the footing width, the wall framing and whether the ceiling joists could serve as floor joists. Many Ranches need new floor framing laid over the existing ceiling and some footing work. That review comes before any design drawings are paid for."
+    },
+    {
+      "question": "Will an addition in Milton need its own heating system?",
+      "answer": "Not always. A small addition can sometimes run off the existing boiler or furnace if it has spare capacity, but under the specialized code many owners choose a ductless heat pump for the new rooms. Settle the compliance path with the designer before the permit set is drawn."
+    },
+    {
+      "question": "Can we keep living in the house while the addition goes up?",
+      "answer": "Usually. Most of the work happens outside the existing walls until the opening into the house is cut, so ask how that opening will be sealed off each night."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; Mass. DOER; MHC MACRIS"
+}

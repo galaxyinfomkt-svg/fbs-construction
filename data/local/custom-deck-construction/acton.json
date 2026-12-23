@@ -1,0 +1,47 @@
+{
+  "meta": "Custom decks in Acton, MA: footings below frost, flashed ledgers, composite or pressure-treated boards, and rebuilding 1980s and 1990s decks.",
+  "answer": "A custom deck in Acton has to survive a long freeze season: NOAA grid data for 1991-2020 put the town between 116 and 156 frost nights a year. FBS Construction designs and builds wood and composite decks with footings below frost and properly flashed ledgers, starting with a free written estimate after a visit.",
+  "sections": [
+    {
+      "heading": "Footings that stay put",
+      "paragraphs": [
+        "Frost heave lifts shallow footings unevenly, which is how decks end up sloping and stairs pull away from their landings. Footings need to bear below the frost depth set by the building official, on undisturbed soil, as a poured pier with a flared base or a helical pile. Helical piles suit tight yards and spots where an excavator cannot reach; poured piers suit most other sites.",
+        "Acton built 10% of its homes in the 1980s and 12% in the 1990s, and many decks from those years sit on piers that are too shallow or too small. Laying new boards over that frame repeats the problem."
+      ]
+    },
+    {
+      "heading": "Ledger, joists and hardware",
+      "paragraphs": [
+        "The ledger is where most deck failures begin. It should be bolted or lagged through the house rim into solid framing, never nailed, with flashing tape and a metal cap that turn water down and away from the siding. Joists need hangers, a strip of tape on top to keep water out of the fastener holes, and hot-dip galvanized or stainless fasteners rated for treated lumber. A freestanding deck with its own beam at the house skips the ledger altogether, at the cost of more footings."
+      ]
+    },
+    {
+      "heading": "Composite, PVC or pressure-treated",
+      "paragraphs": [
+        "Pressure-treated pine is the economical choice and takes stain, but it checks and needs regular upkeep. Composite and PVC boards keep their color and do not splinter; they need closer joist spacing and room to expand, and dark colors get hot in full sun.",
+        "The documented example closest to this work is a [deck replacement in North Andover](/projects/north-andover-deck-renovation): a weathered stained deck torn out and rebuilt with composite boards, white rails with black balusters and wide steps."
+      ]
+    },
+    {
+      "heading": "Rails, stairs and the plan",
+      "paragraphs": [
+        "Guard heights, stair dimensions and lighting come from the building code, and a new deck in Massachusetts needs a building permit. Plan stairs to land on a pad rather than bare soil, and think about where snow sliding off the house roof will fall. The [custom deck construction service page](/services/custom-deck-construction) and the [Acton service area page](/service-areas/acton) have more, and we build decks in [Maynard](/service-areas/maynard) and [Boxborough](/service-areas/boxborough) too."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why did my 1990s Acton deck start to slope?",
+      "answer": "Usually frost heave under footings that were too shallow, or rot at the ledger or the beam ends. Check both before spending money on new boards."
+    },
+    {
+      "question": "Is a freestanding deck better than one bolted to the house?",
+      "answer": "It keeps fasteners and water away from the house rim, which helps on older homes with a doubtful band joist. It needs a second beam and extra footings."
+    },
+    {
+      "question": "Do composite boards need different framing?",
+      "answer": "Most call for joists closer together than wood decking, especially on stairs and diagonal patterns. Check the manufacturer's span table before framing."
+    }
+  ],
+  "sources": "NOAA 1991-2020; ACS 2020-2024"
+}

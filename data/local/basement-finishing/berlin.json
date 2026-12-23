@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Berlin, MA: planning the room around an oil tank and boiler, a dry slab, egress and insulation for poured or fieldstone walls.",
+  "answer": "Finishing a basement in Berlin usually means working around heating equipment: 674 Berlin homes heat with oil, and in most of them the tank and boiler sit in the basement you want to use. FBS Construction lays out the finished space around that equipment, checks the walls for water first and writes a free estimate after the visit.",
+  "sections": [
+    {
+      "heading": "Designing around the tank and the boiler",
+      "paragraphs": [
+        "An oil boiler needs combustion air, clearance for service and a path for the tank to be filled and, one day, removed. Walling it into a closet that is too small starves it of air and makes the next service call a demolition job. The usual answer is a mechanical room with a louvered or ducted air supply, a door wide enough to move the tank, and fire-rated drywall where the code calls for it.",
+        "Look at the tank itself before you finish around it. An older single-wall steel tank with weeping at the bottom seams is better replaced or relocated before the drywall goes up. Some owners use the project to switch fuel, and a heat pump frees that floor space, but that is a heating decision to make before the basement layout is drawn."
+      ]
+    },
+    {
+      "heading": "Two kinds of foundation",
+      "paragraphs": [
+        "Berlin has old farmhouses on fieldstone or block, and newer houses on poured concrete. Fieldstone walls breathe and seep; they are a poor base for a finished room unless water is handled first with drainage and a sump, and many owners finish only part of such a basement. Poured walls from the 1990s onward are usually drier, but check for rust stains at form ties and for efflorescence, the white mineral crust that shows water moving through.",
+        "Rigid foam glued or fastened directly to the concrete, with taped seams, keeps the warm room air off the cold wall. Fiberglass batts against a basement wall trap moisture and grow mold, which is the most common mistake in DIY finishes."
+      ]
+    },
+    {
+      "heading": "Air, radon and the floor",
+      "paragraphs": [
+        "Central Massachusetts has areas where radon runs high. A test before finishing costs little effort and tells you whether a mitigation fan and pipe should be built into the plan. A floor system with a dimpled underlayment or a thin insulated subfloor keeps carpet or vinyl plank off the slab.",
+        "If the room will be a bedroom, it needs an emergency escape opening: a qualifying window with a well, or a door to the outside. That is often the deciding detail in a basement layout."
+      ]
+    },
+    {
+      "heading": "Getting a basement estimate",
+      "paragraphs": [
+        "A finished basement is a permitted project in Massachusetts, with framing, electrical and insulation inspections. Bring photos of the tank label and any water marks you have seen after heavy rain. The general scope is on our [basement finishing service page](/services/basement-finishing), and the rest of the town picture is on the [Berlin page](/service-areas/berlin). FBS holds CSL CS-117744."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish my Berlin basement and keep the oil tank?",
+      "answer": "Yes, if the tank is sound and the layout leaves a ventilated mechanical room with access for filling, service and removal. Check the tank's age and condition before deciding."
+    },
+    {
+      "question": "Is a fieldstone foundation worth finishing?",
+      "answer": "Often only in part. Handle the water with drainage and a sump first, then finish the driest area and leave the stone wall accessible to inspect."
+    },
+    {
+      "question": "Should I test for radon in Berlin before finishing?",
+      "answer": "Yes. It is easy to test, and adding a mitigation pipe before the walls are closed is far simpler than retrofitting one into a finished room."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040)"
+}

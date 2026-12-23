@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Berlin, MA: planning around propane, Eversource gas where it reaches, or electric induction, plus layout and ventilation.",
+  "answer": "In Berlin, a kitchen remodel often starts with the question of what you will cook on. Only 28% of Berlin homes heat with utility gas, 103 use bottled propane and many roads have no gas main at all. FBS Construction plans the layout around that choice and gives a free written estimate after a visit.",
+  "sections": [
+    {
+      "heading": "Propane, a gas main or induction",
+      "paragraphs": [
+        "Eversource runs gas along some Berlin streets, and a house on a main can usually add a range line from the existing meter if the regulator and piping have capacity. Off the main, a gas range means propane: a tank on site or a larger one buried, a regulator, and a line run by a licensed gas fitter under its own permit. Tank placement has setback rules from windows, doors and property lines, so it belongs on the plan, not left for the end.",
+        "Induction removes the gas question entirely. It does need a dedicated circuit, and an older service panel may not have room. National Grid supplies power in Berlin, and if a panel or service upgrade is needed, the utility's scheduling can become the slow step, so ask about it at the first meeting."
+      ]
+    },
+    {
+      "heading": "Getting the air out of the house",
+      "paragraphs": [
+        "A recirculating hood moves grease around the room; a ducted hood removes it. The duct should be rigid metal, as short and straight as the layout allows, and it should end at a wall or roof cap with a damper. In a house built tight under the stretch energy code, a powerful hood can pull air back down a chimney or water-heater flue, so larger hoods may need makeup air. Ask the estimate to state the hood size and how the air gets replaced.",
+        "Propane and gas cooktops add combustion products and moisture, which makes the ducted hood more important, not less."
+      ]
+    },
+    {
+      "heading": "Layout decisions in a Berlin kitchen",
+      "paragraphs": [
+        "Newer Berlin colonials often have a kitchen open to a family room, with an island that is too small to sit at and a pantry that is really a closet. Moving the sink to the island means running a drain and vent through the floor; in a house with engineered joists, the drain route has to follow the manufacturer's hole rules. In older farmhouses, kitchens were frequently added onto the back, and the floor in that wing may sit a step lower or run out of level.",
+        "Settle three things before choosing cabinets: where the range and hood go, where the sink drains, and how many outlets the counters need. Cabinet sizes follow those."
+      ]
+    },
+    {
+      "heading": "Permits and the next step",
+      "paragraphs": [
+        "Electrical, plumbing and gas work in a kitchen each carry their own permit by a licensed trade. Bring photos of the panel label and the gas meter or tank to the visit. For what we include in a kitchen project, see the [kitchen remodeling service page](/services/kitchen-remodeling); for other work FBS does in town, see the [Berlin page](/service-areas/berlin)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Berlin street has no gas main. Can I still have a gas range?",
+      "answer": "Yes, on propane. The tank location, regulator and supply line need planning and a licensed gas fitter, and the estimate should list them separately from the kitchen itself."
+    },
+    {
+      "question": "Will an induction cooktop overload my panel?",
+      "answer": "Not necessarily. Check the panel's main breaker rating and free spaces. If both are tight, a load calculation by the electrician tells you whether an upgrade is needed."
+    },
+    {
+      "question": "Does a ducted hood have to go through the roof?",
+      "answer": "No. A wall cap is often simpler on an outside wall. Through the roof works when the range is on an island or an interior wall, with the duct insulated where it passes through the attic."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS utility layers; Mass. DOER"
+}

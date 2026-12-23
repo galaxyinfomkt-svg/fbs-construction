@@ -1,0 +1,47 @@
+{
+  "meta": "Bathroom remodeling in Milton, MA: stacked baths in two-family homes, supply pipes in cold walls, shower waterproofing and fans vented outdoors.",
+  "answer": "Bathroom remodeling in Milton often happens in a two-family house: 1,070 Milton homes are in two-unit buildings and another 81 in three- or four-unit buildings. FBS Construction plans those baths around the unit below, and around a climate with about 24 days a year that never climb above freezing.",
+  "sections": [
+    {
+      "heading": "One bathroom stacked over another",
+      "paragraphs": [
+        "In a Milton two-family the upstairs bath usually sits directly over the downstairs one, sharing a drain stack and vent. Replacing a tub or moving a toilet upstairs means opening the ceiling below at some point, so whoever lives downstairs needs notice and a schedule. Plan the shutoffs too: older two-families may have one water main feeding both units, which turns a quick valve swap into a building-wide outage.",
+        "Sound is the other shared problem. While the floor cavity is open, add mineral wool and use cast-iron or insulated drain pipe where it runs over a living room. The downstairs ceiling patch belongs in the written scope, not in a later conversation."
+      ]
+    },
+    {
+      "heading": "Supply lines on the cold side of the wall",
+      "paragraphs": [
+        "NOAA averages show Milton with about 24 days a year when the temperature stays below freezing all day. Supply lines in an outside wall, especially under a window, are the ones that freeze. During a remodel, move them to an interior wall when the layout allows; where they must stay, put the insulation between the pipe and the exterior sheathing, not between the pipe and the warm room."
+      ]
+    },
+    {
+      "heading": "Waterproofing, ventilation and the floor",
+      "paragraphs": [
+        "A tiled shower needs a continuous waterproof layer behind the tile, either a bonded membrane or a liner over a sloped mortar bed. Cement board by itself is not waterproof. Ask which product will be used and whether it covers the whole wet area, including the niche and the bench.",
+        "The exhaust fan has to discharge outdoors, never into the attic or a soffit where damp air soaks the roof sheathing. Size it to the room, put it on a timer or humidity control, and use insulated duct through a cold attic. On older Milton floors, tile over plank subfloor wants an added plywood layer and an uncoupling membrane, because the old boards move with the seasons."
+      ]
+    },
+    {
+      "heading": "Planning the job and the paperwork",
+      "paragraphs": [
+        "Plumbing changes in Massachusetts are made by a licensed plumber under a plumbing permit, separate from any building permit for wall or framing changes. A complete estimate names the waterproofing system, the fan and its duct route, fixture allowances and the repair of any ceiling below. The [bathroom remodeling service page](/services/bathroom-remodeling) covers scope, the [Milton page](/service-areas/milton) covers the town's housing, and FBS also works on two-family homes in [Randolph](/service-areas/randolph)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does my downstairs tenant have to move out for an upstairs bathroom remodel?",
+      "answer": "Usually not. The tenant needs notice of water shutoffs and of the day the ceiling below is opened and patched. Dust barriers at the stairway and a written schedule keep the disruption contained."
+    },
+    {
+      "question": "Can a walk-in shower replace the old tub in a Milton two-family?",
+      "answer": "Often. The drain may need to move toward the center of the shower, and floor joists may need reinforcing rather than deeper notching, work done from the ceiling below. Confirm the existing stack can accept the new trap location."
+    },
+    {
+      "question": "Why does my bathroom window frost on the inside in winter?",
+      "answer": "Moist shower air is reaching a cold surface. A fan ducted outdoors and left running long enough after each shower, plus a tighter window or an interior storm, usually ends it."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024); NOAA 1991-2020"
+}
