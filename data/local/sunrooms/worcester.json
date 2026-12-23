@@ -1,0 +1,49 @@
+{
+  "meta": "Sunrooms in Worcester, MA: four-season rooms under the specialized energy code, heat pump heating, glass on hillside lots and three-season options.",
+  "answer": "Worcester adopted the specialized energy code effective July 2024, and a heated sunroom in the city is treated as new conditioned space: the glass, insulation and air sealing have to be shown to comply on paper before the permit. A three-season room avoids most of that because it is not heated, which makes the season question the first one to settle.",
+  "sections": [
+    {
+      "heading": "Glass, insulation and compliance",
+      "paragraphs": [
+        "A four-season sunroom is conditioned floor area, and a room that is mostly glass is the hardest kind of space to bring into energy compliance. Expect the design to balance the window area against high-performance glass with a low U-factor, a well-insulated roof and floor, and careful air sealing. The heat source is the other early decision, since extending an old boiler loop into a glass room is rarely efficient.",
+        "Settle the compliance path with the designer before the window order is placed. Changing glass after the permit review means redoing the paperwork and often the order."
+      ]
+    },
+    {
+      "heading": "Heating with a heat pump",
+      "paragraphs": [
+        "Electric heat already serves 22,805 Worcester homes, about 29% of the occupied stock, so a ductless heat pump in a sunroom is familiar equipment. One indoor head high on a solid wall usually handles a single room, cooling it in July as well as heating it in January. Check the main panel for capacity and talk to National Grid early if the service needs upgrading.",
+        "A three-season room skips the heat and much of the insulation, and uses simpler glazing. It is separated from the house by an exterior-rated door, so the house keeps its own energy compliance."
+      ]
+    },
+    {
+      "heading": "Foundation, slope and structure",
+      "paragraphs": [
+        "Worcester's lots are often on a grade, and the back of the house can sit a full story above the yard. A sunroom there needs either tall piers with bracing or a foundation wall with a crawl space or storage below. Building on top of an old deck rarely works, because the deck footings and framing were never sized for walls, glass and a roof.",
+        "Mostly glass walls need engineered posts between windows and hold-downs to the foundation so the room resists racking. A solid insulated roof with skylights stays more comfortable than a glass roof in summer sun."
+      ]
+    },
+    {
+      "heading": "A documented rebuild and next steps",
+      "paragraphs": [
+        "FBS documented a [sun room rebuild in Pepperell](/projects/pepperell-sun-room-siding-and-windows): a tired deck-side room opened up and rebuilt with new sliding doors, windows, house wrap and siding. It is a good reference for a Worcester owner with an aging room that needs new glass and a new weather barrier rather than a full teardown.",
+        "The [sunrooms service](/services/sunrooms) compares three-season, four-season and conversion builds. The [Worcester service area page](/service-areas/worcester) covers the city's codes and housing. FBS Construction works under CSL CS-117744 and HIC 179686 from Whitinsville, about 20 min away, and the written estimate is free after a site visit. [Arrange one](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I heat a Worcester sunroom from my gas boiler?",
+      "answer": "Sometimes, if the boiler has spare capacity and a new zone can be added. A ductless heat pump is often simpler for a single glass room."
+    },
+    {
+      "question": "Does a three-season room in Worcester need the energy code?",
+      "answer": "An unheated room separated from the house by an exterior door is generally treated as outside the conditioned envelope. Confirm the details with the building department."
+    },
+    {
+      "question": "How do I add a sunroom where my back door is high above the yard?",
+      "answer": "Build on a foundation wall or tall braced piers, with stairs to the yard. The space under the room can become storage."
+    }
+  ],
+  "sources": "Mass. DOER; US Census ACS 2020-2024"
+}

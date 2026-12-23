@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Mendon, MA: second floors and bump-outs on 1980s and 1990s colonials, sized for septic, snow drifts and the stretch code.",
+  "answer": "The typical Mendon addition is built onto a colonial or cape from the 1980s or 1990s, decades that produced 26% and 20% of the town's housing. A good plan settles three things early: whether the existing frame can carry more house, how the new rooms will be heated alongside the existing system, and whether a new bedroom changes the septic picture.",
+  "sections": [
+    {
+      "heading": "Staying put in a $616,000 market",
+      "paragraphs": [
+        "The Census puts the median Mendon home value at $616,000. For a family that likes the street, the school run to Nipmuc Regional and the lot, adding a bedroom or a larger family room is often the more practical way to get space than trading up.",
+        "Setbacks, the location of the well and the leach field, and where the driveway runs usually decide which way a house can grow. Bring the plot plan from your deed or the town's records to the site visit; it saves a round of guessing."
+      ]
+    },
+    {
+      "heading": "Reading a late-century frame before adding to it",
+      "paragraphs": [
+        "Houses built around 1985 were commonly framed with engineered roof trusses. Trusses are efficient, but every web inside them is part of the structure, so a second story or a dormer means removing the truss roof and framing a new floor system, not cutting openings in the attic. The first-floor walls, the headers over wide openings and the footing under the center beam all need to be checked against the new load.",
+        "Snow is the other design driver. The state code sets Mendon's ground snow load at 40 psf, and the critical spot on most additions is the step where a new lower roof meets a taller wall. Snow slides and drifts into that corner, so the lower roof is framed for the extra weight, and ice-barrier membrane runs well up the wall behind the step flashing."
+      ]
+    },
+    {
+      "heading": "Bedrooms, septic and heat",
+      "paragraphs": [
+        "If the house is on a private septic system, a new bedroom is counted against the system's design capacity under the state's Title 5 rules, so the board of health review belongs at the start of the plan. A family room does not usually raise the same question.",
+        "Heating is the second early decision. Many Mendon houses run an oil boiler, and extending a hot-water zone into an addition is possible if the boiler has the capacity and the piping can reach. A ductless heat pump on its own circuit is the common alternative. Because Mendon adopted the stretch energy code on January 1, 2012, the walls, ceiling and windows of the addition are insulated and air-sealed to that standard either way."
+      ]
+    },
+    {
+      "heading": "What a documented addition looks like",
+      "paragraphs": [
+        "We have not published a Mendon addition yet. The closest example on the site is a [second story built over a garage in Groton](/projects/second-story-addition-over-garage), photographed from winter framing to finished bedrooms and a laundry room. It shows the order any addition follows: structure, dry-in, systems, insulation inspection, then finishes.",
+        "Structural work in Massachusetts has to run under a licensed Construction Supervisor; ours is CSL CS-117744, with Home Improvement Contractor registration 179686. You can read how we approach additions in general on the [home additions service page](/services/home-additions), see town-wide notes on the [Mendon service area page](/service-areas/mendon), or ask for a free written estimate through [our contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a truss-roofed Mendon colonial take a full second story?",
+      "answer": "Often yes, but the trusses come off and a new floor and roof are framed. Before that, the first-floor walls, headers and the footing under the center beam are checked to confirm they can carry the added floor."
+    },
+    {
+      "question": "Will adding a bedroom in Mendon involve the board of health?",
+      "answer": "If the house has a septic system, a new bedroom is reviewed against the system's design flow. Ask the board of health early so the plan reflects what the system allows."
+    },
+    {
+      "question": "Is a bump-out simpler than going up?",
+      "answer": "Usually. A bump-out needs a foundation and a roof tie-in but leaves the existing roof alone, which is why it suits a larger kitchen or dining area better than new bedrooms."
+    }
+  ],
+  "sources": "ACS 2020-2024; 780 CMR; Mass. DOER"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Douglas, MA: working around oil tanks and boilers, handling water from 49 inches of yearly precipitation, egress and insulation.",
+  "answer": "Oil is the heating fuel in 1,973 Douglas homes, so a basement being finished in town usually shares the space with a boiler or furnace, an oil tank and the piping between them. Add roughly 49 inches of precipitation a year on wooded, often damp lots, and the plan has two jobs before any framing: keep water out and keep the mechanical room safe and reachable.",
+  "sections": [
+    {
+      "heading": "Working around the oil system",
+      "paragraphs": [
+        "An indoor oil tank needs clear access for filling lines, inspection and eventual replacement, so walls go around it, not tight against it. The burner needs combustion air, which a sealed, finished basement can starve; ask how the mechanical room will get its air supply. Fire-rated drywall around the boiler area, a door wide enough to remove the tank, and a clear path to the oil fill and vent pipes outside belong on the drawing.",
+        "Some owners use the project to move the tank outside or switch to a heat pump. That is a separate decision, but it changes the layout, so make it first."
+      ]
+    },
+    {
+      "heading": "Water before walls",
+      "paragraphs": [
+        "NOAA normals put Douglas at about 49 inches of rain and melted snow a year. Spring is when basements show their habits: a damp stripe at the base of the wall, efflorescence on block, water at the cold joint where wall meets slab. Gutters and downspout extensions, grading that falls away from the house, and a working sump with a discharge that does not cycle back are the cheap fixes and come first. Interior drainage is the next step when those are not enough.",
+        "Only then is the wall insulated, ideally with rigid foam or closed-cell spray foam against the concrete and a framed wall inside it. Fiberglass batts pressed against a foundation trap moisture and grow mold. Flooring should be rated for below grade, such as luxury vinyl plank over a dimpled or insulated subfloor."
+      ]
+    },
+    {
+      "heading": "Bedrooms, egress and ceilings",
+      "paragraphs": [
+        "A basement bedroom must have an emergency escape opening, either an egress window with a properly sized well or a door to the outside, and the state building code sets minimum ceiling heights for habitable rooms. Ductwork, beams and the main drain often hang lower than the rest of the ceiling. Measure under them during the first visit, because a soffit in the wrong place can decide where the bedroom goes.",
+        "Smoke and carbon monoxide alarms are part of the permit sign-off, and with an oil burner on the same level, the CO alarm placement deserves attention."
+      ]
+    },
+    {
+      "heading": "Next steps",
+      "paragraphs": [
+        "The full scope is on the [basement finishing page](/services/basement-finishing), and other Douglas work is listed on the [town page](/service-areas/douglas). FBS has worked out of Whitinsville since 2010 under CSL CS-117744. The estimate is free and written after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a Douglas basement that has an oil tank in the middle of it?",
+      "answer": "Yes, but the layout has to keep the tank accessible for filling, inspection and replacement. Many owners relocate the tank or plan a mechanical room around it."
+    },
+    {
+      "question": "What is the first sign a basement is too wet to finish?",
+      "answer": "Standing water after storms, a musty smell, or white mineral deposits on the walls. Tape a square of plastic to the slab for a few days and look for moisture under it."
+    },
+    {
+      "question": "Does a finished basement need its own heat?",
+      "answer": "Below-grade space stays cool, so most finished basements get a zone off the boiler, electric baseboard or a ductless head, sized after the walls are insulated."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); NOAA 1991-2020; 780 CMR"
+}

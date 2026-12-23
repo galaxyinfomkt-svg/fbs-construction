@@ -1,0 +1,49 @@
+{
+  "meta": "Interior remodeling in Shrewsbury, MA: opening raised ranches and split-levels from the 1970s, flush or dropped beams, townhouse approvals.",
+  "answer": "Interior remodeling in Shrewsbury most often means reworking a house built around 1979, the median year built for the town in Census estimates. Floor plans from that era split the kitchen, dining and living rooms with walls that are frequently load-bearing, so the job starts with structure and finishes with trim and paint.",
+  "sections": [
+    {
+      "heading": "Floor plans from the late 1970s",
+      "paragraphs": [
+        "14% of Shrewsbury homes went up in the 1970s alone, and houses of that period here tend to be raised ranches, split-levels and garrison colonials. The pattern repeats: a kitchen closed off from the dining room, a formal living room that sees little use, narrow halls and a half wall at the stair. Owners who call usually want an open kitchen and family area, or bedrooms rearranged so a home office fits.",
+        "In a raised ranch, the wall between kitchen and living room usually runs parallel to the ridge near the middle of the house, which makes it a likely bearing wall under the ceiling joists. In a split-level, the walls along the half-flight stairs can hide posts that carry the upper level. Neither is a reason to give up the idea, but both mean a beam, posts carried down to a footing, and a permit."
+      ]
+    },
+    {
+      "heading": "Flush beam or dropped beam",
+      "paragraphs": [
+        "Once a bearing wall comes out, its load moves to a beam. A dropped beam hangs below the ceiling and is the simpler build. A flush beam sits up inside the joist space so the ceiling stays flat from room to room; it takes more labor because each joist is cut and hung from the beam on a metal hanger. Ask which one the estimate assumes, and ask to see the beam size on the drawing before demolition begins.",
+        "The ends of the beam matter as much as the beam. Each end needs a post that bears on something solid all the way to the foundation, which in a raised ranch can mean opening the finished lower level as well."
+      ]
+    },
+    {
+      "heading": "What turns up inside the walls",
+      "paragraphs": [
+        "Walls in houses of this age carry return ducts, plumbing vents and branch wiring that may not meet current rules. Open one and you may find a duct that has to be rerouted, a vent stack that cannot move easily, or old wiring that should be replaced while it is exposed. A sound estimate carries an allowance for these finds instead of assuming they will not happen.",
+        "Flooring is the other surprise. Removing a wall leaves a strip of bare subfloor between two rooms that were finished differently, often carpet on one side and sheet vinyl on the other. Plan one new floor across the whole open area rather than patching the gap."
+      ]
+    },
+    {
+      "heading": "Townhouses, associations and winter work",
+      "paragraphs": [
+        "Shrewsbury also has 1,213 single-family attached homes, most of them townhouses inside associations. Interior work there usually needs written approval from the board, especially when it touches a shared wall, a plumbing stack or the hours trades may work. Get that letter before booking anything.",
+        "Interior projects keep going through the cold months, which makes winter a practical time to start. FBS Construction holds CSL CS-117744 and HIC 179686 and works out of Whitinsville. Read more on the [interior remodeling service page](/services/interior-remodeling), see local housing figures on the [Shrewsbury page](/service-areas/shrewsbury), or [ask for a free written estimate](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I tell whether the wall I want gone in my Shrewsbury house is bearing?",
+      "answer": "Look in the attic and basement. Joists that rest on or splice over the wall, or a girder directly beneath it, are strong signs. A contractor or engineer should confirm before anything is cut."
+    },
+    {
+      "question": "Does opening up a kitchen wall in Shrewsbury need a permit?",
+      "answer": "Removing a bearing wall is structural work and needs a building permit. Any new or relocated circuits are covered by a separate electrical permit."
+    },
+    {
+      "question": "Can my family live in the house while the interior is remodeled?",
+      "answer": "Usually, if the work is phased and dust walls with zipper doors go up. Losing the kitchen for part of the job is the hardest stretch, so set up a temporary one."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035, B25024)"
+}

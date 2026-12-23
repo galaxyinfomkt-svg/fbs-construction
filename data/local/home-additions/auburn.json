@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Auburn, MA: second stories, bump-outs and over-garage suites framed for a 50 psf ground snow load. Licensed CSL, free written estimate.",
+  "answer": "An addition in Auburn is framed around snow before anything else: the state building code puts Auburn's ground snow load at 50 psf, and that number sets rafter sizes, headers and the footings under every new wall. With 73% of Auburn homes single-family and 80% lived in by their owners, most addition projects here are about staying put and building up or out.",
+  "sections": [
+    {
+      "heading": "What 50 psf does to the framing plan",
+      "paragraphs": [
+        "The ground figure in 780 CMR is converted into a roof design load after slope, exposure and drifting are worked in. Drifting is the piece owners rarely hear about. When a new second floor or a taller wing rises beside a lower roof, wind piles snow against that step, and the lower rafters end up carrying far more than an even share. A good framing plan marks where drifts will collect and sizes those members for it.",
+        "Below the roof, the load has to travel through new posts and walls to something solid. On a bump-out that means new footings below frost. On a second story it means proving that the existing walls, headers and foundation can take a full floor plus the snow above it, usually with stamped drawings or an engineer's letter attached to the permit."
+      ]
+    },
+    {
+      "heading": "Up, out or over the garage",
+      "paragraphs": [
+        "Going up keeps the yard and the footprint and suits a low ranch, but the roof comes off and the house stays open for a stretch, so weather planning becomes part of the schedule. A rear bump-out is smaller and lets the family live normally, though it needs a foundation and has to clear zoning setbacks. Building over an attached garage is often the simplest of the three because the footprint already exists; the garage walls and slab edge still get checked before anyone frames on them.",
+        "FBS documented that third route on a [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), from winter framing to finished bedrooms, a walk-in closet and a laundry room. No Auburn addition is published yet; the Groton job shows how the process unfolds."
+      ]
+    },
+    {
+      "heading": "Where new meets old",
+      "paragraphs": [
+        "Most addition headaches show up at the seam. Floor heights seldom line up exactly, older exterior walls lean a little, and roof sheathing can hide rot that only appears once the shingles are stripped. Ask how the estimate deals with the transition: matching floor levels, carrying the air and water barrier from the new wall onto the old one, and siding that laps properly instead of butting into a caulk joint.",
+        "Heating is the other seam. A boiler sized for the original rooms may have no spare capacity for a bedroom wing. Find out early whether the plan adds a zone or gives the addition its own heat pump."
+      ]
+    },
+    {
+      "heading": "Questions worth asking before you sign",
+      "paragraphs": [
+        "Who is the licensed construction supervisor on the permit? FBS works under CSL CS-117744 and HIC 179686. Which drawings are included, and is engineering part of the scope? How will the house be kept dry while the roof is open? The [home additions service](/services/home-additions) page lists the addition types FBS builds, and the [Auburn service area page](/service-areas/auburn) covers the town's housing stock and climate. When you are ready, [book a site visit](/contact) and get a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a bump-out in Auburn need its own foundation?",
+      "answer": "Usually. A very small cantilevered bump-out can sometimes hang off the existing floor joists, but anything larger sits on footings below frost depth. The permit drawings show which approach applies."
+    },
+    {
+      "question": "Can an Auburn ranch carry a second floor?",
+      "answer": "Sometimes. Footing width, wall framing and the condition of the sill are checked first. If the original foundation is undersized for a new floor plus the 50 psf snow figure, the answer may be reinforcement or a different type of addition."
+    },
+    {
+      "question": "Will we have to move out during an addition?",
+      "answer": "For a bump-out or a suite over the garage, most families stay home. A second story that removes the roof is harder to live through, and that decision belongs in planning, not halfway through the job."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; US Census ACS 2020-2024"
+}

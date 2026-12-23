@@ -1,0 +1,48 @@
+{
+  "meta": "Sunrooms in Douglas, MA: three-season or four-season rooms, glazing, foundations and heat-pump heating for a town with 33 days a year that stay below freezing.",
+  "answer": "In Douglas, the decision about a sunroom turns on winter. NOAA normals show about 33 days a year when the thermometer stays under freezing all day and about 4 nights at or below zero. A lightly built room will go unused for a stretch of the year, while a room meant for every month needs insulation, good glass and its own heat.",
+  "sections": [
+    {
+      "heading": "Choosing between three seasons and four",
+      "paragraphs": [
+        "The lighter version keeps the envelope simple: thinner glazing, little or no insulation under the floor and overhead, and nothing fixed for heat. It earns its keep from April through October and turns into storage once the cold sets in. The year-round version is framed and detailed to the same standard as any other heated room on the house. That means footings protected from frost, insulation in the floor system, walls and ceiling, windows with a low U-factor, and a heater that keeps up on the coldest nights.",
+        "Settle which one you want before anyone draws. Upgrading a lightly built room afterward tends to mean new windows and opened walls, which costs more than building it right the first time."
+      ]
+    },
+    {
+      "heading": "Glass and heat in a cold room",
+      "paragraphs": [
+        "Large windows lose heat far faster than an insulated wall, which is why the window package matters more in a sunroom than anywhere else in the house. Ask for the U-factor and solar heat gain of the specific units, and for low-e glass suited to the room's orientation; a south-facing room gains heat in winter sun, while a west-facing one can overheat in summer.",
+        "Electricity heats 302 Douglas homes, about 9%, and 46 report solar. For most sunrooms the practical heat source is a ductless heat pump, which also cools in summer. Confirm the electrical panel can take the new circuit, and size the unit for the glass area, not just the floor area."
+      ]
+    },
+    {
+      "heading": "Foundation, roof and the house wall",
+      "paragraphs": [
+        "A sunroom set on an existing deck rarely works, because deck framing and footings were not designed for walls, a roof and snow. A proper room sits on footings below frost or on a full foundation, with floor framing sized for the span. The roof ties into the house with flashing at the wall, and the pitch has to shed snow rather than hold it against the glass.",
+        "One documented FBS job worth looking at is the [Pepperell sunroom project](/projects/pepperell-sun-room-siding-and-windows). The old room off the deck was stripped back, then closed in again with new sliding doors, new windows, fresh house wrap and new siding. It shows how much of a sunroom is really envelope work."
+      ]
+    },
+    {
+      "heading": "Getting it planned",
+      "paragraphs": [
+        "A sunroom is permitted the way an addition is, and a four-season room falls under the town's stretch energy code. More on room types is on the [sunrooms service page](/services/sunrooms), and the broader Douglas overview is at [FBS service in Douglas](/service-areas/douglas). Owners in [Oxford](/service-areas/oxford) and [Uxbridge](/service-areas/uxbridge) are served from the same base. [Request a free written estimate](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will an unheated sunroom in Douglas be comfortable in midwinter?",
+      "answer": "Not for long. A space heater takes the edge off, but the glass will fog and the floor stays cold. For daily winter use, build it insulated with permanent heat."
+    },
+    {
+      "question": "Which direction should a sunroom face?",
+      "answer": "South gives the most winter sun. East gives morning light without afternoon heat. West rooms need shading or tinted glass to avoid summer overheating."
+    },
+    {
+      "question": "Do skylights make sense in a sunroom roof?",
+      "answer": "They add light but also heat loss and a leak point. If you want them, ask for curb-mounted units with factory flashing kits and good glass."
+    }
+  ],
+  "sources": "NOAA normals; Census ACS; FBS project file"
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Mendon, MA: propane or induction where gas mains are scarce, 1980s oak kitchens rebuilt, islands and plumbing planned right.",
+  "answer": "Only 5% of Mendon homes heat with natural gas, so most kitchens in town are planned around a propane tank or an electric range rather than a gas main. The other usual starting point is the oak kitchen of a colonial built in the 1980s, with a layout that closes the cook off from the family room.",
+  "sections": [
+    {
+      "heading": "Choosing the cooking fuel first",
+      "paragraphs": [
+        "The Census counts 220 Mendon homes heated with bottled gas and 104 with utility gas from Eversource. If your street has no main, a gas range means propane: a tank set outside at the distances the fuel code requires from windows, doors and the property line, a line run into the house, and a separate permit for the licensed gas fitter. If a tank already feeds a furnace or boiler, the supplier can usually tell you whether it can serve a range as well.",
+        "Induction is the other path, and it is the cleaner choice in a tight house. It needs a dedicated high-amperage circuit, so the first question is whether the electrical panel has the capacity and the open spaces. National Grid supplies power in Mendon; if a service upgrade is needed, the utility's work has to be scheduled before the kitchen is finished, so ask for a load calculation during design."
+      ]
+    },
+    {
+      "heading": "Inside a 1980s kitchen",
+      "paragraphs": [
+        "Many Mendon kitchens still have their original raised-panel oak cabinets, a peninsula, laminate counters and a single window over the sink. Opening them up tends to reveal the same things: counter outlets without ground-fault protection, too few circuits for a modern appliance package, a range hood that recirculates instead of venting outside, and layers of sheet flooring over the subfloor.",
+        "Cabinet boxes from that era are often solid enough to keep. Refacing them and changing counters is a legitimate option when the layout works. When it does not, the box layout is designed first and the finishes after."
+      ]
+    },
+    {
+      "heading": "Islands, sinks and the basement below",
+      "paragraphs": [
+        "Colonials of that period usually sit on a full basement, which makes plumbing moves easier than on a slab. A sink in a new island still needs venting, either a loop vent under the cabinet or an air admittance valve where the plumbing inspector accepts one. An island with a cooktop needs a downdraft or ceiling hood ducted outside, and every island needs outlets placed where the code calls for them.",
+        "Walls between the kitchen and family room in a colonial frequently carry the second floor. Removing one is a structural change with a beam, posts and a permit, not a cabinet decision."
+      ]
+    },
+    {
+      "heading": "What the proposal should spell out",
+      "paragraphs": [
+        "A clear kitchen proposal marks which items are fixed and which are allowances, names who orders the cabinets and appliances, and lists electrical, plumbing, ventilation, flooring and wall repair as separate lines. Appliance model numbers should be settled before cabinets are ordered, since panel-ready dishwashers and wall ovens change the box sizes.",
+        "Our approach to kitchens is on the [kitchen remodeling service page](/services/kitchen-remodeling), and the [Mendon town page](/service-areas/mendon) covers the wider picture. FBS Construction is based in Whitinsville, about 18 minutes away, and the written estimate after a site visit is free."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I have a gas range in Mendon if there is no gas line on my street?",
+      "answer": "Yes, with propane. A licensed gas fitter runs a line from an outdoor tank placed at the required clearances, under its own permit and inspection."
+    },
+    {
+      "question": "Will induction work with the electrical panel I have now?",
+      "answer": "It depends on the panel's capacity and free spaces. A load calculation during design tells you whether you need a service upgrade from National Grid."
+    },
+    {
+      "question": "Is it worth keeping my original oak cabinet boxes?",
+      "answer": "If the layout suits you and the boxes are sound, refacing them with new doors and counters is reasonable. If the layout is the problem, new cabinets designed around a new plan make more sense."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utilities"
+}

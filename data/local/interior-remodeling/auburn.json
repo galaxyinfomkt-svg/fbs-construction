@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Auburn, MA: plaster walls, lead-safe work and beams for opened floor plans in houses built before 1980. Free written estimate.",
+  "answer": "Roughly 70% of Auburn's houses were built before 1980, so an interior remodel here usually starts with old plaster, painted trim that may contain lead and walls whose structural role is unclear until they are opened. Planning for those three things at the start is what keeps an Auburn renovation free of expensive surprises.",
+  "sections": [
+    {
+      "heading": "Plaster, lath and what hides behind them",
+      "paragraphs": [
+        "The oldest houses in town have lime plaster on wood lath. The 1940s homes, about 6% of the stock, and the postwar houses that followed often have rock lath or early gypsum panels with a skim coat. Pulling plaster creates heavy debris and fine dust, and it exposes wiring, pipes and framing that rarely match current code.",
+        "There are two honest approaches. Keep the plaster on exterior walls and patch it, which avoids reopening the insulation question, or take rooms to the studs, which allows insulation, air sealing and new wiring in one pass. Each room can go either way. The estimate should say which treatment every room gets, so nobody discovers the difference halfway through demolition."
+      ]
+    },
+    {
+      "heading": "Lead-safe from the first cut",
+      "paragraphs": [
+        "In a house this age, paint should be treated as lead-bearing until a test says otherwise. Federal rules require certified renovators and lead-safe methods whenever painted surfaces are disturbed in older homes. In practice that means plastic containment, sealed doorways, HEPA vacuums and a careful wipe-down at the end. Ask who on the job holds the certification, how the work zone is closed off from the rooms you are still living in, and how cleanup is verified. With young children in the home, those answers matter more than the finish schedule."
+      ]
+    },
+    {
+      "heading": "Opening the floor plan",
+      "paragraphs": [
+        "The wall between a small kitchen and the living room is the request heard most often. In a cape, that wall frequently supports the ceiling joists, and the upstairs knee walls may bear on it as well. In a split-level it can hold up the entire upper floor. A beam takes over the load, either dropped below the ceiling or set flush within it, with posts that carry the weight down to footings in the basement.",
+        "A flush beam looks cleaner but often means opening the ceiling above and rerouting ducts or a drain line. A dropped beam is simpler and can be cased to look intentional. Both need a permit and a sized beam, not a guess at the lumberyard. FBS carries Construction Supervisor License CS-117744 for this structural work."
+      ]
+    },
+    {
+      "heading": "Finishes that respect the house",
+      "paragraphs": [
+        "Hardwood under wall-to-wall carpet is common in postwar Auburn homes, and refinishing it can be the smartest flooring decision in the whole project. Matching original casing and baseboard profiles may require a custom knife at a millwork shop; ask whether the estimate assumes matched trim or a new profile throughout.",
+        "Interior work runs through the winter, which makes the cold months a sensible time to schedule it. The [interior remodeling service](/services/interior-remodeling) describes open-concept conversions, whole-floor renovations and finish carpentry. For the town's broader housing picture, see the [Auburn service area page](/service-areas/auburn), and if the kitchen is part of the plan, read [kitchen remodeling in Auburn](/service-areas/auburn/kitchen-remodeling). Then [schedule a visit](/contact) for a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I know if the wall I want gone in my Auburn house is load-bearing?",
+      "answer": "Check what sits above it. Joists that end or splice over the wall, a wall stacked directly over it upstairs, or a girder below it in the basement are all signs. A contractor or engineer confirms it on site before any demolition."
+    },
+    {
+      "question": "Should I test for lead before remodeling an older Auburn home?",
+      "answer": "Yes, or plan the work as if lead is present. Testing helps decide which surfaces need containment, and it costs far less effort than cleaning dust out of a whole house afterward."
+    },
+    {
+      "question": "Is winter a reasonable time to start an interior remodel?",
+      "answer": "It is one of the better times. Interior work does not depend on weather, and getting started in the cold months avoids competing with spring exterior projects for scheduling."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024"
+}

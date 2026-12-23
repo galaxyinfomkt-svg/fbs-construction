@@ -1,0 +1,48 @@
+{
+  "meta": "Sunrooms in Shrewsbury, MA: three-season or four-season in a long frost season, footings below frost, glazing and heat sized for the glass.",
+  "answer": "A sunroom in Shrewsbury has to be planned for a long cold season. NOAA normals for the town show anywhere from 113 to 154 frost nights in a year and about 5 nights a year at or below zero, so the first decision, three-season or four-season, sets the foundation, the glass, the insulation and the heat.",
+  "sections": [
+    {
+      "heading": "Three-season or four-season here",
+      "paragraphs": [
+        "A three-season room is enclosed with windows or glass panels but not insulated or heated as living space. In Shrewsbury it is pleasant from late spring into autumn and too cold for regular use through much of the winter. That works if you know it going in, but the door between the room and the house should be an exterior-grade door, because the room sits outside the heated envelope.",
+        "A four-season room is built like an addition: insulated floor, walls and ceiling, high-performance glazing and a real heat source. On the nights the thermometer drops below zero, a big glass wall loses heat quickly, so the heat should be sized for the glass area, not only the floor. A ductless heat pump is the usual choice, with a backup if the room will be used on the coldest nights."
+      ]
+    },
+    {
+      "heading": "Foundations that do not move",
+      "paragraphs": [
+        "With that many freezing nights, frost heave is the main enemy. A sunroom belongs on footings below frost depth or on a full foundation, never on an old deck frame. Many failed sunrooms began as a deck with walls added: the posts shift, the window frames rack and the doors stop latching. If an existing deck is the starting point, its footings and framing get checked before any design work."
+      ]
+    },
+    {
+      "heading": "Glass, roof and condensation",
+      "paragraphs": [
+        "Glass makes up most of the wall, so it decides comfort. Low-E double or triple glazing, warm-edge spacers and tight weatherstripping keep the inner pane warmer and cut condensation. A solid insulated roof with a few skylights stays more comfortable than an all-glass roof in both January and July. Water beading on the inside of the glass in winter means the room is too humid or the glazing too cold.",
+        "Ask how the roof ties into the house: the ledger, the wall flashing and the rafter size for snow. A low-pitch roof tucked under a second-floor window needs extra care at the flashing."
+      ]
+    },
+    {
+      "heading": "A documented example nearby",
+      "paragraphs": [
+        "There is no Shrewsbury sunroom on our projects page yet. The closest documented job is the [Pepperell sun room rebuild](/projects/pepperell-sun-room-siding-and-windows), where a tired deck-side room was opened up and rebuilt with new sliding doors, windows, house wrap and siding. The [sunrooms service page](/services/sunrooms) also shows a four-season room built in Whitinsville from framing to finish.",
+        "FBS Construction holds CSL CS-117744 and HIC 179686. For the town's housing and code figures, see the [Shrewsbury service area page](/service-areas/shrewsbury), and [ask for a free written estimate](/contact) after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use a three-season room in Shrewsbury in January?",
+      "answer": "Only on mild, sunny afternoons. It is not insulated or heated, so on most winter days it stays close to the outdoor temperature."
+    },
+    {
+      "question": "Could my existing deck in Shrewsbury become a sunroom?",
+      "answer": "Sometimes, but deck footings and joists are rarely sized for walls, glass and a roof. Expect new footings or reinforced framing before the room goes up."
+    },
+    {
+      "question": "What is the most practical heat for a four-season sunroom?",
+      "answer": "A ductless heat pump sized for the glass area is common. Radiant floor heat or a new zone off the existing boiler or furnace can also work."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS, PRISM 1991-2020"
+}

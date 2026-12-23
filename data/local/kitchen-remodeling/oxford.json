@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Oxford, MA: induction or propane cooking, panel capacity, 1980s split-entry kitchens. FBS Construction, free written estimate.",
+  "answer": "An Oxford kitchen remodel tends to hinge on electrical capacity and fuel, since 1,039 local homes already heat with electricity and another 439 rely on bottled gas. FBS Construction rebuilds Oxford kitchens from cabinets and counters to full layout changes, starting with a site visit and a free written estimate.",
+  "sections": [
+    {
+      "heading": "Load calculation before the cabinet order",
+      "paragraphs": [
+        "A house that heats with electric baseboard or a heat pump is already drawing heavily on its service. Add an induction range, a wall oven, a dishwasher, a microwave drawer and a pair of countertop circuits, and the panel can run out of room or out of amperage. The electrician should run a load calculation early, because a service upgrade involves National Grid scheduling and can change where the new panel or meter has to go.",
+        "Induction suits many Oxford kitchens for a simple reason: most streets have no gas main, and induction avoids adding a tank. Homes that already burn propane for heat can extend a line to a range instead, but the line size, regulator and appliance conversion all have to match the fuel."
+      ]
+    },
+    {
+      "heading": "The split-entry kitchen problem",
+      "paragraphs": [
+        "Oxford built more homes in the 1980s than in any other decade on record, 18% of the stock, and many are split-entry or raised ranch houses with the kitchen on the upper level. Their kitchens are often narrow, with a wall separating them from the dining area and a window over the sink that sets where the plumbing must stay.",
+        "Opening that wall is the change most owners ask about. In a raised ranch the center wall usually carries the roof or ceiling load down to a girder in the lower level, so a flush beam and new posts are part of the job. Moving the sink away from the window is possible, but the drain has to slope correctly and the vent has to reach the roof, which is easier to arrange while the lower ceiling is open."
+      ]
+    },
+    {
+      "heading": "Ventilation in a tighter house",
+      "paragraphs": [
+        "Under the stretch energy code that Oxford follows, renovated homes end up tighter than they were. A powerful range hood in a tight house can pull air back down a chimney or a boiler flue. Ask whether the hood size triggers a make-up air requirement, and choose a hood that vents outdoors rather than recirculating.",
+        "The [kitchen remodeling service](/services/kitchen-remodeling) describes cabinet replacement, islands and layout work. Town-wide housing detail is on the [Oxford service area page](/service-areas/oxford)."
+      ]
+    },
+    {
+      "heading": "What the estimate should break out",
+      "paragraphs": [
+        "Separate lines for demolition, structural work, plumbing, electrical and any panel upgrade, cabinets, counters, flooring, drywall and paint. Owners make up 83% of Oxford households, and a kitchen bought to last that long deserves a scope where each trade's work is visible. FBS holds CSL CS-117744 and HIC 179686."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will an induction range need a panel upgrade in my Oxford home?",
+      "answer": "It depends on the existing service and what else it powers. Homes with electric heat are the most likely to need one, so ask for a load calculation before choosing appliances."
+    },
+    {
+      "question": "Can the wall between a raised ranch kitchen and dining room come out?",
+      "answer": "Usually, with a beam sized by an engineer and posts carried to the lower level. The ceiling stays flat if a flush beam fits the joist depth."
+    },
+    {
+      "question": "Does a big range hood cause problems in a tight Oxford house?",
+      "answer": "It can depressurize the house and draw flue gases back from a boiler or fireplace. A smaller hood or a make-up air damper solves it."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034, B25040); MassGIS utility layers"
+}

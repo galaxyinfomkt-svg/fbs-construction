@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Millbury, MA: gas main or propane, hood venting in multi-family buildings, cabinet and layout work in older houses.",
+  "answer": "A Millbury kitchen remodel goes smoother when two things are known early: whether the house has a gas main or relies on propane, and whether the kitchen sits above or below another unit. FBS Construction handles Millbury kitchens from a cabinet swap in the same footprint to a new layout with plumbing, venting and wiring rerouted.",
+  "sections": [
+    {
+      "heading": "Gas main, propane or induction",
+      "paragraphs": [
+        "About 1,835 occupied Millbury homes heat with utility gas from Eversource (NSTAR Gas) and 342 with bottled gas, by the Census count. Heating fuel is a decent clue to what the kitchen can use. With a main at the street, moving or adding a gas range means extending the branch line, done by a licensed gas fitter under permit. On propane, tank distance, regulator and an appliance set up for LP all come into it.",
+        "Many owners skip both and choose induction, which needs a dedicated circuit and spare panel capacity. Confirm that before the cabinet order goes in, because the range location fixes the hood, the duct route and the outlet layout."
+      ]
+    },
+    {
+      "heading": "Kitchens stacked in three- and four-family buildings",
+      "paragraphs": [
+        "Millbury has 416 homes in three- or four-family buildings, and in those the kitchens are usually stacked floor over floor. The hood should vent outdoors through an exterior wall, not into a shared chase. Drain and vent stacks are often shared with the unit above or below, so shifting a sink a few feet may mean opening a neighbor's ceiling. Wherever pipes or ducts pass through the floor between units, the fire-rated assembly has to be closed again with a rated sealant.",
+        "Owners who rent should favor durability over trend: quartz or solid-surface tops, plywood cabinet boxes, a sink base that survives a leak, and a dishwasher with a leak sensor or a drip pan."
+      ]
+    },
+    {
+      "heading": "Layout work in older kitchens",
+      "paragraphs": [
+        "Kitchens in Millbury's pre-war houses are often small rooms with several doors, a chimney in one corner and windows right where upper cabinets want to go. Rather than fighting each obstacle, list what the room has to do: how many cooks, where groceries come in, where the table belongs. Then decide which door can close, whether the chimney is still in service and whether a window can move.",
+        "Floors in these houses are frequently out of level. Ask how base cabinets will be shimmed and whether the subfloor needs leveling before tile or plank goes down."
+      ]
+    },
+    {
+      "heading": "Planning the work",
+      "paragraphs": [
+        "The [kitchen remodeling service page](/services/kitchen-remodeling) compares a counter-and-cabinet refresh with a full gut. The free written estimate should break out cabinets, counters, plumbing, gas or electrical, ventilation, flooring and any wall changes. For the town context behind these choices, see the [Millbury service area page](/service-areas/millbury). FBS works under HIC 179686 and CSL CS-117744."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Millbury kitchen hood vent through the roof instead of a wall?",
+      "answer": "It can, but in a multi-story house a roof outlet means a long duct through other floors or an attic. An exterior wall is usually the shorter, quieter route with fewer places to leak."
+    },
+    {
+      "question": "Is a permit needed just to replace cabinets?",
+      "answer": "Cabinet and counter replacement in the same layout usually is not a permit job, but moving plumbing, adding circuits or relocating a gas line is. Ask which trades will pull permits for your scope."
+    },
+    {
+      "question": "What should be checked first in an old kitchen?",
+      "answer": "The floor. Sagging joists or a soft subfloor near the sink will telegraph through new cabinets and stone tops, so it gets fixed before anything is installed."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25024); MassGIS"
+}

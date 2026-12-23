@@ -1,0 +1,48 @@
+{
+  "meta": "Custom deck construction in Douglas, MA: composite or wood decks on wooded, sloped lots, frost-depth footings, ledgers, railings and stairs.",
+  "answer": "New houses keep arriving in Douglas, with 14% of the housing stock from the 2000s, 7% from the 2010s and 4% since 2020, and many of them came with a small builder deck or none at all. Custom deck construction in Douglas usually means replacing that first deck with a larger one sized for how the family uses the yard, on lots that slope and sit in the shade of tall trees.",
+  "sections": [
+    {
+      "heading": "Wooded, sloped lots",
+      "paragraphs": [
+        "At about 613 feet above sea level, much of Douglas is rolling and forested, and back yards often fall away from the house. That turns a simple deck into a tall one, with longer posts that need bracing, a stair that may need a landing, and guards along every open side. On steep lots, two levels joined by a short stair keep the main deck at kitchen height while bringing the lower level near grade.",
+        "Shade keeps decking damp, and leaves and pine needles collect between boards. Wider gaps, a clear drainage path under the deck and a material that resists mildew help, and so does keeping the deck away from the drip line of a large tree."
+      ]
+    },
+    {
+      "heading": "Footings and ledger",
+      "paragraphs": [
+        "Footings must reach below the frost depth set by the local building department, and on these lots they often hit ledge or boulders. Ask how the footing will be handled if ledge is found: pinned to rock, or moved. Helical piles are an option where digging is difficult. The ledger, the board bolted to the house, is the most common failure point on any deck. It should be fastened with through-bolts or structural screws to the rim of the house, never nailed, with flashing that carries water over it and away.",
+        "Decks are structural and need a building permit, with inspections of footings and framing."
+      ]
+    },
+    {
+      "heading": "Composite, PVC or wood",
+      "paragraphs": [
+        "Composite decking handles shade and moisture with little upkeep; capped versions resist stains. PVC is lighter and very moisture resistant but can feel warmer underfoot in sun. Pressure-treated pine costs less up front but needs sealing, and cedar looks good but weathers gray quickly in damp spots. Framing is usually pressure-treated lumber either way; joist tape on top of the joists slows rot under composite boards.",
+        "FBS documented a [North Andover deck rebuild](/projects/north-andover-deck-renovation) in composite with white rails, black balusters and wide steps, a useful example of a replacement deck."
+      ]
+    },
+    {
+      "heading": "Planning the build",
+      "paragraphs": [
+        "Scope and options are on the [custom deck construction page](/services/custom-deck-construction), and other Douglas work is on the [Douglas service area page](/service-areas/douglas). The [Uxbridge](/service-areas/uxbridge) and [Webster](/service-areas/webster) areas are close by. FBS offers a free written estimate after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What if the footing hole for my Douglas deck hits ledge?",
+      "answer": "The footing can be pinned to sound rock with an engineered detail, or the post can be moved. Helical piles are another option when digging is hard."
+    },
+    {
+      "question": "Does a deck on a sloped lot need special railings?",
+      "answer": "Guards are required where the deck is high enough above grade, and taller decks need bracing and stair landings. The building inspector checks both."
+    },
+    {
+      "question": "Can a new deck use the old deck's footings?",
+      "answer": "Only if they are deep, sized for the new load and in the right place. Most new layouts need new footings."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034); USGS elevation; FBS project file"
+}

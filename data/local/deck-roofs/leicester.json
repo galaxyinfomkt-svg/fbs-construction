@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Leicester, MA: wind uplift at 117 mph design speed, posts and footings for a covered deck, flashing at the house wall.",
+  "answer": "A deck roof in Leicester is an open structure that the wind can get under, and 780 CMR sets the town's design wind speed at 117 mph. That makes the uplift connections, from rafters to beam, beam to post and post to footing, as important as the snow framing on a covered deck here.",
+  "sections": [
+    {
+      "heading": "Wind pulls up, snow pushes down",
+      "paragraphs": [
+        "An enclosed room resists wind as a box. A covered deck with open sides lets gusts push on the underside of the roof and try to lift it. The answer is a continuous load path: hurricane ties or rafter clips at every rafter, a post-to-beam connector instead of toenails, and posts anchored to the footing with a standoff base. On an exposed hilltop lot, those parts are what keep the roof in place during a winter nor'easter.",
+        "Snow works the other way. The roof has to carry the design load plus any snow that slides off the upper house roof onto it. Ask the designer whether the covered deck sits under a taller eave, because that changes the rafter size."
+      ]
+    },
+    {
+      "heading": "Where the roof meets the house",
+      "paragraphs": [
+        "Most leaks on covered decks start at the house wall. If the new roof ties into the existing roof, the valleys need ice-and-water membrane and woven or open metal valleys. If it hangs on the wall as a shed roof, the siding comes off along the joint so a ledger can be bolted to the framing and flashed behind the house wrap. Caulk on the face of the siding is not flashing.",
+        "Check also how gutters will drain. A new roof sends water onto the deck stairs or next to the foundation unless the downspouts are planned."
+      ]
+    },
+    {
+      "heading": "A documented covered deck",
+      "paragraphs": [
+        "FBS has no published project in Leicester yet. The closest documented example is a [whole-house exterior job in Groton](/projects/groton-siding-windows-deck-and-front-porch) that included a new covered deck with white railings, built after the old deck and stairs came out. It shows the order that usually works: structure first, then roof, then rails and finish.",
+        "On an existing Leicester deck, ask whether the current footings will be reused. Many older decks sit on shallow piers that were fine for a floor but too small for a roof's point loads."
+      ]
+    },
+    {
+      "heading": "Ceiling, wiring and paperwork",
+      "paragraphs": [
+        "A finished ceiling hides the rafters and keeps nesting birds out; tongue-and-groove or vinyl soffit are the usual options. Run fan and light wiring before it closes, on its own outdoor-rated box. A covered deck needs a building permit, and the drawings should show the connectors as well as the lumber. The [deck roof service page](/services/deck-roofs) explains full and partial covers, and the [Leicester town overview](/service-areas/leicester) has the snow and housing details. FBS works under CSL CS-117744 and HIC 179686 and gives a free written estimate after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a roof over only part of my Leicester deck?",
+      "answer": "Yes. A partial cover over the grill or table area keeps sun on the rest. The posts for the covered part still need their own footings."
+    },
+    {
+      "question": "Metal or shingle roof for a covered deck?",
+      "answer": "Shingles usually match the house. Metal sheds snow quickly, but on a low pitch it can dump that snow onto stairs or walkways, so plan where it falls."
+    },
+    {
+      "question": "Will a deck roof make my house darker inside?",
+      "answer": "It can, for rooms that open onto the deck. Skylights in the deck roof or a higher pitch with a raised ceiling help keep daylight reaching the doors."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2)"
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Northbridge, MA framed for 780 CMR loads: 40 psf ground snow, 35 psf flat roof, 119 mph wind. Covered decks tied into the house.",
+  "answer": "A covered deck in Northbridge is designed around the town's 780 CMR figures: 40 psf ground snow, 35 psf on flat roofs and a 119 mph design wind. FBS Construction builds deck roofs in Northbridge with posts, beams and footings sized for those loads and a tie-in to the house that keeps water out.",
+  "sections": [
+    {
+      "heading": "Low slope, heavy snow",
+      "paragraphs": [
+        "Many deck roofs end up nearly flat because they hang off a wall under a second-floor window. The flat-roof snow figure of 35 psf applies there, and drifting against the taller wall can add to it. That load decides rafter depth and spacing, the beam size between posts and the hangers at the ledger. A low-slope roof also needs a membrane roofing, not shingles, since shingles leak on shallow pitches.",
+        "Where the house allows a steeper gable or hip, snow slides more readily and the framing can be lighter, but the valley where it meets the main roof needs ice and water membrane and careful flashing."
+      ]
+    },
+    {
+      "heading": "Wind pulls up, not just down",
+      "paragraphs": [
+        "An open deck roof catches wind underneath like a wing. With a 119 mph design wind, each post needs a connector that ties it to its footing and to the beam above, and the rafters need straps or hurricane ties at the beam and ledger. Simply toe-nailing rafters is not enough.",
+        "Footings carry both weight and uplift. They go below frost depth on undisturbed soil; Northbridge records 5 nights a year at or below zero, and shallow piers heave. Existing deck footings are often too small or too shallow for a roof and are replaced."
+      ]
+    },
+    {
+      "heading": "Covering an existing deck",
+      "paragraphs": [
+        "Before a roof is drawn over an older deck, check the ledger connection, joist condition and post sizes. Decks from the 1980s and 1990s were often built without ledger flashing and with posts notched at the top, both of which are weak under roof loads. Sometimes the right call is new posts and beams outside the deck frame that carry the roof on their own.",
+        "Our [Groton exterior project](/projects/groton-siding-windows-deck-and-front-porch) shows a new covered deck with white railings built as part of a whole-house re-side."
+      ]
+    },
+    {
+      "heading": "Ceiling, light and estimate",
+      "paragraphs": [
+        "Exposed rafters, a beadboard ceiling or vented vinyl soffit all work under a deck roof. Run wiring for a fan and lights before the ceiling goes on, with outdoor-rated fixtures. Skylights in the deck roof keep the room behind it from going dark.",
+        "Our [deck roof service](/services/deck-roofs) covers covered decks, partial covers, finished ceilings and new deck-and-roof builds. The free written estimate itemizes footings, posts, framing, roofing, flashing and ceiling, and FBS pulls the Northbridge building permit under CSL CS-117744. See the [Northbridge service area page](/service-areas/northbridge) for the town overview, or [book a visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What snow load does a Northbridge deck roof have to carry?",
+      "answer": "The town's ground snow load is 40 psf, and 35 psf applies to flat roofs, with drift added near taller walls. The engineer or designer sizes the framing from those figures."
+    },
+    {
+      "question": "Can my existing deck support a roof?",
+      "answer": "Sometimes, after the footings, posts, beams and ledger are checked. Often new posts and footings are added to carry the roof."
+    },
+    {
+      "question": "Shingles or membrane on a covered deck?",
+      "answer": "Shingles need enough pitch to shed water. Below that, a membrane roof is the right choice."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; NOAA 1991-2020"
+}

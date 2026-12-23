@@ -1,0 +1,49 @@
+{
+  "meta": "Sunrooms in Grafton, MA: three-season or four-season, glass sized for a 119 mph design wind, the stretch energy code and heating the room through winter.",
+  "answer": "A sunroom in Grafton is decided by one question first: will it be used in January? Grafton has been on the Massachusetts stretch energy code since July 2017, so a heated four-season room is built and inspected as conditioned space, while a three-season room stays outside the heated envelope with a door that closes it off from the house.",
+  "sections": [
+    {
+      "heading": "Three-season or four-season in Grafton",
+      "paragraphs": [
+        "A three-season room uses single-pane or basic insulated glass, an uninsulated or lightly insulated floor and no permanent heat. It is bright from April to October and too cold for long sitting in midwinter. A four-season room is framed and insulated like an addition: insulated floor and roof, low-e insulated glass, air sealing at every joint and a heat source. Under the stretch code, the amount of glass, its rated U-factor and the insulation in the roof and floor have to work together on paper before the permit is issued.",
+        "Ask early which one the plan assumes, because the foundation, roof framing and window package differ. Changing a three-season room into a four-season room later usually means replacing the glass and opening the floor and ceiling."
+      ]
+    },
+    {
+      "heading": "Glass walls and a 119 mph design wind",
+      "paragraphs": [
+        "780 CMR sets Grafton's design wind speed at 119 mph. A room that is mostly glass has little solid wall left to resist racking, so the framing between windows needs structural posts or engineered headers, shear panels where the plan allows, and hold-downs connecting the walls to the foundation. Large units should carry a design-pressure rating suited to that wind.",
+        "The roof gets the same attention. A solid shingled roof with a vaulted ceiling, insulated with spray foam or rigid board above the deck, stays quieter and warmer than a glass roof and sheds snow like the rest of the house."
+      ]
+    },
+    {
+      "heading": "Heat, power and the foundation",
+      "paragraphs": [
+        "About 17% of Grafton homes already heat with electricity, and a ductless heat pump is the usual way to heat and cool a four-season room without extending an old boiler loop. Check the panel and the National Grid service for room before choosing it. The room should sit on frost-depth footings or a full foundation, never on a deck frame that was not designed to carry walls and glass.",
+        "FBS documented a [sun room rebuild in Pepperell](/projects/pepperell-sun-room-siding-and-windows) where a tired deck-side room was opened up and rebuilt with new sliding doors, windows, house wrap and siding. It shows the same order of work that applies to a Grafton room: structure checked first, then the weather barrier, then glass and trim."
+      ]
+    },
+    {
+      "heading": "Getting it permitted",
+      "paragraphs": [
+        "A sunroom is an addition for permit purposes, with building, electrical and sometimes zoning review for setbacks. The [sunrooms service page](/services/sunrooms) explains the three-season, four-season and conversion options FBS builds, and the [Grafton service area page](/service-areas/grafton) covers the town's homes and climate.",
+        "FBS Construction is licensed under CSL CS-117744 and HIC 179686 and works from Whitinsville. After a visit to measure the site, the written estimate is free. [Request it](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a three-season room in Grafton be heated with a space heater in winter?",
+      "answer": "It will warm briefly, but the single glass and open floor lose heat as fast as it is added. A room meant for winter use should be built as a four-season room."
+    },
+    {
+      "question": "Can my existing Grafton deck become the floor of a sunroom?",
+      "answer": "Only if its footings and framing are checked and upgraded to carry walls, glass and a roof. Many decks need new footings before they can support a room."
+    },
+    {
+      "question": "Solid roof or glass roof for a Grafton sunroom?",
+      "answer": "A solid insulated roof handles snow, summer heat and glare more easily. Skylights in a solid roof bring in overhead light without the drawbacks of a fully glass ceiling."
+    }
+  ],
+  "sources": "Mass. DOER; 780 CMR; US Census ACS 2020-2024"
+}

@@ -10,6 +10,8 @@ import { WorkHero } from '@/components/work/WorkHero';
 import { JobCard } from '@/components/work/JobCard';
 import { PhotoGrid } from '@/components/work/PhotoGrid';
 import { FinalCta } from '@/components/home/FinalCta';
+import { LocalBody } from '@/components/local/LocalBody';
+import { getWrittenProject } from '@/lib/local-written';
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -22,9 +24,10 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const job = getJobBySlug(slug);
   if (!job) return {};
   const title = job.title.includes(job.place) ? job.title : `${job.title} in ${job.place}`;
+  const written = getWrittenProject(job.slug);
   return {
     title: { absolute: `${title} | ${site.name}` },
-    description: job.summary,
+    description: written?.meta ?? job.summary,
     alternates: { canonical: `/projects/${job.slug}` },
     openGraph: {
       type: 'article',
@@ -43,6 +46,7 @@ export default async function JobPage({ params }: Params) {
   if (!job) notFound();
 
   const service = getService(job.service);
+  const written = getWrittenProject(job.slug);
   const url = `${site.url}/projects/${job.slug}`;
   const pool = jobs.filter((j) => j.slug !== job.slug);
   const others = [...pool.filter((j) => j.recent && j.pairs.length), ...pool].filter(
@@ -57,7 +61,7 @@ export default async function JobPage({ params }: Params) {
         '@id': `${url}#webpage`,
         url,
         name: job.title,
-        description: job.summary,
+        description: written?.meta ?? job.summary,
         inLanguage: 'en-US',
         about: { '@id': `${site.url}/#business` },
         primaryImageOfPage: { '@type': 'ImageObject', url: `${site.url}${job.cover.src}` },
@@ -80,6 +84,7 @@ export default async function JobPage({ params }: Params) {
   };
 
   return (
+    <>
     <main id="main">
       <WorkHero
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Our Work', href: '/projects' }, { label: job.place }]}
@@ -157,6 +162,8 @@ export default async function JobPage({ params }: Params) {
         </div>
       </section>
 
+      {written && <LocalBody doc={written} faqTitle="Questions about a job like this" />}
+
       {job.video && (
         <section className={`${job.pairs.length ? 'bg-white' : 'bg-paper'} py-20 sm:py-28`}>
           <div className="container-x">
@@ -194,6 +201,9 @@ export default async function JobPage({ params }: Params) {
         </section>
       )}
 
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+    </main>
+    <aside aria-label="More jobs">
       <section className="bg-paper py-20 sm:py-28">
         <div className="container-x">
           <div className="flex flex-wrap items-end justify-between gap-4">
@@ -211,7 +221,7 @@ export default async function JobPage({ params }: Params) {
       </section>
 
       <FinalCta />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    </main>
+    </aside>
+    </>
   );
 }

@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Worcester, MA: fieldstone cellars, coal and oil rooms, 48 inches of yearly rain, low ceilings and shared basements in multifamilies.",
+  "answer": "Most Worcester basements were dug as working cellars, not living space. With 41% of the city's homes built before 1940, many still have fieldstone or brick walls, a low ceiling under the main beam, and a corner that once held coal; the Census still counts 59 Worcester homes heated by coal and 11,115 by oil. Finishing one starts with water, height and what the heating plant needs.",
+  "sections": [
+    {
+      "heading": "Old cellars and their water",
+      "paragraphs": [
+        "NOAA normals put Worcester at about 48 inches of precipitation a year, and a fieldstone foundation takes that water in through every mortar joint. Signs to look for are white mineral crust on the stone, a line of stain along the base of the wall, rusted lally column bases and a musty smell after heavy rain. Hilly lots make it worse when the uphill side of the house collects runoff.",
+        "Start outside: gutters and downspouts carried well away, grade sloped from the foundation, and window wells covered. Inside, repoint loose mortar, then add an interior perimeter drain to a sump if water still enters. Stone walls should be insulated with closed-cell spray foam or rigid foam held off the stone, so the finished wall never touches wet masonry."
+      ]
+    },
+    {
+      "heading": "Coal rooms, oil tanks and boilers",
+      "paragraphs": [
+        "Old coal bins and chutes are often still framed into one corner, and their removal frees useful space. Oil tanks are common in Worcester cellars, alongside gas boilers in the much larger group of 40,718 homes on utility gas. Whatever the fuel, the heating appliance needs combustion air, service clearance and an enclosure that meets fire separation rules.",
+        "Asbestos wrap on old steam or hot-water pipes and on boiler jackets is frequent in these basements. It must be tested and, if present, removed by a licensed abatement contractor before demolition or framing starts. Ask the estimate whether testing is included."
+      ]
+    },
+    {
+      "heading": "Ceiling height and egress",
+      "paragraphs": [
+        "Many pre-war cellars are too low for a habitable room once a ceiling is installed below the beam and ducts. Options are a recreation or storage room that does not count as habitable, rerouting ducts and pipes into joist bays, or lowering the floor, which is a structural job involving underpinning and should be engineered.",
+        "Any sleeping room needs an emergency escape opening with a window well or an exterior door. In a stone foundation, cutting a new egress opening needs a header and careful work around the stone."
+      ]
+    },
+    {
+      "heading": "Shared basements in multifamily houses",
+      "paragraphs": [
+        "In a two- or three-family, the basement usually holds every unit's meter, boiler or water heater and the laundry. Finishing part of it for one owner-occupied unit has to leave the others access to their equipment and keep fire separation between the finished space and the mechanical area. Converting a basement to a separate dwelling unit is a zoning and building question that goes beyond finishing; check with the city first.",
+        "The [basement finishing service](/services/basement-finishing) describes the room types FBS builds. The [Worcester service area page](/service-areas/worcester) covers housing and codes across the city. FBS Construction is licensed under CSL CS-117744 and HIC 179686, and the written estimate after a visit is free. [Ask for a visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a fieldstone basement in Worcester be finished?",
+      "answer": "Often, once water is controlled and the walls are insulated with foam kept off the stone. A damp stone wall should never be covered with plain studs and drywall."
+    },
+    {
+      "question": "What if my Worcester cellar ceiling is too low?",
+      "answer": "Moving ducts into the joist bays can gain some height. Lowering the floor is possible but structural, with underpinning designed by an engineer."
+    },
+    {
+      "question": "Is there asbestos in my old Worcester basement?",
+      "answer": "White or gray wrap on pipes and boilers from the mid-1900s often contains it. Have it tested before any demolition."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25040); NOAA 1991-2020"
+}

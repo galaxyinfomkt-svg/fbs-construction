@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Douglas, MA: second stories, bump-outs and in-law suites on detached houses, built to the stretch energy code and its air-leakage test.",
+  "answer": "Most Douglas houses are detached and owner-occupied, so an addition here is usually a family adding a bedroom suite, a bigger kitchen or a floor over the garage instead of moving. The town has followed the Massachusetts stretch energy code since July 2017, which means a heated addition is designed, insulated and tested to a stricter standard than a plain building permit implies.",
+  "sections": [
+    {
+      "heading": "Who adds on in Douglas",
+      "paragraphs": [
+        "Of the 3,497 homes the Census counts in Douglas, 2,888 are detached single-family houses, and 84% are lived in by their owners. That profile matters for an addition. Owners plan to stay, the lot is theirs to build on, and there is no landlord or condo board to approve the design. The common requests are a primary suite at the back, an in-law apartment with its own entrance, a bump-out that gives a cramped kitchen a few more feet, and a second story over an attached garage.",
+        "The first site visit should settle three things before anyone draws: where the septic system and its reserve area sit, how far the house is from each property line, and whether the existing foundation can carry a second floor or needs to be left alone in favor of building out."
+      ]
+    },
+    {
+      "heading": "What the stretch code changes",
+      "paragraphs": [
+        "Douglas adopted the stretch energy code on July 1, 2017. For an addition, that pushes the design toward continuous insulation on the walls, careful air sealing at every joint between old and new framing, and in many cases a blower-door test once the shell is closed. The estimate should name the wall assembly, the roof insulation, the window performance and who runs the test, because those choices are hard to change after drywall.",
+        "Heat is the other early question. With no piped gas in town, a new suite is rarely tied into an oil boiler sized for the original house. A ductless heat pump is the usual answer, so the electrical panel and service size get checked during design, not after framing."
+      ]
+    },
+    {
+      "heading": "Tying new framing to an older shell",
+      "paragraphs": [
+        "Where the addition meets the house is where most problems start. Floor heights rarely line up on the first try, rooflines need flashing that works with snow sitting against a valley, and the old exterior wall may hide rot that only shows once the siding comes off. Ask how the joint between the two roofs will be flashed, what happens if the old sill is soft, and how siding and trim will be matched so the new section reads as part of the house.",
+        "For a sense of the sequence, FBS documented a [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), from winter framing to finished bedrooms, closet and laundry. The process in Douglas is the same; the code details follow the local stretch code. Structural work is supervised under Massachusetts Construction Supervisor License CS-117744."
+      ]
+    },
+    {
+      "heading": "Starting the project",
+      "paragraphs": [
+        "FBS is based in Whitinsville, about 15 min from Douglas, and gives a free written estimate after walking the site. More on scope and options is on the [home additions service page](/services/home-additions), and the wider picture of local housing is on the [Douglas service area page](/service-areas/douglas). When you are ready, [request a visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will a bedroom addition in Douglas affect my septic permit?",
+      "answer": "It can. Septic capacity is tied to the number of bedrooms, so the board of health may need to review the system before a building permit is issued. Find the design plan for your system early."
+    },
+    {
+      "question": "Is building up cheaper to plan than building out on a Douglas lot?",
+      "answer": "It depends on the foundation and the roof framing. Building up saves yard and septic area but needs an engineer to confirm the existing walls and footings. Building out needs setbacks and a new foundation."
+    },
+    {
+      "question": "Does a heated addition need its own heating system?",
+      "answer": "Often, yes. An oil boiler sized for the original house may not have spare capacity, so a ductless heat pump on its own circuit is a common choice for a new suite."
+    }
+  ],
+  "sources": "ACS 2020-2024; DOER energy code list; FBS project file"
+}

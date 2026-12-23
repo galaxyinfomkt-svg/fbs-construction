@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Leicester, MA: low-slope roof snow, drift at the tie-in, second stories on 1960s ranches and the stretch code path.",
+  "answer": "A home addition in Leicester is engineered around a roof snow figure of 35 psf for low-slope planes, set by 780 CMR from the town's 50 psf ground load. Getting that number, the drift where the new roof meets the old wall and the existing foundation right is most of what separates a sound Leicester addition from a sagging one.",
+  "sections": [
+    {
+      "heading": "Why adding on usually beats moving here",
+      "paragraphs": [
+        "The Census puts the median Leicester home value at $413,100, and 3,632 of the town's homes are detached houses on their own lots. That combination is why so many owners here ask about a second floor or a rear wing before they ask a realtor: there is usually yard to build on, and the house already sits where the family wants to be.",
+        "The first questions on a Leicester lot are setbacks, the septic system and where the well sits. If the house is on a private septic system, the bedroom count tied to that design can limit what an addition is allowed to contain. Settle that with the Board of Health before paying for drawings."
+      ]
+    },
+    {
+      "heading": "Snow, drift and the low roof",
+      "paragraphs": [
+        "A shed-roof bump-out or a flat roof over a family room collects snow that a steep main roof sheds. Where the new low roof sits under a taller existing wall, wind piles drift against that wall, and the framing has to carry far more than the plain roof figure. The structural drawings should show the drift calculation, the rafter or joist size, and how the load comes down through headers, posts and footings.",
+        "Ice is the other half. A low pitch against a cold wall is where ice dams form, so ask for ice-and-water membrane well up the slope, a vented or fully insulated roof assembly, and step and counter flashing where the roof meets existing siding."
+      ]
+    },
+    {
+      "heading": "Going up on a ranch or cape",
+      "paragraphs": [
+        "A second story over a single-floor house depends on what is underneath. The existing foundation and footings have to be checked for the added weight, ceiling joists that were never meant to be a floor get sistered or replaced, and the stair needs room on the first floor. The FBS project [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage) shows that sequence from winter framing to finished bedrooms and laundry.",
+        "Leicester follows the stretch energy code, so the addition's walls, roof and windows go through an energy compliance path, often with a blower-door test at the end. Plan the insulation and air barrier with the framing, not after it."
+      ]
+    },
+    {
+      "heading": "What to have in hand before an estimate",
+      "paragraphs": [
+        "A plot plan or survey, the septic design if there is one, and a rough idea of which rooms the addition must hold. A written estimate should separate foundation, framing, roofing, windows, siding, insulation, mechanical extensions and interior finishes, and say who pulls the building permit. The [home additions service page](/services/home-additions) describes the addition types FBS builds, and the [Leicester town overview](/service-areas/leicester) covers the housing and climate picture. FBS has held CSL CS-117744 and HIC 179686 since starting in 2010; the estimate is free and written after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a Leicester addition need its own heating system?",
+      "answer": "Not always. With most of the town on oil, extending the existing boiler loop is one option if it has capacity. A ductless heat pump for the new space is the other, and it avoids rerouting piping through finished rooms."
+    },
+    {
+      "question": "Can my septic system limit the size of an addition?",
+      "answer": "It can. If the addition adds bedrooms, the Board of Health compares the new count with the septic design. Ask for that review early, because it can change the floor plan."
+    },
+    {
+      "question": "Is a bump-out simpler than a full addition?",
+      "answer": "It is smaller, but it still needs footings below frost, a roof tied into the house and a permit. The savings come from less foundation and roof, not fewer steps."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); US Census ACS 2020-2024; Mass. DOER"
+}

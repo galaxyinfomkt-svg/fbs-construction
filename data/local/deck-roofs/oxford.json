@@ -1,0 +1,47 @@
+{
+  "meta": "Deck roofs in Oxford, MA: covered decks framed for a 35 psf flat-roof snow load and 119 mph design wind. FBS Construction, free written estimate.",
+  "answer": "A roof over an Oxford deck has to be framed for the town's code snow load of 35 psf on a flat or low-slope roof and a design wind speed of 119 mph. FBS Construction adds roofs to new and existing decks in Oxford so the space stays dry and shaded, with a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Snow numbers that size the rafters",
+      "paragraphs": [
+        "Massachusetts building code, 780 CMR, assigns Oxford a ground snow load of 50 psf and a flat-roof snow load of 35 psf. A deck roof is usually low-pitched, which is exactly the shape that holds snow longest, and it sits next to the house where snow can slide off the main roof and pile onto it. The rafter size, spacing and the beam that carries them come from those numbers, not from what looks sturdy.",
+        "That load does not stop at the beam. It travels down the posts to footings, and most existing deck footings were sized only for the deck itself. Expect new or enlarged footings under each roof post, set below frost depth and inspected before concrete is poured."
+      ]
+    },
+    {
+      "heading": "Wind lifts roofs, too",
+      "paragraphs": [
+        "At a design wind speed of 119 mph, an open-sided roof acts a little like a wing. Wind gets underneath and tries to lift it, so the connections matter as much as the lumber. Hurricane ties or engineered connectors at every rafter, post bases bolted to the footings and post caps tying the beam down keep the structure in place when a storm comes through. Ask the estimate to name the connectors, not just say the roof will be attached."
+      ]
+    },
+    {
+      "heading": "Tying into the house",
+      "paragraphs": [
+        "The roof has to meet the house wall or roof without trapping water. On a one-story house the new roof can often tie into the existing eave. On a two-story house it usually attaches to the wall with a ledger and flashing, and the siding has to come off at that line so the flashing can be lapped under the house wrap. Pitch, gutter placement and where the downspout drains should all be decided before framing starts.",
+        "The [covered deck in Groton](/projects/groton-siding-windows-deck-and-front-porch) is an example: the old deck was torn out and replaced with a new deck under its own roof, with white railings and a rebuilt front portico on the same house. The [deck roofs service](/services/deck-roofs) describes roof styles and ceiling finishes."
+      ]
+    },
+    {
+      "heading": "Finishes under the roof",
+      "paragraphs": [
+        "A beadboard or tongue-and-groove ceiling hides the framing and gives a place for a fan and lights. Skylights bring light back to rooms the roof will shade. Matching the shingles to the house keeps the roof from looking added on. More on Oxford's housing and climate is on the [Oxford service area page](/service-areas/oxford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Oxford deck support a roof as it is?",
+      "answer": "Rarely without changes. The posts and footings usually need upgrading to carry snow load, and an inspector will check them before the roof is approved."
+    },
+    {
+      "question": "What pitch should a deck roof have in Oxford?",
+      "answer": "Enough to shed water and snow with the roofing chosen. Very low slopes need membrane roofing instead of shingles, so the pitch and material are decided together."
+    },
+    {
+      "question": "Does a deck roof need a permit in Oxford?",
+      "answer": "Yes. A roof is a structural addition, so it needs a building permit, framing plans and inspections."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

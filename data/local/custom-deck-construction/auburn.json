@@ -1,0 +1,49 @@
+{
+  "meta": "Custom deck construction in Auburn, MA: composite or wood, footings below frost, flashed ledgers and stairs for sloped lots near Pakachoag Hill.",
+  "answer": "Most Auburn decks are attached to detached single-family houses, and there are 5,149 of those in town, some on hilly ground like the slopes of Pakachoag Hill. A new Auburn deck needs footings below frost, a ledger that is bolted and flashed, and stairs planned for the grade before decking is chosen.",
+  "sections": [
+    {
+      "heading": "Footings and grade",
+      "paragraphs": [
+        "At about 610 ft of elevation, Auburn's winters push frost deep into the soil. Deck footings must reach below the frost line or the posts will heave and the deck will rack. Precast pier blocks sitting on the surface are not acceptable for a deck attached to a house.",
+        "On a sloped lot, the low side of the deck may sit high off the ground. Taller posts need bracing, and the space underneath may need skirting or lattice. Stairs on a slope are often the hardest part: a long run may need a landing, and every riser has to be the same height."
+      ]
+    },
+    {
+      "heading": "The ledger is where decks fail",
+      "paragraphs": [
+        "When a deck attaches to the house, the ledger board carries half the load. It must be bolted or lagged through the band joist, not nailed, and flashing must keep water from getting behind it. The siding should be removed where the ledger goes so it bears directly on the house frame.",
+        "Where the house frame can't take a ledger, as with some brick veneer or cantilevered floors, a freestanding deck on its own beam and posts is the alternative."
+      ]
+    },
+    {
+      "heading": "Composite or wood",
+      "paragraphs": [
+        "Pressure-treated pine is the standard for framing and the least expensive surface. It needs sealing and will check and gray. Cedar looks warm but needs regular stain. Composite and PVC boards do not rot or splinter and only need washing, though they get hot in direct sun and cost more up front. Hidden fasteners give a clean surface on composite.",
+        "FBS documented a [deck replacement in North Andover](/projects/north-andover-deck-renovation), where a weathered stained deck came out and was rebuilt with composite decking, white rails with black balusters and wide steps. No Auburn deck is published yet; that job is the closest reference."
+      ]
+    },
+    {
+      "heading": "Railings, permits and the estimate",
+      "paragraphs": [
+        "A deck high enough off the ground needs a guardrail, with baluster spacing and height set by code, and stairs need a graspable handrail. Posts must be attached to resist pushing outward, usually with through-bolts and blocking. A building permit is required for most decks, and the inspector will look at footings before they are filled.",
+        "FBS builds decks under CSL CS-117744 and HIC 179686. The [custom deck construction service](/services/custom-deck-construction) covers materials and layouts. The [Auburn service area page](/service-areas/auburn) has more on the town. If you may want a roof later, see [deck roofs in Auburn](/service-areas/auburn/deck-roofs) before the footings are sized. [Request a free written estimate](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need a permit to build a deck in Auburn?",
+      "answer": "For most attached decks, yes. The building department reviews the plan and inspects footing holes before concrete is poured."
+    },
+    {
+      "question": "Can a new deck in Auburn be built to support a roof later?",
+      "answer": "Yes, if footings and beams are sized for a future roof from the start. It costs little extra at build time and avoids rebuilding later."
+    },
+    {
+      "question": "How long does composite decking last compared to wood?",
+      "answer": "Composite does not rot and needs little upkeep, while pressure-treated wood needs regular sealing and eventually shows checking and splinters. Both depend on the framing beneath staying sound."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; USGS"
+}

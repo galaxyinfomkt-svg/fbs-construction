@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Uxbridge, MA: covered decks framed for 40 psf ground snow and a 120 mph design wind, with uplift ties and a flashed tie-in.",
+  "answer": "A roof over a deck in Uxbridge has to handle two code loads: 40 psf of ground snow pressing down and a 120 mph design wind trying to lift it off. Open-sided roofs catch wind from below, so the connections from rafter to beam to post to footing matter as much as the rafter size.",
+  "sections": [
+    {
+      "heading": "Why an open roof is different",
+      "paragraphs": [
+        "A roof on a closed room is pushed on by wind. A roof on open posts is pushed and lifted, because wind gets underneath it like a kite. That is why a covered deck needs a continuous load path: hurricane ties or straps at each rafter, post caps that bolt the beam to the post, and post bases that anchor into concrete. Toenails will not hold under uplift.",
+        "Ask the designer to show the connector at each joint on the drawings. In a town assigned 120 mph in the state wind table, that sheet is as important as the framing plan."
+      ]
+    },
+    {
+      "heading": "Snow, and where it lands",
+      "paragraphs": [
+        "The 40 psf ground value is converted to a roof load that depends on pitch and exposure, and it gets heavier where the deck roof sits below a taller house roof. Snow sliding off the main roof drops onto the lower one, and wind drifts pile up against the house wall. Rafters near the wall may need closer spacing or a deeper size to handle that extra weight.",
+        "The posts carry all of it to the ground. Each one needs a footing below frost, sized for the load, and an existing deck's footings are rarely big enough. Plan on new or enlarged footings under the roof posts even if the deck boards stay."
+      ]
+    },
+    {
+      "heading": "Attaching to the house",
+      "paragraphs": [
+        "A deck roof either ties into the existing roof as an extension of the eave, or hangs from a ledger on the house wall below the eave. Tying into the roof looks more natural on a cape or colonial but means opening shingles and matching pitch. A wall ledger is simpler on a two-story house but needs proper flashing above it and lag screws or through-bolts into the rim or studs, not into sheathing alone.",
+        "On an older Uxbridge house with a plank wall and no modern rim, check what is behind the siding before deciding where the ledger goes."
+      ]
+    },
+    {
+      "heading": "A covered deck we documented",
+      "paragraphs": [
+        "In Groton, an old deck was torn out and replaced by a new covered deck with white railings as part of a whole-house exterior job: [Groton re-side, windows and covered deck](/projects/groton-siding-windows-deck-and-front-porch). The [deck roofs service page](/services/deck-roofs) shows the finished ceiling, lighting and partial-cover options, and the [Uxbridge page](/service-areas/uxbridge) has more about local homes and weather. A deck roof is permitted structural work. FBS holds CSL CS-117744 and HIC 179686 and gives a free written estimate after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a roof over half of my Uxbridge deck?",
+      "answer": "Yes. A partial cover needs its own posts and beam at the edge of the roofed area, and footings under those posts."
+    },
+    {
+      "question": "Should the deck roof match my house shingles?",
+      "answer": "On a pitched roof, matching shingles makes it look original. Very low pitches need a membrane instead, which is hidden from the ground."
+    },
+    {
+      "question": "Can a ceiling fan go under a covered deck?",
+      "answer": "Yes, if it is rated for damp locations and mounted to a braced box. Running the wire is easiest before the ceiling boards go up."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

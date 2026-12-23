@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Northbridge, MA: oil and propane equipment, sump and drainage, insulation under the stretch code and below-grade finishes.",
+  "answer": "In Northbridge, 3,260 occupied homes heat with oil and another 278 with bottled gas, so most basements here hold a tank, a boiler or both. FBS Construction finishes Northbridge basements by laying out the mechanical space first, controlling water, then framing and insulating the living area around it.",
+  "sections": [
+    {
+      "heading": "Lay out the mechanical room first",
+      "paragraphs": [
+        "Boilers, oil tanks, water heaters and the electrical panel each need working clearance and a way in for service. Sketch that space first and give it an opening big enough to wheel out the bulkiest unit in it. Oil and propane burners also need combustion air; closing them into a small room without it starves the flame and can push exhaust back into the house.",
+        "An oil or propane tank with rusty legs or damp seams should be swapped while the floor is still open. Some households drop combustion heat entirely and go electric, gaining room downstairs but adding load at the panel. That choice should be made before ceilings are planned."
+      ]
+    },
+    {
+      "heading": "Drainage near the river and canal",
+      "paragraphs": [
+        "The town sits at about 309 feet, with the Blackstone River and the canal running through its low ground, and the yearly precipitation normal is 49 inches. Houses on the lower streets can see more groundwater pressure in spring than those on the hills. An interior perimeter drain to a sump with a battery backup is the usual answer when water comes through the floor joint.",
+        "Outside work comes first and is simpler: clean gutters, downspout extensions and grading that slopes away from the foundation fix a surprising share of wet basements."
+      ]
+    },
+    {
+      "heading": "Insulating below grade",
+      "paragraphs": [
+        "Northbridge has used the stretch energy code since 2017, and finished basement walls count as part of the thermal envelope. Foil-faced or plain XPS panels go straight onto the foundation with taped joints, so warm room air never touches cold masonry. Framing then sits inward of that layer to hold outlets and drywall. Kraft-faced batts pressed onto concrete are a mold problem waiting to happen.",
+        "Rim joists are the leakiest part of most basements. Spray foam or cut-and-sealed foam board at the rim makes a noticeable difference to drafts on the first floor too."
+      ]
+    },
+    {
+      "heading": "Finishes and the estimate",
+      "paragraphs": [
+        "Pick a floor that shrugs off humidity, such as porcelain or rigid-core vinyl laid over a raised subfloor panel. Hang paperless drywall and leave a gap above the slab. Bedrooms need code-compliant egress and smoke and carbon monoxide alarms.",
+        "The [basement finishing service](/services/basement-finishing) page walks through family rooms, offices, gyms and guest suites, including a bath when a drain is reachable. The written estimate is free after a site visit. For more on Northbridge, see the [Northbridge service area page](/service-areas/northbridge), or [reach us](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Northbridge basement with an oil tank be finished?",
+      "answer": "Yes. The heating equipment gets its own enclosed corner with service room and fresh combustion air, and the finished rooms wrap around it."
+    },
+    {
+      "question": "My basement only gets wet in spring. Can it still be finished?",
+      "answer": "Often, once gutters, grading and if needed an interior drain and sump deal with the spring water. Watch it through one wet season first."
+    },
+    {
+      "question": "What insulation goes on basement walls under the stretch code?",
+      "answer": "Most projects glue foam panels to the foundation and frame inside them. The town inspects that layer before the walls close."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); USGS; NOAA 1991-2020; Mass. DOER"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Shrewsbury, MA: working around oil tanks and boilers, drying older foundations, egress for bedrooms and below-grade floors.",
+  "answer": "Finishing a basement in Shrewsbury means planning around what already lives down there. Census estimates count 3,425 Shrewsbury homes heating with fuel oil, which usually puts a tank and boiler in the basement, and 31% of the town's houses were built before 1960, before modern foundation damp-proofing was routine.",
+  "sections": [
+    {
+      "heading": "Start with the tank and the boiler",
+      "paragraphs": [
+        "An oil tank is the largest fixed object in many local basements, so decide early whether it stays, moves or goes. If it stays, the finished walls have to leave service clearance around the tank and burner, keep the fill and vent pipes reachable, and give the mechanical room a door wide enough to swap equipment later. Some owners use the project as the moment to move to a heat pump and remove the tank, which frees the most floor; that is its own decision, with separate permits and removal rules.",
+        "Combustion air is easy to forget. A boiler closed into a small room can starve for air, so that room needs louvered doors or ducted air sized for the appliance."
+      ]
+    },
+    {
+      "heading": "Water before walls",
+      "paragraphs": [
+        "Older foundations, fieldstone in the oldest houses and block or early poured concrete in mid-century ones, let moisture through. Look for white mineral deposits on the walls, a tide line, rust at the feet of the tank or water heater, and damp patches after a heavy rain. Fix the outside first: clean gutters, downspout extensions and soil that slopes away from the house. If water still gets in, an interior perimeter drain with a sump is the next step.",
+        "Insulation goes on only after the water question is settled. Rigid foam bonded to the concrete, with the stud wall built inside it, keeps cold masonry away from wood and drywall. Fiberglass batts pressed against a damp wall are the classic mistake that ends in mold behind new paint."
+      ]
+    },
+    {
+      "heading": "Bedrooms, headroom and floors",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape opening, usually an egress window with a well, plus smoke and carbon monoxide alarms. Headroom is the other limit: ducts, girders and the main drain hang low, and boxing them neatly is part of the design. Measure the clear height under the main beam before committing to a layout.",
+        "Choose flooring that tolerates a slab, such as luxury vinyl plank, porcelain tile or carpet over a dimpled underlayment. Solid hardwood does not belong below grade."
+      ]
+    },
+    {
+      "heading": "Getting the project moving",
+      "paragraphs": [
+        "FBS Construction finishes basements under CSL CS-117744 and HIC 179686, working from Whitinsville about 20 minutes from town. The [basement finishing service page](/services/basement-finishing) lists the room types, from family room to guest suite, and the [Shrewsbury service area page](/service-areas/shrewsbury) describes the local housing stock. The written estimate is free after we have walked the basement; [contact us](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a Shrewsbury basement that still has an oil tank?",
+      "answer": "Yes, as long as the tank keeps its required clearances, the fill and vent lines stay accessible, and the mechanical area is separated properly. Removing or replacing the tank is a separate permitted job."
+    },
+    {
+      "question": "How do I know whether my Shrewsbury basement is dry enough to finish?",
+      "answer": "Tape a square of plastic sheeting to the slab and to a wall and leave it for a couple of days. Moisture under it means vapor is coming through. Check again after a heavy storm."
+    },
+    {
+      "question": "Does a basement bedroom need its own way out?",
+      "answer": "Yes. Any sleeping room needs an emergency escape and rescue opening that meets size and sill-height limits, or a door directly outside."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25040)"
+}

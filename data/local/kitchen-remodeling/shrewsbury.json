@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Shrewsbury, MA: gas, propane or induction, hood ducts that vent outside, scope against home value and cabinet sequencing.",
+  "answer": "A kitchen remodel in Shrewsbury begins with two choices: the fuel for the range and how deep the scope goes. Census estimates count 7,147 Shrewsbury homes heating with utility gas, so many kitchens can add or move a gas line with little trouble, while the 385 houses on bottled gas and the all-electric homes usually weigh propane against induction.",
+  "sections": [
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "If the meter is already on the house and the heating system runs on Eversource gas, relocating the range supply is ordinary work for a licensed gas fitter. A propane house is different: the tank size, regulator and delivery contract all have to support another appliance, and some owners decide it is not worth adding. Induction needs no fuel line at all, only a dedicated circuit sized for the cooktop and spare capacity in the panel.",
+        "Whatever you pick, settle it before the cabinets are ordered. The range position fixes the hood duct route, and the duct route sometimes decides whether a wall cabinet or a window stays where it is."
+      ]
+    },
+    {
+      "heading": "Hood ducts and makeup air",
+      "paragraphs": [
+        "Ventilation is the part of a kitchen most often done badly. A hood that recirculates into a cabinet or dumps into the attic does little for grease and moisture. The duct should reach the outdoors by the shortest path with as few elbows as possible, in rigid metal sized to the hood outlet. Larger hoods can trigger a makeup air requirement, which matters most in tighter houses. The estimate should name the hood model, duct size and where it exits the house."
+      ]
+    },
+    {
+      "heading": "Matching the scope to the house",
+      "paragraphs": [
+        "The median value of an owner-occupied Shrewsbury home is $592,300 in the latest Census estimate. Treat that as a reality check, not a budget. It helps an owner judge whether a full gut and new layout fits this particular house, or whether new cabinets, counters and lighting in the existing footprint delivers most of what the family wants.",
+        "Split the kitchen into layers on paper. The first layer is cabinets, counters, backsplash and fixtures. The second is moved plumbing, new circuits and lighting. The third is the walls themselves: opening to the dining room, a new window, a beam. Each layer should carry its own line in the estimate, so you can see what an island or a relocated sink actually adds."
+      ]
+    },
+    {
+      "heading": "Ordering and sequence",
+      "paragraphs": [
+        "Cabinet lead time shapes the schedule more than any trade on site. Measure, lock the layout and place the cabinet order before demolition, so the room does not sit empty while boxes are built. Counters are templated only after base cabinets are set and level, and the sink, cooktop and faucet should be on hand when the fabricator measures.",
+        "Lighting is easy to overlook until the ceiling is closed. Plan recessed or surface fixtures over the work zones, under-cabinet lights wired to a switch, and receptacles along the counter spaced to code before drywall goes up.",
+        "FBS Construction is a licensed Massachusetts contractor (CSL CS-117744, HIC 179686) based in Whitinsville. Layout options are on the [kitchen remodeling service page](/services/kitchen-remodeling), and town data is on the [Shrewsbury service area page](/service-areas/shrewsbury). The written estimate is free once we have seen the room; [schedule a visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Shrewsbury house already has gas heat. Can the new kitchen have a gas range?",
+      "answer": "Usually. A licensed gas fitter extends a branch from the existing piping under a gas permit, after confirming the meter and pipe sizes can carry the extra appliance."
+    },
+    {
+      "question": "Is an induction cooktop practical in a Shrewsbury kitchen?",
+      "answer": "It suits homes without gas service and owners who want a cooler cooktop that is easy to wipe down. Check panel capacity first, because a full-size cooktop needs its own heavy circuit."
+    },
+    {
+      "question": "When do I have to choose the countertop material?",
+      "answer": "Before demolition. Stone, quartz and laminate need different support, edge details and sink mounting, and the cabinet order depends on that choice."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25040, B25077)"
+}

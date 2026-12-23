@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Mendon, MA: planning around the oil tank and boiler, about 50 inches of yearly precipitation, egress and below-grade floors.",
+  "answer": "In Mendon, 1,560 of the 2,118 occupied homes heat with oil, and in a typical house the boiler and tank sit in the basement that the owners want to finish. Planning around that equipment, and around water from roughly 50 inches of yearly precipitation, has to happen before any wall goes up.",
+  "sections": [
+    {
+      "heading": "The mechanical corner comes first",
+      "paragraphs": [
+        "An oil boiler needs combustion air, service clearance on its working sides and a clear path for the technician. The tank needs room to be inspected and, eventually, carried out and replaced, plus its fill and vent pipes on the outside wall. The water heater, well tank and electrical panel usually share the same corner.",
+        "The practical answer is a framed mechanical room with a door wide enough to move a tank through, a louvered or ducted air supply for the burner, and finished walls kept away from the flue. Some owners use the project as the moment to replace an aging tank or move it to a better spot. Ask your oil supplier to inspect the tank before you build around it."
+      ]
+    },
+    {
+      "heading": "Proving the space is dry",
+      "paragraphs": [
+        "NOAA's averages put Mendon at about 50 inches of precipitation a year, so the first checks are outside. Gutters should discharge well away from the foundation, and the soil should slope down from the walls. Inside, white mineral deposits on the concrete, rust on the bottom of the steel columns or a damp line on the floor all show where water has been.",
+        "A simple test is to tape a square of plastic to the wall and the slab for a couple of days and look for condensation under it. If water comes in, it gets solved first, with an interior drain and sump or exterior work, before framing. Insulation goes on as rigid foam directly against the concrete, never fiberglass trapped behind plastic sheeting."
+      ]
+    },
+    {
+      "heading": "Bedrooms, ceilings and the code",
+      "paragraphs": [
+        "A finished basement room used for sleeping needs an emergency escape window or door, which on most houses means cutting the foundation for a larger window with a well outside it. Ceiling height under ducts and the main beam is measured at the first visit, since it decides where rooms can go and where soffits are needed."
+      ]
+    },
+    {
+      "heading": "Floors, heat and finishes",
+      "paragraphs": [
+        "Over a concrete slab, a dimpled or insulated subfloor panel under luxury vinyl plank or engineered flooring keeps the surface warmer and lets the slab breathe. Heat can come from a new zone off the existing boiler or a ductless unit. Because the town is on the stretch energy code, the wall insulation is part of the permit review.",
+        "The [basement finishing service page](/services/basement-finishing) covers our general process, and the [Mendon page](/service-areas/mendon) covers the town. FBS Construction is licensed under CSL CS-117744 and HIC 179686, and the written estimate after a site visit is free."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I have to move my oil tank to finish my Mendon basement?",
+      "answer": "No, but it needs its own enclosed space with access for service and replacement. Many owners have the tank inspected, and some replace or relocate it while the basement is open."
+    },
+    {
+      "question": "How can I tell whether my basement is dry enough to finish?",
+      "answer": "Check the gutters and grading first, look for mineral deposits and rust at the base of columns, and run a plastic-sheet test on the wall and floor. Any active water is fixed before framing."
+    },
+    {
+      "question": "Can a basement room in Mendon be listed as a bedroom?",
+      "answer": "Only if it has a code-compliant escape opening and meets the height and other rules for sleeping rooms, and septic capacity may also come into it."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); NOAA 1991-2020"
+}

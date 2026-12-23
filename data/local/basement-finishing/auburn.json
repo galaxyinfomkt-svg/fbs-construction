@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Auburn, MA: water control with 49 inches of yearly precipitation, oil tanks, block foundations, egress and insulation.",
+  "answer": "Finishing a basement in Auburn starts with water: the town averages about 49 inches of precipitation a year, and older block foundations show it. The second question is the oil tank, since 3,805 Auburn homes heat with oil and many store it in the basement you want to finish.",
+  "sections": [
+    {
+      "heading": "Read the walls before you frame them",
+      "paragraphs": [
+        "With that much rain and snowmelt, a basement that looks dry in August can tell a different story in March. Look for white mineral deposits on block walls, a tide line on the floor, rusty nail heads in the sill or a musty smell. Block foundations, common in postwar Auburn houses, are hollow and can hold water in their cores, which then weeps out at the base.",
+        "Fix the outside first: gutters, downspout extensions and soil graded away from the house. If water still comes in, an interior perimeter drain and a sump pump may be needed. Only after the space has gone through a wet season dry should framing begin. A good estimate says what was observed and what it plans to do about it."
+      ]
+    },
+    {
+      "heading": "Planning around the oil tank and boiler",
+      "paragraphs": [
+        "Oil heat serves about 56% of occupied homes in town. A basement tank needs clearance, a fill and vent path to the outside and room for service. Finishing around it means a dedicated mechanical room with a door wide enough to swap the tank someday.",
+        "Some owners decide to retire the tank as part of the project, either by switching to a heat pump or by moving to gas where an Eversource main is available. Removing a tank involves pumping it out, cleaning it and disposal under local fire department rules. If that change is coming within a few years, it is cheaper in effort to do it before walls go up."
+      ]
+    },
+    {
+      "heading": "Insulation, floor and ceiling",
+      "paragraphs": [
+        "Rigid foam glued to the foundation wall, with framing inside it, keeps warm interior air from reaching the cold concrete where it would condense. Fiberglass batts pressed directly against block are the classic mistake and grow mold. On the floor, a dimpled underlayment or insulated subfloor panels separate finish flooring from the slab.",
+        "Low ceilings are common in older basements, with beams, ducts and pipes hanging below the joists. Ask whether the plan uses a drywall ceiling with soffits around the ductwork, or a drop ceiling that keeps valves and junction boxes reachable."
+      ]
+    },
+    {
+      "heading": "Bedrooms, egress and the estimate",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape opening, usually an egress window with a window well, and the building code sets its size and sill height; the permit inspector checks it. FBS builds under CSL CS-117744. The [basement finishing service](/services/basement-finishing) lists family rooms, offices and guest suites. For more about the town, see the [Auburn service area page](/service-areas/auburn), and [contact FBS](/contact) for a free written estimate after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Auburn basement only gets damp in spring. Can I still finish it?",
+      "answer": "Yes, once the cause is handled. Gutters and grading fix many spring leaks. If not, an interior drain and sump do. Framing should wait until the space stays dry through a wet season."
+    },
+    {
+      "question": "Do I have to remove my oil tank to finish the basement?",
+      "answer": "No. It can stay in a separate mechanical room with clearance and a service door. Removal makes sense if a heating change is already planned."
+    },
+    {
+      "question": "Can a basement in Auburn be a legal bedroom?",
+      "answer": "If it has a code-compliant egress opening, adequate ceiling height and smoke and carbon monoxide alarms, yes. Those are checked at the permit stage."
+    }
+  ],
+  "sources": "NOAA 1991-2020; US Census ACS 2020-2024 (B25040)"
+}

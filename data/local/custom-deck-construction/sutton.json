@@ -1,0 +1,48 @@
+{
+  "meta": "Custom deck construction in Sutton, MA: decks for owner-occupied homes, sloped and lakeside lots, footings around wells and septic, composite or wood.",
+  "answer": "Nine in ten Sutton homes are lived in by their owners, and many sit on lots with room for a real deck. Building one well in Sutton means planning footings on sloped or rocky ground, keeping clear of the well and septic, and choosing boards that suit how much sun the yard gets.",
+  "sections": [
+    {
+      "heading": "Sloped, rocky and lakeside lots",
+      "paragraphs": [
+        "A deck on a hillside lot or above a walk-out basement can stand well off the ground on the low side. Tall posts need larger footings, bracing and beam connections designed for the height, and stairs on that side need a landing. Ledge near the surface is common in hilly New England towns, and a footing that hits rock needs a pinned or anchored detail rather than a shallow pad.",
+        "Lake lots near Singletary and Manchaug bring another layer. Work near the water or a wetland may require filing with the conservation commission before a permit, and that should be checked before the deck size is final."
+      ]
+    },
+    {
+      "heading": "Well, septic and setbacks",
+      "paragraphs": [
+        "A deck footing cannot be drilled through a leach field or a septic tank cover, and digging next to a well line is a risk. Find the tank, the distribution box, the field and the well on the plot plan or with a locator before the layout is set. The same plan shows property line setbacks, which the deck must respect like any structure.",
+        "Most decks attached to a house need a building permit, and the drawings show footing size, joist spacing, ledger fastening and guard height."
+      ]
+    },
+    {
+      "heading": "Boards for sun or shade",
+      "paragraphs": [
+        "On a deck in full afternoon sun, dark composite gets hot enough to be uncomfortable barefoot; a lighter color or PVC stays cooler. On a shady lot under oaks and pines, wood decks stay damp and grow mildew, and capped composite cleans more easily. Pressure-treated framing is standard either way, with joist tape on top of each member to slow rot.",
+        "Sutton's winters freeze the ground for months, and shoveling a deck is where composite boards get scratched. Use a plastic shovel, and keep snow off the ledger area so meltwater does not sit against the house."
+      ]
+    },
+    {
+      "heading": "What a finished rebuild looks like",
+      "paragraphs": [
+        "In North Andover, FBS replaced a weathered stained deck with composite boards, white rails with black balusters and wide steps: [the North Andover deck](/projects/north-andover-deck-renovation). Railings, stairs and built-in seating options are on the [custom deck construction page](/services/custom-deck-construction), and the [Sutton page](/service-areas/sutton) describes local housing and weather. FBS holds CSL CS-117744 and HIC 179686 and gives a free written estimate after walking the yard."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How close can a Sutton deck be to my septic system?",
+      "answer": "It depends on the system's design and local rules. Locate all components first and ask the board of health before setting footings."
+    },
+    {
+      "question": "Can a deck be built over ledge?",
+      "answer": "Yes. Footings can be anchored to the rock with pins or set on a pad doweled into it, as long as the design is approved."
+    },
+    {
+      "question": "Composite or pressure-treated for a shaded Sutton yard?",
+      "answer": "Capped composite resists mildew and is easier to clean in shade. Pressure-treated wood needs more frequent cleaning and staining there."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25003)"
+}

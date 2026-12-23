@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Auburn, MA: gas, propane or induction, panel capacity, cabinet layout and the permits a full remodel needs. Free written estimate.",
+  "answer": "In Auburn, the first kitchen decision is often the fuel, not the cabinets: only about 16% of Auburn homes heat with utility gas, 6% use bottled propane and 17% are electric. Whether the new range runs on an Eversource gas line, a propane tank or an induction circuit shapes the plumbing, electrical and permit work before a layout is drawn.",
+  "sections": [
+    {
+      "heading": "Three ways to cook, three different jobs",
+      "paragraphs": [
+        "Census figures put about 1,124 Auburn homes on utility gas, 416 on bottled gas and 1,160 on electric heat. If your street has an Eversource (NSTAR Gas) main and the house is already connected, adding or moving a gas range is a short line extension by a licensed gas fitter under a separate gas permit.",
+        "If there is no main, gas cooking means propane: a tank set back from windows, doors and lot lines, a regulator and a new line. Induction avoids the fuel question entirely but needs a dedicated range circuit. A postwar Auburn house may still run on an original or lightly upgraded electrical service from National Grid, so a load calculation should come before the appliance order. An estimate that skips that step can leave you with a range the panel cannot feed."
+      ]
+    },
+    {
+      "heading": "Reworking a closed postwar kitchen",
+      "paragraphs": [
+        "Kitchens in Auburn's capes and ranches tend to be narrow, with a doorway at each end and a single window over the sink. The usual moves are pulling down part of a wall to the dining room, swapping a door for a pass-through, or turning a galley into an L with a peninsula. Any wall that carries ceiling joists gets a sized beam and posts, which makes the job structural and adds a building inspection.",
+        "Plan the work triangle around what can actually move. A sink on an outside wall is easy to keep; relocating it to an island means a vented drain run through floor framing, and in a house with a basement that is usually manageable. A range moved to an island needs a downdraft or ceiling hood with a duct route to the outside."
+      ]
+    },
+    {
+      "heading": "Cabinets, counters and the floor underneath",
+      "paragraphs": [
+        "Old kitchen floors often have several layers of vinyl over plywood, sometimes over the original boards. Taking everything down to the subfloor adds demolition but gives flat ground for new cabinets and tile. If the original flooring is old sheet vinyl or tile mastic, test it for asbestos before scraping.",
+        "Order of work matters. Cabinets are templated for stone counters after they are set, so counter fabrication sits on the schedule between cabinet install and the backsplash. Ask for a written sequence that shows when the kitchen will be fully out of service and when a temporary sink or cooktop will be available."
+      ]
+    },
+    {
+      "heading": "Paperwork and next steps",
+      "paragraphs": [
+        "A full remodel can involve building, electrical, plumbing and gas permits, each pulled by the licensed trade doing that work. FBS coordinates those trades under HIC 179686 and CSL CS-117744. The [kitchen remodeling service](/services/kitchen-remodeling) explains the options from a cabinet refresh to a full gut. The [Auburn service area page](/service-areas/auburn) covers the town's housing and climate, and [Worcester](/service-areas/worcester) and [Millbury](/service-areas/millbury) are served too. [Ask for a site visit](/contact) and a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I switch my Auburn kitchen from electric to gas?",
+      "answer": "If an Eversource gas main runs past the house, a service connection may be possible; ask the utility first. Without a main, propane is the gas option, with its own tank placement rules and permit."
+    },
+    {
+      "question": "Does an induction range in Auburn usually need a panel upgrade?",
+      "answer": "Not always. It depends on the size of the existing service and what else it feeds, such as a well pump, electric heat or a dryer. A load calculation answers it."
+    },
+    {
+      "question": "What should an Auburn kitchen estimate break out?",
+      "answer": "Demolition, any structural work, each trade, cabinets, counters, flooring, lighting, drywall and trim, plus who pulls which permit. A single lump sum makes it hard to compare bids."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25040); MassGIS utility layers"
+}

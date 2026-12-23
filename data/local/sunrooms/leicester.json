@@ -1,0 +1,49 @@
+{
+  "meta": "Sunrooms in Leicester, MA: three-season or four-season, glass and heat choices for a hilltop winter, footings and the roof tie-in.",
+  "answer": "In Leicester the sunroom choice comes down to the frost season: the town center sees between 100 and 143 frost nights in a typical year, depending on the year. A three-season room is comfortable outside that window; a four-season room needs insulation, high-performance glass and its own heat to stay usable through it.",
+  "sections": [
+    {
+      "heading": "Three-season or four-season on this hill",
+      "paragraphs": [
+        "The three-season version is framed lighter, glazed with simpler units, and left without a heating zone; from April into October it is the brightest spot in the house, and in January it acts as a dry mudroom for boots and firewood. The four-season version is really an addition wearing big windows, with code-level insulation in every surface, coated double or triple glazing and heat that can hold the room on a cloudy, windy day.",
+        "Picture the room on a gray morning after a cold snap. If you want to sit there with coffee on that morning, go four-season on day one. Converting later means buying glass twice and tearing the floor open for insulation."
+      ]
+    },
+    {
+      "heading": "Glass, orientation and overheating",
+      "paragraphs": [
+        "A south-facing room gains free heat on clear winter days and can overheat in late spring. An east-facing room gets morning light and stays cooler in the afternoon. West glass is the hardest to manage in summer. Ask about the glass coating for each wall, operable windows on at least two sides for cross ventilation, and a solid insulated roof with a few skylights instead of an all-glass roof, which loses heat fast at night.",
+        "Snow on a glass roof is another reason to prefer a framed roof here. A shingled or metal roof tied into the house sheds snow and carries the code load without relying on glazing."
+      ]
+    },
+    {
+      "heading": "Heating a sunroom without the boiler",
+      "paragraphs": [
+        "Glass rooms swing hard: overheated by noon on a bright day, chilly an hour after sunset. Hot-water baseboard tapped off the house boiler can keep up, yet it reacts slowly to those swings. A wall-mounted mini-split reacts in minutes, cools the room in July and keeps its own thermostat apart from the main house. Resistance baseboard is the easy install and the expensive bill. Separate zoning is the one point that applies to every option.",
+        "Leicester is National Grid territory for power, so a mini-split plus new outlets and lights means confirming the existing service has room for them."
+      ]
+    },
+    {
+      "heading": "Foundation, roof and a real example",
+      "paragraphs": [
+        "Footings taken below the frost line, or a frost wall, carry the room. Old deck piers rarely do. FBS has not published a Leicester sunroom; the nearest documented job is in Pepperell, where a tired room beside a deck was stripped and rebuilt, see [that project](/projects/pepperell-sun-room-siding-and-windows) for the new sliders, window units, wrap and cladding.",
+        "Once it is heated, the state treats the room as conditioned floor area under the building and energy codes. The estimate should name the footing type, framing, roof tie-in and flashing, glass package, insulation, heat and electrical. Read the [sunroom service page](/services/sunrooms) for the room types, and the [Leicester service area page](/service-areas/leicester) for local housing and climate. FBS works under CSL CS-117744 and HIC 179686 and writes the estimate free after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I turn my Leicester deck into a sunroom?",
+      "answer": "Sometimes the deck surface can be reused, but the posts and footings usually cannot carry walls and a roof. Expect new footings sized for the room, with the old frame checked or replaced."
+    },
+    {
+      "question": "Will a three-season room be usable in a Leicester winter?",
+      "answer": "On a sunny afternoon it can be pleasant, but it is not heated living space. Plants, pipes and electronics should not stay in it through the coldest weeks."
+    },
+    {
+      "question": "Which wall of a Leicester house suits a sunroom?",
+      "answer": "South or southeast gathers winter sun and morning light. A west wall gives late heat in summer that blinds and coated glass have to tame."
+    }
+  ],
+  "sources": "NOAA 1991-2020; MassGIS"
+}

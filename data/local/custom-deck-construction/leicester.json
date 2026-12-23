@@ -1,0 +1,49 @@
+{
+  "meta": "Custom deck construction in Leicester, MA: footings below frost, ledger flashing, composite or wood boards and stairs on sloped or raised-ranch lots.",
+  "answer": "Building a deck in Leicester starts below ground: footings have to reach under the frost line on a hill town with long, hard freezes, or the posts heave and the deck racks out of level within a few winters. After that come the ledger connection to the house, the board choice and the stairs.",
+  "sections": [
+    {
+      "heading": "Footings that stay put",
+      "paragraphs": [
+        "Frost heave lifts shallow concrete as wet soil freezes and expands. The fix is a footing deep enough to sit below frost, sized for the load on that post, with a bell or a precast base pad at the bottom and the post set on a standoff bracket so end grain never sits in water. Where a hole hits ledge, the footing can be pinned to the rock instead.",
+        "Helical piles are an option where digging is hard or the deck sits close to a septic field. Ask the estimate to name the footing type, depth and size for each post, and whether the inspector will see the holes before concrete."
+      ]
+    },
+    {
+      "heading": "The ledger is where decks fail",
+      "paragraphs": [
+        "A deck attached to the house hangs on a ledger board bolted through the rim joist. Nails alone are not allowed, and the bolts or structural screws follow a set pattern. The siding comes off where the ledger goes, flashing tucks behind the house wrap and over the top of the ledger, and spacers or a drainage gap let water run off rather than sit against the house.",
+        "About 6% of Leicester homes date from the 1990s, and a deck built with a house of that age has had decades of freeze and thaw at its ledger. On a 1970s raised ranch the deck sits a full story up, so a weak ledger there is a serious hazard. On either, the ledger bolts and original flashing are the first things to inspect."
+      ]
+    },
+    {
+      "heading": "Boards, rails and stairs",
+      "paragraphs": [
+        "Composite and PVC boards resist rot and splinters and need only washing, but they get hot in full sun and need joists closer together than wood. Pressure-treated pine costs least upfront and needs regular sealing. Cedar weathers to gray and suits older houses. Whatever the board, use joist tape on top of the framing so water does not soak the joists under each fastener.",
+        "Railings need to meet height and opening rules, and stairs need consistent rise and run, a graspable handrail and a landing at the bottom. On a raised-ranch deck the stair often turns at a landing, which also gives a place for the post loads."
+      ]
+    },
+    {
+      "heading": "A documented deck and the next steps",
+      "paragraphs": [
+        "FBS has not published a deck in Leicester. The nearest documented example is the [North Andover deck replacement](/projects/north-andover-deck-renovation), where a weathered stained deck was torn out and rebuilt with composite boards, white rails, black balusters and wide steps.",
+        "A deck needs a building permit with a framing plan. The written estimate should list footings, framing lumber and spacing, ledger and flashing, boards, rails, stairs and any lighting. The [custom deck service page](/services/custom-deck-construction) covers composite and wood options, and the [Leicester town page](/service-areas/leicester) covers local climate and housing. FBS holds CSL CS-117744 and HIC 179686 and writes a free estimate after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How deep do deck footings go in Leicester?",
+      "answer": "Below the local frost line set by the building department. The permit drawings show the depth, and the inspector checks the holes before concrete."
+    },
+    {
+      "question": "Can a deck be freestanding instead of attached to my house?",
+      "answer": "Yes. A freestanding deck uses an extra beam and posts near the house instead of a ledger, which avoids opening the siding and suits houses with brick or stone at that wall."
+    },
+    {
+      "question": "Composite or wood for a Leicester deck under trees?",
+      "answer": "Composite tolerates leaf litter and shade better because it does not rot, though it still needs washing to stop mildew. Wood under trees needs more frequent cleaning and sealing."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024"
+}

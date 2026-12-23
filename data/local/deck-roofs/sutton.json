@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Sutton, MA: 50 psf ground snow at 668 feet, low-slope roofs at 35 psf, post footings, ledger and roof tie-in details.",
+  "answer": "Sutton's ground snow load is 50 psf, among the heavier values in the area, and a roof over a deck carries that load to a few posts. Size the rafters and beam for it, put real footings under each post, and detail the joint with the house so melt water does not end up in the wall.",
+  "sections": [
+    {
+      "heading": "Pitch decides the snow",
+      "paragraphs": [
+        "A steep gable or hip roof over a deck sheds snow, while a low-slope roof holds it. For a nearly flat roof, the code value Sutton uses is 35 psf, and a low roof tucked under second-floor windows tends to collect drifts against the house wall on top of that. Membrane roofing is needed below shingle pitch, and the edges need drip metal and a gutter that will not tear off under ice.",
+        "Where the deck roof sits beneath the main roof, snow sliding off the house drops onto it all at once. Add snow guards on the upper roof or size the lower one for the impact."
+      ]
+    },
+    {
+      "heading": "Posts, beams and footings",
+      "paragraphs": [
+        "Each post under a deck roof brings a concentrated load to the ground. Under Sutton snow, that load calls for a footing sized by calculation and set below frost depth, with a galvanized post base holding the post off the concrete. The beam across the posts is often doubled or tripled lumber or LVL, and its span sets the post spacing.",
+        "Existing deck posts and footings rarely qualify. Plan on new footings beside or under the old ones, and on replacing undersized deck posts with ones that match the new beam."
+      ]
+    },
+    {
+      "heading": "Meeting the house",
+      "paragraphs": [
+        "Three tie-in methods are common. The deck roof can extend the existing eave at the same pitch, which looks original but requires removing shingles and cutting into the overhang. It can attach to a ledger on the wall below the eave, which is simpler but needs head flashing and solid fastening into the rim or studs. Or it can be freestanding, with its own beam near the house and a small gap closed by flashing, which avoids loading the house wall at all.",
+        "On houses with wood stoves, check where the chimney is. A new roof plane that comes within reach of a chimney needs clearance and may need the flue extended."
+      ]
+    },
+    {
+      "heading": "A finished example",
+      "paragraphs": [
+        "FBS built a covered deck in Groton as part of a whole exterior renovation, with white railings and a vaulted ceiling: [Groton covered deck and re-side](/projects/groton-siding-windows-deck-and-front-porch). More on partial covers, finished ceilings and new deck-and-roof builds is on the [deck roofs page](/services/deck-roofs). For town-wide notes, see the [Sutton page](/service-areas/sutton). FBS works under CSL CS-117744 and HIC 179686 and gives a free written estimate after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I add a roof over my existing Sutton deck?",
+      "answer": "Usually, after the ledger, joists and footings are checked. Expect new footings under the roof posts in most cases."
+    },
+    {
+      "question": "Should the deck roof have skylights?",
+      "answer": "Skylights keep the kitchen behind the deck brighter. Use curb-mounted units with proper flashing and keep them away from the valley where snow collects."
+    },
+    {
+      "question": "Does a deck roof need gutters?",
+      "answer": "On most houses, yes. Without them, water drips along the deck edge and splashes back onto the posts and siding."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

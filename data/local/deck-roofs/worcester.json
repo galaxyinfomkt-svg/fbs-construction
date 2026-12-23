@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Worcester, MA: framing for a 50 psf ground snow load, tying into balloon-frame walls, snow sliding off taller roofs and porch roof rebuilds.",
+  "answer": "Worcester's ground snow load is 50 psf under the Massachusetts building code, and a roof over a deck has to carry that plus the snow that slides or drifts onto it from the taller house beside it. That puts the attention on beams, posts and footings, and on the joint where the new roof meets a wall that is often a century old.",
+  "sections": [
+    {
+      "heading": "Snow from above, not only on top",
+      "paragraphs": [
+        "A covered deck is usually a low roof set against a tall wall. Snow sliding from the main roof and drifting against that wall piles up on the low roof well beyond what falls on it directly, and the code requires that extra load to be considered. On a Worcester two-and-a-half story house, the main roof can unload a large mass of snow and ice in one go.",
+        "Rafters, the header beam and its posts are sized for that combined load, and the posts land on footings below frost depth rather than on the deck's own footings. Snow guards on the main roof above, or a steeper pitch on the deck roof, help control what comes down."
+      ]
+    },
+    {
+      "heading": "Attaching to an old wall",
+      "paragraphs": [
+        "Many Worcester houses are balloon-framed, with the floor joists hung from a ledger let into the studs instead of sitting on a solid rim. A deck roof ledger bolted to that wall needs to hit real framing; often the better approach is a roof that carries itself on a beam and posts at both ends, with only a flashed tie to the house.",
+        "Where the roof meets the wall, the siding or shingles are opened so step flashing and a counter flashing can be installed behind them, with a membrane behind it. If the wall is covered in old asbestos-cement shingles, those have to be handled under the state's asbestos rules before anything is cut."
+      ]
+    },
+    {
+      "heading": "Old covered porches and new ones",
+      "paragraphs": [
+        "Many older Worcester homes already have a covered front or back porch whose roof has sagged or whose posts have rotted at the base. Rebuilding one follows the same steps as a new deck roof: support the roof, replace the posts on new bases and footings, rebuild the beam if it has deflected, then repair the roofing and flashing. Low-slope porch roofs need membrane roofing rather than shingles.",
+        "FBS documented a [covered deck in Groton](/projects/groton-siding-windows-deck-and-front-porch) built after the old deck came out, as part of a whole-house job with new siding, windows and a front portico."
+      ]
+    },
+    {
+      "heading": "Ceiling, lighting and the permit",
+      "paragraphs": [
+        "A finished ceiling of beadboard or tongue-and-groove hides the rafters and carries a fan and lights. Plan the wiring before the ceiling goes on. A roof over a deck is a structural change, so a building permit is required, and inside one of the city's local historic districts a visible change goes to the historical commission first.",
+        "The [deck roofs service](/services/deck-roofs) explains full and partial covers and finished ceilings. The [Worcester service area page](/service-areas/worcester) covers the city's codes and districts. FBS Construction works under CSL CS-117744 and HIC 179686, and the written estimate after a visit is free. [Book it](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does my Worcester porch roof sag in the middle?",
+      "answer": "Usually the beam is undersized for the snow it carries, or a post has settled or rotted. The fix is shoring, a new beam and new posts on proper footings."
+    },
+    {
+      "question": "Can a deck roof be bolted to my balloon-framed house?",
+      "answer": "Only into solid framing, and often it is better to support the roof on its own posts with a flashed tie to the wall."
+    },
+    {
+      "question": "Shingles or membrane for a low porch roof?",
+      "answer": "Below a certain slope shingles leak. Low-slope porch roofs need a membrane such as EPDM or modified bitumen."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

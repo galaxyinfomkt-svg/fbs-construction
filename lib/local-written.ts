@@ -48,3 +48,9 @@ export function getWrittenCityService(citySlug: string, serviceSlug: string): Wr
   if (!/^[a-z0-9-]+$/.test(citySlug) || !/^[a-z0-9-]+$/.test(serviceSlug)) return null;
   return read(path.join(serviceSlug, `${citySlug}.json`));
 }
+
+/** Written text for /projects/<slug> (data/local/_projects/<slug>.json), or null. */
+export function getWrittenProject(slug: string): WrittenPage | null {
+  if (!/^[a-z0-9-]+$/.test(slug)) return null;
+  return read(path.join('_projects', `${slug}.json`));
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Mendon, MA: covered decks framed for a 35 psf flat-roof snow load, sliding snow from the house roof, posts on new footings.",
+  "answer": "A roof over a Mendon deck is designed for snow first. The state code sets the town's flat-roof snow load at 35 psf, and a low deck roof tucked under the eaves of the house can collect more than that when snow slides off the main roof and drifts against the wall.",
+  "sections": [
+    {
+      "heading": "Snow on a low roof",
+      "paragraphs": [
+        "Most deck roofs are shallow, either a shed slope hung below the second-floor windows or a gable with a modest pitch. Shallow roofs hold snow, and a lower roof beside a taller one also receives what slides off above. That extra weight sits right where the new roof meets the house. The rafters, the header beam at the outer edge and the posts are sized for it, and the connection at the wall has to carry it into the house frame.",
+        "Ask for the design loads to be written on the permit drawings. If the estimate does not mention the snow load or how the beam was sized, the roof was probably framed by habit."
+      ]
+    },
+    {
+      "heading": "Joining the house without a leak",
+      "paragraphs": [
+        "There are two common ways to attach the roof. A shed roof hangs from a ledger bolted to the house wall, with siding removed so step flashing and a membrane can be lapped correctly behind it. A gable or hip roof ties into the existing roof, which means opening shingles, adding valleys and lacing new roofing into old. Either way, ice-barrier membrane runs along the joint and up the wall, because that is where ice dams form in winter.",
+        "Gutters matter more than people expect. The deck roof now collects water that used to fall in the yard, so the gutter needs a downspout that discharges away from the deck footings."
+      ]
+    },
+    {
+      "heading": "Posts, footings and the old deck",
+      "paragraphs": [
+        "Deck posts carry floor loads. Roof posts carry roof, snow and wind loads, and they are larger. On an existing deck the roof posts normally land on new footings dug below frost, set beside or under the old ones, and the deck beam is checked or replaced where they bear. Hiding the new posts inside the railing line keeps the deck layout open.",
+        "We have a documented example of this sequence in Groton, where the old deck came out and a [new covered deck with white railings](/projects/groton-siding-windows-deck-and-front-porch) was built as part of a larger exterior job."
+      ]
+    },
+    {
+      "heading": "Ceilings, light and finishing",
+      "paragraphs": [
+        "The underside can stay as exposed rafters, or be finished as a vaulted or flat ceiling in beadboard or PVC, which hides wiring for recessed lights and a ceiling fan. Matching the roofing and trim to the house is what makes a deck roof look original.",
+        "Read our general approach on the [deck roofs service page](/services/deck-roofs) and town notes on the [Mendon page](/service-areas/mendon). FBS Construction is licensed under CSL CS-117744 and HIC 179686, and the written estimate after a visit is free."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a shed roof fit under my second-floor windows in Mendon?",
+      "answer": "Usually, but the pitch gets shallow. The roofing then has to be rated for low slopes, and the snow it holds is part of the framing design."
+    },
+    {
+      "question": "Do I need new footings to put a roof over an existing deck?",
+      "answer": "In most cases. Deck footings were sized for the deck only, so roof posts get their own footings below frost."
+    },
+    {
+      "question": "Should the deck roof use the same shingles as the house?",
+      "answer": "If the slope allows it, yes, for a matched look. On very low slopes a membrane or metal roof is the right material instead."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

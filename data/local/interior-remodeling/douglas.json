@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Douglas, MA: opening up 1980s and 1990s colonials and raised ranches, moving bearing walls, and rebuilding tired builder finishes.",
+  "answer": "A large share of Douglas homes went up in the 1980s and 1990s, and their floor plans show it: a closed kitchen, a formal living room nobody sits in, and a center hall that eats space. Interior remodeling in Douglas is mostly about reworking those layouts, which often means removing or shortening a bearing wall and carrying its load on a new beam.",
+  "sections": [
+    {
+      "heading": "The floor plans of the subdivision years",
+      "paragraphs": [
+        "Census figures put 14% of Douglas homes in the 1980s and 19% in the 1990s, with another 10% from the 1970s. Raised ranches, garrison and center-hall colonials, and capes with full dormers make up most of that stock. They were built with separate rooms for every function and with finishes chosen to sell quickly: hollow-core doors, thin trim, builder carpet over particleboard underlayment.",
+        "The typical requests follow from that. Join the kitchen to the family room. Turn a rarely used dining room into an office. Take out the soffit and half wall at the top of a raised-ranch stair. Replace carpet with a continuous hard floor across the first level."
+      ]
+    },
+    {
+      "heading": "Reading the framing before you plan",
+      "paragraphs": [
+        "In a colonial of that era, the wall between kitchen and family room usually carries the second-floor joists, and sometimes a point load from the roof as well. Before the design is set, someone should open the ceiling or look from the basement to see where joists lap, which way they run and what sits under the wall. A flush beam hidden in the ceiling needs posts that carry down to footings, not just to the subfloor. A dropped beam is simpler but changes how the room looks.",
+        "Raised ranches have their own pattern. The center bearing line often lands on a steel beam in the lower level, and the upper floor is framed with long spans that tolerate little extra weight. Structural changes are permitted and supervised under license CS-117744, with the beam sized by calculation."
+      ]
+    },
+    {
+      "heading": "Finishes that hold up",
+      "paragraphs": [
+        "Once walls move, the floors rarely match. Plan a single flooring product for the joined space and check the subfloor for squeaks and soft spots while it is exposed. Particleboard underlayment from the period swells when wet and should come out under any hard floor. Upgrade trim and doors at the same time, since the new space will make the old casing look thin.",
+        "With the median Douglas home valued at $470,600 in the Census estimate, owners tend to choose durable finishes over quick cosmetic fixes. The estimate should separate structural work, systems and finishes so each choice can be weighed on its own."
+      ]
+    },
+    {
+      "heading": "Winter is a good season for it",
+      "paragraphs": [
+        "Interior work does not wait on frozen ground, so it fills the colder months well. Ask how the occupied part of the house will be protected from dust, which rooms stay usable, and how the heating system will be kept running while ducts or baseboard are moved. Details on scope are on the [interior remodeling page](/services/interior-remodeling), and the broader overview is at [FBS in Douglas](/service-areas/douglas). Neighboring [Webster](/service-areas/webster) and [Sutton](/service-areas/sutton) are served from the same Whitinsville base."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I know if the wall I want gone in my Douglas colonial is load-bearing?",
+      "answer": "Look at which way the floor joists above run and whether they rest on that wall. If they lap or end over it, it is carrying load, and removal needs a sized beam, posts and a permit."
+    },
+    {
+      "question": "Can a raised ranch be opened up without a steel beam?",
+      "answer": "Sometimes, with an engineered wood beam. The choice depends on the span and the load above. A beam calculation answers it before demolition."
+    },
+    {
+      "question": "Should flooring be replaced before or after walls are removed?",
+      "answer": "After. Removing a wall leaves a gap in the old floor, so the new flooring goes in once framing and patching are finished, as one continuous run."
+    }
+  ],
+  "sources": "ACS 2020-2024; 780 CMR"
+}

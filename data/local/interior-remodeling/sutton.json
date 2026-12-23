@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Sutton, MA: opening up ranches and postwar houses, trusses vs. rafters, finishing around wood stoves, and reworking 1980s floor plans.",
+  "answer": "Sutton's interiors are mostly from the second half of the last century, and the state inventory even lists Ranch (22) and Postwar Traditional (20) houses among its recorded buildings. Reworking those layouts is usually a question of roof framing and a central bearing wall, plus clearances wherever a wood stove sits.",
+  "sections": [
+    {
+      "heading": "Ranches and postwar houses",
+      "paragraphs": [
+        "The ACS dates 3% of Sutton homes to the 1940s and 7% to the 1950s, and many more ranches went up in the decades after. A one-story ranch has a simple structure that is easy to read: a center bearing wall or beam carries the ceiling joists, and the outside walls carry the roof. Whether a wall can come out depends on what is in the attic.",
+        "If the roof is framed with engineered trusses, the trusses span from outside wall to outside wall and the interior walls below them usually carry only their own weight. If it is stick-framed with rafters and ceiling joists, the joists probably lap or splice over the middle wall, and that wall is structural. A look in the attic settles it before any design work starts."
+      ]
+    },
+    {
+      "heading": "Reworking a 1980s plan",
+      "paragraphs": [
+        "Sutton's busiest building decade was the 1980s. The two-story houses from then have a formal living room few families use, a closed kitchen and a family room at the back, often with a slider to a deck. The usual remodel moves function rather than square footage: the living room becomes an office or a den with doors, the dining room opens to the kitchen, and a mudroom with cubbies is carved out by the garage entry.",
+        "Second floors from that era also tend to have a bonus room over the garage with poor heat. Before finishing it, check the insulation under its floor and in the knee walls, and whether the existing heating can serve it or it needs its own heat source."
+      ]
+    },
+    {
+      "heading": "Wood stoves and finish materials",
+      "paragraphs": [
+        "Wood heats 202 Sutton homes, and many others keep a stove or insert as backup. When a remodel touches the room with the stove, new walls, built-ins, trim and flooring have to respect the listed clearances on the stove's label, and the hearth pad has to extend the required distance in front and to the sides. Moving a stove means moving or extending the chimney or the insulated pipe, which is a separate inspection.",
+        "Stone or tile veneer on a wall can reduce some clearances only when installed as a listed heat shield with an air gap behind it. Ask how the plan handles this instead of assuming the old setup was right."
+      ]
+    },
+    {
+      "heading": "Getting an interior plan priced",
+      "paragraphs": [
+        "Measured drawings of the current floor plan, even rough ones, make the first meeting faster. The scope FBS covers, from beam work to trim and built-ins, is on the [interior remodeling service page](/services/interior-remodeling), and the [Sutton town page](/service-areas/sutton) describes the housing and climate there. Removing a bearing wall is building-permit work under a licensed supervisor. FBS holds CSL CS-117744 and HIC 179686 and writes a free estimate after walking through the house."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the wall between my Sutton ranch kitchen and living room come out?",
+      "answer": "If the roof is trussed, often with little structural work. If the ceiling joists rest on that wall, a beam and posts replace it."
+    },
+    {
+      "question": "Can interior remodeling happen in a Sutton winter?",
+      "answer": "Yes. Interior work is not weather-dependent. Plan where demolition debris leaves the house so it does not cross icy paths."
+    },
+    {
+      "question": "Will I have to move my wood stove during the remodel?",
+      "answer": "Only if the new layout puts walls or finishes inside its required clearances. Otherwise the stove is protected and stays in place."
+    }
+  ],
+  "sources": "MHC MACRIS; ACS 2020-2024 (B25034, B25040)"
+}

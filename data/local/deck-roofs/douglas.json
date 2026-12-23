@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Douglas, MA, designed for the 40 psf ground snow load in the state code: posts, beams, footings and flashing for a covered deck.",
+  "answer": "The Massachusetts building code assigns Douglas a ground snow load of 40 pounds per square foot, one of the factors that decides how big the rafters, beam, posts and footings must be under a deck roof. Getting that load path right, and flashing the roof where it meets the house, is most of what separates a covered deck that lasts from one that sags or leaks.",
+  "sections": [
+    {
+      "heading": "Snow sets the size of the frame",
+      "paragraphs": [
+        "Table 301.2(2) of the 10th edition code lists 40 psf on the ground in Douglas and 35 psf for a flat roof. A low-slope deck roof tied under the eaves of the house also collects drift from the higher roof above it, so the designer looks at more than the base number. That load runs from the roofing to the rafters, into a beam, down the posts and finally into the footings. Each step has to be sized; an oversize beam on undersized footings does not help.",
+        "When the roof goes over an existing deck, the footings that held a floor are now holding a roof as well. Many were never built for it. Expect to see new footings beside the old posts on a good share of these jobs."
+      ]
+    },
+    {
+      "heading": "Attaching to the house",
+      "paragraphs": [
+        "The roof either ties into the existing roof, extending a rafter line or framing a new gable, or hangs from a ledger on the wall. Tying in looks more natural but means opening the existing roof and matching shingles. A wall ledger is simpler but needs step flashing or a counter-flashed cap where it meets siding, and it must land on framing that can take the load, not on a band of rim joist over an opening.",
+        "Ask how ice will be handled. A low roof that collects snow under a taller one is a candidate for ice and water membrane across the full surface, not just at the edge."
+      ]
+    },
+    {
+      "heading": "Ceilings, light and gutters",
+      "paragraphs": [
+        "A finished ceiling of beadboard, PVC or tongue-and-groove pine hides the framing and gives a place for recessed lights and a fan. Leave a vent path above it so moisture does not collect. Gutters on a deck roof are easy to forget and important on wooded Douglas lots; size them generously and place downspouts away from stairs, so water does not freeze on the treads.",
+        "FBS documented a [covered deck with a new portico and siding in Groton](/projects/groton-siding-windows-deck-and-front-porch), where the old deck came out and a new roofed deck with white railings went in. It shows the roof tied to the house and the finished underside."
+      ]
+    },
+    {
+      "heading": "Planning the work",
+      "paragraphs": [
+        "A deck roof is structural and requires a building permit. Scope and options are on the [deck roofs page](/services/deck-roofs), and other Douglas projects are on the [Douglas area page](/service-areas/douglas). FBS is in Whitinsville and offers a free written estimate after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a roof on my Douglas deck without new footings?",
+      "answer": "Only if the existing footings and posts were sized for the roof and snow load. Most decks built just for a floor need added or larger footings."
+    },
+    {
+      "question": "What roofing goes on a low-pitch deck roof?",
+      "answer": "Shingles need a minimum slope. Below that, a membrane roof or standing seam metal is used, often with ice and water membrane underneath."
+    },
+    {
+      "question": "Does a covered deck make the rooms inside darker?",
+      "answer": "It can, especially on a north side. Skylights, a higher pitch or a gable with a clear transom keep more light reaching the windows behind."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); FBS project file"
+}

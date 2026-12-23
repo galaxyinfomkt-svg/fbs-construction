@@ -1,0 +1,49 @@
+{
+  "meta": "Bathroom remodeling in Shrewsbury, MA: mortar-bed tile and galvanized pipe in 1950s baths, shower waterproofing, shared stacks in two-family homes.",
+  "answer": "Many bathroom remodels in Shrewsbury start in a house from the 1950s, a decade that accounts for 15% of the town's homes, or in one of the 653 homes in two-unit buildings where two bathrooms share a drain stack. Both situations put plumbing and waterproofing ahead of tile and vanity choices.",
+  "sections": [
+    {
+      "heading": "Mid-century baths: what sits behind the tile",
+      "paragraphs": [
+        "A 1950s bathroom is likely to have tile set in a thick mortar bed over wire lath, a cast-iron tub, galvanized supply lines and a cast-iron drain. The mortar bed is sturdy, but once it comes out the floor framing below often needs sistering or leveling before new tile can go down. Galvanized pipe closes up inside with age; with the walls already open, replacing it back to the main shutoff is usually the sensible move.",
+        "Ventilation in these rooms is often an afterthought. Many rely on a window, and an existing fan may blow into the attic. A new fan should be ducted outdoors through a roof or wall cap, with the duct insulated where it crosses cold attic space so condensation does not run back into the ceiling."
+      ]
+    },
+    {
+      "heading": "A shower that stays waterproof",
+      "paragraphs": [
+        "Every tiled shower needs a continuous waterproof layer behind the tile: a sheet or liquid membrane over cement board or foam board, tied into a sloped pan and a bonded drain. Ask which system the estimate specifies and whether the pan is flood-tested before tile is set. Moisture-resistant drywall alone is not a shower wall.",
+        "For a tub-to-shower conversion, check the drain size and position early. A shower drain is often larger than the old tub drain, and moving it can mean cutting into a joist, which calls for a proper header or reinforcement, never a deep notch."
+      ]
+    },
+    {
+      "heading": "Two-family and small multifamily buildings",
+      "paragraphs": [
+        "Beyond the 653 homes in two-unit buildings, another 262 sit in buildings of three or four units. When bathrooms stack, the drain and vent are shared, and work upstairs can mean opening the ceiling of the unit below. Owners who rent the other unit should agree in advance with the tenant on water shutoffs and access.",
+        "Fire and sound separation between units deserve attention too. If a floor or ceiling between units is opened, it should be closed back to the same rating, with fire-rated sealant around every new pipe penetration."
+      ]
+    },
+    {
+      "heading": "Decisions to make before demolition",
+      "paragraphs": [
+        "Choose fixtures before rough plumbing. The valve body, drain type and niche location are fixed inside the wall long before tile arrives. Blocking for grab bars is quick to add while studs are bare and awkward later. In Massachusetts the plumbing itself is done by a licensed plumber under a permit.",
+        "FBS Construction (CSL CS-117744, HIC 179686) schedules the carpentry, plumbing, electrical and tile from its Whitinsville base. The [bathroom remodeling service page](/services/bathroom-remodeling) covers conversions and accessible layouts, and the [Shrewsbury service area page](/service-areas/shrewsbury) has the local housing figures. [Book a free written estimate](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the cast-iron tub in my 1950s Shrewsbury bathroom worth keeping?",
+      "answer": "If the enamel is sound and you take baths, it can stay or be reglazed; it is heavy and durable. If you want a walk-in shower, it usually comes out broken into pieces."
+    },
+    {
+      "question": "Will redoing the upstairs bath in my two-family disturb the tenant below?",
+      "answer": "It can. Work on a shared stack may need access through the ceiling below, and water may be off for both units for short periods, so plan those days with the tenant."
+    },
+    {
+      "question": "What exhaust fan should a Shrewsbury bathroom have?",
+      "answer": "One sized to the room, ducted to the outside, and controlled by a timer or humidity sensor so it keeps running after the shower ends."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25024)"
+}

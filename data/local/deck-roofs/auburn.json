@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Auburn, MA: covered decks framed for 118 mph design wind and a 35 psf flat-roof snow load, flashed into the house. Free written estimate.",
+  "answer": "A roof over an Auburn deck has to resist being lifted as much as being pushed down: the state code assigns Auburn a design wind speed of 118 mph and a flat-roof snow load of 35 psf. That means posts anchored to footings, rafters tied down to beams, and a ledger connection to the house that keeps water out.",
+  "sections": [
+    {
+      "heading": "Uplift is the load people forget",
+      "paragraphs": [
+        "An open roof over a deck acts like a wing. Wind gets underneath it and pulls up, and the lighter the roof, the more that matters. At 118 mph design wind, every connection from rafter to beam, beam to post and post to footing needs a rated metal connector, not toenails. Ask the estimate to name the hardware: hurricane ties at the rafters, post caps and post bases bolted into concrete.",
+        "Snow pushes the other direction. A shallow-pitched deck roof can collect drifts from the main house roof above it, especially where the deck sits under an eave. The 35 psf flat-roof figure is a starting point; the designer adds drift where the house roof sheds onto the porch roof."
+      ]
+    },
+    {
+      "heading": "Shed, gable or hip",
+      "paragraphs": [
+        "A shed roof slopes away from the house and is the simplest to tie into a wall below the eave. It works on two-story houses where there is height. On a single-story ranch, a shed roof may not get enough pitch under the existing eave, and a gable or hip roof that sits on its own beams and ties into the main roof is the better choice.",
+        "A gable gives a vaulted ceiling with room for a fan. A hip sheds snow and wind on all sides and matches many hip-roofed homes. Each option changes where water goes, so gutters and downspouts should be part of the plan, not an afterthought."
+      ]
+    },
+    {
+      "heading": "Where the new roof meets the house",
+      "paragraphs": [
+        "Leaks start at the intersection. If the roof attaches below the existing eave, the ledger should be bolted through the band joist with flashing tucked behind the siding. If it ties into the main roof, step flashing and a cricket or valley carry water past the joint. Ice and water membrane at the valleys and lower edges is standard practice in snow country.",
+        "FBS built a [new covered deck in Groton](/projects/groton-siding-windows-deck-and-front-porch) as part of a whole-house project, with white railings and a vaulted ceiling. There is no Auburn deck roof published yet; the Groton job shows how the roof was tied to the house."
+      ]
+    },
+    {
+      "heading": "Finishing the underside",
+      "paragraphs": [
+        "Exposed rafters look rustic but collect dust and insects. A beadboard, tongue-and-groove or vinyl soffit ceiling hides the framing and gives a clean place for recessed lights and a ceiling fan box. Wiring needs an electrical permit, and the roof itself needs a building permit. FBS works under CSL CS-117744 and HIC 179686.",
+        "The [deck roofs service](/services/deck-roofs) explains covered deck options. The [Auburn service area page](/service-areas/auburn) has more on the town. [Contact FBS](/contact) for a free written estimate after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a roof over my existing deck in Auburn?",
+      "answer": "Often, if the deck framing and footings can take the new posts. Usually the roof gets its own posts on new footings at the outer edge, rather than resting on the deck joists."
+    },
+    {
+      "question": "Why does wind matter so much for an Auburn covered deck?",
+      "answer": "An open roof catches wind from below. At Auburn's 118 mph design wind, the roof must be tied down all the way to the footings with rated connectors."
+    },
+    {
+      "question": "Will a deck roof make my rooms darker?",
+      "answer": "It can shade windows that open onto the deck. Skylights or a higher gable with a clear upper section can keep light coming in."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

@@ -1,0 +1,46 @@
+{
+  "meta": "Deck roofs in Millbury, MA: covered decks framed for 35 psf roof snow and 118 mph design wind, with flashing where the roof meets the house.",
+  "answer": "A roof over a Millbury deck has to hold snow and resist wind uplift, so posts, beam and connectors are sized from the state code figures for the town. FBS Construction designs and builds covered decks and patio roofs in Millbury, over existing decks or together with a new one.",
+  "sections": [
+    {
+      "heading": "The load figures behind a covered deck",
+      "paragraphs": [
+        "For Millbury, the building code lists a flat-roof snow load of 35 psf and a design wind speed of 118 mph. A low-slope deck roof is close to that flat-roof case, so its rafters and beam are sized for snow, and where it sits below the main roof, sliding and drifting snow add more.",
+        "Wind pulls the other way. An open-sided roof can lift, so each rafter needs a hurricane tie or similar connector, and each post needs a positive connection to its footing and to the beam above. Ask to see those connectors on the plan, not just the lumber sizes."
+      ]
+    },
+    {
+      "heading": "Tying in without leaks",
+      "paragraphs": [
+        "The joint between deck roof and house is where most problems start. If the roof hangs on a ledger, the siding comes off behind it, the ledger is bolted or lagged into the house rim, and flashing laps under the housewrap above. If the new roof ties into the existing eave instead, ice barrier should run across the joint and the valley. A drawing shows which approach suits your roof pitch and window heights."
+      ]
+    },
+    {
+      "heading": "Ceilings, gutters and light",
+      "paragraphs": [
+        "A finished ceiling of beadboard or tongue-and-groove hides the framing and gives a place for a fan and fixtures, which should be wet-rated. A gutter on the low edge keeps runoff off the steps and away from the foundation. Skylights or a clear polycarbonate section can keep a north-facing deck from feeling dark, though each one is another detail to flash carefully."
+      ]
+    },
+    {
+      "heading": "A covered deck FBS has built",
+      "paragraphs": [
+        "In Groton, FBS replaced an old deck and built a [new covered deck with white railings](/projects/groton-siding-windows-deck-and-front-porch) as part of a whole-house exterior project. Options for Millbury are on the [deck roofs service page](/services/deck-roofs), and local background sits on the [Millbury service area page](/service-areas/millbury). Estimates are written and free after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof go on my existing Millbury deck?",
+      "answer": "Sometimes. The footings and beam often need upgrading, because the original deck was never sized for a roof, and the ledger connection has to be checked."
+    },
+    {
+      "question": "Shingles or metal for a deck roof?",
+      "answer": "Match the main roof when the pitch allows shingles. On low slopes, standing-seam metal or a membrane sheds water better than shingles do."
+    },
+    {
+      "question": "Does a covered deck need its own gutter?",
+      "answer": "Usually, so water does not pour onto the stairs or splash against the foundation. Send the downspout away from the house."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

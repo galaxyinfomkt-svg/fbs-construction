@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Sutton, MA: 2,230 oil-heated homes, well equipment and septic lines in the space, radon checks and moisture control.",
+  "answer": "Most Sutton basements already hold the house's machinery: the ACS counts 2,230 homes heated by oil, and a house off the town water and sewer lines adds a well and septic system. Finishing one means designing the room around a boiler, an oil tank, a pressure tank and a sewer line before choosing a floor.",
+  "sections": [
+    {
+      "heading": "Mapping the equipment first",
+      "paragraphs": [
+        "Walk the basement and mark everything that needs access: the boiler or furnace, the oil tank and its fill and vent lines, the well pressure tank and any water treatment, the electrical panel, the main water shutoff and the cleanout on the line to the septic tank. Each one needs a clear path for service and replacement, and the panel needs clear working space in front of it.",
+        "In many Sutton houses those items are scattered along one wall. Grouping them inside a single mechanical room, with a wide door and its own light, usually frees the rest of the basement for a clean rectangle of finished space."
+      ]
+    },
+    {
+      "heading": "Moisture and radon",
+      "paragraphs": [
+        "A poured foundation from the 1980s or 2000s, Sutton's two biggest building decades, is usually sound but rarely dry enough to finish against without preparation. Check gutters and grading first, since roof water dumped next to the foundation is the most common source of a wet wall. Then seal cracks and tie holes, insulate the walls with rigid foam and frame inside it.",
+        "Radon is a known concern in central Massachusetts, so test before finishing. If a mitigation system is needed, it is far easier to route the pipe and fan while walls are open, and a sealed sump lid becomes part of it."
+      ]
+    },
+    {
+      "heading": "Heat, egress and ceiling",
+      "paragraphs": [
+        "Basements in oil-heated houses are often warm near the boiler and cold at the far end. A new baseboard zone off the boiler, or a ductless head for the finished room, keeps it even. Finishing a ceiling under supply and return ducts and pipe runs can eat headroom fast; a dropped soffit along the main beam usually saves height elsewhere.",
+        "Any bedroom needs an emergency escape window or door. On a walk-out lot, the exterior door can serve that role and brings daylight with it."
+      ]
+    },
+    {
+      "heading": "Planning the job",
+      "paragraphs": [
+        "Bring a basement sketch with the equipment marked to the first visit. What FBS includes, from moisture work and framing to a bath where plumbing allows, is listed on the [basement finishing page](/services/basement-finishing). For more on Sutton houses and weather, see the [Sutton area page](/service-areas/sutton). FBS works under CSL CS-117744 and HIC 179686 and gives a free written estimate after the walkthrough."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a bathroom go in a Sutton basement on septic?",
+      "answer": "If the fixtures are below the outgoing pipe, an ejector pump lifts the waste to the main line. Ask the board of health whether the new bath affects the septic design."
+    },
+    {
+      "question": "Is it safe to finish a basement with an oil tank in it?",
+      "answer": "Yes, with the tank enclosed in a mechanical room that allows delivery, inspection and replacement. Have an older tank inspected first."
+    },
+    {
+      "question": "Should I test for radon before finishing my basement?",
+      "answer": "Yes. Short-term test kits are simple, and installing mitigation before the walls close keeps the pipe out of the finished room."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034, B25040)"
+}

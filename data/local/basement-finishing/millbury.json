@@ -1,0 +1,47 @@
+{
+  "meta": "Basement finishing in Millbury, MA: working around oil tanks and boilers, 48 inches of yearly precipitation, egress and moisture control.",
+  "answer": "Finishing a basement in Millbury usually means working around an oil tank and boiler and planning for water first, since the town averages 48 inches of precipitation a year. FBS Construction turns Millbury basements into family rooms, offices and guest suites once drainage, mechanicals and egress are sorted out.",
+  "sections": [
+    {
+      "heading": "Water comes first",
+      "paragraphs": [
+        "NOAA normals put Millbury's yearly precipitation at about 48 inches, rain plus melted snow. Before anything is framed, follow where it goes: gutters and downspouts discharging well away from the foundation, soil sloping away from the house, and how the floor behaves in spring thaw. White mineral deposits on block walls, rust at the base of steel posts and a musty smell all mean moisture is moving through.",
+        "Fixes range from regrading and downspout extensions to a sump with a perimeter drain and a dehumidifier sized for the space. Walls should get rigid foam against the concrete rather than fiberglass batts, which hold damp air against the foundation."
+      ]
+    },
+    {
+      "heading": "Oil tanks, boilers and chimneys",
+      "paragraphs": [
+        "The Census counts 2,122 Millbury households heating with oil, and in most of them the tank and boiler sit in the basement. A finished room has to leave the clearances the burner requires, a path wide enough to service or swap the tank, and combustion air for the appliance. Many owners use the project to move the tank, replace an aging steel one, or retire oil for a heat pump, which frees floor space and keeps fuel odor out of the new room.",
+        "Some of the 201 homes that heat with wood have a stove or flue in the basement. That needs its own clearance check before walls go near it."
+      ]
+    },
+    {
+      "heading": "Egress, height and bedrooms",
+      "paragraphs": [
+        "A basement room used for sleeping needs an emergency escape opening, usually an egress window with a well large enough to climb out of, and enough clear height for habitable space. Measure under the lowest beam and duct before planning a bedroom. Where height is tight, ducts can often be rerouted into soffits along the walls."
+      ]
+    },
+    {
+      "heading": "Getting a plan",
+      "paragraphs": [
+        "Finished-space options are on the [basement finishing service page](/services/basement-finishing). For the rest of the town's housing, see the [Millbury service area page](/service-areas/millbury). FBS also works in [Grafton](/service-areas/grafton) and [Oxford](/service-areas/oxford), and a Millbury site visit leads to a free written estimate listing moisture work, mechanical changes and finishes separately."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a Millbury basement and leave the oil tank where it is?",
+      "answer": "Usually, if the tank is in good condition and the plan keeps service access and the burner clearances. Many owners enclose it in a utility room with a door."
+    },
+    {
+      "question": "What flooring holds up below grade?",
+      "answer": "Products that tolerate damp: luxury vinyl plank, porcelain tile or sealed concrete over a vapor-control layer. Solid hardwood and standard carpet pad tend to fail in basements."
+    },
+    {
+      "question": "Does a basement office need an egress window?",
+      "answer": "If nobody sleeps there, usually not, though the basement still needs a proper exit route. Adding the window later is harder than including it at the start."
+    }
+  ],
+  "sources": "NOAA 1991-2020; ACS 2020-2024 (B25040)"
+}

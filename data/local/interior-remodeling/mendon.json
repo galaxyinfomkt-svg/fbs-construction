@@ -1,0 +1,49 @@
+{
+  "meta": "Interior remodeling in Mendon, MA: opening postwar ranches and split-levels, reordering 1980s colonials, and moving work through the winter.",
+  "answer": "Interior remodeling in Mendon tends to involve one of two houses: a ranch or split-level from the 1950s or 1960s, each decade making up 9% of local homes, or a late-century colonial whose formal rooms no longer match how the family lives. Both are reworked from the inside, and both can be built during the coldest months.",
+  "sections": [
+    {
+      "heading": "Postwar ranches and split-levels",
+      "paragraphs": [
+        "In a ranch from this era, the wall running down the middle of the house almost always carries the ceiling joists, which lap or butt over it. Opening the kitchen to the living room means replacing that wall with a beam. A flush beam, set up into the joist space with hangers, gives a clean ceiling; a dropped beam is simpler to install but leaves a soffit across the room. Either one needs posts that carry the load down to a footing in the basement, not just to the floor.",
+        "Split-levels add a wrinkle: the short stair runs between levels often sit against bearing walls, and the upper floor frames over the garage or lower family room. Plaster, ungrounded wiring and lead paint in trim are normal finds at this age, and lead-safe work practices apply, so ask how dust will be contained and cleaned.",
+        "The state inventory now records 16 Mendon houses in the Postwar Traditional style, a reminder that mid-century houses have their own character worth keeping, like original fireplaces, built-ins and simple trim."
+      ]
+    },
+    {
+      "heading": "Late-century colonials with rooms in the wrong order",
+      "paragraphs": [
+        "A colonial built around 1985 usually has a front living room and a dining room that see little use, a closed kitchen at the back and a family room beside it. Common changes are turning the living room into an office, widening the opening between kitchen and family room, or removing the wall between them entirely. On many of these houses the main bearing line runs through that exact wall.",
+        "Watch the heat. Baseboard radiation on an oil or propane boiler loop often runs along the wall that comes out, and the piping has to be rerouted through the basement ceiling before demolition. Registers and returns on a forced-air system have the same issue."
+      ]
+    },
+    {
+      "heading": "Why winter is a good time to start",
+      "paragraphs": [
+        "NOAA averages show 25 days a year in Mendon when the temperature never rises above freezing. Exterior work slows on those days; interior work does not. A remodel planned in the fall can start once the outside season winds down, with the heat on and the family still living in the rest of the house. Plastic dust walls with zip doors, negative-air fans and covered floor paths make that workable."
+      ]
+    },
+    {
+      "heading": "Details to pin down in the estimate",
+      "paragraphs": [
+        "Ask who sized the beam and whether the calculation will go to the building inspector with the permit application. The estimate should show temporary shoring, any new footing, electrical and heating changes, drywall, and how the floor will be patched where a wall used to stand. Hardwood can be woven in with matching boards, but the color will only blend if the whole room is sanded and refinished together.",
+        "Our general scope for this work is on the [interior remodeling page](/services/interior-remodeling). For the town overview, see the [Mendon service area page](/service-areas/mendon). FBS Construction works under CSL CS-117744 and HIC 179686, and estimates are written and free after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I tell which wall in my Mendon ranch is load-bearing?",
+      "answer": "Look in the attic and the basement. A wall with joists resting or splicing on top of it, or with a beam or girder directly below it, is carrying load and needs a beam to come out."
+    },
+    {
+      "question": "Can my family stay in the house while one floor is gutted?",
+      "answer": "Usually, if the kitchen or a bathroom stays usable somewhere. Dust walls, a separate work entry and a clear daily cleanup make it manageable."
+    },
+    {
+      "question": "Will new flooring match where a wall is removed?",
+      "answer": "Matching boards can be woven in, but sanding and finishing the whole connected area at once is what makes the patch disappear."
+    }
+  ],
+  "sources": "ACS 2020-2024; MHC MACRIS; NOAA 1991-2020"
+}

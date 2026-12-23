@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Grafton, MA: covering a deck under a 50 psf ground snow load, posts and footings, the ledger and flashing where the roof meets the house.",
+  "answer": "A roof over a Grafton deck has to be framed for the town's 50 psf ground snow load and a 119 mph design wind, both set by the Massachusetts building code. That means the existing deck is checked from the footings up, and the new roof is tied to the house with flashing that keeps meltwater out of the wall behind it.",
+  "sections": [
+    {
+      "heading": "What a roof asks of the deck below",
+      "paragraphs": [
+        "Snow on a deck roof does not sit on the deck boards; it travels through the rafters to a beam, from the beam to a few posts and from those posts to the footings. Each post may carry many times what it carried before. Deck posts set on blocks or on footings dug only for foot traffic are the first weak link, followed by notched posts and beams made of two boards nailed together.",
+        "The usual fix is to set new roof posts on their own footings below frost depth, with post bases that keep the wood off the concrete and connectors that resist uplift. Wind matters as much as snow on an open roof: a 119 mph design wind tries to lift it, so rafters need ties to the beam and the beam needs ties to the posts."
+      ]
+    },
+    {
+      "heading": "Where the roof meets the house",
+      "paragraphs": [
+        "Most leaks on a covered deck come from the joint with the house. On a single-story ranch the new roof usually runs up under the existing eave, which means the old shingles are opened and the new roof is lapped in beneath them. On a two-story colonial it more often hangs from a ledger on the wall, which needs step and counter flashing, a membrane behind the siding and lag screws or through-bolts into the rim, not nails into sheathing.",
+        "Ask the estimate to describe this joint in detail: whether siding is removed for flashing, how valleys are formed if the roof meets an existing slope, and where the gutter on the new roof drains."
+      ]
+    },
+    {
+      "heading": "Gable, hip or shed",
+      "paragraphs": [
+        "A shed roof is the simplest and works where there is wall height above the deck. A gable roof gives a high, open ceiling and sheds snow to two sides. A hip roof is lower and sturdier in wind but more involved to frame. Match the pitch and shingle to the house so the cover reads as part of it.",
+        "A finished ceiling hides the rafters and gives a place for a fan and lights. If the deck boards are old, replacing them during the roof job is easier than working under a finished ceiling later."
+      ]
+    },
+    {
+      "heading": "A documented covered deck",
+      "paragraphs": [
+        "FBS built a [covered deck with white railings in Groton](/projects/groton-siding-windows-deck-and-front-porch) as part of a whole-house exterior job, after the old deck was removed. The [deck roofs service](/services/deck-roofs) explains full covers, partial covers and finished ceilings. More on Grafton's codes and housing is on the [Grafton service area page](/service-areas/grafton).",
+        "FBS Construction works under CSL CS-117744 and HIC 179686, about 12 min from Grafton in Whitinsville. A free written estimate follows a look at the deck. [Book the visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a roof over my Grafton deck need a building permit?",
+      "answer": "Yes. A roof is a structural addition, so the town reviews the footings, framing and connection to the house before work starts."
+    },
+    {
+      "question": "Can the new roof sit on my existing deck posts?",
+      "answer": "Sometimes, if the posts are solid and their footings are deep and wide enough. More often new posts and footings are added at the roof beam."
+    },
+    {
+      "question": "Will a covered deck make the rooms behind it darker?",
+      "answer": "It can. A higher pitch, a gable end or skylights in the roof keep more daylight reaching the windows and doors behind the deck."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Douglas, MA, where only 22 homes heat with piped gas: induction or propane ranges, panel upgrades, range hoods and layout changes.",
+  "answer": "A Douglas kitchen remodel starts with the cooking fuel, because the Census finds only 22 homes in town heated by utility gas while 588 use bottled propane. Most owners choose between an induction range on the National Grid service and a propane range fed from an outdoor tank, and that choice shapes the electrical plan, the venting and the permits.",
+  "sections": [
+    {
+      "heading": "Induction or propane",
+      "paragraphs": [
+        "Induction needs a dedicated high-amperage circuit, and on an older panel that can be the deciding factor. Count the circuits the new kitchen will use (range, wall oven, dishwasher, disposal, microwave, refrigerator and the counter receptacles) and confirm the service and panel can take them. In a house already heated with propane, adding a range is usually a branch line and a permit from a licensed gas fitter. In a house with oil heat and no tank on site, propane means placing a new tank with the required clearances, which is more than a kitchen decision.",
+        "Ask the estimator to price both routes in writing. The cabinet layout is the same either way, but the trades and inspections are not."
+      ]
+    },
+    {
+      "heading": "Venting the cooktop",
+      "paragraphs": [
+        "Combustion cooking puts moisture and byproducts into the room, so a propane range needs a ducted hood that actually exhausts outside. Recirculating hoods do little. A powerful hood in a tight house can pull air back down a chimney or appliance flue, and larger hoods may need a makeup air path. Even with induction, a ducted hood keeps grease and steam off cabinets. The duct route through a joist bay or an exterior wall should be on the drawing before cabinets are ordered."
+      ]
+    },
+    {
+      "heading": "Layouts in the houses Douglas has",
+      "paragraphs": [
+        "Kitchens in the town's colonials and capes from recent decades tend to be L-shaped with a small table area, and the usual upgrade is an island. An island with a sink or cooktop needs a drain, a vent solution such as an air admittance valve where allowed, and floor receptacles. Check the floor framing under a heavy stone top and confirm the walkway on each side stays wide enough to open the dishwasher and oven together.",
+        "In the older village houses, kitchens were often added on or rebuilt more than once. Expect uneven floors, framing that was cut for old pipes, and walls that are not plumb, and budget time for shimming and scribing cabinets."
+      ]
+    },
+    {
+      "heading": "Well water and the sink",
+      "paragraphs": [
+        "If the house draws from a private well, ask about the water before choosing fixtures. Hard or iron-rich water stains sinks and shortens the life of dishwashers and instant-hot taps, so ask whether treatment equipment in the basement needs replumbing when the sink moves.",
+        "The kitchen scope and options are covered on the [kitchen remodeling service page](/services/kitchen-remodeling). For other projects in town, see the [Douglas overview](/service-areas/douglas). FBS works from Whitinsville under HIC 179686 and gives a free written estimate after a site visit; [contact the office](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does my Douglas house have room on the panel for an induction range?",
+      "answer": "Check the main breaker size and the number of open slots, then add up the kitchen circuits. If the panel is full, a subpanel or service upgrade may come first."
+    },
+    {
+      "question": "Can a propane range share the tank that heats the house?",
+      "answer": "Usually, if the regulator and line can supply both appliances at once. Your propane supplier and the gas fitter confirm sizing."
+    },
+    {
+      "question": "Is a ducted range hood required in a remodeled kitchen?",
+      "answer": "Codes vary by appliance and hood size, but a ducted hood vented outdoors is the practical choice for a gas cooktop and worth it for induction too."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utility layers"
+}
