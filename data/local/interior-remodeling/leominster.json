@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Leominster, MA: opening walls in 1940s-1960s houses, plaster, old wiring and reworked floor plans, with a written estimate.",
+  "answer": "Interior remodeling in Leominster, MA usually means working inside a house that predates 1960, as 41% of the city's homes do. FBS Construction opens walls, reconfigures rooms and rebuilds finishes, and the written estimate after a visit separates the planned work from what old plaster, wiring and framing may reveal.",
+  "sections": [
+    {
+      "heading": "What the build decades tell you before demolition",
+      "paragraphs": [
+        "Census figures for Leominster show 23% of homes built before 1940, 6% in the 1940s and 13% in the 1950s. Each era hides something different behind the wall. Prewar houses have plaster on wood lath, balloon framing with open stud bays from basement to attic, and sometimes knob-and-tube wiring still live in a ceiling. Postwar capes and early ranches switched to gypsum lath or early drywall, and many carry ungrounded cable and duct insulation that should be tested before anyone cuts into it.",
+        "Paint in a house built before the federal lead paint ban is presumed to contain lead until tested. Massachusetts requires lead-safe renovation practices when that paint is disturbed, so ask whether the contractor is certified and how dust will be contained."
+      ]
+    },
+    {
+      "heading": "Removing a wall the right way",
+      "paragraphs": [
+        "Most requests start with the same wish: take out the wall between kitchen and living room. Find out first whether it is bearing. In a cape, the center wall often supports ceiling joists that lap over it; in a two-story colonial, it may carry the second floor and a bathroom. A bearing wall can still go, but it needs a sized beam, posts that continue down to solid bearing in the basement and a temporary wall while the swap happens.",
+        "Also look at what runs through it. Heating pipes, a return duct or a plumbing vent inside a wall can change the plan more than the structure does."
+      ]
+    },
+    {
+      "heading": "Plaster: keep, patch or replace",
+      "paragraphs": [
+        "Sound plaster is dense and quiet, and on a Victorian or Queen Anne interior it holds crown and casing in place. Where it is cracked but attached, it can be re-secured with plaster washers and skimmed. Where it has let go of the lath, removal and new drywall are cleaner. Mixing both on one wall usually shows, so plan room by room.",
+        "Our [interior remodeling page](/services/interior-remodeling) lists the rest of the scope, from reconfigured rooms to new trim and flooring."
+      ]
+    },
+    {
+      "heading": "Sequencing the job in an occupied home",
+      "paragraphs": [
+        "Living in the house during the work is common. Plan a dust wall with a zip door, a protected path to the work area and a day when water or power will be shut off for each trade. Rough electrical and plumbing get inspected before insulation and drywall close the wall. For how housing type and age vary across the city, see the [Leominster service area page](/service-areas/leominster); nearby [Fitchburg](/service-areas/fitchburg) has a similar mix of older houses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I know if the wall I want removed is load-bearing?",
+      "answer": "Look in the basement and attic for what lands on it. Joists that end or overlap above the wall, or a beam directly below it, are strong signs. A contractor or engineer should confirm before any cutting."
+    },
+    {
+      "question": "Is knob-and-tube wiring a problem during a Leominster remodel?",
+      "answer": "Any remaining knob-and-tube in the area being opened should be replaced. Insurers often ask about it, and it should never be buried under new insulation."
+    },
+    {
+      "question": "Can I stay in my house during an interior remodel?",
+      "answer": "Usually, with dust walls, a separated work zone and some days without a kitchen or bathroom. The estimate should note which rooms are unusable during which phase."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034)"
+}

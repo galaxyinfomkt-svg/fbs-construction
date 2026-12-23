@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Foxborough, MA: gas line and hood planning in a town where 56% of homes heat with gas, plus what condo kitchens need first.",
+  "answer": "A Foxborough kitchen remodel usually has a gas line to plan around: 56% of occupied homes in town heat with utility gas, so a gas line is often already in the house. FBS Construction remodels Foxborough kitchens from cabinet swaps to full layout changes, coordinating the licensed gas, plumbing and electrical work the new plan needs.",
+  "sections": [
+    {
+      "heading": "Gas range, induction, or both on the table",
+      "paragraphs": [
+        "The Census counts 4,003 Foxborough homes heating with gas, and the supplier on the MassGIS utility map is Eversource Energy. When a range moves to an island, the gas pipe has to move with it, run through the floor framing or up from the basement, and that work belongs to a licensed gas fitter with its own permit and inspection. The estimate should list it as a separate line, not fold it into cabinets.",
+        "Some owners use a remodel to switch to induction. That trade swaps a gas line for a dedicated high-amperage circuit, so the first question is whether the electrical panel has room. Either way, decide on the cooktop before cabinet drawings are final, because the base cabinet under it changes."
+      ]
+    },
+    {
+      "heading": "The hood is part of the layout",
+      "paragraphs": [
+        "A range hood only works if it can vent outdoors by a short, straight path. On an island that means a duct through a ceiling joist bay to an outside wall or the roof, and joist direction can make one location easy and another nearly impossible. Recirculating hoods filter grease but do nothing for moisture or combustion byproducts from a gas burner.",
+        "Larger hoods can pull enough air to backdraft a gas water heater or furnace in a tight house. Ask whether the hood you like will trigger a make-up air requirement, and size it to the cooktop rather than to a showroom photo."
+      ]
+    },
+    {
+      "heading": "Condo and townhouse kitchens play by association rules",
+      "paragraphs": [
+        "Foxborough has 1,500 homes in buildings of five or more units and 314 single-family attached homes. In those buildings the kitchen is the owner's, but the walls, the shared drain stack and sometimes the floor structure belong to the association. Most require a written request, proof of the contractor's registration and set work hours before demolition starts.",
+        "Two details matter more in a shared building. Hard flooring over a unit below usually needs a sound-rated underlayment, and a sink that moves away from the existing stack can need a vent solution the bylaws or the plumbing inspector will review. Get the association's sign-off in writing first."
+      ]
+    },
+    {
+      "heading": "Planning the work in order",
+      "paragraphs": [
+        "Measure for the appliances first, then draw cabinets around them, then pick counters and tile. The [kitchen remodeling service](/services/kitchen-remodeling) covers islands, wall removal and full gut renovations, and the [Foxborough service area page](/service-areas/foxborough) has the wider picture of local housing. FBS also remodels kitchens in [Wrentham](/service-areas/wrentham), with a free written estimate after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move my gas range to an island in a Foxborough house?",
+      "answer": "Usually, if the pipe can reach the island through the floor framing or from the basement below. A licensed gas fitter pulls the permit, and the hood duct route is checked at the same time."
+    },
+    {
+      "question": "Does my condo association have to approve a kitchen remodel?",
+      "answer": "Most do for anything beyond paint. Expect to submit a scope, the contractor's state registration number, and to follow the building's work hours and rules for elevators or common hallways."
+    },
+    {
+      "question": "Is induction worth considering if the house already has gas?",
+      "answer": "It cooks fast, keeps combustion out of the kitchen air and is easy to clean. The deciding factor is usually the electrical panel and whether a new circuit can be added without a service upgrade."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25040, B25024); MassGIS utilities"
+}

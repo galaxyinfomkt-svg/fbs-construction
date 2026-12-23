@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Fitchburg, MA: stacked kitchens in multi-family buildings, condo rules, Unitil gas lines and old plumbing stacks. FBS Construction.",
+  "answer": "A kitchen remodel in Fitchburg, MA often happens inside a multi-unit building, where the kitchen sits directly over or under a neighbor's and shares its drain stack and gas service. FBS Construction plans cabinets, counters and layout changes here around those shared systems first, then the finishes.",
+  "sections": [
+    {
+      "heading": "Kitchens that stack",
+      "paragraphs": [
+        "In a Fitchburg two-family or triple-decker, the kitchens are usually stacked floor over floor so they can share one drain and vent stack. Moving a sink across the room means a new horizontal run to that stack, with enough slope and venting to work, and sometimes a dropped soffit in the unit below. Keeping the sink wall in place is the quiet way to save effort; moving it is possible, but the estimate should show the plumbing route.",
+        "Old stacks in these buildings are often cast iron with galvanized branch lines. Opening the kitchen is the moment to inspect them, and a cracked hub or a rusted branch is far easier to replace with the wall open than after the new cabinets go in."
+      ]
+    },
+    {
+      "heading": "Condo and association kitchens",
+      "paragraphs": [
+        "The Census counts 3,534 Fitchburg homes in buildings of five or more units. When one of those units is a condominium, the association usually controls work hours, elevator or stair use, debris removal and any change that touches common plumbing, venting or fire separations. Get the rules in writing and submit the plan before the kitchen is ordered, since range hood venting through an exterior wall may need the board's approval."
+      ]
+    },
+    {
+      "heading": "Gas, ventilation and power",
+      "paragraphs": [
+        "Unitil (Fitchburg Gas & Electric) supplies both gas and electricity in the city, and 541 homes heat with bottled gas, so a range swap can involve a utility meter, a propane tank or a move to electric induction. Each choice changes the scope: a new gas line run by a licensed gas fitter, or a dedicated circuit and possibly a panel upgrade for induction.",
+        "Older kitchens often run the refrigerator, microwave and countertop outlets on one or two shared circuits. A remodel brings the outlets up to current rules, with ground-fault protection near the sink and separate circuits for the large appliances. A hood that vents outside, rather than recirculating, protects the upper cabinets and the ceiling."
+      ]
+    },
+    {
+      "heading": "Landlord kitchens and owner kitchens",
+      "paragraphs": [
+        "Owners occupy 54% of Fitchburg homes, so a good share of kitchen work is for rental units. A rental kitchen calls for durable choices: solid-surface or quartz counters, cabinet boxes that resist moisture, sheet or tile flooring that survives turnover, and fixtures with parts that are easy to find. An owner's kitchen can lean on layout and storage.",
+        "Read the [kitchen remodeling service](/services/kitchen-remodeling) for what FBS builds, and see [Fitchburg](/service-areas/fitchburg) for the city's housing at a glance. FBS also serves [Leominster](/service-areas/leominster) next door. Every job begins with a site visit and a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move my kitchen sink in a Fitchburg triple-decker?",
+      "answer": "Usually, if a drain line can reach the existing stack with proper slope and venting. Long moves may need work in the ceiling of the unit below, so plan that access with the neighbor."
+    },
+    {
+      "question": "Do I need the condo association's approval for a kitchen remodel?",
+      "answer": "For most associations, yes, especially for plumbing, venting or anything touching shared walls. Ask for the written renovation rules before you finalize the design."
+    },
+    {
+      "question": "Is switching from a gas range to induction a big job?",
+      "answer": "It depends on the electrical panel. Induction needs a dedicated high-amperage circuit, and an older panel may not have room for it."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS"
+}

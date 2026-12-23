@@ -1,0 +1,50 @@
+{
+  "meta": "Home additions in Danvers, MA: second stories on 1960s ranches, rear family rooms, base energy code envelopes and what the building permit asks for.",
+  "answer": "In Danvers, most additions go onto detached houses from the 1950s and 1960s, either as a second floor over a ranch or a family room off the back. FBS Construction plans the foundation, framing and energy details for a town that stays on the base Massachusetts energy code, so the envelope target is set by the owner rather than a stretch-code test.",
+  "sections": [
+    {
+      "heading": "Up or out on a Danvers lot",
+      "paragraphs": [
+        "The Census counts 6,643 detached houses in Danvers, which is where nearly every addition happens. On the smaller lots of the postwar subdivisions, setbacks often rule out a wide rear addition, and going up becomes the realistic way to gain bedrooms. On deeper lots near the town's older roads, a one-story rear wing keeps the roofline low and lets the existing bedrooms stay in use while the work goes on.",
+        "Start with the zoning bylaw and the plot plan. Side and rear setbacks, lot coverage and building height decide which option exists before any design talk begins, and a surveyed plot plan is usually part of the permit file."
+      ]
+    },
+    {
+      "heading": "What a second floor asks of a 1960s ranch",
+      "paragraphs": [
+        "A ranch built for one story was framed with ceiling joists, not floor joists, and its footings were sized for the weight they carry today. Before a second story is drawn, an engineer should look at the foundation walls, the footing width where it can be exposed, and the bearing line down the middle of the house. New floor framing typically sits on top of the existing walls, with point loads carried down to new posts or footings in the basement.",
+        "The stair is the hidden design problem. It needs a full run on both floors, and on a compact ranch it often lands where a bedroom or the kitchen pantry now sits. Settle the stair location first, then the rest.",
+        "For a look at the sequence on a real job, the [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage) shows the framing in winter through to finished bedrooms, a walk-in closet and a laundry room."
+      ]
+    },
+    {
+      "heading": "Setting your own envelope target",
+      "paragraphs": [
+        "Because Danvers did not adopt the stretch code, an addition here is not required to pass the extra performance testing that many towns now impose. That leaves the decision about wall depth, insulation type and air sealing with the owner. A practical approach is to match or exceed what the stretch code would ask anyway: continuous insulation outside the sheathing, taped seams, and spray foam or dense-pack at the rim joist where the new floor meets the old walls.",
+        "Ask how the new rooms will be heated. Extending an old boiler loop into an addition can overload it, and a separate ductless system for the new space is often simpler to balance."
+      ]
+    },
+    {
+      "heading": "Questions for the estimate",
+      "paragraphs": [
+        "The written estimate should separate foundation work, framing, roofing, windows, insulation, mechanical, electrical and interior finishes, and it should say who produces the stamped drawings if the building department asks for them. It should also say how the existing roof is opened and protected from weather during the tie-in.",
+        "The [home additions service page](/services/home-additions) explains how FBS Construction approaches design through finish, and the [Danvers page](/service-areas/danvers) gives the wider picture of houses in town. An estimate follows a visit, and a [visit request](/contact) is the first step."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Danvers ranch carry a full second floor?",
+      "answer": "Sometimes as it stands, often with reinforcement. An engineer checks the footings, foundation walls and center bearing line, and the answer decides whether new footings or posts are needed in the basement."
+    },
+    {
+      "question": "Is energy testing required on a Danvers addition?",
+      "answer": "Danvers is on the base energy code, so the stretch-code blower door path does not apply. The building department still reviews insulation and air sealing on the plans."
+    },
+    {
+      "question": "Can we live in the house during a second-story addition?",
+      "answer": "Many families do for part of the job, but plan to move out for the days when the roof is removed and the new floor is tied in, since the bedrooms below are exposed."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024); Mass. DOER code list"
+}

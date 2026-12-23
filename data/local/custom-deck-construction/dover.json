@@ -1,0 +1,48 @@
+{
+  "meta": "Custom deck construction in Dover, MA: footings below frost for 132 freezing nights a year, ledger flashing, composite or cedar boards and rails.",
+  "answer": "A deck in Dover sits through about 132 nights a year at or below freezing, and as many as 154 in a hard winter. That freeze and thaw cycle lifts shallow footings, splits wet boards and backs out fasteners, so a deck that lasts starts with what goes underground.",
+  "sections": [
+    {
+      "heading": "Footings below the frost line",
+      "paragraphs": [
+        "Every post should bear on a concrete footing that sits below the frost depth the building department enforces, on undisturbed soil. Precast blocks set on the surface move with frost and can tilt a deck in a single winter. Helical piles are an alternative on wet or ledgy ground and need no excavation, which also spares tree roots near the house.",
+        "Close to the house, footings must reach past the backfill that surrounds the foundation, since that soil keeps settling for years. Even in a mild year the count drops only to 111 freezing nights, so there is no season when shallow footings are safe."
+      ]
+    },
+    {
+      "heading": "Ledger and the house wall",
+      "paragraphs": [
+        "Most deck failures start at the ledger, the board that fastens the deck to the house. Take the siding off behind it, cover the band joist with self-adhered membrane, run flashing over the top of the ledger and fasten it with through-bolts or structural screws at the spacing the code tables give. A ledger should never hang from brick veneer or a cantilevered floor; in those cases the deck stands on its own posts next to the house.",
+        "On a 1960s house, check the band joist for rot before attaching anything, especially under a door that has leaked for years."
+      ]
+    },
+    {
+      "heading": "Boards, railings and fasteners",
+      "paragraphs": [
+        "Pressure-treated framing calls for hot-dip galvanized or stainless hardware, because the preservative corrodes plain steel. Composite boards expand with heat, so end gaps follow the maker's guide, and hidden clips or color-matched screws keep the surface clean. Cedar decking looks warm but needs a regular finish. Joist spacing must match what the board maker specifies, especially for diagonal patterns.",
+        "Guards and stair rails have height and opening rules. Aluminum or composite rail kits come tested as a system, which simplifies the inspection; built-on-site wood railings need solid blocking at every post."
+      ]
+    },
+    {
+      "heading": "A documented deck and the next step",
+      "paragraphs": [
+        "The [North Andover deck renovation](/projects/north-andover-deck-renovation) shows a weathered stained deck replaced with composite decking, white rails with black balusters and wide steps. The [custom deck construction page](/services/custom-deck-construction) covers design options, the [Dover page](/service-areas/dover) gives the town background, and FBS also builds decks in [Natick](/service-areas/natick). A site visit leads to a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why did my Dover deck stairs lift after the winter?",
+      "answer": "Usually the stringers rest on a pad or blocks above the frost line, and frost pushes them up. A footing or a properly built landing under the stairs solves it."
+    },
+    {
+      "question": "Can a new deck attach to my 1960s house?",
+      "answer": "Yes, if the band joist is sound. The siding comes off at the ledger, the rim is flashed and the ledger is through-bolted; any rot found there is repaired first."
+    },
+    {
+      "question": "Composite or pressure-treated boards?",
+      "answer": "Pressure-treated boards check and need sealing on a schedule; composite needs little upkeep but asks for closer attention to joist spacing and end gaps. The framing under either one is pressure-treated lumber."
+    }
+  ],
+  "sources": "NOAA 1991-2020 (PRISM grid)"
+}

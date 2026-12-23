@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Holden, MA: planning around oil tanks and boilers, moisture control, wall insulation and the mechanical room most homes here need.",
+  "answer": "In most Holden basements, the oil tank and boiler get the first vote on the layout. Oil heats 4,342 homes in town, and those tanks, burners and flue connections need clearance and access before any wall goes up. FBS Construction plans the finished space around them and writes up the estimate after a visit.",
+  "sections": [
+    {
+      "heading": "The tank, the boiler and the room around them",
+      "paragraphs": [
+        "An indoor oil tank needs a clear path for inspection and replacement, open space around it, and fill and vent pipes that stay reachable outside. Framing tight around it to gain a little floor area tends to fail inspection or becomes a headache the day the tank is swapped. The burner also draws combustion air, so a closed mechanical room needs its own air supply.",
+        "If the tank is old, deal with it before finishing. A tank swap is simple in an open basement and messy in a finished one. Some owners use the project to switch to a heat pump, which frees the space but adds electrical load; that is a talk to have with the electrician and the light department first."
+      ]
+    },
+    {
+      "heading": "Water first, finishes second",
+      "paragraphs": [
+        "Basements in town run from block walls under postwar ranches to poured walls under newer colonials. Warning signs before finishing: white mineral bloom on block, a damp band along the bottom of the walls, rust on boiler legs or on the tank's underside, and a musty smell after rain. Gutters and downspouts emptying at the foundation are the most common cause and the simplest to correct.",
+        "Insulate with rigid foam fastened directly to the concrete, then frame inside it. Fiberglass batts against bare concrete trap moisture. Use treated bottom plates and keep untreated wood off the slab."
+      ]
+    },
+    {
+      "heading": "Cold snaps and hidden pipes",
+      "paragraphs": [
+        "NOAA's averages give Holden 4 nights a year at or below zero. On those nights, a supply line in a new exterior wall or a hose bib run behind fresh drywall freezes first. Keep pipes on the warm side of the insulation, put an access panel at every shutoff and cleanout, and leave the main water valve where anyone can reach it."
+      ]
+    },
+    {
+      "heading": "Bedrooms, ceilings and inspection",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape opening and enough headroom under beams and ducts, and the inspector measures both. With a fuel-burning boiler a floor away, working CO detection near the sleeping area matters more here than in most rooms.",
+        "Layouts and finishes are on our [basement finishing page](/services/basement-finishing), and the [Holden page](/service-areas/holden) covers the town's housing and heating mix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a basement around an oil tank?",
+      "answer": "Yes. Keep the clearances the fire code and oil supplier call for, leave the fill and vent pipes open, and keep the tank visible for inspection."
+    },
+    {
+      "question": "What flooring handles a Holden basement slab?",
+      "answer": "Luxury vinyl plank or tile over a vapor-tolerant underlayment copes with occasional dampness. Solid hardwood and carpet pad on bare slab do not."
+    },
+    {
+      "question": "Should I switch off oil before finishing the basement?",
+      "answer": "If the tank or boiler is near the end of its life, decide now. Pulling a tank out later means opening finished walls or squeezing it past furniture."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); NOAA 1991-2020"
+}

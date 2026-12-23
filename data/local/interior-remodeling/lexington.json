@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Lexington, MA: center-hall Colonial Revivals, post-and-beam Contemporaries and split-levels, planned around structure, wiring and finish.",
+  "answer": "Interior remodeling in Lexington usually means one of two houses: a Colonial Revival with a center hall and small formal rooms, or a mid-century Contemporary whose beams and ceilings are the architecture. FBS Construction plans the structure first in both, then the wiring, heat and finishes, so the rebuilt rooms work as well as they look.",
+  "sections": [
+    {
+      "heading": "Center-hall colonials and the formal rooms nobody uses",
+      "paragraphs": [
+        "Colonial Revival is the most recorded style in the town's MACRIS listings, with 514 entries. The plan repeats: a stair in the middle, a living room on one side, a dining room on the other, a kitchen at the back that only connects through a narrow doorway. The common request is to join the dining room and kitchen into one space and turn the living room into a study or family room.",
+        "The wall between dining room and kitchen often carries the second-floor joists. A flush beam keeps the ceiling flat, which suits the trim of these houses, but it may need a deeper pocket at each end and a post that lands on a footing in the basement. Ask whether the plan uses a flush or dropped beam and how the crown molding will be carried across the new opening."
+      ]
+    },
+    {
+      "heading": "Working inside a post-and-beam Contemporary",
+      "paragraphs": [
+        "Contemporary is the second most recorded style here, at 390 properties, and the interiors behave differently. Exposed beams and roof decking leave no hidden cavity for new wiring, so lights and outlets are planned along partition walls, inside built-in cabinetry or in a surface raceway designed as a deliberate detail. Partitions in these houses are usually non-structural, which makes rearranging rooms easier than in a colonial, but the beam layout still sets where walls can stop and start.",
+        "Original finishes are part of the value. Wood ceilings, brick fireplace walls and slate or cork floors should be protected or documented before demolition, and replacement paneling has to match species and board width. A contractor should walk the house and list what stays before quoting what goes."
+      ]
+    },
+    {
+      "heading": "Wiring, heat and plaster in older rooms",
+      "paragraphs": [
+        "Census data shows 65% of Lexington homes were built before 1980, so original wiring, plaster walls and older heating are standard findings once walls open. Plaster can be patched or skim-coated where it is sound; where it is loose from the lath, new drywall is the cleaner route. Radiators and baseboard convectors set the furniture layout more than most people notice, and moving them belongs in the plan rather than in a change order.",
+        "Painted surfaces in older houses may contain lead, so demolition should follow lead-safe work practices with containment and cleanup. Ask how the contractor will separate the work zone from the rooms you are still living in."
+      ]
+    },
+    {
+      "heading": "Getting a clear proposal",
+      "paragraphs": [
+        "A useful interior estimate shows each wall being removed, the beam and post sizes, which trades are included and what happens if hidden rot or old wiring turns up. Massachusetts treats structural changes as building permit work, supervised under a construction supervisor license; FBS holds CSL CS-117744 and HIC 179686. See the [interior remodeling service](/services/interior-remodeling) for scope, the [Lexington page](/service-areas/lexington) for local context, and [Belmont](/service-areas/belmont) or [Winchester](/service-areas/winchester) if you are just over the line."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I remove the wall between the kitchen and dining room in my Lexington colonial?",
+      "answer": "Usually, with an engineered beam. A flush beam keeps the ceiling level, and the posts at each end need solid bearing down to the basement."
+    },
+    {
+      "question": "How do you add lighting in a house with exposed roof decking?",
+      "answer": "Through partition walls, cabinetry or a planned surface raceway. Cutting into the decking is avoided because it is the finished ceiling and the roof at once."
+    },
+    {
+      "question": "Should old plaster be kept or replaced?",
+      "answer": "Sound plaster can be repaired and skim-coated. Plaster that has let go of the lath is usually replaced with drywall during the remodel."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ACS 2020-2024"
+}

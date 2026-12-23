@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Holden, MA for 1960s and 1970s raised ranches and split-levels: walls opened, rooms rearranged, wood-stove hearths reworked.",
+  "answer": "The typical Holden house was built in 1971, which puts much of the town in raised ranches, split-levels and early colonials with chopped-up rooms. Interior remodeling here usually means taking out a wall, moving a stair opening or rebuilding a whole level, and FBS Construction quotes that in writing after a visit.",
+  "sections": [
+    {
+      "heading": "Raised ranches and split-levels",
+      "paragraphs": [
+        "The Census dates 13% of Holden homes to the 1960s and 12% to the 1970s. Those decades brought the raised ranch, with the front door landing between two half-flights, and the split-level, with living space stacked on short offset levels. Both have rooms that look fine on a floor plan and feel boxed in at home: a formal living room nobody sits in, a dim lower family room, a kitchen cut off by a wall holding up the ceiling joists.",
+        "In a raised ranch the wall between kitchen and living room is often bearing, because it sits over the center beam in the lower level. Taking it out means a flush or dropped beam above and a post landing on a real footing below, never on the slab alone. Since the same beam line governs both floors, the lower level is often reworked at the same time."
+      ]
+    },
+    {
+      "heading": "What turns up behind the drywall",
+      "paragraphs": [
+        "Houses of this era can hide materials worth testing before demolition: vermiculite in the attic, asbestos in some joint compounds, old floor tile and pipe wrap, and lead in early paint layers. A certified lead-safe renovator and, where needed, a licensed abatement firm deal with those first. The estimate should name who tests and what happens if a result comes back positive, so a lab report does not stall the job halfway.",
+        "Wiring is the other usual find. Two-prong outlets, ungrounded circuits and, in some houses, aluminum branch wiring get flagged once walls are open. Leave room in the plan for an electrician to bring those runs up to current code."
+      ]
+    },
+    {
+      "heading": "Living rooms built around a wood stove",
+      "paragraphs": [
+        "About 216 Holden homes still burn wood as their main heat, and plenty more keep a stove or insert for backup. A remodel can move walls easily; it cannot move a chimney easily. Lay out the new room around the flue, respect the stove maker's clearances when choosing new trim and built-ins, and have the chimney inspected before closing up any wall next to it."
+      ]
+    },
+    {
+      "heading": "Planning a level, not a room",
+      "paragraphs": [
+        "Working one floor at a time keeps the house livable and lets drywall, flooring and paint run across rooms without patched seams. In a split-level that often means bedrooms in one phase and the main living level in the next. Floors that change height between rooms, such as thick carpet beside new hardwood, are better solved in the plan than with transition strips afterward.",
+        "Interior work ignores the weather, so in Holden it can start in January as easily as June. Changing walls, wiring or plumbing calls for permits, and anyone can look up a contractor's state supervisor license online. Our [interior remodeling page](/services/interior-remodeling) lists what we take on, and town-wide context sits on the [Holden page](/service-areas/holden)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the wall between my raised ranch kitchen and living room load-bearing?",
+      "answer": "Look downstairs. If it lines up over the main beam or a wall in the lower level, treat it as bearing until an engineer or experienced framer confirms otherwise."
+    },
+    {
+      "question": "Can I remodel around a wood stove and keep using it?",
+      "answer": "Yes, as long as new walls, trim and furniture keep the listed clearances and the hearth stays intact. Relocating the stove usually means a new chimney or listed vent, which is its own permit."
+    },
+    {
+      "question": "Should a 1970s Holden house be tested for asbestos before a remodel?",
+      "answer": "Before cutting ceilings, joint compound, floor tile or pipe insulation, yes. The test is quick, and it decides who is allowed to do the demolition."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034, B25035, B25040)"
+}

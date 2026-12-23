@@ -1,0 +1,49 @@
+{
+  "meta": "Custom decks and porch rebuilds in Fitchburg, MA: footings below frost, stacked rear porches, composite or treated boards, guards. FBS Construction.",
+  "answer": "Deck work in Fitchburg, MA splits into two kinds: new decks on single-family houses, and rebuilds of the stacked rear porches on two- and three-family buildings. FBS Construction designs and builds both here, starting with footings set below frost and a frame that holds together as one structure.",
+  "sections": [
+    {
+      "heading": "Footings for a long freeze",
+      "paragraphs": [
+        "Fitchburg's NOAA normals show between 120 and 163 frost nights a year, and the town center sits at 452 feet. Ground that freezes and thaws that often lifts shallow footings, which is why so many older decks lean, sag or pull away from the house. New footings must reach below the local frost depth set by the building department, on undisturbed soil, with a concrete pier or a helical pile sized for the post load.",
+        "Posts should sit on metal bases above the concrete, not buried in it, so the end grain stays dry. Beam-to-post and joist-to-beam connections need rated hardware rather than toenails."
+      ]
+    },
+    {
+      "heading": "Rebuilding stacked rear porches",
+      "paragraphs": [
+        "On a multi-family building, the porches of each floor share posts and often a stair. Treat the rebuild as a single engineered frame: continuous posts from footing to top level, beams sized for snow and crowd loads at each floor, and lateral bracing to the building or a freestanding frame. Expect plans and a permit, plus inspections at the footing, the framing and the finish stage.",
+        "Stairs and guards on these porches are often the weakest part. New guards and handrails must meet current height and opening rules, and stair risers must be even from top to bottom. If the porch is a required exit, the stair must keep a clear path to the ground."
+      ]
+    },
+    {
+      "heading": "Treated lumber or composite",
+      "paragraphs": [
+        "Pressure-treated framing is standard for the structure. For the walking surface, treated boards are the economical choice but need sealing and will check and cup over time. Composite and PVC boards resist rot and splinters and suit shaded or wet spots, though they need closer joist spacing and gaps that follow the manufacturer's instructions. Hidden fasteners give a cleaner surface; face screws are easier to repair.",
+        "Whatever the boards, flash the tops of joists and beams with tape, and attach the ledger to the house with through-bolts or structural screws over flashing, or build freestanding."
+      ]
+    },
+    {
+      "heading": "A documented rebuild",
+      "paragraphs": [
+        "FBS has no published Fitchburg deck yet. The closest documented job is in North Andover, where a weathered stained deck was [torn out and rebuilt](/projects/north-andover-deck-renovation) with composite decking, white rails with black balusters and wide steps.",
+        "Read the [custom deck construction service](/services/custom-deck-construction) for design options, and the [Fitchburg page](/service-areas/fitchburg) for local context. FBS also serves [Princeton](/service-areas/princeton) and [Shirley](/service-areas/shirley)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Fitchburg deck is pulling away from the house. Can it be repaired?",
+      "answer": "Sometimes, if the frame is sound and only the ledger connection failed. Rotted joists, shallow footings or a damaged rim joist usually mean a rebuild."
+    },
+    {
+      "question": "Do I need a permit to replace deck boards?",
+      "answer": "Replacing boards in kind is often minor, but changing structure, height, stairs or guards needs a permit. Check with the building department."
+    },
+    {
+      "question": "How do helical piles compare with concrete piers?",
+      "answer": "Helical piles screw into the ground below frost with little digging and can be loaded right away. Concrete piers are common and work well when the soil is accessible."
+    }
+  ],
+  "sources": "NOAA 1991-2020; USGS; state building code"
+}

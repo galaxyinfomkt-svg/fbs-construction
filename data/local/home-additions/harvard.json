@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Harvard, MA: second stories and wings framed for 50 psf ground snow, planned under the specialized code Harvard adopted in 2025.",
+  "answer": "An addition in Harvard is framed for a 50 psf ground snow load and is reviewed under the specialized energy code the town took on in January 2025. FBS Construction designs the structure, roof tie-in and heat source together, then gives a free written estimate after walking the house.",
+  "sections": [
+    {
+      "heading": "Snow decides the roof before the floor plan does",
+      "paragraphs": [
+        "Massachusetts' building code, 780 CMR, assigns Harvard a ground snow load of 50 psf. That figure drives rafter or truss sizing, header spans over wide openings and the posts that carry the load down to the foundation. The trouble spot on most additions is the valley where the new roof meets the old one. Snow slides off the upper plane and piles up against the lower one, and the drift there can be far heavier than the snow on open roof.",
+        "Ask the designer to show how the valley is framed, what ice barrier runs under the shingles there, and whether the existing rafters at the tie-in need sistering. A gable addition that runs perpendicular to the main roof usually drifts less than a shed roof tucked under an eave."
+      ]
+    },
+    {
+      "heading": "Going up over a garage or across the back",
+      "paragraphs": [
+        "Harvard's typical house dates to 1975, and the colonials and raised ranches of the 1970s and 1980s lend themselves to two kinds of expansion: a second story over an attached garage, or a family room wing off the kitchen. Over a garage, the first questions are whether the existing footings and slab can carry a bedroom level and whether the garage ceiling joists must be replaced with floor framing sized for living space. Expect an engineer's letter on that point.",
+        "The documented FBS job closest to that scope is in Groton, where a new [second story went up over the garage](/projects/second-story-addition-over-garage) and was carried through to finished bedrooms, a walk-in closet and a laundry room. The project page shows the framing stage as well as the finished hallway."
+      ]
+    },
+    {
+      "heading": "Paperwork that shapes the drawings",
+      "paragraphs": [
+        "Under the specialized code, the building department decides how a given addition is classified, and that decision sets the insulation and air-sealing path. Settle it at the schematic stage, before window sizes are fixed.",
+        "If your lot relies on a private well and septic system and the addition adds a bedroom, bring the board of health in early, because the state's Title 5 rules tie septic capacity to bedroom count. Setbacks from the well, the leach field and the lot lines can push a wing to a different side of the house. Inside a local historic district, an addition visible from the street also needs commission approval."
+      ]
+    },
+    {
+      "heading": "What the written estimate should separate",
+      "paragraphs": [
+        "A clear addition estimate breaks out excavation or structural work, framing, roofing, windows and exterior cladding, insulation, mechanical and electrical, and interior finish. It should name who carries the permit and who orders the plans. FBS works under Construction Supervisor License CS-117744. See how we approach [home additions](/services/home-additions), or return to the [Harvard service area overview](/service-areas/harvard) for the town's code and housing profile."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can an attached garage in Harvard carry a second-story addition?",
+      "answer": "Sometimes. The footings, slab edge and garage walls have to be checked for the added load, and the ceiling joists are often replaced with proper floor framing. An engineer usually confirms it before drawings go to the building department."
+    },
+    {
+      "question": "Why does snow load matter more on an addition than on the original roof?",
+      "answer": "Because the new roof meets the old one, and snow drifts into that junction. The framing at the valley has to be sized for the drift, not just the 50 psf ground figure."
+    },
+    {
+      "question": "Does adding a bedroom affect my septic system?",
+      "answer": "If the house is on septic, it can. Title 5 links design flow to bedrooms, so ask the board of health what a new bedroom requires before you commit to a layout."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; Mass. DOER; ACS 2020-2024"
+}

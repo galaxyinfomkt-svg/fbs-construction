@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Lexington, MA: covered decks framed for a 118 mph design wind and 30 psf flat-roof snow, tied into the house without leaks.",
+  "answer": "Building code sets Lexington's design wind at 118 mph and the snow load on a flat roof at 30 psf, and a roof over a deck has to resist both: weight pushing down in winter and uplift pulling up in a storm. FBS Construction builds covered deck roofs in Lexington with the posts, beams, connectors and house tie-in drawn for those loads.",
+  "sections": [
+    {
+      "heading": "Uplift is the load people forget",
+      "paragraphs": [
+        "An open-sided roof acts like a wing. Wind gets under the eaves and lifts, so every rafter needs a metal connector to its beam, every beam a rated connector to its post, and every post a fastened base set in or on a proper footing. A roof that sits on toe-nailed framing can rack or peel off in a hard nor'easter. Ask the contractor which connectors are specified and whether the drawings show the load path all the way to the ground.",
+        "Snow pushes the other way. A low-slope roof over a deck collects drifts against the house wall, and those drifts weigh more than the rest of the roof. Beams and rafters near the wall are sized for that extra load."
+      ]
+    },
+    {
+      "heading": "Shed, gable or hip",
+      "paragraphs": [
+        "A shed roof slopes away from the house and is the simplest to tie in under a second-floor window. It needs enough pitch for the roofing material chosen: shingles want a steeper slope, while a membrane or standing-seam metal can go lower. A gable roof with its own ridge gives height and a more finished look, and suits a colonial where the rear wall is tall. A hip roof sheds wind well and looks right on a low ranch or a Contemporary with long horizontal lines.",
+        "Match the eave height and trim to the house. On a mid-century Lexington Contemporary, a thin fascia and a low pitch keep the addition in character, while a Colonial Revival usually calls for a boxed cornice and painted columns."
+      ]
+    },
+    {
+      "heading": "Where the roof meets the house",
+      "paragraphs": [
+        "The ledger or the tie-in to the existing roof is the joint most likely to leak. Siding comes off, the wall gets a membrane, the ledger bolts into the house framing with spacers or flashing behind it, and metal flashing laps over the top so water cannot run behind. If the new roof ties into the house roof instead, shingles are woven or flashed into a valley, and ice and water membrane goes under that valley.",
+        "Before building, the existing deck has to be checked. Footings poured for a deck alone are usually too small for roof posts, which carry concentrated loads. Many projects add new footings at each post location."
+      ]
+    },
+    {
+      "heading": "Lighting, gutters and approvals",
+      "paragraphs": [
+        "Run wiring for a fan and lights before the ceiling closes, and add gutters with downspouts that drain away from the footings. Building permits are required for roofed structures. FBS Construction works under CSL CS-117744 and HIC 179686; see the [deck roof service](/services/deck-roofs), the [Lexington service area](/service-areas/lexington) and the covered deck in the [Groton exterior project](/projects/groton-siding-windows-deck-and-front-porch)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing deck footings hold a new roof?",
+      "answer": "Usually not without upgrades. Roof posts carry concentrated loads, so larger or new footings at each post are common."
+    },
+    {
+      "question": "What roof style works on a Lexington Contemporary?",
+      "answer": "A low hip or shed roof with a thin fascia generally matches the long, horizontal lines of those houses better than a steep gable."
+    },
+    {
+      "question": "Why are metal connectors needed on a deck roof?",
+      "answer": "They resist wind uplift, tying rafters to beams and beams to posts so the roof stays attached in high winds."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2)"
+}

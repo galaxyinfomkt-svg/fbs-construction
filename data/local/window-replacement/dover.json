@@ -1,0 +1,48 @@
+{
+  "meta": "Window replacement in Dover, MA: old wood sash in pre-1960 homes, fogged 1980s and 1990s units, insert versus full-frame, and flashing.",
+  "answer": "Dover has two big groups of tired windows: original wood sash in the 23% of homes built before 1960, and early insulated units in houses from the 1980s and 1990s that are now fogging between the panes. Each group calls for a different replacement method.",
+  "sections": [
+    {
+      "heading": "Old sash and storm windows",
+      "paragraphs": [
+        "Houses built before 1960 often still have wood double-hung sash with counterweights hidden in pockets beside the frame, plus aluminum storms outside. If the frame is sound and square, an insert window fits inside it, the empty weight pockets get insulated, and the interior casing stays untouched. If the sill is soft or the opening has racked, full-frame replacement removes everything down to the rough opening.",
+        "Paint on these windows may contain lead, and the rubbing surfaces of old sash are a main source of lead dust in a house, so lead-safe work methods belong in the scope."
+      ]
+    },
+    {
+      "heading": "Fogged glass from the 1980s and 1990s",
+      "paragraphs": [
+        "In Dover, 13% of homes date to the 1980s and 8% to the 1990s. Many have wood or clad casements and double-hungs whose seals have failed: fog between panes, sash that swell and stick, rot along the bottom rail of clad units. Sometimes only the glass unit or a sash needs replacing; when the frame itself is rotted, the whole window comes out.",
+        "Casements from that era often use operators and hinges that are no longer made. Before replacing a sound window for a broken crank, ask whether a parts supplier can match it."
+      ]
+    },
+    {
+      "heading": "Insert or full-frame, and the water path",
+      "paragraphs": [
+        "A full-frame install is the moment to fix how water leaves the opening: a sill pan or flashing tape at the sill, side flashing lapped over it, head flashing on top, and low-expansion foam in the gap rather than stuffed fiberglass. Insert windows depend on the old frame's flashing, so its condition must be checked first.",
+        "Pick glass by orientation. Low-e coatings that hold heat in suit north and east rooms, while a coating that cuts solar gain helps west-facing rooms that overheat on summer afternoons. Ask for the window's NFRC label values on the quote so you can compare bids line by line."
+      ]
+    },
+    {
+      "heading": "A documented example and next steps",
+      "paragraphs": [
+        "FBS has not posted a Dover window job yet. The [Groton exterior project](/projects/groton-siding-windows-deck-and-front-porch) added a new bay window along with siding and repaired wall bases, the closest documented example. The [window replacement page](/services/window-replacement) describes the service, the [Dover page](/service-areas/dover) covers the town's housing, and FBS also works in [Millis](/service-areas/millis). A site visit and measurement come first, then a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I replace a fogged window or only the glass?",
+      "answer": "If the frame and sash are sound, a new insulated glass unit fixes the fog. Rot in the sash or frame means a full replacement."
+    },
+    {
+      "question": "Do insert windows suit a pre-1960 Dover house?",
+      "answer": "Yes when the frames are square and dry, and they keep the original trim. Soft sills or rot push the job to full-frame."
+    },
+    {
+      "question": "Do replacement windows in Dover need a permit?",
+      "answer": "Massachusetts generally requires a building permit for replacement windows on a home. The contractor files it and lists the window specifications."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034); NFRC labels"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Harvard, MA: working around oil tanks and boilers, handling 47 inches of yearly rain, insulating foundation walls and egress for bedrooms.",
+  "answer": "Oil heats 1,132 Harvard homes, so a basement finishing plan there usually starts with where the boiler, the oil tank and its fill and vent pipes will sit. FBS Construction lays out the finished rooms around that equipment and the water picture, and the written estimate is free after we see the space.",
+  "sections": [
+    {
+      "heading": "Designing around the boiler and the tank",
+      "paragraphs": [
+        "The Census attributes 55% of Harvard's occupied homes to oil heat, which in practice means a boiler or furnace and a storage tank in the basement. Finished space has to leave clear access to both. The mechanical room needs combustion air, clearance on the service side of the boiler, and a door wide enough to swap the tank someday. Enclosing an oil burner in a tight closet without planned air supply is a frequent mistake that technicians flag on the next service call.",
+        "If the tank is old, decide now whether to replace or relocate it, or whether the house is moving toward a heat pump. Pulling a tank after the drywall is finished is far harder. The fill and vent pipes through the foundation also fix where certain walls can and cannot go."
+      ]
+    },
+    {
+      "heading": "Water first, then walls",
+      "paragraphs": [
+        "Harvard averages 47 inches of precipitation a year, and on a sloped lot the runoff heads toward the house on the uphill side. Before framing, walk the basement after a heavy rain and a spring thaw. Look for efflorescence on the block, stains at the base of the wall and damp spots on the slab. Fix grading, gutters and downspout discharge outside before relying on anything inside. Where water still gets in, an interior perimeter drain to a sump is the usual remedy.",
+        "Do not glue fiberglass batts against a concrete wall. Rigid foam board or closed-cell spray foam goes directly on the foundation to keep warm, humid air off the cold surface, with framing set inside it."
+      ]
+    },
+    {
+      "heading": "Bedrooms, ceilings and radon",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape opening: an egress window with a well, or a door to grade. On a typical 1970s colonial that means cutting the foundation and pouring or setting a window well, which is engineering and permit work, not a finishing detail. Ceiling height under ducts and beams matters too. Measure to the lowest obstruction, not the joists.",
+        "Test for radon before the space is finished. If a mitigation system is needed, it is much easier to route the pipe while the walls are still open."
+      ]
+    },
+    {
+      "heading": "What a basement estimate should state",
+      "paragraphs": [
+        "Ask for the water-management work, wall insulation type, framing, electrical with any new circuits, heating and cooling for the new rooms, egress, ceiling finish, flooring and the mechanical room enclosure as separate lines. FBS works under Construction Supervisor License CS-117744. Read about our [basement finishing](/services/basement-finishing) work, or see the [Harvard area overview](/service-areas/harvard). We also take basement projects in nearby [Littleton](/service-areas/littleton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a basement that has an oil tank in it?",
+      "answer": "Yes. Leave the tank and boiler in a mechanical room with service access, combustion air and a clear path to remove the tank later. Some owners replace an aging tank before finishing."
+    },
+    {
+      "question": "What insulation works on Harvard basement walls?",
+      "answer": "Rigid foam or closed-cell spray foam applied to the concrete, with framing inside. It keeps moist indoor air from condensing on the cold wall."
+    },
+    {
+      "question": "Do I need an egress window for a basement bedroom?",
+      "answer": "Yes. A sleeping room needs an emergency escape opening, and the building department will check its size and the window well at inspection."
+    }
+  ],
+  "sources": "ACS 2020-2024; NOAA 1991-2020"
+}

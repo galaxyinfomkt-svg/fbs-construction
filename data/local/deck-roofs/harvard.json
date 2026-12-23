@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Harvard, MA: covering an existing deck for 50 psf snow and 116 mph design wind, with posts, footings, ledger flashing and drainage done right.",
+  "answer": "A roof over a deck in Harvard has to hold a 50 psf ground snow load and resist uplift from a 116 mph design wind, which usually means new footings and posts rather than resting on the old deck. FBS Construction builds covered decks that tie into the house properly, with a free written estimate after a visit.",
+  "sections": [
+    {
+      "heading": "Why the old deck posts usually cannot carry a roof",
+      "paragraphs": [
+        "Deck footings are sized for people and furniture. A roof adds the weight of framing and shingles plus whatever snow the 780 CMR figures say it must carry, which for Harvard is 50 psf on the ground. That load comes down through a few posts, so each roof post needs its own footing below frost depth, sized for the concentrated load. In practice the roof posts are often set just outside or through the deck frame on new footings, with the deck left in place or rebuilt around them.",
+        "Have someone dig at an existing deck pier before assuming it can be reused. Shallow piers, undersized concrete and posts set directly in soil are common on decks from the 1980s and 1990s."
+      ]
+    },
+    {
+      "heading": "Wind pulls up as well as pushing down",
+      "paragraphs": [
+        "Harvard's design wind speed under the state code is 116 mph. A covered deck is open on three sides, so wind gets under the roof and lifts it. The connections that matter are the hurricane ties or straps from rafter to beam, the post caps and bases from beam to post to footing, and the ledger attachment to the house. Nails alone do not resist uplift; ask the estimate to name the hardware.",
+        "The ledger is also the most common leak point. It should be bolted or through-screwed into the house rim joist, never just the sheathing, with flashing lapped behind the siding above it."
+      ]
+    },
+    {
+      "heading": "Roof shape, water and light",
+      "paragraphs": [
+        "A gable roof gives height and a bright ceiling; a shed roof tucked under second-floor windows is simpler but can come out low and dark. A hip roof sheds wind and snow well on an exposed side yard. Whichever shape, plan where water goes: gutters on the low edge, downspouts carried away from the deck footings, and kick-out flashing where the roof meets a wall.",
+        "Finish the ceiling with beadboard, tongue-and-groove pine or vinyl soffit, and leave blocking for a ceiling fan and lights before it is closed."
+      ]
+    },
+    {
+      "heading": "A Groton example and the estimate",
+      "paragraphs": [
+        "FBS does not have a documented Harvard deck roof yet. The closest published job is in Groton, where a [whole-house exterior project](/projects/groton-siding-windows-deck-and-front-porch) included a new covered deck with white railings alongside siding, windows and a rebuilt portico. For your estimate, ask for footing count and size, post and beam sizes, roof framing, uplift hardware, ledger and flashing details, roofing, gutters, ceiling and electrical as separate lines. See our [deck roof service](/services/deck-roofs), or the [Harvard service area overview](/service-areas/harvard)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a deck roof in Harvard need a building permit?",
+      "answer": "Yes. It is a roofed structure attached to the house, so the building department reviews footings, framing and the ledger connection and inspects them."
+    },
+    {
+      "question": "Can I add a roof to my deck without new footings?",
+      "answer": "Seldom. Deck piers are sized for floor loads, not a snow-loaded roof concentrated on a few posts. Expect new footings at each roof post."
+    },
+    {
+      "question": "What hardware keeps a covered deck roof from lifting in wind?",
+      "answer": "Rated straps or ties at each rafter, post caps at the beam and post bases anchored to the footing. The estimate should list them by name."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

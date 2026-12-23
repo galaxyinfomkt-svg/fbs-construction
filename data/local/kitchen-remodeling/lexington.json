@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Lexington, MA: split-level and colonial layouts, National Grid gas, propane and electric cooking, ventilation and cabinet planning.",
+  "answer": "In Lexington, 6,025 homes heat with National Grid gas and another 724 run on bottled propane, so the cooking fuel and the hood are among the first kitchen decisions. FBS Construction remodels Lexington kitchens from the layout and structure through cabinets, counters and finish, with fuel, venting and circuits settled before anything is ordered.",
+  "sections": [
+    {
+      "heading": "Piped gas, a propane tank or an all-electric kitchen",
+      "paragraphs": [
+        "A house on the National Grid main can keep a gas range with little fuss if the line already reaches the cooking wall. Homes on propane have a tank outside and a regulator, and relocating the range may mean new piping and a fresh inspection of the whole run. The remaining households, 14% on electric heat, usually have no gas at all. Many owners now go to induction, and under the specialized code the town adopted in 2024 an all-electric kitchen fits the direction of new work.",
+        "Whatever the fuel, the hood should exhaust outside through rigid duct with as few elbows as possible. Recirculating hoods do little for moisture. A large fan in a tight, recently air-sealed house can need makeup air, and that is a question for the plan, not the inspection."
+      ]
+    },
+    {
+      "heading": "Split-level kitchens and the half-flight problem",
+      "paragraphs": [
+        "Lexington has a deep stock of split-levels and raised ranches from the 1950s and 1960s. Their kitchens sit on the middle level, wedged between the living room and the stair to the bedrooms, often with a wall that blocks the view to the dining area. Opening that wall is a frequent goal. In many splits it carries the bedroom floor above, so the beam has to bear on posts that run down through the lower level to footings.",
+        "The stair is the other constraint. An island needs clear walking space around it, and the landing at the top of the half-flight cannot be crowded. Lay the island out at full size with tape on the floor before cabinets are drawn."
+      ]
+    },
+    {
+      "heading": "Cabinets, counters and the floor underneath",
+      "paragraphs": [
+        "Ask whether cabinet boxes are plywood or particleboard, how drawers are built and who measures after the walls are prepared. Stone and quartz tops are templated after the base cabinets are set level, not from the drawing. If the old floor has layers of tile and underlayment, removing them to the subfloor avoids a step up from the hall and lets the cabinets sit on a flat base.",
+        "Electric work grows quickly: dedicated circuits for the range, dishwasher, disposal and microwave, plus lighting under the uppers. In a house with an older Eversource service, a load calculation tells you early whether the panel can take it."
+      ]
+    },
+    {
+      "heading": "Permits and the written estimate",
+      "paragraphs": [
+        "Electrical, plumbing and gas work each need their own permit, and a building permit follows if walls move. The estimate should separate cabinets, counters and appliances, say who supplies each one, and describe how surprises behind the sink wall are handled. FBS Construction, licensed CSL CS-117744 and HIC 179686, writes it after visiting. More on the [kitchen remodeling service](/services/kitchen-remodeling) and the [Lexington service area](/service-areas/lexington); neighbors in [Burlington](/service-areas/burlington) and [Bedford](/service-areas/bedford) are covered too."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move a propane range to an island?",
+      "answer": "Yes, with new piping run under the floor and a pressure test. The tank, regulator and line size are checked so the new appliance gets enough supply."
+    },
+    {
+      "question": "Is induction a good fit for a Lexington kitchen?",
+      "answer": "For many households, yes. It removes combustion from the room and suits the specialized code, but it needs a dedicated circuit and sometimes a panel upgrade."
+    },
+    {
+      "question": "Why does opening a split-level kitchen wall need posts in the basement?",
+      "answer": "That wall often carries the bedroom floor above. The new beam's load has to travel straight down to footings, which means posts through the lower level."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utilities; Mass. DOER"
+}

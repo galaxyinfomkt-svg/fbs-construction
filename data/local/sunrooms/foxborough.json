@@ -1,0 +1,48 @@
+{
+  "meta": "Sunrooms in Foxborough, MA: three-season or four-season rooms, the base energy code for heated glass rooms, and electric heat options on National Grid.",
+  "answer": "A Foxborough sunroom that will be heated in winter is treated as conditioned space, so it has to meet the statewide base energy code the town follows. FBS Construction designs and builds Foxborough sunrooms as real rooms on proper footings, either as three-season spaces or as four-season rooms with insulated walls, roof and glass.",
+  "sections": [
+    {
+      "heading": "Three-season or four-season: decide first",
+      "paragraphs": [
+        "A three-season room has no heat. It can use thinner glass, a lighter roof and a floor that is not insulated, and it closes up for the coldest months. A four-season room is part of the house: insulated floor, walls and roof, high-performance glass, and a heat source. Everything from the foundation to the glazing depends on this choice, so settle it before drawings start.",
+        "Changing your mind later is costly in effort. A three-season room built on deck framing rarely has the footings, floor depth or roof insulation space to become a heated room without rebuilding most of it."
+      ]
+    },
+    {
+      "heading": "What the base energy code asks of a glass room",
+      "paragraphs": [
+        "The state's adoption list shows Foxborough on the base energy code, with neither the stretch nor the specialized version in force. For a heated sunroom that still means minimum insulation in the roof, walls and floor, sealed joints, and windows with a rated U-factor. A room that is mostly glass has to make up the difference through the opaque parts, which is why many four-season rooms use a solid insulated roof instead of a glass one.",
+        "Ask the designer to state on the plans whether the room is heated or not. That label decides which code requirements apply and what the inspector looks for."
+      ]
+    },
+    {
+      "heading": "Heating the room",
+      "paragraphs": [
+        "Electricity heats 15% of Foxborough homes, 1,043 of them, and power in town comes from National Grid. A ductless heat pump is a common fit for a sunroom: it heats and cools, needs only a small line set through the wall, and runs on its own thermostat. Extending a boiler loop or a duct from the main house is possible but often unbalanced, since glass rooms gain and lose heat faster than the rest of the house.",
+        "Plan outlets and the heat pump circuit before the walls close. Low-e glass and shades on the sunny side keep summer heat manageable."
+      ]
+    },
+    {
+      "heading": "A rebuilt sun room as a reference",
+      "paragraphs": [
+        "The [Pepperell sun room rebuild](/projects/pepperell-sun-room-siding-and-windows) shows a tired deck-side room opened up and rebuilt with new sliding doors, windows, house wrap and siding. Foxborough has no documented FBS sunroom yet, so that job is the closest example. See the [sunrooms service](/services/sunrooms) for options and the [Foxborough service area page](/service-areas/foxborough) for local details. FBS also builds in [Sharon](/service-areas/sharon)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Foxborough deck be enclosed into a sunroom?",
+      "answer": "Sometimes, but deck footings and joists are sized for an open platform, not walls, a roof and snow. Most enclosures need new footings and a reframed floor, which is easier to judge after the deck is inspected."
+    },
+    {
+      "question": "Glass roof or solid roof?",
+      "answer": "A glass roof gives more light but loses heat fast and gets hot in summer. A solid insulated roof with skylights is easier to heat and satisfies the energy code with less effort."
+    },
+    {
+      "question": "Does a sunroom need a building permit in Foxborough?",
+      "answer": "Yes. Any new room with a roof and foundation needs a permit, structural review and inspections, whether or not it will be heated."
+    }
+  ],
+  "sources": "Mass. DOER code list; Census ACS 2020-2024 (B25040); MassGIS"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Dover, MA: new layouts for 1970-era colonials, gas, propane or induction cooking, hood makeup air and panel capacity.",
+  "answer": "A Dover kitchen remodel usually starts in a house built around 1970, the typical year for homes in town, with a closed galley or U-shaped kitchen at the back. The choices that shape the project are the layout, the cooking fuel, since only 161 homes here heat with utility gas, and whether the electrical service can carry the new appliances.",
+  "sections": [
+    {
+      "heading": "The kitchen a 1970 house was given",
+      "paragraphs": [
+        "Kitchens of that period were sized for a range, a refrigerator and a sink under the window, with soffits over the wall cabinets and a doorway to the dining room. Most remodels move toward an island or peninsula, cabinets taken to the ceiling and a wider opening to the family room. Those soffits often hide a duct, a plumbing vent or a beam, so cut an inspection hole before the cabinet order is final.",
+        "Under the old cabinets the floor is usually layered: original sheet vinyl, sometimes a second layer, then plywood underlayment. Sheet flooring and mastic from that era can contain asbestos, so testing a sample before demolition is a fair request."
+      ]
+    },
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "Eversource runs gas mains in parts of Dover, but the Census count of just 161 gas-heated homes shows how many streets have no service. That leaves three ways to cook. Where a main is near, a new gas service is an application to the utility on its own schedule. Propane needs an outdoor tank placed to the supplier's setbacks and a line to the range. Induction needs no fuel line, only a dedicated circuit, and it takes combustion out of the room.",
+        "Whatever the fuel, the hood deserves attention. A strong range hood pulls air out of a tight house, and above a certain capacity the code calls for makeup air so the hood does not backdraft the boiler or the fireplace. Ask what the hood is rated for and how replacement air enters."
+      ]
+    },
+    {
+      "heading": "Panel, circuits and appliances",
+      "paragraphs": [
+        "Electric service in town is also Eversource. A new kitchen adds circuits for the dishwasher, disposal, microwave, refrigerator and countertop receptacles, plus the induction range or wall oven. Many houses from this era still run an original panel close to its limit. The estimate should state whether a service upgrade is needed, because that involves the utility and can set the start date.",
+        "Plumbing moves are the other hidden line. Shifting the sink to an island means a new drain with a proper vent, often an island vent loop or an air admittance valve where the code allows it, and a path for the pipe through joists that cannot be notched deeply."
+      ]
+    },
+    {
+      "heading": "Finish level and the next step",
+      "paragraphs": [
+        "With a median home value of $1,340,300, Dover kitchens are judged against well-finished houses nearby. Inset or full-overlay cabinetry, stone counters and paneled appliances are common requests, and each carries a lead time worth confirming before demolition. FBS has not published a kitchen project yet; the [kitchen remodeling page](/services/kitchen-remodeling) explains how the work runs, the [Dover town page](/service-areas/dover) gives the local background, and FBS serves [Medfield](/service-areas/medfield) too. A free written estimate follows the site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I cook on gas in Dover if my street has no gas main?",
+      "answer": "Yes, with propane from an outdoor tank, or by asking Eversource whether a nearby main can be extended. Induction is the option that needs neither."
+    },
+    {
+      "question": "Do the soffits above my kitchen cabinets have to stay?",
+      "answer": "Only if something inside cannot move. Open one end first; ducts and vent pipes can usually be rerouted, while a beam may stay and be boxed more neatly."
+    },
+    {
+      "question": "What should a Dover kitchen estimate list besides cabinets?",
+      "answer": "Demolition and disposal, testing of old flooring, circuits and panel work, plumbing moves, the hood and its makeup air, flooring, and patching of walls and ceiling around the new layout."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25035, B25040, B25077); MassGIS"
+}

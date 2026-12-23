@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Danvers, MA: framing for a 30 psf low-slope snow load and 118 mph design wind, tying into the house, flashing and drainage.",
+  "answer": "The Massachusetts building code assigns Danvers 30 psf of snow on low-slope roofs and a design wind speed of 118 mph. A roof over a deck here has to carry that snow, resist uplift and tie into the house without leaking, and FBS Construction frames, flashes and drains each one for those conditions.",
+  "sections": [
+    {
+      "heading": "Snow on a low roof beside a taller house",
+      "paragraphs": [
+        "Most deck roofs are shed or low-gable roofs attached below the main eave. The 780 CMR tables give Danvers a ground snow figure of 50 psf, and the same table lists 30 psf for a flat or low-slope roof. Snow sliding off the main roof and drifting against the house wall can pile far deeper on the lower roof than the general figure suggests, so the rafters and beam nearest the house often need extra capacity.",
+        "That load comes down through posts to footings. A deck built years ago for foot traffic alone rarely has footings large enough for a roof, which is why new footings under the roof posts are a normal part of the job."
+      ]
+    },
+    {
+      "heading": "Wind and uplift four miles from the water",
+      "paragraphs": [
+        "At 118 mph design wind, an open-sided roof acts like a wing. Wind under the roof pushes up, so the rafters need hurricane ties at the beam and ledger, the beam needs post caps fastened to the posts, and the posts need bases anchored to the footings. Ask to see those connectors called out on the plan.",
+        "Danvers sits about 4 miles from the coast. Salt air shortens the life of plain galvanized hardware, so hot-dip galvanized or stainless connectors and fasteners are worth specifying, especially where they stay exposed."
+      ]
+    },
+    {
+      "heading": "The joint with the house",
+      "paragraphs": [
+        "Where a shed roof meets the house wall, the siding comes off, the rafters bear on a ledger bolted into the house framing, and step or apron flashing is lapped under the siding above. Where the new roof ties into the existing roof, the shingles are woven or valley-flashed and an ice barrier membrane runs up the slope. Most leaks on deck roofs start at one of these two joints.",
+        "Low pitches limit the roofing. Asphalt shingles need a minimum slope, and below it a membrane or standing-seam metal roof is the reliable choice."
+      ]
+    },
+    {
+      "heading": "Ceiling, gutters and the estimate",
+      "paragraphs": [
+        "A finished ceiling under the rafters, vented at the eave, keeps the framing dry and gives a place for a fan and lights. A gutter along the low edge, with downspouts led away from the deck footings, stops the drip line from soaking the boards below.",
+        "The estimate should list footings, posts, beam, rafters, connectors, roofing, flashing, ceiling, gutters and electrical separately. Read the [deck roofs service page](/services/deck-roofs) for FBS Construction's scope, and the [Danvers service area](/service-areas/danvers) for more on local houses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I add a roof to my existing deck in Danvers?",
+      "answer": "Often, but the posts and footings usually have to be upgraded for the snow and wind the roof adds. The ledger connection to the house is checked as well."
+    },
+    {
+      "question": "What roofing goes on a very low-pitch deck roof?",
+      "answer": "If the slope is below what shingles allow, use a membrane or standing-seam metal roof, flashed into the house wall."
+    },
+    {
+      "question": "Does a Danvers deck roof need a building permit?",
+      "answer": "Yes. A roof is a structural change, and the permit plans must show footings, beam and rafter sizes, and the connection to the house."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); coastline distance"
+}

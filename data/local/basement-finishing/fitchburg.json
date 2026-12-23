@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Fitchburg, MA: oil tanks, stone foundations, 46 inches of yearly precipitation and egress rules shape the plan. FBS Construction.",
+  "answer": "Finishing a basement in Fitchburg, MA starts with water and equipment, not drywall: many basements hold an oil tank and boiler, and plenty sit inside stone or brick foundation walls that let moisture through. FBS Construction plans basement rooms here only after the space is dry, the mechanicals are mapped and the exits work.",
+  "sections": [
+    {
+      "heading": "Oil tanks and boilers in the way",
+      "paragraphs": [
+        "The Census counts 4,300 Fitchburg homes heated with fuel oil, 26% of occupied homes, and in most of them the tank and burner live in the basement. Before planning rooms, decide whether the tank stays, moves or goes. An old steel tank near the end of its life should be replaced or removed before walls close around it, and the fill and vent pipes must stay reachable.",
+        "The boiler or furnace needs clearance for service and combustion air, so it is usually walled into its own mechanical room with a door wide enough to replace the unit later. If the household is considering a switch away from oil, settle it first; a heat pump or gas conversion frees floor space and changes the layout."
+      ]
+    },
+    {
+      "heading": "Dry before finished",
+      "paragraphs": [
+        "NOAA normals show about 46 inches of precipitation a year in Fitchburg, and older foundations take on some of it. Fieldstone and brick walls wick moisture, and many poured walls from the middle of the last century have no exterior damp-proofing. Walk the basement after a heavy rain and during snowmelt: look for efflorescence, damp lines at the floor and puddles near the corners.",
+        "Fixes run from the outside in. Clean gutters, extend downspouts and regrade soil away from the house first. Inside, an interior perimeter drain to a sump pump handles water that still arrives. Only then do walls go up, using rigid foam against the foundation and no fiberglass batts in direct contact with masonry."
+      ]
+    },
+    {
+      "heading": "Headroom, exits and code",
+      "paragraphs": [
+        "Older basements often have low clearance under girders and ducts. Measure at the lowest beam and the lowest duct run, not just at the joists, and plan soffits where ducts and pipes must stay. A bedroom in a basement needs an emergency escape opening, either an egress window with a well or a door to the outside, sized under the state code.",
+        "Smoke and carbon monoxide alarms belong in the finished space, interconnected with the rest of the house, and any fuel-burning appliance nearby makes the CO alarm essential. Fitchburg follows the stretch energy code adopted in 2017, so insulation on basement walls is part of the permit review for finished space."
+      ]
+    },
+    {
+      "heading": "Getting started",
+      "paragraphs": [
+        "Read the [basement finishing service](/services/basement-finishing) for what FBS builds below grade, and the [Fitchburg service area](/service-areas/fitchburg) for more on the city's houses. Nearby [Princeton](/service-areas/princeton) and [Leominster](/service-areas/leominster) are served too. A site visit and free written estimate come first."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a basement around an oil tank?",
+      "answer": "Yes, if the tank is enclosed with access for inspection and filling, and kept clear of finished walls. Many owners replace or remove an aging tank first."
+    },
+    {
+      "question": "My Fitchburg basement has stone walls. Can it still be finished?",
+      "answer": "Often, once water is controlled. Stone walls need drainage, a vapor-safe insulation approach and a gap or foam layer so the finished wall never touches damp masonry."
+    },
+    {
+      "question": "Do I need a permit to finish a basement?",
+      "answer": "Yes. A finished basement adds habitable space, so building, electrical and sometimes plumbing permits apply."
+    }
+  ],
+  "sources": "ACS 2020-2024; NOAA 1991-2020; DOER"
+}

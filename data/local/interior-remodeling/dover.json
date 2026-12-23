@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Dover, MA: opening up 1960s center-hall plans, beams for bearing walls, veneer plaster repair, oak floors and safe wiring work.",
+  "answer": "Interior remodeling in Dover mostly means reworking houses from the 1960s, the decade that built 27% of the town's homes. The usual goals are a kitchen open to the family room, brighter halls and newer wiring, and the work begins by finding out which walls hold up the floor above.",
+  "sections": [
+    {
+      "heading": "Reading a 1960s floor plan",
+      "paragraphs": [
+        "The colonial of that period was laid out as separate rooms: formal living and dining rooms on each side of a center hall, a closed kitchen at the back and a family room set off it. The wall between kitchen and dining room is the one owners most want gone, and in a two-story house it often carries joists from the second floor. Taking it out means a beam, either dropped below the ceiling or set flush with it, plus posts that bring the load to the basement on proper footings. The estimate should say which version you are buying, because a flush beam means opening the ceiling on both sides.",
+        "Homes from the 1980s, 13% of the local stock, often have more open plans already, but some are framed with trusses or engineered I-joists that cannot be cut or notched at all. Confirm the framing type from the attic and the basement before anyone promises a new opening."
+      ]
+    },
+    {
+      "heading": "Plaster, oak strip and stairs",
+      "paragraphs": [
+        "Many Dover interiors of that era have veneer plaster over blueboard rather than plain drywall. It is harder and thinner, and it patches badly with ordinary joint compound. A clean repair uses a bonding agent and veneer plaster, or the whole wall gets a skim coat so the patch disappears. Oak strip flooring often hides under carpet; where a wall comes out, the gap should be laced in with matching strips rather than covered by a filler board across the room.",
+        "Stairs tell the age of a house too. Replacing treads, balusters or the rail is usually a permit item once guards and handrails change, so ask before buying parts. On a center-hall plan the stair is also the spine of the house, and opening the wall beside it changes how sound and heat travel between floors."
+      ]
+    },
+    {
+      "heading": "Wiring, lead and dust control",
+      "paragraphs": [
+        "Opening walls in a house this age exposes original branch circuits, sometimes without a ground wire. The electrician's part of the estimate should list what gets replaced, what is only extended and whether added circuits fit the existing panel. Painted trim and windows of that age may contain lead, and federal EPA rules require lead-safe containment and cleanup when those surfaces are disturbed.",
+        "Daily dust control matters when the family stays in the house: zipper doors on plastic walls, covered return grilles and a sealed path from the work area to the outside."
+      ]
+    },
+    {
+      "heading": "Where to start",
+      "paragraphs": [
+        "FBS has no published Dover interior job yet. The finished hallway, bedrooms and laundry room in the [Groton over-garage addition](/projects/second-story-addition-over-garage) show interior work FBS has documented. The [interior remodeling page](/services/interior-remodeling) describes the scope, the [Dover overview](/service-areas/dover) covers the town's housing, and FBS also works in [Wellesley](/service-areas/wellesley). A site visit comes first, then a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the wall between my kitchen and dining room load-bearing?",
+      "answer": "In a two-story Dover colonial it often is, because second-floor joists tend to land on it. Look in the basement for a beam or wall directly underneath, and have the contractor check the attic and basement before pricing its removal."
+    },
+    {
+      "question": "Can veneer plaster walls be repaired, or must they come down?",
+      "answer": "They can be repaired with a bonding agent and veneer plaster, and a skim coat blends larger patches. Tearing out whole walls only makes sense where wiring or insulation work already opens them."
+    },
+    {
+      "question": "Do I need a permit to take out an interior wall in Dover?",
+      "answer": "Yes when the wall is structural, and most electrical changes need their own permit. Ask for each permit to be listed in the written estimate."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034); EPA RRP rule"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Leominster, MA: second stories, over-garage rooms and bump-outs framed for a 60 psf ground snow load and the stretch code.",
+  "answer": "A home addition in Leominster, MA is sized first by the roof it must carry: state code puts the ground snow load here at 60 psf. FBS Construction plans second stories, rooms over garages and rear bump-outs on the city's detached houses, checks the existing foundation and framing, and gives a written estimate after walking the property.",
+  "sections": [
+    {
+      "heading": "Why the snow number drives the framing",
+      "paragraphs": [
+        "Table 301.2(2) of the Massachusetts residential code lists 60 psf of ground snow for Leominster and 35 psf as the flat-roof figure derived from it. Those values decide rafter or truss size, header spans over new openings and how loads travel down to the footing. They also explain why a low-slope roof on a rear addition deserves extra scrutiny: where a new roof meets the old one at a lower pitch, drifts pile up in the valley, so the engineer or truss designer should model that pocket instead of treating the whole roof as uniform.",
+        "Ask any bidder which snow and wind values the plans were drawn to. If the answer is vague, the drawings probably came from a generic set and will be marked up at plan review."
+      ]
+    },
+    {
+      "heading": "Building up on a 1960s house",
+      "paragraphs": [
+        "The Census puts the median build year of Leominster housing at 1967, and 8,983 homes are detached single-family buildings. On a ranch or raised ranch of that age, a second story is often the most efficient way to gain bedrooms without losing yard. The catch is underneath: original footings and a block foundation were sized for one floor. Before design, someone should dig a test hole at a corner, measure footing width and look for cracks or bowing in the block. Ceiling joists that were never meant to be floor joists usually get replaced or sistered, and bearing walls below may need new posts.",
+        "A room over an attached garage is the other common path. Garage walls tend to be thinly framed with wide door headers, so the header over the overhead door is the first thing to check."
+      ]
+    },
+    {
+      "heading": "A documented example from Groton",
+      "paragraphs": [
+        "We have not published a Leominster addition yet. The closest job on record is the [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), photographed from winter framing through finished bedrooms, a walk-in closet and a laundry room. It shows the sequence a similar Leominster project follows: shoring, deck framing, walls, sheathing and roof dried in as fast as possible, then mechanicals and insulation.",
+        "Our [home additions service page](/services/home-additions) covers in-law suites and bump-outs as well."
+      ]
+    },
+    {
+      "heading": "Energy code and the permit set",
+      "paragraphs": [
+        "Leominster adopted the stretch energy code on July 1, 2013, so the new space must meet those insulation and air-leakage targets, typically confirmed by a blower-door test at the end. Plan the heating early. Extending an old oil or gas loop into an addition rarely balances well; a dedicated ducted or ductless heat pump zone is often simpler. For housing age, heating fuel and neighborhood context across the city, see the [Leominster service area overview](/service-areas/leominster)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Leominster ranch foundation hold a second floor?",
+      "answer": "Sometimes as is, often with reinforcement. An engineer reviews footing size, block condition and soil, then specifies whether footings need widening or new piers under point loads."
+    },
+    {
+      "question": "Do I need an engineer for an addition in Leominster?",
+      "answer": "For a second story or anything with long spans, expect stamped structural drawings. A small single-story bump-out on a simple footing may be drawn by the builder if the building department accepts it."
+    },
+    {
+      "question": "Where does the heat come from in a new addition?",
+      "answer": "Either an extension of the existing system, if it has spare capacity, or a separate heat pump zone. The stretch code calculations help decide which makes sense."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; ACS 2020-2024; DOER"
+}

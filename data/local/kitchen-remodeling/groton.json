@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Groton, MA: gas main, propane tank or electric cooking, soffits, islands with a sink, and what to settle before ordering cabinets.",
+  "answer": "In Groton the cooking fuel shapes the kitchen plan: only 912 homes heat with National Grid gas, while 386 run on bottled propane and many streets have no gas main at all. FBS Construction plans the layout, fuel, cabinets, counters and lighting, and gives a free written estimate after looking at the room.",
+  "sections": [
+    {
+      "heading": "Gas main, propane tank or all-electric",
+      "paragraphs": [
+        "Census heating data shows 25% of Groton homes on utility gas, supplied by National Grid through Boston Gas, and 10% on bottled gas. If your street has a main, a gas range is a matter of running a line from the meter under a gas fitter's permit. If it does not, a propane range draws from a tank that is usually owned by the supplier, and the supplier has to approve any new appliance on it and confirm the tank and regulator can serve it.",
+        "Electric cooking is the third path, and induction has made it a serious one. Electric service in town comes from Groton Electric Light Department or National Grid depending on the street, and a range circuit may need room the existing panel does not have. Find out which applies before you fall in love with a range."
+      ]
+    },
+    {
+      "heading": "What a 1990s Groton kitchen usually needs",
+      "paragraphs": [
+        "Kitchens from the town's big building years tend to share features: oak or thermofoil cabinets, laminate tops, a peninsula with an overhang, and boxed soffits running above the upper cabinets. Taking the soffits out gains storage and a cleaner ceiling line, but they often hide a duct, a vent pipe or wiring. Open one end before the design is final so you know what lives inside.",
+        "The breakfast nook beside the slider is another common spot. It can become a pantry wall, a built-in banquette or part of a longer island, depending on how traffic moves to the deck."
+      ]
+    },
+    {
+      "heading": "Islands with a sink or a range",
+      "paragraphs": [
+        "An island that only holds cabinets is simple. Put a sink or a cooktop in it and the plumbing and electrical change. A sink in an island needs a drain path through the floor and a vent the plumbing inspector will accept, which is harder to route than a sink on an outside wall. A cooktop needs either a downdraft or a ceiling hood with a duct path to the outside. Settle this before the floor goes down, since the floor framing below decides where pipes can run."
+      ]
+    },
+    {
+      "heading": "The order that keeps a kitchen on track",
+      "paragraphs": [
+        "Pick appliances first, with spec sheets, then design cabinets around their real dimensions. Choose the countertop material next, because stone and quartz are templated only after cabinets are set and level. Plan lighting in layers: recessed lights for the room, under-cabinet strips for the counters, a pendant or two over the island.",
+        "The estimate should list cabinet line and box count, counter material and edge, sink, faucet, backsplash area, flooring under or around cabinets, new circuits and any gas or propane work. Our [kitchen remodeling](/services/kitchen-remodeling) page explains how a project runs, and the town page is [Groton service area](/service-areas/groton). We also remodel kitchens in [Littleton](/service-areas/littleton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "There is no gas on my Groton street. Can I still cook with a flame?",
+      "answer": "Yes, with propane. Talk to your propane supplier first: they decide whether the existing tank and regulator can carry a range, and a licensed fitter runs the line under permit."
+    },
+    {
+      "question": "Do the soffits above my cabinets have to stay?",
+      "answer": "Not always. Many are empty boxes, but some hide ductwork or a plumbing vent. Opening one end during planning tells you whether removal is easy or means rerouting."
+    },
+    {
+      "question": "What should be decided before cabinets are ordered?",
+      "answer": "Appliance models, cooking fuel, sink location, hood and duct route, and whether any wall or window moves. Changing any of those after the order usually means a new cabinet layout."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS"
+}

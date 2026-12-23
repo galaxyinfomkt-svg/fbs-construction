@@ -1,0 +1,55 @@
+{
+  "meta": "Home additions in Fitchburg, MA: framing for a 60 psf ground snow load, stretch code since 2017, older foundations checked first. CSL CS-117744.",
+  "answer": "An addition in Fitchburg, MA usually attaches new framing to a house that is decades older than any current rule, so the foundation, the snow load and the energy code decide the design before the floor plan does. FBS Construction plans second stories, rear extensions and rooms over garages here, starting with what the existing structure can carry.",
+  "sections": [
+    {
+      "heading": "Stay and build, or sell and buy",
+      "paragraphs": [
+        "The Census puts the median Fitchburg home value at 336,400, and 7,522 of the city's homes are detached houses, the kind with yard and roof area to grow into. For an owner who likes the street, adding a bedroom suite or a larger kitchen often competes directly with moving. The written estimate should let you make that comparison honestly: foundation, framing, roofing, exterior, insulation, mechanical work and interior finishes listed as separate lines, with drawings and engineering shown as their own items.",
+        "Read the [home additions service](/services/home-additions) for the kinds of additions FBS builds, and the [Fitchburg service area](/service-areas/fitchburg) for how the city's housing shapes other projects."
+      ]
+    },
+    {
+      "heading": "Roof framing under Fitchburg snow",
+      "paragraphs": [
+        "780 CMR assigns Fitchburg a ground snow load of 60 psf, one of the heavier values in the towns FBS serves. The designer turns that figure into the load on new rafters or trusses, then adds drift where a new roof sits lower than the old one or meets it in a valley. Those drift zones need deeper members or closer spacing, and the flashing at the tie-in has to survive weeks of meltwater refreezing against it.",
+        "A shed-roof bump-out tucked under an existing eave is the classic problem spot: snow slides off the main roof and piles onto the lower one. Ask the designer to show the drift calculation for that roof, not only the basic load."
+      ]
+    },
+    {
+      "heading": "What an older foundation tells you",
+      "paragraphs": [
+        "Many detached Fitchburg houses stand on fieldstone, brick or early poured walls. Going up means the existing footings take new weight; going out means a new foundation that must meet the old one without cracking where they join. Before design, open the basement and look for bowed walls, mortar loss, damp patches and undersized sill plates. An engineer's site look at that stage costs far less than redesigning after demolition.",
+        "Older framing also hides surprises: undersized ceiling joists that were never meant to be a floor, rafters notched for old chimneys, and walls with no fire blocking between floors. Plan for those to be corrected where the new structure touches them."
+      ]
+    },
+    {
+      "heading": "Energy rules for the new rooms",
+      "paragraphs": [
+        "Fitchburg adopted the stretch energy code on January 1, 2017, so new conditioned space must meet its insulation and air-tightness requirements, and the inspector can ask for testing. The wall between old and new is where heat escapes: insist on air sealing at the joint and at the new floor over any unheated space below.",
+        "Heating the addition is a separate choice. Extending a boiler loop, adding a duct run or installing a ductless heat pump each changes the electrical and mechanical scope, so settle it before framing."
+      ]
+    },
+    {
+      "heading": "A documented example",
+      "paragraphs": [
+        "FBS has no published Fitchburg addition yet. The closest documented job is in Groton, a [second story built over a garage](/projects/second-story-addition-over-garage), followed from winter framing to finished bedrooms, a walk-in closet and a laundry room. Structural work like that runs under a Construction Supervisor license; FBS holds CSL CS-117744 and HIC 179686."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a Fitchburg addition need its own foundation?",
+      "answer": "A ground-level extension does, with footings below frost depth. A second story uses the existing foundation, which is why an engineer should confirm it can take the added weight first."
+    },
+    {
+      "question": "Why does snow load matter so much for a small bump-out?",
+      "answer": "A low roof beside a taller one collects sliding and drifting snow, so it can carry far more than the base figure. Its rafters are sized for that extra weight."
+    },
+    {
+      "question": "Can the new rooms match the old exterior?",
+      "answer": "Usually, if the siding profile, trim widths and roof pitch are measured before design. Ask for those details to appear on the drawings."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); ACS 2020-2024; DOER"
+}

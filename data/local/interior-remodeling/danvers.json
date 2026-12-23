@@ -1,0 +1,49 @@
+{
+  "meta": "Interior remodeling in Danvers, MA: opening split-levels and 1960s colonials, lead-safe work in older rooms, wiring and flooring decisions made in order.",
+  "answer": "The typical Danvers house was built in 1963, and about 69% of homes predate 1980. Interior remodeling here usually means reworking closed-off rooms in split-levels and garrison colonials while handling old paint, old wiring and uneven floors correctly.",
+  "sections": [
+    {
+      "heading": "Split-levels, garrisons and the half-flight problem",
+      "paragraphs": [
+        "Houses from the 1960s, the largest single decade in Danvers at 19% of the stock, often arrange living space on staggered levels. A split-level divides the family room, kitchen and bedrooms by short stairs, and the walls along those stairs are usually load-bearing or carry ductwork. Opening the upper level to the kitchen is a common request, and it works when the wall is replaced with a beam and the stair gets a guard or half wall that meets code.",
+        "In a garrison colonial the overhanging second floor puts bearing walls in predictable places. A center hall plan can become an open first floor, but the posts that remain should be placed where furniture will sit, not in the middle of a walkway."
+      ]
+    },
+    {
+      "heading": "Paint and plaster in an older room",
+      "paragraphs": [
+        "With so many Danvers homes built before 1980, assume older paint layers contain lead until a test says otherwise. Federal rules require lead-safe work practices from any contractor disturbing painted surfaces in housing of that age: containment, plastic sheeting, HEPA vacuuming and careful cleanup before the room is reopened. Ask the contractor to show the firm's lead-safe certification before demolition.",
+        "Plaster walls in the older houses deserve a decision rather than an automatic tear-out. Sound plaster can be patched and skim-coated, keeping its sound control. Cracked plaster with failed keys is usually easier to remove and replace with drywall, which also exposes the wiring."
+      ]
+    },
+    {
+      "heading": "Wiring and heat before finishes",
+      "paragraphs": [
+        "A remodel that opens walls is the easiest moment to bring a room up to current electrical code: arc-fault protection on bedroom and living circuits, more receptacles, and a look at whether the panel has space for what the family now uses. In a house of this era the panel itself may be due for replacement.",
+        "Check the heat before the drywall goes up. Baseboard or radiator loops often run through walls planned for removal, and rerouting them is a planned item, not a surprise."
+      ]
+    },
+    {
+      "heading": "Floors, sequence and the estimate",
+      "paragraphs": [
+        "Mid-century floors in Danvers are often oak strip under carpet in some rooms and vinyl in others, at slightly different heights. Joining two rooms means deciding whether to refinish and patch the oak, or lay a new floor across both with the subfloor leveled first.",
+        "A good estimate lists demolition, framing, electrical, heating changes, drywall or plaster repair, flooring, trim and paint as separate lines, and names the beam if a wall comes out. The [interior remodeling service page](/services/interior-remodeling) explains the scope FBS Construction covers, and the [Danvers overview](/service-areas/danvers) describes the town's housing more broadly."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which walls can come out in a Danvers split-level?",
+      "answer": "Walls along the short stairs and under the upper bedrooms are often bearing. They can still come out with a properly sized beam and posts, which the estimate should describe."
+    },
+    {
+      "question": "Does my 1960s Danvers home need lead testing before a remodel?",
+      "answer": "Houses built before the federal ban on lead paint fall under lead-safe work rules, so testing or presuming lead and working accordingly is the standard approach."
+    },
+    {
+      "question": "Should I keep the plaster walls?",
+      "answer": "Keep sound plaster where you can and skim-coat it. Replace sections where the plaster has pulled away from the lath or where wiring has to be replaced anyway."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25034, B25035)"
+}

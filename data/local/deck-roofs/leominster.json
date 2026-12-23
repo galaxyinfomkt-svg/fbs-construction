@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Leominster, MA: covered decks tied into the house, framed for 115 mph design wind and a 35 psf flat-roof snow load.",
+  "answer": "A deck roof in Leominster, MA must resist uplift as well as weight: the state code assigns a 115 mph design wind and a 35 psf flat-roof snow load here. FBS Construction builds roofs over new and existing decks, tied into the house with the right connectors and flashing, and lists the framing in a written estimate.",
+  "sections": [
+    {
+      "heading": "Wind pulls up, snow pushes down",
+      "paragraphs": [
+        "Table 301.2(2) of 780 CMR sets 115 mph as the design wind for Leominster. An open deck roof catches wind from below as well as above, so the connections are what hold it in place: hurricane ties at every rafter or truss, post bases and post caps rated for uplift, and a ledger fastened to the house with structural screws or through-bolts. Toenails alone do not do it.",
+        "The same table lists a flat-roof snow load of 35 psf. That figure sets rafter size and spacing and how big the beam over the posts must be. A low-slope shed roof against a two-story wall also collects snow sliding off the main roof, so the designer should account for that extra load where the two meet."
+      ]
+    },
+    {
+      "heading": "Tying into the house",
+      "paragraphs": [
+        "The roof usually attaches in one of two ways. A ledger on the wall works when the wall framing is sound and there is height under the second-floor windows. Tying rafters into the existing roof overhang gives more height but means opening the roof, adding flashing and sometimes rebuilding the eave. Either way, step and counter flashing where the new roof meets the siding is the detail that keeps water out of the house wall.",
+        "Look under the existing siding before deciding. A rotted rim joist or an old ledger fastened with nails is common on decks from the 1970s and 1980s and should be fixed before any roof load goes on it."
+      ]
+    },
+    {
+      "heading": "Posts, footings and the deck below",
+      "paragraphs": [
+        "Every roof post needs its own footing below frost, not just the deck footing it happens to sit on. If the deck is old, check whether its joists can carry posts landing mid-span; usually the posts go down to new piers through the decking. Metal roofing sheds snow quickly but can dump it on steps and walkways, so plan where it slides. Shingles hold snow longer and match most houses.",
+        "We have a published covered deck in Groton, part of a [whole-house exterior renovation with a new covered deck](/projects/groton-siding-windows-deck-and-front-porch), which shows how the roof and railings meet."
+      ]
+    },
+    {
+      "heading": "Getting started",
+      "paragraphs": [
+        "Measure the deck, photograph the wall where the roof would attach and note window heights above it. Our [deck roofs service](/services/deck-roofs) explains roof styles, and the [Leominster service area page](/service-areas/leominster) covers other work across the city, with [Lancaster](/service-areas/lancaster) and [Shirley](/service-areas/shirley) nearby."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a deck roof need a permit in Leominster?",
+      "answer": "Yes. A roof over a deck is a structure. The permit drawings show footings, beam and rafter sizes, connectors and how it attaches to the house."
+    },
+    {
+      "question": "Can I put a roof on my existing deck?",
+      "answer": "Often, if the ledger and footings are sound. Roof posts usually need new footings of their own, and old ledgers may need structural fasteners and new flashing."
+    },
+    {
+      "question": "Shingles or metal for a covered deck?",
+      "answer": "Shingles match the house and hold snow in place. Metal sheds snow fast and works at lower pitch, but needs snow guards or a clear landing area below."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Fitchburg, MA: framing for a 35 psf roof snow load and 115 mph design wind, posts, footings and the tie-in to the house. FBS Construction.",
+  "answer": "A roof over a Fitchburg, MA deck has to hold up a heavy, long-lasting snowpack and resist strong wind uplift, which is why the posts, the beams and the connection to the house matter more than the roofing itself. FBS Construction builds covered decks and roofs over existing decks here, sized to the loads the state code sets for the city.",
+  "sections": [
+    {
+      "heading": "The two numbers that size the frame",
+      "paragraphs": [
+        "Massachusetts' building code lists a flat-roof snow load of 35 psf and a design wind speed of 115 mph for Fitchburg. The snow figure drives rafter and beam sizes, and the low-slope roofs common over decks hold snow longer than steep house roofs. The wind figure matters because an open-sided roof catches air from below like a sail. Uplift connectors at every rafter, beam and post resist that lift, and they should appear on the plans, not be left to the framer's judgment.",
+        "Where the deck roof meets the house roof, snow sliding off the upper roof lands on the lower one. If the new roof sits below an existing eave, the designer has to add that drift and slide load to the base number."
+      ]
+    },
+    {
+      "heading": "Can the existing deck carry a roof",
+      "paragraphs": [
+        "Most decks were never built to carry a roof. A roof brings concentrated loads down through a few posts, while a deck spreads load across many joists. Adding a roof to a deck usually means new or larger footings below frost at each roof post, posts that run continuously to the beam, and a beam sized for the snow above.",
+        "Check the ledger too. If the deck hangs from a ledger nailed to the rim joist, or a ledger without flashing, it needs repair or replacement before more weight is added. In older Fitchburg houses, the rim may be soft or rotted behind the ledger."
+      ]
+    },
+    {
+      "heading": "Roof style, roofing and water",
+      "paragraphs": [
+        "A shed roof under the existing eave is the simplest tie-in. A gable roof gives more headroom and a stronger look but needs a valley or a cricket where it meets the house. Roofing usually matches the house shingles for pitched roofs, and a low-slope roof calls for a membrane rated for that pitch. Gutters on the low edge, with downspouts away from the deck footings, keep water from undermining posts.",
+        "Ice and water membrane along the eave and at the house tie-in protects against ice dams. Ask that the estimate include flashing details at the wall, not just shingles."
+      ]
+    },
+    {
+      "heading": "A documented covered deck",
+      "paragraphs": [
+        "No FBS deck roof in Fitchburg is published yet. In Groton, FBS completed a [whole-house exterior job](/projects/groton-siding-windows-deck-and-front-porch) that included a new covered deck with white railings and a rebuilt front portico.",
+        "Read the [deck roofs service](/services/deck-roofs) for the roof types FBS builds, and see [Fitchburg](/service-areas/fitchburg) for more about local houses. [Princeton](/service-areas/princeton) and [Shirley](/service-areas/shirley) are also served."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof be added to my existing Fitchburg deck?",
+      "answer": "Often, but the footings, posts and ledger usually need upgrading first. A site visit checks what the deck can carry."
+    },
+    {
+      "question": "Why does a deck roof need hurricane ties?",
+      "answer": "Wind under an open roof pushes upward. Metal connectors at rafters, beams and posts tie the frame together so it cannot lift off."
+    },
+    {
+      "question": "Will a deck roof make my rooms darker?",
+      "answer": "It can shade windows behind it. A higher pitch, skylights or clear roofing panels can let more light through to the house."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2)"
+}

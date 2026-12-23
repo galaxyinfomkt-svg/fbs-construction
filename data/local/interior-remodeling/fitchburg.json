@@ -1,0 +1,49 @@
+{
+  "meta": "Interior remodeling in Fitchburg, MA: plaster walls, balloon framing and lead-safe work in houses from the 1800s to the 1950s. FBS Construction.",
+  "answer": "Most interior remodels in Fitchburg, MA open walls that were plastered long before drywall existed, so the plan has to account for old framing, old wiring and lead dust before any finish is chosen. FBS Construction reconfigures rooms, removes walls and rebuilds whole floors here, working from what the opened structure shows.",
+  "sections": [
+    {
+      "heading": "Two generations of interiors",
+      "paragraphs": [
+        "The state historic inventory dates 493 Fitchburg properties to the 1800s and 234 more to 1900 through 1949, and the Census places the typical home at 1950. Inside, that usually means one of two things. The older houses have plaster on wood lath, tall baseboards, stained or painted trim and stairs built in place. The postwar houses, 7% from the 1940s and 12% from the 1950s, tend toward plaster on gypsum lath or early drywall, smaller rooms and simpler casings.",
+        "Each needs a different approach. Lath-and-plaster walls are heavy and crack in sheets when cut carelessly, so demolition is slower and messier. Matching old trim profiles may require custom milling, and the estimate should say whether original casings are salvaged or replaced."
+      ]
+    },
+    {
+      "heading": "Taking out a wall in an old frame",
+      "paragraphs": [
+        "Many pre-war Fitchburg houses are balloon-framed, with studs running from the sill to the roof. That changes wall removal in two ways. The wall you want gone may carry the floor above through a let-in ribbon rather than a plate, and the open stud cavities act as chimneys that let fire travel between floors. Any opened bay should get fire blocking before it is closed.",
+        "Deciding whether a wall is load-bearing starts in the basement and attic, not at the wall itself. Look for a girder or a bearing line directly below, and for joists that lap or splice over the wall. If the wall carries load, a sized beam and posts down to proper footings replace it, and the inspector sees the work before it is covered."
+      ]
+    },
+    {
+      "heading": "Wiring, lead and what hides in the cavities",
+      "paragraphs": [
+        "Opening plaster in a house this age often exposes knob-and-tube circuits, ungrounded cable and splices without boxes. A licensed electrician should assess what is live before walls are closed, because replacing it costs least while the walls are already open.",
+        "Paint on old plaster and trim should be treated as lead-containing until tested. Federal rules require lead-safe practices for work that disturbs it in older homes: containment, plastic sheeting, HEPA vacuums and careful cleanup. Ask that the estimate name the certified renovator and describe the containment."
+      ]
+    },
+    {
+      "heading": "Planning the scope",
+      "paragraphs": [
+        "Start with how you live: which rooms are wasted, where light is missing, where the traffic jams. Then sort the work into structure, systems and finishes so the order is clear. Interior jobs carry on through winter, which helps in a city where frost covers much of the year.",
+        "See the [interior remodeling service](/services/interior-remodeling) for the work FBS takes on, and the [Fitchburg page](/service-areas/fitchburg) for the wider picture of local housing. Nearby, [Lunenburg](/service-areas/lunenburg) and [Shirley](/service-areas/shirley) are also served."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I keep the plaster or replace it with drywall?",
+      "answer": "Sound plaster can stay and be patched where walls are opened. Badly cracked or loose plaster is usually removed, which also makes rewiring and insulating easier."
+    },
+    {
+      "question": "How do I know if my Fitchburg house is balloon-framed?",
+      "answer": "In the basement or attic, look for wall studs that pass continuously past the floor framing instead of stopping at a plate. A contractor can confirm it during the site visit."
+    },
+    {
+      "question": "Can an open floor plan work in a Victorian house?",
+      "answer": "Often partly. Widening an opening between two rooms with a framed beam keeps the character better than removing every wall, and usually needs less structural work."
+    }
+  ],
+  "sources": "MACRIS; ACS 2020-2024"
+}

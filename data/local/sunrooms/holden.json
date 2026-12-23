@@ -1,0 +1,48 @@
+{
+  "meta": "Sunrooms in Holden, MA: three-season or four-season rooms framed and insulated to the base energy code, heated through the town's light department.",
+  "answer": "A Holden sunroom has to decide early whether anyone will sit in it in January. The town averages 42 days that never rise above freezing, so a four-season room needs real insulation, good glass and a heat source, while a three-season room can be lighter. FBS Construction builds both and gives a free written estimate.",
+  "sections": [
+    {
+      "heading": "Three seasons or four",
+      "paragraphs": [
+        "A three-season room is a sturdier screened porch: roof, floor, walls of windows or sliders, and no tie into the home's heating. It is used from spring into late fall and shut off in winter. A four-season room is really an addition with lots of glass: a frost-protected foundation or insulated floor, insulated walls and roof, rated glazing and heat.",
+        "The choice changes the permit, the foundation and the energy paperwork. Holden is on the state's base energy code, under which a heated sunroom counts as conditioned space, so glass area and insulation must meet its tables. An unheated room skips those rules but has to stay unheated, with an exterior-grade door between it and the house."
+      ]
+    },
+    {
+      "heading": "Heating from the municipal light plant",
+      "paragraphs": [
+        "Because Holden buys power from its own municipal light plant, electric heat in a sunroom is arranged with Holden Municipal Light Department rather than a statewide utility. A ductless mini-split is the usual pick: it heats in winter, cools in summer, and needs a dedicated circuit and a line set through the wall. Ask HMLD about any heat pump rebates before buying equipment.",
+        "Running a duct from an oil-fired furnace into a sunroom seldom works well; heat loss through all that glass is far higher than through the house walls the system was sized for."
+      ]
+    },
+    {
+      "heading": "Rebuilding a tired room",
+      "paragraphs": [
+        "Plenty of Holden houses already have an enclosed porch or a kit sunroom from earlier decades, with single-pane glass, leaky aluminum frames and a roof that sweats in winter. The documented [sun room rebuild in Pepperell](/projects/pepperell-sun-room-siding-and-windows) is a fair model: the old room was opened up and rebuilt with new sliding doors, windows, house wrap and siding. In Holden the same order applies: strip to framing, check sills and posts for rot, then rebuild the shell."
+      ]
+    },
+    {
+      "heading": "Roof, glass, floor",
+      "paragraphs": [
+        "An insulated solid roof with a few skylights stays more comfortable than an all-glass roof, which bakes in July and radiates cold in February. Glass comes next, with low-E coatings matched to which way the room faces. Then the floor: insulate beneath it, or the room feels cold even with the heat on.",
+        "Options and materials are on our [sunrooms page](/services/sunrooms). For the rest of the town, see the [Holden page](/service-areas/holden)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a sunroom in Holden need a building permit?",
+      "answer": "Yes. It attaches to the house with a foundation, framing and usually wiring, so the building department reviews it like a small addition."
+    },
+    {
+      "question": "Can a sunroom be heated with a wood stove?",
+      "answer": "It can, with a listed stove, a proper hearth and a chimney or vent, but glass walls and stove clearances seldom mix well. A heat pump fits far more easily."
+    },
+    {
+      "question": "Will a sunroom darken the room behind it?",
+      "answer": "Somewhat. Skylights or clerestory windows in the sunroom roof and a wide opening between the two rooms keep the original space bright."
+    }
+  ],
+  "sources": "NOAA 1991-2020; DOER code list; MassGIS utilities"
+}

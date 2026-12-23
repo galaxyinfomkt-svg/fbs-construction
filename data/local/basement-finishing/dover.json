@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Dover, MA, where 1,367 homes burn oil: tank and boiler room planning, combustion air, dry walls, radon and egress.",
+  "answer": "Most Dover basements share space with heating equipment: 1,367 occupied homes in town burn oil, and the tank and boiler nearly always sit downstairs. A finished basement here gets planned around that equipment first, then around moisture, then around light and a way out.",
+  "sections": [
+    {
+      "heading": "Four ways to handle the oil tank",
+      "paragraphs": [
+        "Keep it in place, inside a framed mechanical room with a solid door, clearance at the burner and the fill and vent pipes left intact for deliveries. Swap an aging single-wall steel tank for a double-wall or composite one, which is easier to enclose and less prone to leaks. Move storage outdoors under a cover. Or switch fuels and remove the tank, which in Massachusetts takes a permit from the local fire department.",
+        "Decide before framing. A tank replaced after the walls are finished has to leave through the bulkhead or a doorway, so that route needs to stay wide and clear."
+      ]
+    },
+    {
+      "heading": "Combustion air and the chimney",
+      "paragraphs": [
+        "An oil burner needs air to burn and a clear flue to vent. Shutting the boiler into a small room can starve it, so the room needs louvered doors or a duct to outside air sized for the burner. The chimney cleanout must stay reachable from the finished side.",
+        "A masonry chimney that has carried oil exhaust for decades should be inspected before the basement is finished; if it needs a liner, the remodel is the easiest time to install one. A carbon monoxide alarm belongs outside every sleeping area, including a new basement bedroom."
+      ]
+    },
+    {
+      "heading": "Dry concrete before finished walls",
+      "paragraphs": [
+        "A house from the 1960s, the decade with the largest share of Dover's housing, usually stands on poured concrete walls, and any foundation can take on water in a wet spring. Look for white efflorescence, a stain line on the slab and rust on the lowest stair stringer. Fix gutters and grading first; add an interior drain and a sump only if water still enters.",
+        "Then insulate with rigid foam board fastened to the concrete, seams taped, with a stud wall inside it. Skip fiberglass against the foundation and polyethylene inside the studs, which traps moisture on both sides. A radon test before finishing is worth doing, since a mitigation pipe is far easier to run while the walls are open."
+      ]
+    },
+    {
+      "heading": "Egress, headroom and getting started",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape window or door and a window well that drains. Ductwork and the main girder set the usable ceiling height, so ask the estimate to mark where soffits will drop. The [basement finishing page](/services/basement-finishing) lays out the work FBS does, the [Dover page](/service-areas/dover) covers the town's housing and climate, and FBS also works in [Millis](/service-areas/millis). A site visit leads to a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I replace my oil tank before finishing the basement?",
+      "answer": "If it is older single-wall steel, yes, because it is easier to swap while the space is open and the route out is clear. A newer tank in good condition can be enclosed and kept."
+    },
+    {
+      "question": "Can the boiler sit in a closet once the basement is finished?",
+      "answer": "Yes, if the room gets enough combustion air through louvers or a duct to outdoors and service access stays open. A sealed closet behind an ordinary door is the mistake to avoid."
+    },
+    {
+      "question": "How can I tell if my Dover basement is dry enough to finish?",
+      "answer": "Watch it through a spring thaw and a heavy rain. Tape a square of plastic to the slab and to a wall for a few days; dampness under it means vapor is moving through the concrete."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS hydrography"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Holden, MA: gas where Eversource mains run, propane or induction elsewhere, plus cabinets, islands and 1980s-2000s colonial layouts.",
+  "answer": "In Holden, a kitchen remodel starts with fuel. Eversource gas reaches part of town, propane tanks serve other streets, and induction runs on power from the municipal light plant. FBS Construction plans cabinets, counters and the range as one layout and gives a free written estimate after seeing the room.",
+  "sections": [
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "Gas heats 1,355 Holden homes, so a gas range is realistic on streets with an Eversource main. Another 422 homes heat with bottled gas, and adding a propane range there is a short step: the supplier sets or upsizes the tank, and a licensed gas fitter runs the line under a gas permit. Where neither exists, an induction cooktop needs only its own circuit.",
+        "Before settling on induction, open the electrical panel. A lot of houses in town were wired when an oil burner and a modest electric range were the biggest loads. If the panel has no space, the electrician sorts out any upgrade with the town's light department before the cabinets arrive."
+      ]
+    },
+    {
+      "heading": "A hood that fits the cooktop",
+      "paragraphs": [
+        "Flame cooking calls for a hood vented to the outdoors, sized to the burners and run in rigid duct with as few elbows as possible. A big hood in a tight house can depressurize the kitchen and pull exhaust back from a boiler flue or wood stove, which is why larger units may need make-up air. Induction burns nothing, but frying still throws grease and steam, so vent it outdoors too."
+      ]
+    },
+    {
+      "heading": "Kitchens in 1980s and 2000s colonials",
+      "paragraphs": [
+        "Holden added 12% of its homes in the 1980s and another 12% in the 2000s, mostly center-hall and garage-front colonials. Their kitchens are usually a fair size but dated: builder-grade cabinets, laminate or early granite, a peninsula that blocks the path to the family room, and recessed lights in a grid that leaves the counters in shadow.",
+        "These rooms often reward a reworked footprint more than a full gut. New cabinets, an island where the peninsula was and lighting under the uppers change how the kitchen works without moving plumbing walls. Check the subfloor around the dishwasher and sink before ordering flooring; years of slow drips leave soft spots."
+      ]
+    },
+    {
+      "heading": "Reading the kitchen estimate",
+      "paragraphs": [
+        "A useful estimate splits cabinets, counters, flooring, electrical, plumbing, gas or propane work, ventilation and drywall into separate lines, and every allowance for appliances or fixtures says what it covers. Gas piping and new circuits belong to licensed trades under their own permits.",
+        "Layouts and cabinet options are on our [kitchen remodeling page](/services/kitchen-remodeling). The [Holden page](/service-areas/holden) covers the town's older 1950s kitchens and the wall that usually closes them off."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Holden street has no gas main. Can I still cook on a flame?",
+      "answer": "Yes, with propane. A small outdoor tank can serve just the range, placed at the distances the supplier requires, with a licensed gas fitter running the line."
+    },
+    {
+      "question": "Does a kitchen island need electrical outlets?",
+      "answer": "Yes, code requires receptacles at island counters. Running power, and any island sink drain, through the floor is far easier over a basement than over a slab."
+    },
+    {
+      "question": "Can I keep my 2000s granite and change only the cabinets?",
+      "answer": "Rarely. The stone is cut to the cabinet boxes, and pulling the boxes out tends to crack or chip it. Plan counters and cabinets together."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25034); MassGIS utilities"
+}

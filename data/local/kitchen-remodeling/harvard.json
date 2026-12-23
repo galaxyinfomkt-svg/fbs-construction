@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Harvard, MA: gas, propane or induction, range hood venting, island layouts and what a complete kitchen estimate should list.",
+  "answer": "In Harvard only 321 occupied homes heat with utility gas, so a kitchen remodel often means choosing between propane and induction for the range. FBS Construction settles fuel, ventilation and layout first, then provides a free written estimate after measuring the kitchen.",
+  "sections": [
+    {
+      "heading": "Fuel for the range, street by street",
+      "paragraphs": [
+        "MassGIS maps National Grid (Boston Gas) as Harvard's gas utility, but the main does not reach every road. The Census counts 321 homes on utility gas, 207 on bottled gas and 234 heating with electricity. If there is a gas line in the street, ask National Grid whether a service extension or a meter upgrade is needed for a larger range. If the house already has a propane tank for heat or a generator, adding a range line is usually a matter of a regulator check, a properly sized line and a pressure test.",
+        "Induction is the third route and the one with the fewest outside parties. It needs a dedicated circuit, and on an older panel that can mean a subpanel or a service upgrade. Decide before the cabinet layout is final, because a gas connection and a heavy circuit enter the room at different points."
+      ]
+    },
+    {
+      "heading": "Ventilation that actually leaves the house",
+      "paragraphs": [
+        "Duct the hood outdoors through smooth metal pipe, with as few elbows as the framing allows and a damper at the wall or roof cap. Recirculating hoods catch grease but leave moisture in the room. A very large hood in a tight house may require makeup air, and with an oil or gas boiler downstairs that is a safety question, because strong exhaust can pull flue gases back into the house.",
+        "In a two-story colonial the cleanest route is often straight out the side wall above the range. When the range sits on an island, the duct has to cross a joist bay, so check joist direction before you commit to the island location."
+      ]
+    },
+    {
+      "heading": "Matching the kitchen to the house",
+      "paragraphs": [
+        "The Census puts Harvard's median owner-occupied home value at $833,600, and kitchens in that bracket are judged against the rest of the house. A kitchen in a 1970s colonial usually gains the most from taking down the wall to the family room, running cabinets to the ceiling and moving the refrigerator out of the work aisle. In an older farmhouse near the common, low ceilings and uneven floors call for leveling the subfloor and choosing cabinet heights that suit the room rather than a catalog.",
+        "Moving the sink changes drain and vent routing, so look at the basement ceiling below before redrawing the plan. On a private well, leave space under the sink for filtration."
+      ]
+    },
+    {
+      "heading": "Lines a thorough kitchen estimate includes",
+      "paragraphs": [
+        "Beyond cabinets and counters, a useful kitchen estimate lists demolition and disposal, subfloor repair, each appliance circuit, the hood duct route and exterior cap, plumbing changes, drywall, lighting, backsplash and paint. It should also say who orders appliances and who handles the permit. FBS is registered as a home improvement contractor, HIC 179686. Read about our [kitchen remodeling](/services/kitchen-remodeling) process, or go back to the [Harvard service area page](/service-areas/harvard)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I get a gas range in Harvard if my street has no gas main?",
+      "answer": "Yes, with propane. If you already have a tank, a new range line is usually simple. If not, plan for a tank site set back from doors and windows and a buried supply line."
+    },
+    {
+      "question": "Is induction a good fit for an older Harvard kitchen?",
+      "answer": "It often is, provided the electrical panel has room for a dedicated circuit. Have the panel checked early, since an upgrade with National Grid adds a step."
+    },
+    {
+      "question": "Where should the range hood vent on an island?",
+      "answer": "Through the ceiling and out the roof or a side wall, along a joist bay where possible. Check joist direction first so the duct does not require cutting structure."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS"
+}

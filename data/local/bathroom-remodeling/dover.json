@@ -1,0 +1,48 @@
+{
+  "meta": "Bathroom remodeling in Dover, MA: primary baths in owner-occupied homes, hot water from oil boilers, pipes in cold walls, membranes and venting.",
+  "answer": "In Dover 98% of homes are lived in by their owners, so most bathroom projects rebuild a primary suite or family bath for the long run rather than refresh a rental. The outcome hinges on waterproofing, venting and a hot water supply that can keep up with a larger shower.",
+  "sections": [
+    {
+      "heading": "A bath built for the people who stay",
+      "paragraphs": [
+        "Very few Dover homes are rentals or units in small multi-family buildings; only 1% sit in buildings of two to four units. Bathroom choices here lean toward comfort and age: a low-threshold or curbless shower, a built-in bench, solid blocking in the walls for future grab bars, a heated floor on a dedicated circuit. All of that is simple while the walls are open and awkward afterward.",
+        "The 27 units in larger buildings are a different case. A condominium bath usually needs association approval, limits on work hours and noise, and care around shared drain stacks, so read the master deed before settling on a layout."
+      ]
+    },
+    {
+      "heading": "Hot water from the boiler",
+      "paragraphs": [
+        "Many oil-heated houses make domestic hot water with a coil inside the boiler or an indirect tank the boiler feeds. A tankless coil can struggle with a rain head or body sprays: the shower starts hot, then turns lukewarm. Before drawing a bigger shower, find out how the house heats its water and whether the plumber recommends an indirect tank or a separate water heater.",
+        "Shower valves should be pressure-balancing or thermostatic, from a maker whose cartridges are stocked locally, so a worn part can be swapped years from now without cutting tile."
+      ]
+    },
+    {
+      "heading": "Pipes in cold walls",
+      "paragraphs": [
+        "Dover averages 3 nights a year at or below zero, and those are the nights a supply line in an outside wall freezes. When the vanity or shower sits on an exterior wall, keep the supply pipes on the warm side of the insulation, air-seal the cavity, and avoid running lines through a cantilever or over an unheated garage.",
+        "Waterproofing is where tile baths fail. A sheet or liquid membrane over cement board or foam board, a properly sloped pan and sealed niches keep water out of the framing; tile and grout on their own are not a water barrier. The exhaust fan should discharge outdoors through the roof or a wall, never into the attic, and run on a humidity sensor or timer so the room actually dries."
+      ]
+    },
+    {
+      "heading": "Planning and the next step",
+      "paragraphs": [
+        "Start with what must stay: the toilet drain location, the stack and the window. Moving a toilet across a joist bay is often possible; moving it across the joists is not. FBS has not published a bathroom project yet. The [bathroom remodeling page](/services/bathroom-remodeling) explains the scope of the work, the [Dover town page](/service-areas/dover) covers local housing, and FBS also serves [Needham](/service-areas/needham). Every job begins with a site visit and a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does my Dover shower go lukewarm after a few minutes?",
+      "answer": "In oil-heated houses the usual cause is a tankless coil in the boiler that cannot keep up with the flow. An indirect tank or a dedicated water heater solves it, and it should be sized before a larger shower is designed."
+    },
+    {
+      "question": "Can a curbless shower go on a wood-framed second floor?",
+      "answer": "Yes, by lowering or reframing the joists under the shower area, or by using a recessed pan with a linear drain. The framing has to be checked first, since joists cannot be notched deeply for a drain."
+    },
+    {
+      "question": "Does a condo bathroom in Dover need more than a permit?",
+      "answer": "Usually written association approval and a schedule that fits the building rules. Check the master deed for limits on moving plumbing before you design."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25003, B25024); NOAA 1991-2020"
+}

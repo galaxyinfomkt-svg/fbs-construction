@@ -1,0 +1,47 @@
+{
+  "meta": "Home additions in Dover, MA: second stories, bump-outs and rooms over the garage on 1960s colonials, framed for a 40 psf ground snow load.",
+  "answer": "A home addition in Dover usually means more room on a detached colonial that already sits comfortably on its lot. The new frame has to carry the 40 pounds per square foot of ground snow that 780 CMR assigns to the town, and the new rooms must tie into the old roof, walls and heat without showing a seam.",
+  "sections": [
+    {
+      "heading": "Up, out or over the garage",
+      "paragraphs": [
+        "Of the 1,998 housing units counted in Dover, 1,914 are detached houses. That gives most owners a choice denser towns lack: build up, build out, or build over the attached garage. Going up spares the yard but means reading the existing frame first. A 1960s colonial was framed for its own roof and attic, not for a floor of bedrooms above, so the estimate should say plainly whether the first-floor walls, headers and footings can take the new load or need new posts and beams carried down to the foundation.",
+        "A rear bump-out is simpler in structure and keeps the second floor livable during construction. Its main decision is the foundation: a full basement extension, a crawlspace, or piers taken below frost, each with different results for the ducts and pipes that will run under the new floor. Rooms over a garage sit between the two options and hinge on the garage ceiling joists, which as built are rarely sized to serve as a bedroom floor."
+      ]
+    },
+    {
+      "heading": "Snow, roof pitch and the valley where two roofs meet",
+      "paragraphs": [
+        "The ground snow figure is what the engineer and the building inspector hold the new rafters, ridge and headers to. On most additions the weak spot is not the open field of the roof but the valley where new framing meets old: snow drifts there, melts by day and refreezes overnight. Ask for ice-and-water membrane through the full valley and up the wall where the addition roof dies into the house, step flashing tucked behind the siding instead of a caulk joint, and a pitch chosen so the drift does not pile against a window.",
+        "Roof geometry also decides how the addition reads from the street. Center-hall and garrison colonials have a strong, symmetrical face. An addition that keeps the main ridge dominant and steps down at the side or rear tends to look original; a full second floor changes the house type and should be drawn first."
+      ]
+    },
+    {
+      "heading": "Paperwork before the first footing",
+      "paragraphs": [
+        "Massachusetts places structural work on a home under a licensed Construction Supervisor; FBS holds CS-117744 and Home Improvement Contractor registration 179686. Before the permit, expect a plot plan showing setbacks, framing drawings and an energy compliance path for the new walls, ceiling and windows. If the house is on a private septic system and the addition adds bedrooms, the board of health review comes before the building permit, so raise that question with the town at the very start."
+      ]
+    },
+    {
+      "heading": "A comparable addition and the next step",
+      "paragraphs": [
+        "FBS has not yet published a Dover addition. The closest documented example is the [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), shown from winter framing through finished bedrooms and a laundry room. The [home additions service page](/services/home-additions) lists the addition types FBS builds, and the [Dover town page](/service-areas/dover) covers housing and climate background. Dover is about 42 min from the Whitinsville office, and a site visit leads to a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the foundation of my Dover colonial carry a second story?",
+      "answer": "Sometimes. It depends on footing size, the condition of the walls and how loads travel down through the first floor. An engineer's review or a test pit at the footing answers it; a quote that assumes yes without looking is a risk."
+    },
+    {
+      "question": "Should a new addition match the original roof pitch?",
+      "answer": "Match it or make it clearly different. A pitch that is close but not equal looks like a mistake from the road and can leave an awkward valley where snow collects against the wall."
+    },
+    {
+      "question": "Who pulls the building permit for an addition?",
+      "answer": "The contractor whose Construction Supervisor license appears on the application files it and meets the inspectors. You sign as owner and should keep the approved drawings."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); ACS 2020-2024 (B25024)"
+}

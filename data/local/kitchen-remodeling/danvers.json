@@ -1,0 +1,55 @@
+{
+  "meta": "Kitchen remodeling in Danvers, MA: gas or induction, cabinets and counters matched to a $644,200 median home, and how to read the written estimate.",
+  "answer": "A Danvers kitchen remodel sits inside a house with a median value of $644,200, where about 49% of homes heat with National Grid gas. FBS Construction starts with the cooking fuel, the layout and the circuits, then specifies cabinets and counters that suit the house rather than outrun it.",
+  "sections": [
+    {
+      "heading": "Gas range or induction: decide on day one",
+      "paragraphs": [
+        "Utility gas reaches 5,343 Danvers homes, and in many of them the range is on the same line as the furnace or boiler. Keeping gas is straightforward if the range stays put. Moving it to an island means a new run through the floor framing, a licensed gas fitter and an inspection.",
+        "Switching to induction changes the electrical plan instead. An induction cooktop wants a dedicated high-amperage circuit, and in a house where the panel already feeds a dryer, a water heater or a heat pump, the panel may need to grow. Make the fuel decision before cabinets are ordered, because the cabinet layout follows the appliance."
+      ]
+    },
+    {
+      "heading": "Spending in line with a Danvers house",
+      "paragraphs": [
+        "A kitchen tends to look right when it matches the rest of the home. In a mid-century house in this value range, durable middle-tier choices age well: plywood boxes with dovetailed or doweled drawers, full-extension slides, a quartz or granite top with an eased edge, and a porcelain or ceramic backsplash. Custom inset cabinetry and stone slabs with heavy veining make more sense in the older farmhouses near the town center, where the rest of the interior carries that level of detail.",
+        "Put money first into what cannot be changed later: the rough plumbing location, the hood duct route, the number of circuits and the subfloor."
+      ]
+    },
+    {
+      "heading": "Layout moves that work in Danvers kitchens",
+      "paragraphs": [
+        "Many kitchens here are galley or U-shaped rooms with one window and a door to the yard. Useful changes include moving that door to free a full wall of cabinets, turning a closet or old pantry into tall storage, and adding a peninsula with seating where an island would crowd the aisle.",
+        "Plan the landing space beside the fridge, the range and the sink. Cooks notice missing counter beside an appliance far more than they notice the style of the doors."
+      ]
+    },
+    {
+      "heading": "Air, light and the finished floor",
+      "paragraphs": [
+        "Duct the hood outside with rigid pipe, keep the run short, and add makeup air if the hood is large enough for the code to require it. Under-cabinet lighting should be wired during rough-in so the drivers sit in an accessible spot.",
+        "Lay the new floor before the base cabinets go in, or at least under the dishwasher and range, so either appliance can come out later without chipping tile."
+      ]
+    },
+    {
+      "heading": "What the estimate should spell out",
+      "paragraphs": [
+        "Ask for cabinets, counters, appliances, plumbing, gas, electrical, flooring and finish carpentry as separate lines, plus allowances stated clearly. The [kitchen remodeling service](/services/kitchen-remodeling) describes FBS Construction's process, and the [Danvers service area page](/service-areas/danvers) covers the town's houses in general."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a gas cooktop on a new island in Danvers?",
+      "answer": "Yes, with a new gas line run under the floor by a licensed gas fitter, a permit and an inspection. The island also needs an outlet plan and a hood or downdraft solution."
+    },
+    {
+      "question": "Will induction overload my Danvers panel?",
+      "answer": "It depends on the panel size and what else it feeds. A load calculation during the estimate shows whether a panel upgrade belongs in the scope."
+    },
+    {
+      "question": "How fancy should the finishes be?",
+      "answer": "Match the house. Mid-century homes do well with durable mid-range materials, while older farmhouses with original trim can justify more custom work."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25077); MassGIS gas layer"
+}

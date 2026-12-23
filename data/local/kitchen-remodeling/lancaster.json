@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Lancaster, MA: propane or utility gas for the range, ducted hoods in tight houses, and layouts for 1970s and 2000s homes.",
+  "answer": "In Lancaster, 16% of homes run on bottled gas and only 13% are on a utility main, so a kitchen that calls for a gas range often starts with a propane question. FBS Construction plans the layout, cabinets, venting and fuel together and writes a free estimate after seeing the room.",
+  "sections": [
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "National Grid's Boston Gas mains reach only part of Lancaster. Where a house has no main, a gas range means a propane line from an outdoor tank or cylinder set, sized for the appliance and installed and tested by a licensed gas fitter under its own permit. Some owners skip the fuel altogether and choose induction, which heats quickly, leaves the glass around the pan cool and needs a dedicated circuit. Settle this first, because it changes the electrical panel load, the piping and even where the range can go."
+      ]
+    },
+    {
+      "heading": "A hood that vents outdoors",
+      "paragraphs": [
+        "A range hood should exhaust to the outside, not recirculate. The duct takes the shortest path with as few elbows as possible, matches the hood's outlet and ends at a wall or roof cap with a damper. In a tight house, a strong hood can pull air backward down a chimney or through a fireplace, so larger hoods may need a makeup-air arrangement. That matters most in the 7% of Lancaster homes built in the 2010s, which went up after the town adopted the stretch code in January 2011 and are sealed much tighter than older houses."
+      ]
+    },
+    {
+      "heading": "Planning around the room you have",
+      "paragraphs": [
+        "A 1970s kitchen is often a galley or a U shape closed off from the dining room. Opening it starts with confirming whether the shared wall is bearing and what runs inside it. A 2000s colonial usually has the floor area already but came with builder-grade cabinets, laminate counters and an undersized island. There the project is mostly cabinetry, tops, lighting and a reworked island with seating and storage, and leaving the sink and range where they are keeps plumbing and gas changes small.",
+        "If the sink is moving to an island, check what sits below. Over a basement the drain and vent are easy to route; over a slab the concrete has to be cut."
+      ]
+    },
+    {
+      "heading": "Cabinets, counters and the written scope",
+      "paragraphs": [
+        "Plywood cabinet boxes stand up to a sink leak better than particleboard. Full-extension drawers in base cabinets are more useful than doors with shelves behind them. Quartz needs no sealing; granite needs it periodically; butcher block needs oil and care near water. Under-cabinet LED strips and their own switch make the counters usable at night.",
+        "The estimate should name the cabinet line and box material, counter material and edge, sink and faucet, appliance allowances, and every electrical and gas change as separate lines. See how FBS handles [kitchen remodeling](/services/kitchen-remodeling), and the [Lancaster overview](/service-areas/lancaster) for how heating fuel and house age vary across town."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I have a gas range on a Lancaster street with no gas main?",
+      "answer": "Yes, with propane. A tank or cylinders are set outside, a line runs to the kitchen, and a licensed gas fitter installs and pressure-tests it."
+    },
+    {
+      "question": "Will my new range hood need makeup air?",
+      "answer": "High-output hoods in tight houses often do. Have the hood's airflow compared with what the house and the code allow before ordering it."
+    },
+    {
+      "question": "Is induction worth considering instead of propane?",
+      "answer": "Often. It avoids a tank and gas piping, but it needs a dedicated circuit, so confirm the panel has room for it."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS; Mass. DOER"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Lexington, MA: second floors on raised ranches, rear wings on colonials, framed for a 40 psf ground snow load and the specialized code.",
+  "answer": "A Lexington addition is framed for a 40 psf ground snow load and designed under the specialized energy code the town took on in January 2024. FBS Construction builds second stories, rear wings and over-garage rooms on Lexington houses, and the first visit settles whether the existing foundation and framing can carry what you have in mind.",
+  "sections": [
+    {
+      "heading": "Raised ranches and split-levels that want a full floor",
+      "paragraphs": [
+        "MACRIS lists 219 Lexington properties as Split-Level or Raised Ranch, and owners of these houses often ask about going up rather than out. The appeal is obvious on a tight lot: no new foundation, no lost yard. The catch is that the existing first-floor walls and the beam over the lower level were sized for an attic, not for bedrooms. An engineer checks the girder, the posts under it and the footings, and it is common to add new posts or thicken a footing before the second floor is framed.",
+        "Rooflines are the design problem. A raised ranch with a new floor on top can look like a box unless the eaves, window heads and siding courses are worked out on paper first. Ask to see elevations of all four sides, not only the street face."
+      ]
+    },
+    {
+      "heading": "What the snow number does to the framing",
+      "paragraphs": [
+        "Under 780 CMR, Lexington carries a 40 psf ground snow load. Where a new roof meets an old one, drifting snow piles into the valley, so rafters and headers near that joint are sized heavier than the open field of the roof. A second story also changes the lateral loads on the whole house, which is why engineers often add shear panels and hold-downs at the corners of the original first floor.",
+        "These are the details that separate a proper estimate from a rough one. The proposal should name the engineer, list the beams and connectors by size on the drawings, and say who handles the structural inspections."
+      ]
+    },
+    {
+      "heading": "Specialized code and heating the new space",
+      "paragraphs": [
+        "Since the specialized opt-in code applies here, the new wing gets wall and roof insulation, air sealing and windows designed to current requirements, and the energy compliance report has to be in hand before the permit is issued. Extending an old oil or gas system into the addition is not always the simple choice it looks like. A ducted or ductless heat pump dedicated to the new rooms is often easier to approve and keeps the original boiler from being pushed past its capacity. Ask the designer which compliance path the project will follow and what testing the inspector will want at the end.",
+        "Eversource supplies electricity in Lexington, and a heat pump plus new circuits for a bedroom floor can tip an older panel into a service upgrade. Get that load calculation early."
+      ]
+    },
+    {
+      "heading": "An example from another town",
+      "paragraphs": [
+        "FBS has no documented Lexington addition yet. The closest published job is a [second story built over a garage in Groton](/projects/second-story-addition-over-garage), shown from winter framing to finished bedrooms, a walk-in closet and a laundry room. Read the [home additions service page](/services/home-additions) for the scope FBS covers, and the [Lexington service area page](/service-areas/lexington) for how the town's housing stock shapes other projects. FBS works under Construction Supervisor License CS-117744 and HIC registration 179686, and the estimate comes in writing after a site visit at no charge."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my raised ranch in Lexington take a second floor?",
+      "answer": "Often, but only after an engineer confirms the center beam, posts and footings. Expect some reinforcement in the lower level before framing the new floor."
+    },
+    {
+      "question": "Do I need to replace my boiler to heat an addition?",
+      "answer": "Not necessarily. A separate heat pump for the new rooms is a common solution and can be simpler under the specialized code than extending the old system."
+    },
+    {
+      "question": "Why does the roof junction need heavier framing?",
+      "answer": "Snow drifts into the valley where a new roof meets the old one, so that area sees more load than the rest of the roof and is sized for it."
+    }
+  ],
+  "sources": "780 CMR; Mass. DOER; MACRIS; MassGIS"
+}

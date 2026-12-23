@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Leominster, MA: gas or induction, stacked kitchens in two- and three-families, cabinets, islands and layout, estimated in writing.",
+  "answer": "Kitchen remodeling in Leominster, MA often begins with fuel and floor level: about a third of homes have National Grid gas, and one in five sits in a two- to four-family building where kitchens stack above each other. FBS Construction plans cabinets, counters and layout around those limits and puts the scope in a written estimate.",
+  "sections": [
+    {
+      "heading": "Gas line, induction or a new circuit",
+      "paragraphs": [
+        "Census heating data show 34% of occupied Leominster homes on utility gas, so many streets already have a main and a meter. Converting an electric range to gas means a licensed gas fitter, a permit and a line sized for every appliance on it. Going the other way, induction needs a dedicated circuit and room in the panel, which a smaller older service may not have once a heat pump or EV charger is added.",
+        "Decide the cooking fuel before ordering cabinets. It sets where the range goes, whether a gas line needs a path through the joists and what kind of hood the space needs."
+      ]
+    },
+    {
+      "heading": "Kitchens stacked in a two- or three-family",
+      "paragraphs": [
+        "Twenty percent of the city's homes are in buildings with two to four units, many of them older houses near downtown. In those buildings the kitchen on each floor usually sits over the one below, sharing a drain stack and vent. Moving the sink across the room means a new horizontal drain run with proper slope inside the floor, which may not fit between joists without dropping the ceiling below. Keeping the sink near the stack saves the most trouble.",
+        "A remodel on one floor should also include a check of what the stack, gas line and wiring are doing for the other units. If you own the building and rent the other floors, schedule shut-offs with tenants in writing."
+      ]
+    },
+    {
+      "heading": "Layout choices that hold up",
+      "paragraphs": [
+        "In a 1950s or 1960s kitchen the room is often narrow with a door at each end. Closing one doorway can free a full wall of cabinets. An island needs aisle space on every working side, a receptacle by code and, if it has a sink, a drain path and an island vent solution approved by the plumbing inspector.",
+        "Cabinet boxes should sit on a level line, so old floors that slope get shimmed or flattened first. Counters are templated after cabinets are fastened, never from drawings."
+      ]
+    },
+    {
+      "heading": "Reading the kitchen estimate",
+      "paragraphs": [
+        "Ask for separate lines for demolition, cabinets, counters, flooring, electrical, plumbing, gas, drywall and paint, plus any allowance amounts. See our [kitchen remodeling service](/services/kitchen-remodeling) for options, and the [Leominster service area page](/service-areas/leominster) for condo association steps and housing context."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I switch my Leominster kitchen from an electric range to gas?",
+      "answer": "If the street has a National Grid gas main, usually yes. The utility confirms service, and a licensed gas fitter runs and pressure-tests the line under a permit."
+    },
+    {
+      "question": "Why is moving the sink harder in a two-family?",
+      "answer": "The drain must slope to the shared stack. Long runs can need a deeper floor than the joists allow, and the ceiling of the unit below may have to open."
+    },
+    {
+      "question": "Does an island have to have an outlet?",
+      "answer": "Yes. The electrical code requires receptacle provisions at kitchen islands. Placement should be planned with the counter overhang and seating."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25024); MassGIS"
+}
