@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Northbridge, MA: second stories, over-garage rooms and bump-outs framed for a 40 psf ground snow load, with permits from the town.",
+  "answer": "Most Northbridge additions go on one of the town's 4,047 detached houses, as a second story, rooms over the garage or a rear bump-out. FBS Construction, based a few minutes away in Whitinsville, frames them to the 40 psf ground snow load set for Northbridge in 780 CMR and ties the new roof into the old one so snow and water have nowhere to sit.",
+  "sections": [
+    {
+      "heading": "Which houses can take an addition",
+      "paragraphs": [
+        "Census data (ACS 2020-2024) counts 4,047 detached single-family homes in Northbridge and 953 single-family attached units such as townhouses and condominiums. Attached units rarely allow an addition because the walls, roof and land are shared with an association. Detached houses are where the options open up, and 39% of all Northbridge housing was built before 1960, which means many of those foundations and first-floor walls were sized for a single story.",
+        "Before a second floor is drawn, an engineer or the designer should confirm that the footings, sill and bearing walls can carry the new load. A rear or side addition on its own foundation avoids that question but uses yard space and may hit setback limits, which the town's zoning rules control."
+      ]
+    },
+    {
+      "heading": "Snow load and the roof tie-in",
+      "paragraphs": [
+        "780 CMR sets Northbridge's ground snow load at 40 psf, with 35 psf for flat roofs. Rafter size, ridge and header design, and the hold-downs at the walls all come from those numbers. The weak point on most additions is where the new roof meets the old one. A valley that collects drifting snow needs ice and water membrane well past the code minimum, and a low-slope section against a taller wall needs step flashing and a cricket so meltwater cannot back up under the shingles.",
+        "Building over an attached garage makes sense when the garage foundation and walls are sound, since that part of the structure already exists. The [Groton second-story addition over a garage](/projects/second-story-addition-over-garage) shows that sequence from winter framing to finished bedrooms, hallway, walk-in closet and laundry."
+      ]
+    },
+    {
+      "heading": "Energy rules and heat for new rooms",
+      "paragraphs": [
+        "New conditioned space in Northbridge is built under the stretch energy code the town has used since 2017, which affects insulation depth, air sealing and testing. Heating the addition is its own decision. Extending the existing oil or gas system works if it has capacity; otherwise a ducted or ductless heat pump serves the new rooms, and the electrical panel has to be checked for it.",
+        "Ask the estimate to show the foundation or structural tie-in, framing, roofing, windows, siding, insulation, drywall and interior finishes as separate lines, with the permit and inspections noted."
+      ]
+    },
+    {
+      "heading": "Permits and getting started",
+      "paragraphs": [
+        "Structural work on a Massachusetts home requires a licensed construction supervisor; FBS holds CSL CS-117744 and HIC 179686 and pulls the Northbridge building permit. The [home additions service page](/services/home-additions) explains second-story, over-garage, bump-out and in-law suite options. For historic districts, heating data and the town's housing, see the [Northbridge service area page](/service-areas/northbridge). The written estimate is free after a site visit; [schedule it](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Northbridge cape support a full second story?",
+      "answer": "Sometimes. The footings, sill and first-floor walls have to be checked for the added weight, and the new roof framed for the town's snow load. If they cannot carry it, a rear addition is the alternative."
+    },
+    {
+      "question": "Is a room over the garage easier than a rear addition in Northbridge?",
+      "answer": "Often, because the foundation already exists and the yard stays open. The garage walls and slab still need to be checked, and the floor over the garage needs proper fire separation and insulation."
+    },
+    {
+      "question": "Can I add on to a Northbridge townhouse or condo?",
+      "answer": "Rarely. The structure and land are usually common property, so the association has to approve, and many documents do not allow it."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25024, B25034); 780 CMR; Mass. DOER"
+}

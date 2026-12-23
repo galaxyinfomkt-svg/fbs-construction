@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Sutton, MA: propane, electric or gas cooking, 1980s and 2000s colonial kitchens, lake cottage kitchens. Free written estimate.",
+  "answer": "A Sutton kitchen remodel usually starts with the fuel question, because only a small share of Sutton homes are on natural gas and many cook on propane or electric. FBS Construction, 8 min away in Whitinsville, plans Sutton kitchens from cabinet and counter replacement to full layout changes with the plumbing and wiring behind them.",
+  "sections": [
+    {
+      "heading": "Propane, electric or a gas line",
+      "paragraphs": [
+        "The ACS counts 212 Sutton households heating with bottled gas and 350 with electricity, and where gas service does exist it comes from Eversource (NSTAR Gas), while National Grid supplies the electricity. For a kitchen that means the range choice is a real decision. A propane range needs a properly sized line from the tank, a regulator and a fitting rated for propane, and converting a natural gas appliance requires the manufacturer's conversion kit. An induction cooktop skips the gas line but usually needs a dedicated circuit, so the panel has to have room.",
+        "Settle this before cabinets are ordered. The range location, a pot filler, the hood duct route and any island cooktop all depend on it, and changing fuel halfway through means reworking walls that were already closed."
+      ]
+    },
+    {
+      "heading": "The 1980s colonial kitchen",
+      "paragraphs": [
+        "A large share of Sutton's houses went up in the 1980s and 2000s, and their kitchens show it: oak or thermofoil cabinets, laminate counters, a peninsula that blocks the path to the dining room, and a single overhead fixture. The structure is usually sound, so most of the work is layout and finish. Common moves are turning the peninsula into an island, moving the refrigerator out of the work triangle and adding under-cabinet lighting on new circuits.",
+        "If a wall between kitchen and family room has to go, confirm whether it bears load. In many colonials it carries the second floor, and the beam that replaces it needs posts down to footings in the basement. The service page on [kitchen remodeling](/services/kitchen-remodeling) shows the scope of a full renovation versus a cabinet and counter refresh."
+      ]
+    },
+    {
+      "heading": "Cottage kitchens on the lakes",
+      "paragraphs": [
+        "Near Lake Singletary and Manchaug Pond, kitchens in converted seasonal houses are often small galleys with plumbing run through an uninsulated crawlspace. Before new cabinets go in, look at where the supply lines travel and whether they can be moved into heated space. Check the floor framing too, since an older cottage floor may not be stiff enough for stone counters and a full-size refrigerator without added joists or blocking.",
+        "Water quality matters here as well. If the house is on a private well, ask for a test before choosing a faucet, a refrigerator with a water line or a dishwasher, because hard or iron-rich water shortens their life and may call for treatment under the sink."
+      ]
+    },
+    {
+      "heading": "Planning and the estimate",
+      "paragraphs": [
+        "FBS Construction holds Massachusetts CSL CS-117744 and HIC 179686 and has been in business since 2010. A kitchen estimate starts with a site visit, then a free written estimate that should list cabinets, counters, plumbing, electrical, flooring and any structural work as separate lines. The FBS portfolio does not yet include a published kitchen project. Town-wide context on Sutton homes is on the [Sutton service area page](/service-areas/sutton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I switch my Sutton kitchen from an electric range to propane?",
+      "answer": "Yes, if there is a tank or room for one. Plan the gas line route, the regulator and a range set up for propane, and have the fitter pressure-test the line before the range is connected."
+    },
+    {
+      "question": "Does an island cooktop need a different hood in a Sutton kitchen?",
+      "answer": "An island needs a ceiling-mounted hood and a duct path through the floor framing above or the attic, which should be planned before the island location is final."
+    },
+    {
+      "question": "Should a lake cottage kitchen be insulated before it is remodeled?",
+      "answer": "If water lines run through a cold crawlspace, yes. Insulating and air sealing that space, or rerouting the lines into heated walls, protects the new kitchen from freeze damage."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utility layers"
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Grafton, MA: choosing gas, propane or induction, opening up pre-1980 kitchens, scope versus home value and the permits involved.",
+  "answer": "Planning a kitchen in Grafton usually starts with the cooktop fuel. Census figures count 1,283 Grafton homes heating with electricity and 160 on bottled gas, and an Eversource (NSTAR Gas) main cannot be assumed on every street, so gas, propane or induction has to be settled before the cabinet layout.",
+  "sections": [
+    {
+      "heading": "Settle the range fuel first",
+      "paragraphs": [
+        "If the house already has a gas meter, adding or moving a range line is routine work for a licensed gas fitter under a gas permit. If it does not, call Eversource to find out whether a main runs on your street before falling for a gas range in the showroom. Where there is no main, propane means a tank placed to meet setback rules, a regulator and a new line into the house.",
+        "Induction skips all of that, but it needs a dedicated range circuit and room in the electrical panel. In an older Grafton house still on a small service, the panel or the National Grid service drop may have to be upgraded first. A good estimate names the fuel it assumes and who handles each part."
+      ]
+    },
+    {
+      "heading": "What hides in a pre-1980 kitchen",
+      "paragraphs": [
+        "About 54% of Grafton homes were built before 1980, and their kitchens tend to share the same surprises once the cabinets come off: ungrounded two-wire circuits, galvanized or cast-iron drain lines, soffits boxing in ductwork or a plumbing vent, and plaster walls that crack when a run of upper cabinets is pulled. In the farmhouses near the old mill villages, floors can be out of level by enough that the base cabinets have to be shimmed or the subfloor rebuilt.",
+        "Ask for a line in the estimate for opening walls and correcting what is found, so there is a plan before the surprises appear rather than after."
+      ]
+    },
+    {
+      "heading": "Match the scope to the house",
+      "paragraphs": [
+        "The median Grafton home value in the latest Census estimates is $525,300. For most owners that frames the real choice: a cabinet and counter refresh in the existing footprint, a layout change with new plumbing and wiring, or a full gut down to the studs. Each one is a legitimate kitchen; the estimate should break them apart so you can see what moving the sink or adding an island actually adds.",
+        "The [kitchen remodeling service page](/services/kitchen-remodeling) describes each option, from the refresh to the open kitchen with a beamed wall."
+      ]
+    },
+    {
+      "heading": "Before demolition day",
+      "paragraphs": [
+        "Confirm which permits apply: building for any framing change, electrical for new circuits, plumbing for a moved sink or dishwasher, and gas if a line is added. Agree on where a temporary kitchen goes, where the dumpster sits and how dust is kept out of the rest of the house.",
+        "FBS Construction is based about 12 min away in Whitinsville and works under CSL CS-117744 and HIC 179686. For the town's housing, historic districts and climate, see the [Grafton service area page](/service-areas/grafton). The written estimate is free after a visit. [Book it here](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I find out whether natural gas reaches my Grafton street?",
+      "answer": "Call Eversource with the address and ask whether a main is available and what a new service connection would involve. The answer decides between a gas range, propane or induction."
+    },
+    {
+      "question": "Does replacing cabinets in a Grafton kitchen need a permit?",
+      "answer": "Swapping cabinets and counters with no framing, plumbing or electrical changes may not need a building permit, but new circuits, moved fixtures and gas work each need their own permit. Check with the Grafton building department."
+    },
+    {
+      "question": "Should an island in a Grafton kitchen have its own outlets and circuit?",
+      "answer": "Plan its receptacles and any cooktop or prep-sink circuit before the countertop is templated, so the electrician can run wiring through the floor while it is still open."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MassGIS"
+}

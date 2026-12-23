@@ -1,0 +1,55 @@
+{
+  "meta": "Rutland, MA additions, decks and sunrooms for hilltop homes at 1,122 ft: 50 psf ground snow, oil and propane heat, no gas main. 40 min from FBS.",
+  "answer": "Rutland sits at 1,122 feet in the hills northwest of Worcester, about 40 min from the FBS Construction office in Whitinsville. The typical Rutland house was built in 1990 and 89% are owner-occupied, so most projects here add space or outdoor rooms to sound, fairly recent houses rather than rescue old ones.",
+  "sections": [
+    {
+      "heading": "Young houses on old farmland",
+      "paragraphs": [
+        "Rutland grew late. The Census counts 3,392 homes, and only 9% of them predate 1940. Construction came in waves instead: 18% in the 1970s, 18% again in the 1990s, 17% in the 2000s and 13% in the 2010s. Most are detached single-family houses (2,743 of them), typically colonials, capes and raised ranches set back on wooded or former pasture lots.",
+        "The state inventory is correspondingly short. MACRIS lists just 23 Rutland properties, the oldest dated 1717, and no local or National Register districts. For an owner that means design review is rarely the hurdle. The questions are structural and practical: where the footings go, how the new roof meets the old one, and how heat reaches the new rooms."
+      ]
+    },
+    {
+      "heading": "Framing for a cold hilltop",
+      "paragraphs": [
+        "Elevation shows up in the weather data. NOAA's 1991-2020 normals give Rutland 45 days a year that never climb above freezing, 7 nights at or below zero and 143 frost nights, with a range from 125 to 162. The state building code (780 CMR) assigns the town a 50 psf ground snow load.",
+        "That number drives the lumber. Where a new roof ties into an existing one, the valley collects drifting snow, and rafters, headers and the posts beneath them have to be sized for it. Our page on [home additions in Rutland](/service-areas/rutland/home-additions) covers how a second floor or rear bump-out is checked against the existing frame. Decks face the same winters from below: footings must sit beneath the frost line, often in rocky glacial soil, and the ledger needs flashing that keeps meltwater out of the rim joist. See [custom deck construction in Rutland](/service-areas/rutland/custom-deck-construction)."
+      ]
+    },
+    {
+      "heading": "No gas main, so plan the heat",
+      "paragraphs": [
+        "MassGIS shows no natural gas utility serving Rutland, and the heating figures reflect it: oil heats 70% of homes, bottled propane 13%, electricity 9% and wood 4%. National Grid supplies power. Rutland has followed the stretch energy code since July 2018.",
+        "For any project that adds conditioned space, decide early how it will be heated. Extending an oil boiler with a new zone works when the boiler has spare capacity and the piping run is short. A ductless heat pump avoids the run entirely but may need panel space. Ask that the estimate name the approach, because it changes insulation, electrical and sometimes the layout of the room."
+      ]
+    },
+    {
+      "heading": "Rooms that face the woods",
+      "paragraphs": [
+        "With Rutland State Park and the Ware River watershed close by, many lots back onto trees, which brings shade, mosquitoes and a short outdoor season. A three-season or four-season room on an existing deck is a common answer; read [sunrooms in Rutland](/service-areas/rutland/sunrooms) for the difference between the two. Our documented rebuild of a deck-side sun room in Pepperell, with new sliders, windows, house wrap and siding, is a good picture of the work: [Pepperell sun room rebuild](/projects/pepperell-sun-room-siding-and-windows).",
+        "Before converting a deck, check that its framing and footings can carry walls, glass and a snow-loaded roof. A deck is normally framed only for people and furniture."
+      ]
+    },
+    {
+      "heading": "Getting a Rutland project estimated",
+      "paragraphs": [
+        "FBS Construction holds Massachusetts Construction Supervisor License CS-117744 and Home Improvement Contractor registration 179686 and has been in business since 2010. Estimates are written and free after a site visit. From Rutland we also work in [Holden](/service-areas/holden), [Paxton](/service-areas/paxton), [Princeton](/service-areas/princeton) and [Sterling](/service-areas/sterling). To set up a visit, use the [contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Rutland deck be turned into a sunroom?",
+      "answer": "Sometimes. A deck built for foot traffic often has undersized joists and shallow piers. The framing and footings are inspected first, and the result decides whether the deck is reinforced or rebuilt under the new room."
+    },
+    {
+      "question": "My house runs on oil. How would a new addition be heated?",
+      "answer": "Either a new zone off the existing boiler or a ductless heat pump in the new space. Boiler size, the length of the pipe run and electrical panel capacity decide which one makes sense."
+    },
+    {
+      "question": "Does Rutland have a historic commission that reviews exterior work?",
+      "answer": "The state inventory shows no local historic district in Rutland, so exterior projects generally go through the building department only. Zoning setbacks still apply to additions and decks."
+    }
+  ],
+  "sources": "Census ACS 2020-2024; NOAA normals; 780 CMR; MACRIS; MassGIS; DOER"
+}

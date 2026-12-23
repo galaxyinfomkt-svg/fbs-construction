@@ -1,0 +1,56 @@
+{
+  "meta": "Danvers, MA remodeling: oil heat in about a third of homes, the base energy code, a municipal electric division, 1960s houses and Salem Village.",
+  "answer": "FBS Construction takes on basements, kitchens, additions, windows and siding in Danvers, about 75 min from Whitinsville. Two facts shape projects here: roughly 32% of Danvers homes still heat with oil, and the town has stayed on the base Massachusetts energy code rather than adopting the stretch code.",
+  "sections": [
+    {
+      "heading": "Mostly 1950s and 1960s, owner-occupied",
+      "paragraphs": [
+        "Danvers has 11,536 homes in the ACS 2020-2024 estimates and a typical build year of 1963. The 1960s are the biggest decade at 19%, the 1950s add 15%, and about 25% of the stock predates 1940. By 1980, 69% of today's houses were standing. Since then the 2000s added the most, at 10%. About 58% of homes are single-family houses, only 11% are in two- to four-family buildings, 69% are owner-occupied and the Census counts 133 mobile homes.",
+        "The ranches, split-levels and garrison colonials of those two decades share a kitchen problem: a room sized for one cook, closed off from the living space, with original cabinets on soffits and a single overloaded circuit for the counters. Many owners want the wall gone and an island in its place, which means a beam, new circuits and a new floor across both rooms. The [Danvers kitchen remodeling page](/service-areas/danvers/kitchen-remodeling) covers the structural and electrical side of that change."
+      ]
+    },
+    {
+      "heading": "Oil tanks, boilers and Danvers Electric",
+      "paragraphs": [
+        "Census heating figures show oil in about 32% of Danvers homes, utility gas in 49% and electricity in 15%. Gas is supplied by National Grid, while electric service comes from the Danvers Electric Division, the town's own utility, so service upgrades and meter moves are coordinated with the town rather than with a statewide company.",
+        "An oil-heated house usually has a tank and a boiler in the basement, which is the room many owners want to finish. The tank's age and position, the clearances around the burner and the fresh air the boiler needs all have to be resolved before walls go up. Some owners decide to convert the heat first and reclaim the space. The [basement finishing page for Danvers](/service-areas/danvers/basement-finishing) lays out the order of those decisions, and the [Danvers window replacement page](/service-areas/danvers/window-replacement) looks at the openings that let the most heat out of an oil-heated house."
+      ]
+    },
+    {
+      "heading": "Base code, snow and frost",
+      "paragraphs": [
+        "Danvers follows the base energy code, so the stretch-code testing requirements that apply in many neighboring communities are not part of a Danvers permit. Good practice still calls for air sealing and insulation well above minimums on any addition, since the heating bill does not care which code applied.",
+        "The structural code assigns Danvers a ground snow load of 50 psf, 30 psf for flat roofs and a design wind speed of 118 mph. The town sits about 23 feet above sea level and 4 miles from the coast. NOAA normals for 1991-2020 show about 116 frost nights a year, ranging from 90 to 133, plus 27 days that never get above freezing and around 48 inches of precipitation. Those figures decide footing depth, rafter size and the ice barrier at the eaves of a new roof; the [Danvers home additions page](/service-areas/danvers/home-additions) applies them."
+      ]
+    },
+    {
+      "heading": "Salem Village and the Greek Revival farmhouses",
+      "paragraphs": [
+        "The Massachusetts Historical Commission lists 643 Danvers properties, the oldest dated 1650. Of those, 57 predate 1800 and 425 come from the 1800s. Greek Revival is recorded far more than any other style, with 153 entries, ahead of Italianate (81), Colonial Revival (36), Federal (33) and Victorian Eclectic (31).",
+        "Danvers has three local historic districts: the Salem Village Historic District, the Glen Magna Estate and the Holten House. Exterior work on a property inside them needs local review before the permit. The National Register adds the State Lunatic Hospital at Danvers, now largely redeveloped. On a Greek Revival farmhouse outside the districts, the wide corner boards, the frieze and the simple, heavy door surround are still worth preserving when the siding is replaced; see [siding in Danvers](/service-areas/danvers/siding-installation)."
+      ]
+    },
+    {
+      "heading": "Visits and estimates in Danvers",
+      "paragraphs": [
+        "FBS Construction holds Massachusetts Construction Supervisor License CS-117744 and Home Improvement Contractor registration 179686, and has been in business since 2010. A free written estimate follows a visit to the house, whether it sits near the Danvers Rail Trail, Endicott Park or the commercial strip along Route 1 and 114.",
+        "FBS also serves [Peabody](/service-areas/peabody), [Beverly](/service-areas/beverly) and [Salem](/service-areas/salem). [Set up a visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a Danvers basement that has an oil tank in it?",
+      "answer": "Often yes, if the tank is in good condition and the burner keeps its required clearances and combustion air. Many owners use the project to move the tank or convert the heat so the full space can be used."
+    },
+    {
+      "question": "Does Danvers require stretch-code energy testing on renovations?",
+      "answer": "No. Danvers is on the base energy code. Confirm current requirements with the building department when the permit is filed, since adoption can change."
+    },
+    {
+      "question": "Who handles the electric service in Danvers?",
+      "answer": "The Danvers Electric Division, a municipal utility. Any service upgrade, meter relocation or temporary power for construction goes through it."
+    }
+  ],
+  "sources": "Census ACS 2020-2024; MHC MACRIS; MassGIS; DOER; 780 CMR; NOAA 1991-2020"
+}

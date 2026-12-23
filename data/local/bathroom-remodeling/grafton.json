@@ -1,0 +1,48 @@
+{
+  "meta": "Bathroom remodeling in Grafton, MA: stacked baths in two-families, supply lines on cold walls, fans that do not drip in winter, tub-to-shower and full gut.",
+  "answer": "Grafton has 457 homes in two-unit buildings and 299 in three- and four-unit buildings, and a bathroom remodel in one of those houses has to protect the unit below and the drain stack it shares. In single-family Grafton homes the main threat is cold, with about 5 nights a year at or below zero freezing pipes in outside walls.",
+  "sections": [
+    {
+      "heading": "Stacked bathrooms in two-families",
+      "paragraphs": [
+        "In a Grafton two-family or three-unit house, bathrooms are usually stacked one above the other on a shared cast-iron or PVC stack. Before anything is tiled, the new shower pan or membrane should be flood-tested for a full day, because a leak there shows up on someone else's ceiling. Ask the plumber where the shut-offs for your unit are and whether the stack can be isolated during the work.",
+        "Sound and fire separation matter too. Mineral wool in the floor cavity cuts noise between units, and any opening cut through a rated floor or wall has to be fire-stopped when it is closed. If the only access to a leaking drain is from the unit below, agree on that repair with the other household before demolition."
+      ]
+    },
+    {
+      "heading": "Pipes on outside walls",
+      "paragraphs": [
+        "NOAA normals put Grafton at somewhere between 114 and 156 frost nights a year, with about 5 nights reaching zero or below. Supply lines inside an exterior wall, a common layout when the tub sits under a window, are the ones that split on those nights. A gut remodel is the moment to move them to an interior wall, or at least to put the insulation between the pipe and the outside sheathing instead of between the pipe and the room.",
+        "The exhaust fan needs the same thinking. A duct running through a cold attic without insulation fills with condensation and drips back through the grille. Insulated duct, a short run and a termination through the roof or wall, never into the soffit or attic, solve it."
+      ]
+    },
+    {
+      "heading": "Waterproofing and layout choices",
+      "paragraphs": [
+        "Behind the tile the shower needs a continuous waterproof layer, sloped to the drain, with niches and benches built into it rather than added after. A tub-to-shower conversion often reveals a subfloor softened by years of small leaks; budget a line to replace it. A curbless shower on a second floor usually means recessing the floor between joists or adding a ramped drain zone, which only works if joist depth and direction cooperate.",
+        "The [bathroom remodeling service page](/services/bathroom-remodeling) covers tub-to-shower conversions, full gut renovations and accessible upgrades in more detail."
+      ]
+    },
+    {
+      "heading": "Permits and the written estimate",
+      "paragraphs": [
+        "Moving or adding fixtures takes a plumbing permit pulled by a licensed plumber, and a new fan, lighting or outlet circuit takes an electrical permit. FBS Construction is based in neighboring Whitinsville and works under CSL CS-117744 and HIC 179686. More on Grafton's homes and climate is on the [Grafton service area page](/service-areas/grafton). The written estimate is free after a site visit. [Request one](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I redo the upstairs bath in my Grafton two-family without disturbing the unit below?",
+      "answer": "Mostly. Demolition and drain work may need brief water shut-offs and occasional access from the ceiling below, so plan those days with the other household ahead of time."
+    },
+    {
+      "question": "Why does my Grafton bathroom fan drip in January?",
+      "answer": "Warm, wet air condenses in an uninsulated duct crossing a cold attic. Replace it with insulated duct on the shortest route to an exterior termination and confirm the fan is sized for the room."
+    },
+    {
+      "question": "Is a curbless shower realistic in an older Grafton house?",
+      "answer": "Sometimes. It depends on joist size, direction and what sits underneath. On a slab or over a basement it is usually easier than on an upper floor where the ceiling below cannot be lowered."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; NOAA 1991-2020"
+}

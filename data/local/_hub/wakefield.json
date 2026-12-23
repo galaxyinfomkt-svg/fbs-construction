@@ -1,0 +1,55 @@
+{
+  "meta": "Wakefield, MA remodeling: postwar capes and ranches, oil-heated homes, a municipal light department and Federal-era houses around Lake Quannapowitt.",
+  "answer": "Wakefield's housing peaked after the war: the typical home was built in 1956 and the 1950s alone account for 16% of the stock. FBS Construction plans dormers, additions, covered decks, windows and interior work in Wakefield, for a town where a third of homes still heat with oil and roofs are framed for a 50 psf ground snow load.",
+  "sections": [
+    {
+      "heading": "The postwar cape, ranch and split",
+      "paragraphs": [
+        "Of Wakefield's 11,750 homes, 32% predate 1940, 9% come from the 1940s and 16% from the 1950s. Owners occupy 71%, and 54% are detached single-family houses. The median owner-occupied value is $723,500.",
+        "A 1950s cape usually has two small bedrooms tucked under the roof, knee walls with little insulation behind them and a single bath. The common fix is a shed dormer across the rear slope, which turns the upstairs into full-height rooms and leaves space for a second bath. The work has to start with the rafters and ceiling joists: in many capes they were sized for a light roof, not a floor of bedrooms plus a new dormer wall. Ranches of the same period lean toward a rear addition or a second story instead. The [home additions page for Wakefield](/service-areas/wakefield/home-additions) compares those routes."
+      ]
+    },
+    {
+      "heading": "Heavier snow than the inner suburbs",
+      "paragraphs": [
+        "Although Wakefield is only about 9 miles from the coast, the building code puts it in a higher snow zone than Medford or Malden: 50 psf ground snow, 30 psf on flat roofs and a 118 mph design wind. The town center sits around 102 feet above sea level, and NOAA's 1991-2020 normals show about 117 frost nights and 27 days a year that stay below freezing.",
+        "That matters most for roofs over outdoor space. A roof added over an existing deck has to carry the full snow load down through beams, posts and footings, and the original deck footings are rarely big enough or deep enough. See [deck roofs in Wakefield](/service-areas/wakefield/deck-roofs) for how that is framed and tied to the house."
+      ]
+    },
+    {
+      "heading": "Oil tanks and a town-owned utility",
+      "paragraphs": [
+        "Oil heats 33% of occupied Wakefield homes, gas 48% and electricity 15%. Electric service comes from the Wakefield Municipal Light Department rather than an investor-owned utility, so a service upgrade or meter move is coordinated with the town department. Wakefield adopted the stretch energy code on July 1, 2021 and the specialized opt-in code on July 1, 2024.",
+        "In an oil-heated house, leaky windows and an uninsulated rim joist show up on every delivery ticket. Original or first-generation replacement windows from the 1950s through the 1980s are a common upgrade, and the right product depends on whether the existing frames are dry and square. The [Wakefield window replacement page](/service-areas/wakefield/window-replacement) goes into that."
+      ]
+    },
+    {
+      "heading": "Greek Revival and Federal houses near the Common",
+      "paragraphs": [
+        "The older town is well documented. MACRIS lists 407 Wakefield properties, the oldest dated 1644 and 39 dated before 1800. Greek Revival (66) and Federal (52) lead, ahead of Italianate (51), Queen Anne (50) and Colonial Revival (47). National Register districts include the Common, Church and Lafayette Streets, Yale Avenue, Wakefield Park and the Wakefield Rattan Company. Wakefield has no local historic district.",
+        "On a Federal or Greek Revival house, the clapboard exposure, the corner pilasters and the frieze board under the eave define the facade. If those are kept and repaired, almost any new cladding decision looks deliberate; if they are wrapped or removed, the house loses its proportions. Interior work in these houses often uncovers post-and-beam framing that needs a structural look before walls move."
+      ]
+    },
+    {
+      "heading": "From Whitinsville to Lake Quannapowitt",
+      "paragraphs": [
+        "FBS Construction is based in Whitinsville, about 65 min from Wakefield, has been in business since 2010 and holds CSL CS-117744 and HIC 179686. Estimates are written and free after a site visit. FBS has no documented Wakefield job; a nearby comparison for exterior work is the [Groton project](/projects/groton-siding-windows-deck-and-front-porch), which combined siding, a bay window and a covered deck. We also serve [Melrose](/service-areas/melrose), [Reading](/service-areas/reading), [Saugus](/service-areas/saugus) and [Woburn](/service-areas/woburn)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will a shed dormer work on a Wakefield cape with a low roof pitch?",
+      "answer": "Usually, but a shallow pitch limits headroom under the new dormer roof. Measure the ridge height and the second-floor ceiling you want before the design is drawn."
+    },
+    {
+      "question": "Who handles the electric side when a Wakefield panel is upgraded?",
+      "answer": "A licensed electrician files the wiring permit, and the meter and service drop are coordinated with the Wakefield Municipal Light Department."
+    },
+    {
+      "question": "Is a covered deck harder to permit in Wakefield than an open one?",
+      "answer": "It needs more engineering, since the roof adds snow load to the posts and footings. Expect framing and footing details on the plans rather than a simple deck sketch."
+    }
+  ],
+  "sources": "ACS 2020-2024; 780 CMR; NOAA 1991-2020; MassGIS utilities; DOER; MHC MACRIS"
+}

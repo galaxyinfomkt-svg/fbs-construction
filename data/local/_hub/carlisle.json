@@ -1,0 +1,55 @@
+{
+  "meta": "Additions, porches and remodeling in Carlisle, MA: postwar and 1980s houses, the Carlisle Historic District, specialized code since 2024, 30 psf flat-roof snow.",
+  "answer": "Carlisle is almost entirely owner-occupied single-family homes, and its most recorded historic style is Postwar Traditional, not a colonial one. FBS Construction plans Carlisle projects around that mid-century and 1980s housing, the local Carlisle Historic District, and the specialized energy code the town adopted in July 2024.",
+  "sections": [
+    {
+      "heading": "Mid-century houses on large lots",
+      "paragraphs": [
+        "Census data (ACS 2020-2024) counts 1,805 homes in Carlisle. Of those, 93% are single-family and 94% are owner-occupied. The 1980s produced 24% of the stock, the 1960s 19% and the 1970s 17%, while 13% predates 1940 and the 1940s show essentially none. The typical year built is 1976.",
+        "The Massachusetts Historical Commission inventory reflects that. Of 428 Carlisle properties, Postwar Traditional is the style recorded most, at 44, ahead of Colonial Revival (35), Greek Revival (23), Cape (23), Federal (21) and Colonial (21). Ranches and contemporaries from the 1960s and 1970s often have low-slope roofs, large single-pane or early double-pane glass and little wall insulation. They reward a careful envelope upgrade and an addition that respects the original rooflines. See [home additions in Carlisle](/service-areas/carlisle/home-additions)."
+      ]
+    },
+    {
+      "heading": "The Carlisle Historic District",
+      "paragraphs": [
+        "MACRIS lists one local district, the Carlisle Historic District, and no National Register district. The inventory includes 60 properties dated before 1800, the oldest from 1685. Within a local district, exterior changes visible from the street go to the town's historic district commission before the building permit is issued.",
+        "For a house inside the district, start with the commission. Bring photos of the existing windows, doors, trim and siding, and product information for what you want to install. Replacing a front door or a porch is a common first project; our [door installation page for Carlisle](/service-areas/carlisle/door-installation) covers sizing, sills and what reviewers tend to ask about."
+      ]
+    },
+    {
+      "heading": "Specialized code and the heating question",
+      "paragraphs": [
+        "Carlisle adopted the stretch code in January 2011 and the specialized opt-in code in July 2024. The specialized code sets its strictest terms for new homes and significant additions, so a family room wing or in-law suite should be discussed with the building department before the design is final.",
+        "Oil heats 43% of occupied Carlisle homes, utility gas 33%, electricity 12%, bottled gas 6% and wood 3%. Eversource supplies electricity and National Grid supplies gas where mains run. New rooms are often heated with a heat pump, which needs panel capacity confirmed with an electrician early. If the house is on a private septic system, adding a bedroom also brings a Title 5 capacity review with the Board of Health."
+      ]
+    },
+    {
+      "heading": "Snow and cold in the design",
+      "paragraphs": [
+        "Under 780 CMR, Carlisle's ground snow load is 50 psf, its flat-roof snow load is 30 psf and the design wind speed is 117 mph. NOAA's 1991-2020 normals give the town 137 frost nights, 29 days that stay below freezing, 5 nights at or below zero and 48 inches of precipitation. The town sits about 200 feet above sea level and 23 miles from the coast.",
+        "Porch roofs, sunroom roofs and low-slope additions on mid-century houses are where that snow figure decides rafter size and connections. The [Carlisle screen porches page](/service-areas/carlisle/screen-porches) shows how a covered porch is framed for it."
+      ]
+    },
+    {
+      "heading": "Planning a project",
+      "paragraphs": [
+        "FBS Construction drives about 55 minutes from Whitinsville to Carlisle and has worked since 2010 under Massachusetts CSL CS-117744 and HIC 179686. The written estimate is free after a site visit. Carlisle has no published FBS project yet; a nearby documented exterior job is a [siding renovation on a Cape in Billerica](/projects/billerica-siding-renovation). We also work in [Concord](/service-areas/concord), [Chelmsford](/service-areas/chelmsford), [Westford](/service-areas/westford) and [Acton](/service-areas/acton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does every Carlisle house need historic commission approval?",
+      "answer": "No. Only properties inside the local Carlisle Historic District go through the commission for visible exterior changes. Outside it, the building permit is the main approval."
+    },
+    {
+      "question": "What does the specialized code mean for an addition in Carlisle?",
+      "answer": "It raises energy requirements mainly for new construction and larger additions. The building department decides which path a project follows, so bring a sketch and square footage to that first conversation."
+    },
+    {
+      "question": "Can a 1960s Carlisle ranch take a second story?",
+      "answer": "Often, but the existing walls, foundation and roof framing must be checked first, and the new roof has to be built for Carlisle's snow loads. A rear or side addition is sometimes simpler."
+    }
+  ],
+  "sources": "ACS 2020-2024; MHC MACRIS; NOAA 1991-2020; 780 CMR; Mass. DOER; MassGIS; USGS"
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Worcester, MA: dormers, rear additions and second stories on detached houses, roof snow loads at 484 feet and the energy path.",
+  "answer": "Worcester builds very little new housing (5% of homes date from the 2000s and 3% from the 2010s), so adding on is often the practical way to get more room. Most additions go onto one of the city's 27,107 detached houses, and the 35 psf flat-roof snow figure in the state code is the starting point for sizing any new roof.",
+  "sections": [
+    {
+      "heading": "Which Worcester houses take an addition well",
+      "paragraphs": [
+        "Detached capes, colonials and bungalows on the West Side and in the outer neighborhoods are the usual candidates. They have side or rear yards, a single owner and a roof that can be raised or extended. The 4,984 attached units in the city, such as row houses and townhouses, rarely have the setback room or the ownership structure for one.",
+        "Before any drawing, three questions settle feasibility: the zoning setbacks and lot coverage for the parcel, the condition and depth of the existing foundation, and how the new roof will meet the old one. On a sloping Worcester lot, a test hole for ledge where the new footing goes can save a surprise during excavation."
+      ]
+    },
+    {
+      "heading": "Up, out or over the garage",
+      "paragraphs": [
+        "A full-width shed dormer turns the cramped upper floor of a cape into usable bedrooms and a bath without new foundation work. A rear addition off the kitchen adds floor area at ground level and suits a family room or a first-floor suite. A second story above an attached garage uses a footprint that already exists, as in the documented FBS [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), carried from winter framing through finished bedrooms, closet and laundry.",
+        "Each path asks for a different structural check. A dormer needs rafters and ceiling joists that can carry the new load or a ridge beam to take it. A garage conversion needs footings and walls that can support living space above, which a garage built for a car does not always have."
+      ]
+    },
+    {
+      "heading": "Snow, wind and elevation",
+      "paragraphs": [
+        "At about 484 feet above sea level and 43 miles from the coast, Worcester has colder winters than the coastal towns. The 35 psf flat-roof figure is the base; where a new low roof meets a taller wall, snow drifts and slides, and the framing at that junction has to be sized for the extra load. Ice-and-water membrane at the eaves and valleys and good attic ventilation keep ice dams from forming over the new rooms.",
+        "The roof tie-in is also where leaks start. The estimate should show how the old shingles are cut back, how the new sheathing laps the old, and what flashing goes at every wall-to-roof joint."
+      ]
+    },
+    {
+      "heading": "Energy, heat and the permit",
+      "paragraphs": [
+        "Worcester has used the specialized energy code since July 2024, so the new rooms need a documented compliance path settled during design. Heat for the addition is the related decision: extending the existing gas or oil system, or a ducted or ductless heat pump that may need more electrical capacity.",
+        "The [home additions service page](/services/home-additions) describes second-story, over-garage, bump-out and in-law options. The [Worcester service area page](/service-areas/worcester) covers the city's housing and historic districts. FBS works under Construction Supervisor License CS-117744 and HIC 179686, in business since 2010, and gives a free written estimate after a site visit. [Request one](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a second floor realistic on a Worcester cape?",
+      "answer": "Often a full shed dormer gets most of the space at lower complexity. A true second story requires checking that the first-floor walls and foundation can carry the added load."
+    },
+    {
+      "question": "Will my Worcester addition need zoning approval?",
+      "answer": "If it stays within the setbacks, height and lot coverage for the district, a building permit is usually enough. If not, a variance or special permit comes first, which adds time to the schedule."
+    },
+    {
+      "question": "How should a new Worcester addition be heated?",
+      "answer": "Extending the existing boiler or furnace works if it has spare capacity. Otherwise a heat pump serving just the new rooms is common, and the electrical service should be checked before design."
+    }
+  ],
+  "sources": "Census ACS 2020-2024; 780 CMR; DOER; USGS"
+}

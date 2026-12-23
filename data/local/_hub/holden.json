@@ -1,0 +1,55 @@
+{
+  "meta": "Holden, MA remodeling for 1950s ranches and capes, Greek Revival homes in Holden Center, a municipal light plant and oil heat. 30 min from FBS.",
+  "answer": "Holden is about 30 min northwest of the FBS Construction office in Whitinsville, on the far side of Worcester. One in five of its 7,188 homes went up in the 1950s, the typical house dates to 1971, and the town buys its power from its own municipal light department, which shapes kitchens, basements and windows more than most owners expect.",
+  "sections": [
+    {
+      "heading": "The postwar core",
+      "paragraphs": [
+        "The 1950s gave Holden 20% of its housing, followed by 13% in the 1960s and 12% in the 1970s. These are mostly one-story ranches and story-and-a-half capes, and 82% of Holden homes are single-family. They were built tight on square footage: a galley or U-shaped kitchen behind a closed wall, one full bath, and a poured or block basement left unfinished for the furnace and the laundry.",
+        "That pattern points to two projects that come up again and again. Opening the kitchen to the dining room usually means a beam where a bearing wall stood; our notes on [kitchen remodeling in Holden](/service-areas/holden/kitchen-remodeling) explain how to tell. Turning the basement into living space depends on moisture, ceiling height and egress; read [basement finishing in Holden](/service-areas/holden/basement-finishing) before buying flooring."
+      ]
+    },
+    {
+      "heading": "Holden Center, Boyden Road and Eagleville",
+      "paragraphs": [
+        "The older town is well documented. MACRIS lists 379 Holden properties, 36 of them built before 1800 and the oldest dated 1733. Greek Revival is the leading recorded style (72), then Victorian Eclectic (54), with Federal and Colonial Revival tied at 37. Two areas are local historic districts, Holden Center and Boyden Road, and Eagleville is on the National Register along with Holden Center.",
+        "Inside a local district, a change to what the street sees, such as cladding, windows or a new porch, needs the historical commission's approval before the building permit. On a Greek Revival house, keep the wide corner boards, the frieze under the eaves and the proportions of the window casings, whatever the new material is. [Siding installation in Holden](/service-areas/holden/siding-installation) goes into the options."
+      ]
+    },
+    {
+      "heading": "A town-owned utility and the base code",
+      "paragraphs": [
+        "Electricity in Holden comes from Holden Municipal Light Department rather than an investor-owned utility, and Eversource supplies the gas where mains exist. A service upgrade for an induction range, a heat pump or a finished basement is therefore scheduled with HMLD, and it is worth asking the department early about lead times and any efficiency programs it runs.",
+        "Oil still heats 61% of Holden homes, gas 19%, electricity 10% and wood 3%. Holden remains on the state's base energy code, not the stretch code. Base code still sets insulation and window requirements; it simply skips some added testing. For drafty 1950s sash, see [window replacement in Holden](/service-areas/holden/window-replacement)."
+      ]
+    },
+    {
+      "heading": "Weather at 823 feet",
+      "paragraphs": [
+        "Holden's town center stands at 823 feet. NOAA's 1991-2020 averages put it at 131 frost nights, 42 days that never get above freezing and 50 inches of precipitation. The 780 CMR ground snow load is 50 psf. On a low-slope ranch roof with little attic insulation, that combination produces ice dams at the eaves, and the water they back up shows as stained ceilings along the exterior walls. Air sealing the attic floor and adding insulation before any interior finish work saves redoing drywall later.",
+        "Lots near Eagle Lake can sit on wetter ground, which matters for any basement or deck footing."
+      ]
+    },
+    {
+      "heading": "Working with FBS in Holden",
+      "paragraphs": [
+        "FBS Construction has been building since 2010 under Massachusetts CSL CS-117744 and HIC 179686. After a site visit you get a free written estimate. Nearby, we also serve [Worcester](/service-areas/worcester), [Paxton](/service-areas/paxton), [West Boylston](/service-areas/west-boylston), [Rutland](/service-areas/rutland) and [Sterling](/service-areas/sterling)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Who do I call about an electrical service upgrade in Holden?",
+      "answer": "Holden Municipal Light Department, not National Grid or Eversource. The electrician files the wiring permit, and HMLD handles the meter and the connection."
+    },
+    {
+      "question": "Is my Holden house in a local historic district?",
+      "answer": "Ask the town's historic district commission if you are near the town center or on Boyden Road. Those two are the local districts in the state inventory."
+    },
+    {
+      "question": "Can a 1950s ranch basement become a bedroom?",
+      "answer": "Only with a code-compliant egress window or door, adequate ceiling height and smoke and carbon monoxide alarms. A dry basement is the first requirement."
+    }
+  ],
+  "sources": "ACS 2020-2024 5-year; MHC inventory; NOAA 1991-2020; 780 CMR; MassGIS utilities; DOER list"
+}

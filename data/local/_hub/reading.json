@@ -1,0 +1,55 @@
+{
+  "meta": "Reading, MA remodeling for owner-occupied houses: additions, sunrooms, basements and decks on 1950s-1970s homes, plus three local historic districts.",
+  "answer": "Reading is a town of owner-occupied single-family houses: 82% of homes are lived in by their owners and 71% are detached. FBS Construction designs additions, sunrooms, finished basements and decks in Reading, mostly on houses from the 1950s through the 1970s, with roofs framed for the town's 50 psf ground snow load.",
+  "sections": [
+    {
+      "heading": "Three decades of building",
+      "paragraphs": [
+        "Reading has 9,951 homes and a typical year built of 1960. After the 27% that predate 1940, the biggest groups are the 1950s (15%), the 1960s (13%) and the 1970s (11%), and the 2010s added another 10%. The median owner-occupied value is $809,000.",
+        "The usual goal is more room without moving, and the house type steers the answer. A garrison colonial's cantilevered second floor makes a side addition awkward but suits a rear family room. A raised ranch can gain a bedroom wing over a new foundation, and a split-level often needs a careful roof tie-in where its several rooflines meet. The [Reading home additions page](/service-areas/reading/home-additions) lays out how each house type is usually extended."
+      ]
+    },
+    {
+      "heading": "Basements, sunrooms and the backyard",
+      "paragraphs": [
+        "Houses of this era tend to have full poured or block foundations, which makes the basement the easiest square footage on the property to gain, provided it stays dry. Before framing, look for efflorescence on the walls, a sump that runs often, and dryer or bath fans that vent into the basement instead of outside. Egress windows are required for any bedroom down there. More on that is on the [basement finishing page for Reading](/service-areas/reading/basement-finishing).",
+        "For a room that faces the yard, owners often weigh a three-season room against a four-season sunroom. The difference is the envelope: insulated floor, walls and roof, real windows, and heat that meets the energy code. See [sunrooms in Reading](/service-areas/reading/sunrooms) for how the two are built."
+      ]
+    },
+    {
+      "heading": "Oil, gas and a municipal light plant",
+      "paragraphs": [
+        "Reading splits almost evenly between gas (43% of occupied homes) and oil (42%), with 10% electric and 4% bottled gas. Electricity comes from the Reading Municipal Light Department and gas from National Grid. The town adopted the stretch energy code on January 1, 2021 and has not adopted the specialized code.",
+        "With nearly half the town buying heating oil, an addition or sunroom is a good moment to ask whether the existing boiler can serve the new space, or whether a ductless heat pump makes more sense for that zone. Coordination with the light department belongs in the plan if the electrical service needs to grow."
+      ]
+    },
+    {
+      "heading": "Snow, frost and the town's old center",
+      "paragraphs": [
+        "The 780 CMR tables give Reading a 50 psf ground snow load, 30 psf on flat roofs and a 118 mph design wind. NOAA's 1991-2020 normals show about 122 frost nights and 3 nights a year at or below zero at an elevation near 91 feet. Deck and porch footings have to sit below the frost line, and ledger boards need flashing that sheds the snowmelt piling against the house.",
+        "The older core is protected. MACRIS records 419 properties, the oldest dated 1694 and 41 dated before 1800, led by Greek Revival (74), Colonial Revival (69) and Federal (55) houses. Reading has three local historic districts, Kemp Place, Summer Avenue and West Street, where exterior changes need commission review, and National Register districts at Reading Common and Woburn Street."
+      ]
+    },
+    {
+      "heading": "Starting with FBS",
+      "paragraphs": [
+        "FBS Construction is about 65 min away in Whitinsville, in business since 2010, with Massachusetts CSL CS-117744 and HIC 179686. The first step is a site visit, then a free written estimate. FBS has no documented Reading project yet; the nearest comparison for an outdoor rebuild is the [North Andover composite deck](/projects/north-andover-deck-renovation), and for a deck-side glass room, the [Pepperell sun room rebuild](/projects/pepperell-sun-room-siding-and-windows). We also work in [Wakefield](/service-areas/wakefield), [Woburn](/service-areas/woburn), [Stoneham](/service-areas/stoneham) and [Melrose](/service-areas/melrose)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Reading garrison colonial take a rear addition without changing the front?",
+      "answer": "Yes, and that is usually the cleanest option. The new roof is set below the main ridge and the siding is matched so the addition reads as part of the house from the side."
+    },
+    {
+      "question": "Does a house on Summer Avenue need commission approval for new windows?",
+      "answer": "Summer Avenue is one of Reading's local historic districts, so visible exterior changes are reviewed there. Ask the commission before choosing a window product."
+    },
+    {
+      "question": "Is a four-season sunroom in Reading treated like an addition by the building department?",
+      "answer": "Generally yes. Because it is heated living space, it needs a foundation below frost, framing for snow load and insulation that meets the energy code."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS; DOER; 780 CMR; NOAA 1991-2020; MACRIS"
+}

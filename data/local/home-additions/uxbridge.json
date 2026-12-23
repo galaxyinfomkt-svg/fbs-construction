@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Uxbridge, MA: 40 psf ground snow, second stories on 1970s houses, sizing the project to a $441,100 median home, plans and permits.",
+  "answer": "An addition in Uxbridge is framed for a 40 psf ground snow load and a 35 psf flat-roof load under the state code, and on most of the town's 3,486 detached houses it starts with one question: can the existing foundation and walls carry more, or does the new space go beside the house instead of on top of it.",
+  "sections": [
+    {
+      "heading": "Snow numbers on a new roof",
+      "paragraphs": [
+        "Those 780 CMR values set the rafter or truss size, the headers over new openings and the posts that bring the load down. The trouble spots are where new roof meets old. A valley between the addition and the main house collects drifting snow, and a lower addition roof below a taller wall gets snow sliding down onto it. Both conditions increase the design load locally, and the framing plan should show how they were handled.",
+        "Ice is the other issue. A new roof plane that drains toward the existing house needs ice-and-water membrane along the eaves and in the valley, and the attic over the addition needs ventilation and air sealing that match the rest of the house, or ice dams form at the joint."
+      ]
+    },
+    {
+      "heading": "Up, out or over the garage",
+      "paragraphs": [
+        "The typical Uxbridge home was built in 1976. A house from that era with a 2x4 bearing wall and a footing sized for one story can sometimes take a second floor, but only after an engineer checks the foundation, the wall studs and the floor joists that will become the new floor's ceiling. A bump-out or rear wing on its own foundation avoids most of that, at the price of new excavation and a frost-depth footing. Building over an attached garage is often the middle ground, since the garage already supplies a footprint and a roof to replace.",
+        "FBS documented a project of exactly that kind in Groton: a second story built over the garage, followed from winter framing to finished bedrooms, a hallway, a walk-in closet and laundry. See [the over-garage addition](/projects/second-story-addition-over-garage)."
+      ]
+    },
+    {
+      "heading": "Keeping the addition in proportion",
+      "paragraphs": [
+        "The median Uxbridge home value is $441,100 (ACS 2020-2024). That number is a useful check on scope. An addition that doubles the size of a modest house can leave it out of step with the street, while a bedroom and bath, a family room or an in-law suite sized to the lot usually fits the neighborhood. Talk with an appraiser or agent if resale matters to you.",
+        "Houses built here in the 2000s and 2010s, 9% of the stock in each decade, are often already large and well insulated, so additions on them tend to be targeted: a sunroom wing, a mudroom, or space over the garage."
+      ]
+    },
+    {
+      "heading": "From survey to permit",
+      "paragraphs": [
+        "Start with a certified plot plan showing setbacks, then design drawings, an engineer's letter where structure changes, and an energy-code compliance path.",
+        "What FBS covers on an addition, from foundation tie-in to finishes, is described on the [home additions service page](/services/home-additions). For Uxbridge's housing, history and climate in general, see the [Uxbridge page](/service-areas/uxbridge). FBS is based next door in Whitinsville, licensed under CSL CS-117744 and HIC 179686, and estimates are written and free after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my 1970s Uxbridge colonial take a second story?",
+      "answer": "Possibly. An engineer checks the footings, walls and existing joists first. If they fall short, reinforcement or a side addition on a new foundation is the alternative."
+    },
+    {
+      "question": "Will an added bedroom affect my septic system?",
+      "answer": "It can. Septic capacity in Massachusetts is tied to bedroom count, so the system's design is reviewed with the Board of Health before the permit is issued."
+    },
+    {
+      "question": "What should I bring to the first meeting?",
+      "answer": "A plot plan or deed map, photos of the area you want to build on, and a list of the rooms you need. Rough sketches help more than finished ideas."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); ACS 2020-2024"
+}

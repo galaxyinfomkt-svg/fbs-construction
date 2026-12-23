@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Northbridge, MA: two-family and triple-decker kitchens, Eversource gas lines, stacked plumbing and the permits each layout change needs.",
+  "answer": "A large share of Northbridge kitchens sit in two-, three- and four-unit buildings, 17% of the town's housing by Census count, so a remodel often means working above or below another household. FBS Construction plans those kitchens around shared plumbing stacks, unit separation and the gas service, as well as single-family kitchens in the newer subdivisions.",
+  "sections": [
+    {
+      "heading": "Kitchens stacked one over another",
+      "paragraphs": [
+        "The ACS 2020-2024 count shows 706 Northbridge homes in two-unit buildings and 507 in buildings with three or four units. In a two-family or a three-decker, kitchens usually line up floor over floor so they can share one drain and vent stack. That is convenient for the original builder and restrictive for a remodel: moving the sink across the room means a new horizontal drain run with proper slope, and sometimes a new vent, through joists that also carry the floor of the unit above.",
+        "Before choosing a layout, open the ceiling or the cabinet backs enough to see the stack. Cast iron in good shape can stay, with a clean transition to PVC. Cracked cast iron or old galvanized branches should be replaced while the walls are open, not left for the next owner."
+      ]
+    },
+    {
+      "heading": "Working next to a neighbor",
+      "paragraphs": [
+        "In a multi-unit building, the wall or floor between units is a fire and sound separation. Recessed lights, a new range hood duct or a relocated vent pipe can punch holes in it. The estimate should say how those penetrations are sealed and which rated materials are used. Noise matters too; adding sound insulation in the ceiling is far easier with the drywall down.",
+        "Owner-occupants who rent the other unit often remodel both kitchens at different times. Keep the cabinet lines and appliance sizes consistent so the plumbing and electrical rough-in can be repeated, and schedule water shut-offs with the other household."
+      ]
+    },
+    {
+      "heading": "Gas, electric and the range decision",
+      "paragraphs": [
+        "Eversource supplies natural gas in Northbridge where mains run, and 1,944 homes use it as their main heat. On those streets a gas range is a short line from the meter, installed by a licensed gas fitter under a separate gas permit. Where there is no main, the choice is propane or induction on a dedicated circuit from National Grid service. Ask the electrician to check panel capacity before you settle on appliances.",
+        "Hood venting deserves its own line in the estimate: duct size, the route to the outside and the wall or roof cap. In a stacked building the duct must not end near the windows of the unit above."
+      ]
+    },
+    {
+      "heading": "Scope, permits and the next step",
+      "paragraphs": [
+        "Northbridge's building department issues the building permit, and plumbing, gas and electrical each carry their own permit and inspection. A clear estimate lists demolition, framing, each trade, drywall, cabinets, counters, flooring and trim, and who pulls each permit. The [kitchen remodeling service page](/services/kitchen-remodeling) explains the range from a cabinet and counter refresh to a full gut. For snow loads, historic districts and the rest of the town's housing, see the [Northbridge service area page](/service-areas/northbridge).",
+        "FBS Construction is based a few minutes away in Whitinsville and works under CSL CS-117744 and HIC 179686. The written estimate is free after a visit; [book it here](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move the sink in a Northbridge two-family kitchen?",
+      "answer": "Usually, if a drain line can reach the shared stack with enough slope and the vent can be tied in. Opening the floor or ceiling first shows whether that is practical."
+    },
+    {
+      "question": "Do I need the downstairs tenant's cooperation for an upstairs kitchen remodel?",
+      "answer": "You need to plan around them. Water shut-offs, ceiling access for plumbing and work hours affect the other unit, so agree on the schedule before demolition."
+    },
+    {
+      "question": "Is there natural gas on my Northbridge street?",
+      "answer": "Eversource serves part of town. Ask the utility to confirm the street, and plan for propane or induction if no main is available."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (B25024, B25040); MassGIS"
+}

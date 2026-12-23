@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Uxbridge, MA: stacked kitchens in two- and three-family houses, 1970s layouts, induction or propane, and the permits involved.",
+  "answer": "In Uxbridge, 18% of homes are in two- to four-family buildings, so a kitchen remodel here often happens one floor above or below someone else's kitchen. Planning the shared drain stack, fire separation and access for the other unit comes before cabinets, and the same care applies to a single-family house from the 1970s.",
+  "sections": [
+    {
+      "heading": "One kitchen on top of another",
+      "paragraphs": [
+        "The Census counts 457 Uxbridge homes in two-family buildings and 533 in three- and four-family buildings. In most of these the kitchens are stacked, sharing a vertical drain and vent stack and often the same wall for the range. That changes the job in three ways.",
+        "First, the stack. Moving the sink more than a short distance from it means new drain runs through floor framing, sometimes into the ceiling of the unit below. Old cast-iron or galvanized stacks are often replaced in the section that is exposed, and the connection to the remaining pipe needs a proper transition coupling. Second, separation. Floors and walls between units are fire-rated assemblies, and every new penetration for a duct or a pipe has to be sealed with firestop material. Third, people. If a tenant or a relative lives in the other unit, water shutoffs and noisy demolition need to be scheduled with them."
+      ]
+    },
+    {
+      "heading": "The 1970s kitchen",
+      "paragraphs": [
+        "The typical Uxbridge house was built in 1976. Kitchens from that period share a profile: soffits above the wall cabinets hiding ducts or nothing at all, a single window over the sink, laminate counters, few outlets and a panel sized for far less than a modern kitchen draws. Ask what is inside the soffits before planning taller cabinets. Count the dedicated circuits the new layout requires (range, dishwasher, disposal, microwave, refrigerator and counter receptacles) and confirm the panel has room for them.",
+        "Floors are another surprise. Several layers of vinyl over the original subfloor can raise the kitchen above the adjoining rooms, and older sheet vinyl and its adhesive may contain asbestos. Test before removing it."
+      ]
+    },
+    {
+      "heading": "Induction, propane or electric coil",
+      "paragraphs": [
+        "Electric heat serves 12% of Uxbridge homes and bottled propane 6%. For a kitchen in a house without a gas line, the choice is usually induction on a dedicated circuit or a propane range fed from an outdoor tank. Propane brings a separate gas-fitting permit and placement rules for the tank. Induction brings panel capacity questions. Either way, a hood ducted to the outside does more for moisture and odor than a recirculating one, and in a tight house a large hood may need makeup air."
+      ]
+    },
+    {
+      "heading": "Reading the estimate",
+      "paragraphs": [
+        "A useful kitchen estimate lists demolition, any framing or wall changes, plumbing, electrical, ventilation, drywall, cabinets, counters, backsplash, flooring and trim, with a note on who pulls each permit. It should say whether the cabinet layout has been measured or is still a sketch. Our general approach to the work is on the [kitchen remodeling service page](/services/kitchen-remodeling), and town-wide notes are on the [Uxbridge service area page](/service-areas/uxbridge).",
+        "FBS Construction is based in Whitinsville, next door, and holds Massachusetts CSL CS-117744 and HIC 179686. Estimates are written and free after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I remodel the kitchen in one unit of my Uxbridge two-family while the other unit stays occupied?",
+      "answer": "Yes, with planning. Water shutoffs, dust control at shared stairs and any work through the floor or ceiling are scheduled with the occupants of the other unit."
+    },
+    {
+      "question": "Do I need permits to replace cabinets in the same layout?",
+      "answer": "Ask the Uxbridge building department about the cabinet work itself. Any new circuit or relocated plumbing fixture needs electrical or plumbing permits and inspections."
+    },
+    {
+      "question": "Should the soffits above my cabinets come down?",
+      "answer": "Often they can, but open one first. They may hide a bathroom vent, a duct or a drain line that has to be rerouted."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024, B25035, B25040)"
+}

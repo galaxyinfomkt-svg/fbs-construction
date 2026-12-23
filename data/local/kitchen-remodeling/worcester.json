@@ -1,0 +1,50 @@
+{
+  "meta": "Kitchen remodeling in Worcester, MA: three-decker and two-family kitchens, postwar capes, gas lines, hood venting and working around a lived-in unit.",
+  "answer": "Most Worcester kitchen remodels happen inside one unit of a multifamily house, since 34% of the city's homes are in buildings with two to four units. In a three-decker the kitchen sits over and under two others, sharing a chimney chase, a back stair and often the same drain line, and the plan has to respect all of them.",
+  "sections": [
+    {
+      "heading": "The three-decker kitchen, floor by floor",
+      "paragraphs": [
+        "The state inventory records 1,343 Worcester buildings from 1900 to 1949, the decades that filled the hills with three-deckers. Their kitchens are at the back of each flat, long and narrow, with a door to the rear porch, a pantry, a radiator under the window and a chimney or vent chase in one corner. Counter space is short, and the window and doors leave few walls for upper cabinets.",
+        "Opening the kitchen to the dining room is the most common request. In these buildings the interior bearing walls usually stack from the basement to the roof, so removing one on the second floor means carrying that load to a beam and posts, and the posts down through the unit below to a footing. A partial opening with a header, or a wide cased opening, often gets most of the benefit without disturbing the flat underneath.",
+        "Ask the estimate to show where the sink drain meets the stack and how cabinets will be fastened to plaster walls that are rarely flat."
+      ]
+    },
+    {
+      "heading": "Postwar kitchens on the outer streets",
+      "paragraphs": [
+        "About 59% of Worcester homes were built before 1960, with 8% from the 1940s and 10% from the 1950s. The capes and small ranches of those years have compact kitchens, a doorway to a dining nook and wiring that was never meant for a dishwasher, a microwave and an induction range at once.",
+        "For these houses the first checks are the electrical panel, the condition of the subfloor near the old sink, and whether the basement allows new drain and supply runs to an island. A load calculation before design avoids learning about an undersized service after the cabinets arrive."
+      ]
+    },
+    {
+      "heading": "Gas, venting and permits",
+      "paragraphs": [
+        "Piped gas in Worcester comes from Eversource (NSTAR Gas), and electric service from National Grid. Moving a range or adding a gas cooktop is work for a licensed gas fitter under a separate permit, and electrical and plumbing permits run alongside the building permit.",
+        "Range hoods need a real path outdoors. In a balloon-framed wall the duct can often run out between studs; a third-floor kitchen may vent through the roof. A big hood in a tightened unit can pull air down a flue, so size it with the rest of the design."
+      ]
+    },
+    {
+      "heading": "Remodeling while the building stays occupied",
+      "paragraphs": [
+        "Neighbors keep living above and below during the work. Plan water shut-offs, dust control on the shared stair, debris removal and lead-safe practices for painted surfaces before demolition. A temporary sink and microwave in another room make the stretch without a kitchen bearable.",
+        "The [kitchen remodeling service](/services/kitchen-remodeling) lays out the scopes, from new cabinets and counters in the same footprint to a full gut. For the city's housing, codes and other services, see the [Worcester service area page](/service-areas/worcester). FBS has worked since 2010 under CSL CS-117744 and HIC 179686, about 20 min from its Whitinsville office, and the written estimate after a visit is free. [Ask for one here](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the wall between kitchen and dining room come out in my Worcester three-decker?",
+      "answer": "Usually, but if it is bearing, the load has to be carried by a beam and posts down to a footing, which can affect the unit below. A cased opening is a lighter alternative that keeps the wall's structural role."
+    },
+    {
+      "question": "Should all three kitchens in a three-decker be remodeled at once?",
+      "answer": "It is not required, but doing them together lets the shared drain stack, the chimney chase and the electrical risers be updated once instead of opened three times."
+    },
+    {
+      "question": "Who handles the gas line if the range moves in a Worcester kitchen?",
+      "answer": "A licensed gas fitter, under its own gas permit. The estimate should say who that is and whether the permit is included."
+    }
+  ],
+  "sources": "Census ACS 2020-2024; MHC MACRIS; MassGIS"
+}
