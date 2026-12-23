@@ -1,0 +1,48 @@
+{
+  "meta": "Sunrooms in Boylston, MA: three-season or heated four-season rooms on real footings, glass chosen for zero-degree nights, heat planned with the electric load.",
+  "answer": "A Boylston sunroom has to survive winters with five nights a year at or below zero, so the first choice is three-season or fully heated four-season. FBS Construction builds both here on proper footings, tied into the house frame and roofline, with glass and heat selected for how the room will actually be used.",
+  "sections": [
+    {
+      "heading": "Three-season or four-season",
+      "paragraphs": [
+        "A three-season room is a screened or glazed space with no permanent heat. It is lighter to build and works from spring into fall, but it stays cold and damp in January and should be finished with materials that tolerate that: vinyl or aluminum framed windows, a tile or composite floor, no drywall that can grow mold.",
+        "A four-season room is part of the house. It gets an insulated floor, walls and roof, insulated glass rated for the climate and a heat source on its own thermostat. NOAA normals put Boylston at five nights a year at or below zero, and on those nights a room with walls of glass loses heat far faster than a framed wall. Ask for the U-factor of each window unit on the quote and compare it with the walls around it."
+      ]
+    },
+    {
+      "heading": "Foundation and tie-in",
+      "paragraphs": [
+        "Sunrooms fail when they are set on a deck frame that was built for people and furniture, not walls, glass and a snow-loaded roof. A proper room sits on frost-depth footings or a full foundation, with a floor system framed and insulated like any other part of the house. Where it meets the existing wall, the siding comes off, the wall gets flashed and the new roof ties into the old one with step flashing and a cricket where needed.",
+        "Roof pitch matters more than people expect. A shallow shed roof under a second-floor window collects snow and ice; if the house allows, a steeper roof or a gable sheds better and leaves room for insulation."
+      ]
+    },
+    {
+      "heading": "Heating the room",
+      "paragraphs": [
+        "Extending an oil boiler loop into a sunroom is possible but often awkward. Electric options are common here: the Census counts 220 Boylston homes already heated mainly with electricity, and power comes from the Boylston Municipal Light Department. A small ductless heat pump handles both winter heat and summer cooling under all that glass. Have the panel checked for capacity before choosing, and wire for it during framing."
+      ]
+    },
+    {
+      "heading": "A rebuild worth looking at",
+      "paragraphs": [
+        "In Pepperell, FBS opened up a worn deck-side room and [rebuilt it with new sliding doors, windows, house wrap and siding](/projects/pepperell-sun-room-siding-and-windows). It shows the parts that wear first on an older sunroom: the doors, the glass and the wall wrap behind the siding. A tired room is often better rebuilt on its existing structure than replaced, if the footings and framing check out.",
+        "The [sunrooms](/services/sunrooms) page lists the full service, and the town overview is at [Boylston](/service-areas/boylston). A sunroom adds conditioned or enclosed area, so it needs a building permit and inspection like an addition. FBS Construction holds CSL CS-117744 and HIC 179686."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Boylston deck be enclosed as a sunroom?",
+      "answer": "Only if its footings and framing are sized for walls, glass and a roof. Most decks need new footings and beams first; check before you design around it."
+    },
+    {
+      "question": "What is a practical heat source for a four-season sunroom in Boylston?",
+      "answer": "A ductless heat pump is a common choice because it also cools the room in summer. Electric radiant floor heat works as a supplement under tile."
+    },
+    {
+      "question": "Does a three-season room need insulation?",
+      "answer": "The roof should be insulated to limit summer heat and winter condensation. Walls and floor can stay simpler if the room is never heated."
+    }
+  ],
+  "sources": "NOAA normals; ACS 2020-2024 (B25040); MassGIS"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Boylston, MA: covered decks framed for a 35 psf flat-roof snow load and 117 mph design wind, tied into the house and flashed against leaks.",
+  "answer": "A roof over a Boylston deck is framed to the state's 35 psf flat-roof snow load and a 117 mph design wind, so posts, beams, footings and uplift connections all have to be sized, not guessed. FBS Construction covers new and existing decks in Boylston and ties each roof into the house so it neither leaks nor lifts.",
+  "sections": [
+    {
+      "heading": "Two loads that pull in opposite directions",
+      "paragraphs": [
+        "Massachusetts code assigns Boylston a flat-roof snow load of 35 psf, which is the weight a low-slope deck roof must hold when snow sits on it. That load runs down through the rafters to a beam, then to posts and footings. Most existing deck posts were sized for the deck alone, and a roof can double what each one carries.",
+        "Wind does the opposite. The design wind speed for Boylston is 117 mph, and an open-sided roof catches wind from underneath like a wing. Hurricane ties at each rafter, post-to-beam connectors and post bases anchored into the footings keep the roof from lifting. Ask to see the connector schedule on the plan, not just the lumber sizes."
+      ]
+    },
+    {
+      "heading": "Tying into the house",
+      "paragraphs": [
+        "There are three common ways to attach a deck roof. A shed roof can hang from a ledger bolted to the wall below the eave, which needs room between deck height and the second-floor windows. A gable can rise from the main roof, which looks original but requires cutting into the existing roof and building valleys. A freestanding roof on its own beam beside the house avoids the tie-in but needs a careful flashing detail where it meets the wall.",
+        "Every one of those details lives or dies on flashing. The siding at the joint should come off so the ledger can be lapped with membrane and metal head flashing under the house wrap, and the roof edge against the wall gets step flashing with a kick-out at the bottom so water does not run behind the siding."
+      ]
+    },
+    {
+      "heading": "Pitch, light and ceiling finish",
+      "paragraphs": [
+        "A steeper roof sheds snow and rain better but darkens the rooms behind it. Skylights or a clear-panel section over the door can help, though they need their own flashing and a plan for snow sliding off. For the ceiling, tongue-and-groove pine or PVC beadboard hides wiring for a fan and lights; vented soffits at the eave keep the underside dry."
+      ]
+    },
+    {
+      "heading": "Permit and a documented example",
+      "paragraphs": [
+        "Adding a roof over a deck is a structural change, so a building permit is needed and the footings may be inspected before the posts are set. FBS does not yet have a published Boylston deck roof. A comparable documented job is the [new covered deck in Groton](/projects/groton-siding-windows-deck-and-front-porch), built as part of a whole-house exterior project.",
+        "See the [deck roofs](/services/deck-roofs) service page and the town overview at [Boylston](/service-areas/boylston). Owners in [Sterling](/service-areas/sterling) and [West Boylston](/service-areas/west-boylston) face the same snow and wind rules. FBS Construction holds CSL CS-117744."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a roof on my existing deck in Boylston?",
+      "answer": "Usually, after the footings, posts and beam are checked against the added snow load. Many decks need larger footings where the roof posts come down."
+    },
+    {
+      "question": "Why does the wind speed matter for a deck roof?",
+      "answer": "An open roof can be lifted from below in a storm. Code-rated connectors at every rafter, beam and post hold it down at the design wind speed."
+    },
+    {
+      "question": "Will a covered deck make my kitchen darker?",
+      "answer": "It can. A higher roof pitch, a skylight or a clear section over the door keeps more light reaching the rooms behind it."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

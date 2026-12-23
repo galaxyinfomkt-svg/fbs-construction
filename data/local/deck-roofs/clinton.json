@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Clinton, MA: covered decks framed for 35 psf flat-roof snow and 117 mph wind, with posts, footings and house flashing checked.",
+  "answer": "A roof over a deck in Clinton is designed for a flat-roof snow load of 35 psf and a design wind of 117 mph under 780 CMR, so the posts, footings and connections matter as much as the shingles. FBS Construction builds deck roofs in Clinton over new and existing decks, tied into the house and flashed where the two meet.",
+  "sections": [
+    {
+      "heading": "Why a deck roof is a structural job",
+      "paragraphs": [
+        "A low-slope roof over a deck holds snow longer than a steep roof on the house, and the load lands on a few posts instead of a full wall. Each post needs a footing below frost depth sized for that point load, not the small pier the deck may already have. The beam that carries the rafters has to span between those posts without sagging, and the connection at the post top needs a metal cap or through-bolts rather than toenails.",
+        "Wind works the other way. At 117 mph, an open roof acts like a wing, and uplift pulls the rafters off the beam and the beam off the posts. Hurricane ties at every rafter and uplift-rated post bases are what keep the roof in place. Ask the estimate to list them."
+      ]
+    },
+    {
+      "heading": "Joining the new roof to the house",
+      "paragraphs": [
+        "Most leaks on a covered deck start where the new roof meets the house wall. The common detail is a ledger bolted to the house framing, with step flashing and counter flashing where the roof runs into the siding. On older Clinton houses, the wall may have clapboard over sheathing boards with no house wrap, so that area usually needs to be opened and properly lapped. Where the new roof ties into the main roof instead, the valley it creates should get an ice barrier well up the slope.",
+        "Covering an existing deck, or building a new roofed deck, needs a building permit in Massachusetts, with framing inspected before the ceiling closes."
+      ]
+    },
+    {
+      "heading": "Roof shapes and finishes",
+      "paragraphs": [
+        "A shed roof sloping away from the house is the simplest and fits under second-floor windows. A gable roof gives more headroom and a stronger look but needs room above. Asphalt shingles to match the house work on slopes above the low-slope limit; flatter roofs need a membrane. Underneath, a finished ceiling of beadboard, tongue-and-groove pine or vinyl hides the framing and gives a place for a fan and lights.",
+        "Gutters on a deck roof keep water from splashing onto the decking and against the house. Run the downspout away from the footings."
+      ]
+    },
+    {
+      "heading": "A documented covered deck",
+      "paragraphs": [
+        "We have no Clinton deck roof published yet. The closest documented project is a [whole-house exterior job in Groton](/projects/groton-siding-windows-deck-and-front-porch) that included a new covered deck with white railings and a rebuilt front portico. Read about the [deck roofs service](/services/deck-roofs) and about [remodeling in Clinton](/service-areas/clinton). FBS Construction works under CSL CS-117744 and HIC 179686, with a free written estimate after a visit. We also serve [West Boylston](/service-areas/west-boylston)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a roof on my existing Clinton deck?",
+      "answer": "Often, but the roof posts usually need new, larger footings and a proper beam. The existing deck footings were sized for a deck, not a roof with snow on it."
+    },
+    {
+      "question": "Shed or gable roof over my deck?",
+      "answer": "A shed roof is simpler and fits under upstairs windows. A gable gives more headroom and needs clearance on the house wall above."
+    },
+    {
+      "question": "Should the deck roof match my house shingles?",
+      "answer": "If the slope is steep enough for shingles, matching them makes the roof look original. A low-slope roof needs a membrane instead."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2)"
+}

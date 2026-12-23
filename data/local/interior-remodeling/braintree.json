@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Braintree, MA: opening walls, whole-floor renovations and finish carpentry in pre-war Queen Anne, Craftsman and Colonial Revival homes.",
+  "answer": "28% of Braintree homes were built before 1940, and their interiors hide plaster on wood lath, old wiring and framing that does not match modern plans. FBS Construction remodels Braintree interiors, from removing a wall between kitchen and dining room to rebuilding a whole floor, with beams sized and inspected under a Construction Supervisor license.",
+  "sections": [
+    {
+      "heading": "What opens up inside an older Braintree house",
+      "paragraphs": [
+        "The state inventory lists 71 Queen Anne, 47 Craftsman and 45 Victorian Eclectic properties in Braintree, and houses of that age share a few traits once the walls are open. Plaster is keyed into wood lath and is heavier and dustier to remove than drywall. Framing is often balloon style, with studs running from sill to roof and no fire blocking between floors, which has to be added when a wall is opened. Wiring may include original knob and tube, sometimes spliced into newer cable, and it should be traced and replaced while the cavities are exposed.",
+        "Plan for this in the estimate. Ask for an allowance line for wiring and framing repair found behind the plaster, and for dust control that seals off the work area, since plaster dust travels through old floor gaps and forced air returns. Houses of this age may also have lead paint on trim and doors, which calls for lead-safe work practices."
+      ]
+    },
+    {
+      "heading": "Taking out a wall that carries the house",
+      "paragraphs": [
+        "Most interior requests are about joining rooms: kitchen to dining, or a front parlor to a back sitting room. Whether that wall is load-bearing depends on which way the joists above run and whether anything lands on it from the floor above. In a Colonial Revival plan the center wall often carries the second floor, and the replacement beam has to bring that load down to posts with real footings in the basement, not just to the subfloor.",
+        "A flush beam hidden in the ceiling looks cleaner than a dropped one but takes more work, because the joists are cut and hung from it with hangers. Either can be right; the drawing should show beam size, post locations and what sits under each post."
+      ]
+    },
+    {
+      "heading": "Floors, stairs and trim that read as original",
+      "paragraphs": [
+        "Removing a wall leaves a strip of missing floor where the bottom plate sat. Old oak or fir strip flooring can be patched by weaving in matching boards from a closet or a salvage source, then sanding the whole room so the patch disappears. Casings, baseboard and crown in older houses are usually built up from several pieces; a finish carpenter can mill new profiles to match so the remodeled rooms do not look newer than the rest.",
+        "Stairs in these houses are steep and narrow by current standards. Rebuilding one is a structural job with its own code review, so decide early whether the stair stays, is refinished, or is replaced."
+      ]
+    },
+    {
+      "heading": "Living in the house during the work",
+      "paragraphs": [
+        "Interior work does not depend on the weather, so it can run through a Braintree winter. Agree in advance which rooms stay usable, where tools and debris leave the house, and which days water or power will be off. Details on scope options are on the [interior remodeling service page](/services/interior-remodeling) and the wider [Braintree overview](/service-areas/braintree)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I tell if a wall in my Braintree house is load-bearing?",
+      "answer": "Check the joist direction in the attic or basement and whether a wall or beam sits directly above or below it. A contractor or engineer should confirm before demolition."
+    },
+    {
+      "question": "Is it better to repair old plaster or replace it with drywall?",
+      "answer": "Sound plaster can be reattached and skim coated, which keeps the original trim in place. Plaster that is cracked, loose or water damaged is usually replaced."
+    },
+    {
+      "question": "Do I need to move out during an interior remodel?",
+      "answer": "Usually not for one or two rooms. A whole-floor renovation that shuts off the only kitchen or bath is easier with a short stay elsewhere."
+    }
+  ],
+  "sources": "MACRIS via MassGIS; ACS 2020-2024"
+}

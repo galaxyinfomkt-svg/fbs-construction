@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Canton, MA: moisture control first, working around oil tanks and boilers, egress for bedrooms, insulation and framing.",
+  "answer": "Oil still heats 16% of Canton homes, about 1,574 houses, which usually means a tank and a boiler sitting in the basement someone wants to finish. FBS Construction finishes Canton basements by dealing with water and mechanicals first, then framing, insulating and building rooms that meet code for their use.",
+  "sections": [
+    {
+      "heading": "Working around the oil tank and boiler",
+      "paragraphs": [
+        "An oil tank cannot simply be walled into a closet. It needs clearance for inspection and filling, the fill and vent pipes run to the outside, and the burner needs combustion air. Many owners use the finishing project as the moment to decide whether to keep oil, move the tank, or convert to gas or a heat pump. If the tank stays, plan a mechanical room with a fire-rated door, access for service and a floor drain or containment pan.",
+        "If the tank is coming out, have it removed and the fill pipe capped before framing starts. A forgotten fill pipe on the outside wall has led to oil deliveries into a basement with no tank."
+      ]
+    },
+    {
+      "heading": "Water before walls",
+      "paragraphs": [
+        "NOAA normals put Canton's yearly precipitation at 51 inches, and the town lies along the Neponset River at about 115 feet above sea level. Some lots stay dry; others see water at the slab joint every spring. Before any studs go up, walk the outside: gutters and downspouts discharging well away from the foundation, soil sloping away from the house, window wells that drain. Inside, look for efflorescence, rust on the bottom of the boiler jacket or a damp line on the walls.",
+        "If water does get in, the fix is a perimeter drain and sump, or exterior grading work, not a waterproof paint. Finishing over an active leak traps the water behind new walls."
+      ]
+    },
+    {
+      "heading": "Insulation and framing that tolerate concrete",
+      "paragraphs": [
+        "Concrete walls stay cool and wick moisture. The detail that works in New England is rigid foam board glued or fastened directly to the foundation, seams taped, then a stud wall in front of it. Fiberglass batts pressed against bare concrete with plastic sheeting over them tend to grow mold. Pressure-treated bottom plates on the slab, or a sill gasket under them, keep the framing off the damp floor.",
+        "For the floor, a dimpled plastic underlayment or an insulated subfloor panel keeps finished flooring warmer and drier. Choose luxury vinyl plank or tile over carpet if there is any history of dampness."
+      ]
+    },
+    {
+      "heading": "Bedrooms, ceilings and permits",
+      "paragraphs": [
+        "A finished basement used as a bedroom needs an emergency escape opening, either an egress window with a proper well or a door to the outside, plus smoke and CO alarms. Ceiling height under ducts and beams decides how the space can be used, so measure before planning a room around it. A building permit covers basement finishing in Massachusetts, with separate electrical and plumbing permits.",
+        "FBS Construction works under CSL CS-117744 and HIC 179686 and offers a free written estimate after inspecting the basement. See the [basement finishing service](/services/basement-finishing) and the [Canton page](/service-areas/canton), or nearby [Dedham](/service-areas/dedham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish my Canton basement if the oil tank stays?",
+      "answer": "Yes. The tank goes in a separate mechanical room with clearances, ventilation for the burner and access for deliveries and service. The rest of the basement can be finished around it."
+    },
+    {
+      "question": "My basement gets damp only in spring. Is it safe to finish?",
+      "answer": "Fix the source first. Seasonal dampness often comes from gutters and grading. If water still enters, a perimeter drain and sump should go in before walls."
+    },
+    {
+      "question": "What size window is needed for a basement bedroom?",
+      "answer": "The building code sets minimum opening size, sill height and well dimensions for an emergency escape window. The designer or contractor confirms them for your wall before the opening is cut."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); NOAA 1991-2020; USGS elevation"
+}

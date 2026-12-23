@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Canton, MA: second stories, bump-outs and in-law suites framed for a 40 psf ground snow load, with the 2027 energy code timing planned.",
+  "answer": "A home addition in Canton has to carry a 40 psf ground snow load under the state building code, and with a median home value of $710,600 many owners here would rather add space than sell and buy. FBS Construction plans and builds Canton additions, from a single-room bump-out to a full second story, with the framing, foundation and permit path worked out before design is final.",
+  "sections": [
+    {
+      "heading": "Adding on versus moving in a $710,600 market",
+      "paragraphs": [
+        "The Census estimate puts the median owner-occupied home in Canton at $710,600. Families who like their street often find that one more bedroom or a family room off the kitchen solves the problem without a move. The decision usually turns on the lot: setbacks, the septic or sewer location, and where the existing roof lines allow a clean tie-in.",
+        "Before any drawing, ask the zoning office for the setback and lot coverage rules on your parcel; a rear addition can stall if it lands too close to a side line or over a leach field."
+      ]
+    },
+    {
+      "heading": "Framing for snow that sits on the roof",
+      "paragraphs": [
+        "Canton's ground snow value of 40 psf translates to a 35 psf design load on a flat or low-slope roof. That number decides rafter or truss depth, how the new roof valleys meet the old ones, and whether a shallow shed roof on a rear addition needs heavier members than the owner expected. Where a new gable meets an existing roof, drifting snow piles into the valley, so the plans should show the valley framing and an ice barrier membrane well up the slope.",
+        "On a second story over an existing first floor or garage, the question moves down to the footings. The engineer or designer needs to confirm that the original foundation and the beams below can take the new floor, the walls and that snow. Our [Groton second-story addition over a garage](/projects/second-story-addition-over-garage) shows that sequence from winter framing to finished bedrooms, hall and laundry."
+      ]
+    },
+    {
+      "heading": "Which energy code your permit falls under",
+      "paragraphs": [
+        "Canton has used the stretch energy code since July 2017 and is listed to move to the specialized code on January 1, 2027. For an addition, that affects insulation levels, air sealing and testing, and how the new space is heated. Ask your designer to state on the drawings which code the application is prepared under, because a permit filed on one side of that date is reviewed by a different set of rules.",
+        "Heating belongs in the same conversation: a heat pump zone sized for the new rooms is often simpler than extending an older boiler loop."
+      ]
+    },
+    {
+      "heading": "What the estimate for an addition should spell out",
+      "paragraphs": [
+        "A useful estimate separates foundation, framing, roofing, windows, siding match, insulation, interior finishes and the mechanical trades, and it says who prepares the structural drawings. It should also explain how the opening into the existing house will be made and protected while the family keeps living there.",
+        "FBS Construction holds Massachusetts CSL CS-117744 and HIC registration 179686, has worked from Whitinsville since 2010, and writes a free estimate after visiting the house. Read more on the [home additions service](/services/home-additions) and on [projects across Canton](/service-areas/canton), or see nearby [Sharon](/service-areas/sharon)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a second story or a ground-level addition easier on a Canton lot?",
+      "answer": "Going up avoids setback and lot coverage limits but depends on the existing foundation and walls carrying the new load. Building out keeps the structure simpler but uses yard and may run into zoning lines. A site visit and the plot plan usually make the answer clear."
+    },
+    {
+      "question": "Does the 35 psf roof snow load change the shape of a rear addition?",
+      "answer": "It can. Low-slope shed roofs hold snow, so they need deeper framing and careful drainage. Many owners choose a steeper pitch that sheds snow and matches the main roof."
+    },
+    {
+      "question": "Can we stay in the house while the addition is built?",
+      "answer": "Usually yes. The old exterior wall stays closed until the new space is dried in, then the opening is cut and sealed off with dust barriers. Kitchen or bath tie-ins take more planning."
+    }
+  ],
+  "sources": "ACS 2020-2024 median value; 780 CMR snow loads; DOER code list"
+}

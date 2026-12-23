@@ -1,0 +1,50 @@
+{
+  "meta": "Basement finishing in Cambridge, MA: water control on low ground near the Charles River, old oil tanks and coal bins, low headroom and egress.",
+  "answer": "Much of Cambridge sits on low ground along the Charles River, and its basements tend to be damp long before anyone finishes them. FBS Construction finishes Cambridge basements once three questions are answered in order: where the water goes, what happens to the old tank, and whether there is enough headroom.",
+  "sections": [
+    {
+      "heading": "Control the water before framing",
+      "paragraphs": [
+        "Annual precipitation runs about 48 inches, so plan the basement as if water will reach the foundation every spring. The signs are white efflorescence on the walls, rust at the base of steel posts and a tide line on stored boxes.",
+        "Start outside: regrade where the lot allows and carry downspouts well away from the wall. If water still enters, an interior perimeter drain to a sealed sump, with a battery backup pump, is the dependable fix. Only then does framing make sense."
+      ]
+    },
+    {
+      "heading": "Walls that can dry",
+      "paragraphs": [
+        "Fieldstone and brick foundations wick moisture constantly. Rigid foam board fastened or adhered to the masonry, seams taped, with a stud wall inside it and no plastic sheeting, keeps the room warm while letting the masonry breathe toward the interior. Fiberglass batts pressed against bare stone are the classic mistake; they stay wet and grow mold behind new drywall.",
+        "For the floor, a dimpled membrane or insulated subfloor panels over the slab raise the finished surface off cold concrete. Choose flooring that tolerates moisture, such as luxury vinyl plank or tile, rather than solid hardwood."
+      ]
+    },
+    {
+      "heading": "Oil tanks, coal bins and the boiler room",
+      "paragraphs": [
+        "Oil still heats 1,786 occupied homes in the city, and the Census lists 10 that report coal. Older basements often hold a tank in use, one abandoned in place, or a sealed coal bin and chute. An abandoned tank should be removed or closed under fire department rules, with the paperwork kept, because buyers and insurers will ask for it.",
+        "If the boiler stays, give it a proper room: service clearance, combustion air and a door that closes. Converting to a heat pump frees that floor space but adds electrical load, so check the panel before planning the room around it."
+      ]
+    },
+    {
+      "heading": "Headroom, egress and shared cellars",
+      "paragraphs": [
+        "Pre-war cellars are often shallow, with pipes and ducts hanging below the joists. Measure clear height under the lowest beam or duct, not between joists. Rerouting ducts into joist bays helps; lowering the floor means underpinning and is engineering work. A sleeping room needs an egress window or door under the building code.",
+        "In a two- or three-family, the cellar is frequently common space with each unit's meters, laundry and storage. Finishing part of it for one owner takes the association's agreement and a fire separation from the utility area, and meters and shutoffs must stay reachable.",
+        "FBS Construction, CSL CS-117744 and HIC 179686, writes a free estimate after a visit. Read about [basement finishing](/services/basement-finishing) and the [Cambridge service area](/service-areas/cambridge), or [Watertown](/service-areas/watertown) farther up the Charles. No Cambridge basement is among our documented projects yet."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is my Cambridge basement too wet to finish?",
+      "answer": "Not necessarily. Seepage that a drain and sump can control is common; standing water after every storm means drainage comes first. Watch it through one wet spring before committing."
+    },
+    {
+      "question": "What should happen to an old oil tank before finishing?",
+      "answer": "Confirm whether it is still in use. An abandoned tank should be removed or properly closed with the fire department's sign-off, and the records kept with the house."
+    },
+    {
+      "question": "Can my finished basement become a separate apartment?",
+      "answer": "That is a zoning and code question beyond finishing: egress, ceiling height, fire separation and parking can all apply. Ask Inspectional Services before designing it."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); NOAA 1991-2020"
+}

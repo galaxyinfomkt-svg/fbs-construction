@@ -1,0 +1,47 @@
+{
+  "meta": "Home additions in Concord, MA: framing for a 50 psf ground snow load and 118 mph wind, the specialized energy code, and Concord Light service planning.",
+  "answer": "A home addition in Concord is framed for a 50 psf ground snow load and a 118 mph design wind, and it is designed under the specialized energy code the town adopted in 2024. FBS Construction builds second stories, bump-outs and in-law suites here, and the structural and energy decisions get made on paper before anyone digs.",
+  "sections": [
+    {
+      "heading": "Sizing the frame for Concord's loads",
+      "paragraphs": [
+        "The state building code puts Concord in a heavier snow zone than a good part of eastern Massachusetts, and that number travels through every member of a new roof. Rafters or trusses, the ridge beam if the ceiling is vaulted, and the headers over a wide bank of windows are all sized for it. Ask the designer to show the load on the framing plan, not just the room dimensions.",
+        "Wind gets less attention than snow, but at 118 mph the code expects a continuous load path: hurricane ties at the rafter seat, hold-downs at the corners of a tall wall, and structural sheathing nailed on a schedule. A second story on a 1960s ranch is where this matters most, because the original walls were never built to carry a floor and a roof above them. An engineer should look at the existing footings and the bearing wall down the middle of the house before the plan is final."
+      ]
+    },
+    {
+      "heading": "The energy path is chosen early",
+      "paragraphs": [
+        "Concord was a stretch code town from January 2011 and moved to the specialized code on January 1, 2024. For an addition, that pushes decisions forward: how the walls and roof are insulated, whether the new space gets its own heat pump or ties into the existing system, and how air sealing will be tested. Spray foam in a vaulted ceiling, exterior rigid insulation over the sheathing, or dense-pack cellulose each changes the wall thickness, and the wall thickness changes the window jambs and trim. Settle it with the drawings so the framing crew is not guessing.",
+        "Many Concord houses still burn oil, so tying an addition into an old boiler is a real question. Often a dedicated heat pump for the new rooms is simpler than extending a loop that is already near its limit."
+      ]
+    },
+    {
+      "heading": "Electric service and the light plant",
+      "paragraphs": [
+        "A new wing with a heat pump, a bath and maybe a car charger can push an older panel past what it can carry. In Concord the utility is the town's own light plant, so a service upgrade or a meter relocation is requested through Concord Municipal Light Plant, with its own scheduling. Get the load calculation done during design and put the request in before framing, so the power is ready when the rough electrical inspection comes."
+      ]
+    },
+    {
+      "heading": "An addition we can point to",
+      "paragraphs": [
+        "FBS Construction does not have a documented Concord addition yet. The closest example is the [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), shown from winter framing to finished bedrooms, a walk-in closet and laundry. The sequence there, sheathing and roof closed in before interior work, is the same one a Concord addition follows. Read more on the [home additions service](/services/home-additions) or the [Concord service area page](/service-areas/concord), and owners in [Sudbury](/service-areas/sudbury) and [Acton](/service-areas/acton) can start the same way. A Massachusetts Construction Supervisor License covers structural work like this; ours is CS-117744, with HIC 179686. The estimate is written and free after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Concord ranch carry a second story?",
+      "answer": "Sometimes. It depends on the footing size, the bearing wall and the condition of the sill. An engineer's review of the existing structure answers that before design goes further."
+    },
+    {
+      "question": "Does a Concord addition need a heat pump?",
+      "answer": "Not automatically, but under the specialized code the heating choice affects which compliance path the addition uses. Decide it with the energy design, not after."
+    },
+    {
+      "question": "Who approves a bigger electric service for my addition?",
+      "answer": "Concord Municipal Light Plant handles service and meter changes in town. Your electrician files the request once the load calculation is done."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; Mass. DOER; MassGIS utilities; ACS 2020-2024 heating"
+}

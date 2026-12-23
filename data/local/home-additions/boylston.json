@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Boylston, MA: second stories, over-garage suites and bump-outs framed for a 50 psf ground snow load under the base energy code.",
+  "answer": "A Boylston addition has to be framed for a 50 psf ground snow load, and because the town still uses the base Massachusetts energy code, the energy paperwork is lighter than in stretch-code towns nearby. FBS Construction designs and builds second stories, over-garage suites and rear bump-outs here, beginning with what the existing frame can carry.",
+  "sections": [
+    {
+      "heading": "Measure the old frame before drawing the new one",
+      "paragraphs": [
+        "The Census dates 19% of Boylston's houses to the 1970s, a decade that left raised ranches and colonials with garages under or beside the bedrooms. They can often go up or out, but they were framed to the spans of their time. Before anyone sketches a new floor, someone should open the attic and the basement and write down joist size, spacing, span and the condition of the sill.",
+        "On a raised ranch the main girder usually runs the length of the lower level on steel columns. A new story sends its weight straight down through that girder, so the pads under those columns matter as much as the walls above. A footing poured to hold one floor is seldom big enough for two."
+      ]
+    },
+    {
+      "heading": "Snow sizes the roof, and valleys carry the most",
+      "paragraphs": [
+        "State code puts Boylston's ground snow load at 50 psf. That number sets the rafter or truss size, the ridge, the headers over new window openings and the hardware tying roof to wall. Where a new roof meets the old one, drifting snow piles into the valley, so the framing under it carries more than the open slope. Ask to see the design loads printed on the drawings.",
+        "Ice is the second problem. A low-pitch roof over a rear bump-out holds snow longer, and water that melts and refreezes at the eave can creep under shingles. Self-adhering membrane at the eaves and in every valley and a well-vented or properly insulated roof keep that from showing up as a stained ceiling in the new room."
+      ]
+    },
+    {
+      "heading": "Base energy code: less paperwork, same physics",
+      "paragraphs": [
+        "Boylston has not adopted the stretch or specialized code, according to the state DOER list, so a new addition is reviewed under the base code, usually through a prescriptive table for insulation and windows instead of a full energy model. The new walls still need continuous air sealing, above all where old framing meets new, because that seam is where drafts and condensation start.",
+        "Heat is part of the design, not an afterthought. Extending an existing boiler loop into new rooms can work if the boiler has capacity; a separate ductless unit is often simpler for a suite over a garage. Decide before insulation goes in."
+      ]
+    },
+    {
+      "heading": "An over-garage example and the next step",
+      "paragraphs": [
+        "The closest documented FBS job to a typical Boylston plan is in Groton, where a [second story was built over an attached garage](/projects/second-story-addition-over-garage), from winter framing to finished bedrooms, a walk-in closet and a laundry room. Building above a garage avoids a new foundation, but the garage walls were not meant to carry living space, and the ceiling between the cars and the bedrooms must be built as a fire separation.",
+        "The full scope is on the [home additions](/services/home-additions) page, and the town overview is at [Boylston](/service-areas/boylston). FBS Construction works from Whitinsville, about 28 min away, under Construction Supervisor License CS-117744 and HIC 179686, and puts the estimate in writing after seeing the house."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a 1970s raised ranch in Boylston take a full second story?",
+      "answer": "Often, once the center girder, its columns and the pads under them are checked. Many need a larger beam or new footings before the second floor is framed."
+    },
+    {
+      "question": "Will the inspector want engineered drawings for my addition?",
+      "answer": "For a new story or any new beam, plan on it. The plans should show framing that carries the 50 psf ground snow load and the added floor weight."
+    },
+    {
+      "question": "Which is less disruptive, building over the garage or out the back?",
+      "answer": "Over the garage usually is, because nothing is dug and the main rooms stay in use. A rear bump-out needs frost-depth footings and more tie-in."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); DOER list; ACS 2020-2024"
+}

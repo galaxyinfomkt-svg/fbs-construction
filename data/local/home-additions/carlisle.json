@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Carlisle, MA: planning a wing under the July 2024 specialized code, framing for 50 psf ground snow, and septic capacity checks.",
+  "answer": "A home addition in Carlisle is designed under the specialized energy code the town adopted on July 1, 2024, and framed for a 50 psf ground snow load. FBS Construction builds Carlisle additions over garages, off the back of the house and as full second floors, with the energy path, septic capacity and structure settled before drawings are final.",
+  "sections": [
+    {
+      "heading": "Which energy path the new wing follows",
+      "paragraphs": [
+        "Carlisle moved from the stretch code, which it had used since 2011, to the specialized opt-in code in July 2024. For an addition, the practical effect shows up in the wall and roof assemblies, the air-sealing target and the heating plan. How the building department classifies the project decides which provisions apply, so get that answer on a sketch before an architect or designer spends hours on details.",
+        "Ask the designer whether the plan follows a prescriptive route or a performance model, and which one the estimate assumes. The choice changes insulation thickness, the window specification and whether a blower-door test is part of closeout. Many Carlisle owners heat a new wing with its own heat pump on the Eversource service and leave the original boiler or furnace for the old rooms."
+      ]
+    },
+    {
+      "heading": "Snow sliding onto a lower roof",
+      "paragraphs": [
+        "Under the state building code a Carlisle roof is designed for 50 psf of ground snow. Where an addition roof sits below the main roof, snow slides and drifts onto it, and the rafters, headers and any beam over a wide opening have to be sized for that extra pile rather than the even load alone. Valleys where old and new roofs meet collect ice, so ice-and-water membrane, a properly lined valley and continuous eave and ridge ventilation are part of the design.",
+        "A second story over an attached garage raises its own question: whether the garage footings, slab edge and door header can carry two more floors of load. The FBS [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage) shows that sequence, from winter framing to the finished hallway, bedrooms, walk-in closet and laundry."
+      ]
+    },
+    {
+      "heading": "Bedrooms, septic and the shape of the lot",
+      "paragraphs": [
+        "Detached houses account for 1,682 of the town's 1,805 homes, so most additions go onto a freestanding house with yard on several sides. The site questions are setbacks, ledge, mature trees, the driveway and, where there is one, the septic system and its leach field.",
+        "Where a septic system serves the house, adding a bedroom sends the plan to the Board of Health for a design-capacity check before the building permit moves. That review can decide whether a new room is labeled a bedroom, a study or a family room, so settle it before the floor plan is drawn rather than after."
+      ]
+    },
+    {
+      "heading": "Before you sign for an addition",
+      "paragraphs": [
+        "Ask for drawings that show the foundation type, the roof framing and exactly how the new roof ties into the old one. The written estimate should separate structure, shell and interior finishes and say who supplies windows, flooring and fixtures. FBS Construction has worked since 2010 under Construction Supervisor license CS-117744 and HIC 179686, drives about 55 minutes from Whitinsville, and gives the estimate free after a visit. More on the [home additions service](/services/home-additions) and on [construction in Carlisle](/service-areas/carlisle); owners in [Concord](/service-areas/concord) and [Bedford](/service-areas/bedford) face similar questions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a 50 psf snow load mean my Carlisle addition needs a steep roof?",
+      "answer": "No. Pitch is a design choice. The load sets rafter size, spacing and connections, and a low-slope roof simply needs heavier framing and careful drainage, which is why matching the main roof pitch is often simpler."
+    },
+    {
+      "question": "Is building over the garage the easiest way to add space?",
+      "answer": "Often, because the footprint already exists. The footings, slab edge and header still have to be checked, and the garage ceiling below the new rooms needs a fire-rated separation."
+    },
+    {
+      "question": "When should I meet the Carlisle building department about an addition?",
+      "answer": "Once a sketch and rough square footage exist, before final drawings. That conversation settles the energy-code path and flags any other review the plan triggers."
+    }
+  ],
+  "sources": "780 CMR snow loads; Mass. DOER code list; ACS 2020-2024 structures"
+}

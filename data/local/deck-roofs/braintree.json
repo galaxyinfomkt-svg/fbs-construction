@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Braintree, MA: covered decks framed for 122 mph design wind and 30 psf roof snow, with ledger, posts and flashing checked first.",
+  "answer": "Braintree sits 5 miles from the coast, and the state code sets its design wind at 122 mph, so a roof over a deck here has to be held down as carefully as it is held up. FBS Construction builds covered decks and deck roofs in Braintree, checking the existing frame before any roof is promised.",
+  "sections": [
+    {
+      "heading": "Wind lifts a deck roof",
+      "paragraphs": [
+        "An open porch roof acts like a wing: wind blows under it and tries to lift it off the posts. At 122 mph design wind, each connection needs a metal tie, from rafter to beam, beam to post and post to footing. Toe nails alone are not enough. The footings themselves must have enough weight or embedment to resist uplift, which is why a roof often needs larger or deeper footings than the deck had.",
+        "Near the coast, those connectors and fasteners should be hot-dip galvanized or stainless, because salt air and treated lumber both corrode plain steel over time."
+      ]
+    },
+    {
+      "heading": "Snow on a low-slope cover",
+      "paragraphs": [
+        "780 CMR gives Braintree a flat-roof snow load of 30 psf. Many deck roofs are low-slope sheds that run off the house below a second-floor window, and snow sliding off the main roof can pile onto them. The rafters and beam should be sized with that in mind, not just for an even layer.",
+        "Low slopes also need the right roofing. Shingles need a minimum pitch to shed water; below it, a membrane roof or standing seam metal is the better choice. Tie the new roof into the house under the siding with step and counter flashing, and add ice and water membrane at the joint."
+      ]
+    },
+    {
+      "heading": "The ledger and frame underneath",
+      "paragraphs": [
+        "Before adding a roof, check the deck ledger. It should be bolted or lagged into the house rim, flashed above so water cannot get behind it, and free of rot. Older decks were sometimes nailed to the siding, and those have to be rebuilt before anything else. Posts should sit on footings below frost depth, and a roof will usually need posts larger than the railing posts the deck already has.",
+        "If the deck itself is near the end of its life, building a new deck and roof together, designed from the footings up, is often simpler than reinforcing the old one."
+      ]
+    },
+    {
+      "heading": "Roof style and finish",
+      "paragraphs": [
+        "A shed roof is simplest and fits under most second-floor windows. A gable roof gives a higher, open ceiling and matches many Braintree colonials. A hip roof sheds wind from all sides and suits ranches. Underneath, a finished ceiling with lighting and a fan looks like part of the house instead of bare framing.",
+        "A roofed deck needs a building permit and drawings that show the connections. Learn more on the [deck roofs service](/services/deck-roofs) and the [Braintree service page](/service-areas/braintree), which also covers [Quincy](/service-areas/quincy)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Braintree deck hold a roof?",
+      "answer": "Sometimes, after the ledger, posts and footings are inspected. Many decks need larger posts or new footings to carry roof and snow loads and resist uplift."
+    },
+    {
+      "question": "What roofing works on a low-slope deck cover?",
+      "answer": "A membrane or standing seam metal roof. Asphalt shingles need more pitch than many deck covers have."
+    },
+    {
+      "question": "Do I need a permit for a deck roof in Braintree?",
+      "answer": "Yes. A roof is a structural addition and the plans should show the beam, posts, footings and uplift connections."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; distance to coast"
+}

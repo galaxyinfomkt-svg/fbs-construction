@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Canton, MA: covered decks framed for 122 mph design wind and snow, with post bases, uplift hardware and flashing at the house wall.",
+  "answer": "The state code assigns Canton a 122 mph design wind speed, and a roof over a deck acts like a sail, so uplift connections matter as much as snow framing. FBS Construction adds roofs over Canton decks with posts, beams, hardware and flashing sized for the wind and the snow the roof will carry.",
+  "sections": [
+    {
+      "heading": "Wind under an open roof",
+      "paragraphs": [
+        "A covered deck is open on three sides, so wind pushes up under the roof as well as across it. At a 122 mph design speed, the roof needs continuous load paths: hurricane ties or straps from rafters to beam, post caps from beam to post, and post bases anchored into the footings. Nails driven at an angle are not a load path. The plans should show each connector by name.",
+        "The house side matters too. A ledger fastened to the band joist with through-bolts or structural screws, flashed properly, carries the roof and resists pulling away. Lag screws into a rim board alone are a common weak point."
+      ]
+    },
+    {
+      "heading": "Snow load and post spacing",
+      "paragraphs": [
+        "Canton's 35 psf flat-roof snow value applies to low-slope deck roofs, and wet spring snow sits there until it melts. That load sets beam depth, rafter spacing and how far apart posts can stand. Owners usually want fewer posts for the view, which means deeper beams or engineered lumber. Steeper gable or hip roofs shed snow better than flat shed roofs.",
+        "The existing deck may not handle it. Before building a roof over a deck, confirm footing size and depth, post size and whether the beam and joists can take the new point loads."
+      ]
+    },
+    {
+      "heading": "Flashing where roof meets house",
+      "paragraphs": [
+        "Most deck roof leaks come from the tie-in. A shed roof under a second-floor window needs flashing tucked behind the siding and house wrap, not caulked to the face. A gable roof meeting a wall gets step flashing, a kickout at the bottom edge and ice barrier membrane at the eave. On vinyl or clapboard siding, some courses come off and go back after the flashing is in.",
+        "Choose the roofing to match the main house for looks, or a standing seam metal roof for low-slope roofs where shingles would not drain. Gutters on the outer edge keep water off the steps."
+      ]
+    },
+    {
+      "heading": "Ceiling, lights and permits",
+      "paragraphs": [
+        "A finished ceiling of vinyl beadboard, painted pine or cedar hides rafters and gives a place for fans and lights on a wet-rated box. A building permit is needed for a deck roof, and wiring needs an electrical permit. FBS Construction works under CSL CS-117744 and HIC 179686 and provides a free estimate after a visit. See the [deck roof service](/services/deck-roofs) and [Canton service details](/service-areas/canton); [Norwood](/service-areas/norwood) is also covered."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof go over my existing Canton deck?",
+      "answer": "Sometimes. The footings and framing must carry the roof's weight and snow, and the posts must be anchored against uplift. Many decks need new footings at the roof posts."
+    },
+    {
+      "question": "Is a metal roof a good choice over a deck?",
+      "answer": "For low-slope roofs, yes. Standing seam metal drains at shallow pitches where shingles leak. On steeper roofs, matching the house shingles usually looks better."
+    },
+    {
+      "question": "Will a covered deck make the rooms behind it darker?",
+      "answer": "It can. A higher roof, a skylight panel or a lighter ceiling keeps more daylight in the adjacent windows. Check the roof height against the window heads before building."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

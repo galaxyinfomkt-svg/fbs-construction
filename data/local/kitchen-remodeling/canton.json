@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Canton, MA: replacing 1990s and 2000s builder kitchens, gas or induction on Eversource service, islands, cabinets and venting.",
+  "answer": "Gas heats 60% of Canton homes, and Eversource supplies both the gas and the electricity, so most kitchen remodels here weigh a new gas range against induction early. FBS Construction rebuilds Canton kitchens, many of them original builder kitchens in 1990s and 2000s colonials, with the layout, circuits and venting settled before cabinets are ordered.",
+  "sections": [
+    {
+      "heading": "The builder kitchen at the end of its first life",
+      "paragraphs": [
+        "Census data shows 13% of Canton homes were built in the 1990s and another 13% in the 2000s. Kitchens from that era share a pattern: oak or thermofoil doors, laminate or early granite tops, a peninsula where owners now want an island, and recessed cans spaced for incandescent bulbs. The bones are usually good; the room is simply worn and laid out for how families cooked two decades ago.",
+        "Because these houses have drywall, standard framing and accessible basements, a full kitchen rebuild here is often more about choices than structure. That makes planning the order of decisions important: layout and appliance sizes first, then cabinets, then counters, then lighting and finishes."
+      ]
+    },
+    {
+      "heading": "Gas, induction and the panel",
+      "paragraphs": [
+        "Keeping gas is straightforward when the line already reaches the range wall. If the range moves to an island, the line has to run under the floor, and the connector and shutoff should be accessible behind the unit. Choosing induction instead calls for a dedicated range circuit, and many houses from these decades have panels already loaded with central air, a dryer and sometimes a car charger. A load calculation from an electrician answers whether the panel can take it or needs an upgrade.",
+        "Either way, specify a hood ducted to the outside, sized to the cooktop, with the shortest straight duct run available. Larger fans may raise a makeup air question that should be answered on paper."
+      ]
+    },
+    {
+      "heading": "Peninsula to island",
+      "paragraphs": [
+        "Swapping a peninsula for an island is the most common layout request in kitchens of this age. Plan clearances first: an aisle wide enough for two people, room for the dishwasher door to open without blocking the walkway, and a landing area beside the cooktop and refrigerator. An island sink or cooktop adds plumbing and venting under the floor, so check the joist direction from the basement before drawing it in.",
+        "Removing the soffits above the old wall cabinets gains height for taller uppers, but soffits sometimes hide ducts or a vent stack. Open one end before committing to ceiling-height cabinets."
+      ]
+    },
+    {
+      "heading": "Estimate and permits",
+      "paragraphs": [
+        "Expect electrical, plumbing and gas permits for most full remodels, plus a building permit if a wall moves. The written estimate should list cabinets, counters and appliances with who supplies each, and state what happens if subfloor damage turns up under the sink.",
+        "FBS Construction holds CSL CS-117744 and HIC 179686 and provides a free written estimate after a site visit. Details on the [kitchen remodeling service](/services/kitchen-remodeling) and other [work in Canton](/service-areas/canton); [Stoughton](/service-areas/stoughton) is served as well."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move my Canton kitchen range to a new island?",
+      "answer": "Usually. A gas line can be run under the floor, or an induction circuit can be pulled from the panel. Plan the ventilation at the same time, since island hoods need a duct path through the ceiling or a downdraft unit."
+    },
+    {
+      "question": "Are original 1990s cabinets worth refacing instead of replacing?",
+      "answer": "Refacing works if the boxes are solid plywood and the layout stays. Particleboard boxes with water damage under the sink, or a layout change, usually make replacement the better choice."
+    },
+    {
+      "question": "Does switching from gas to induction change my Eversource account?",
+      "answer": "Removing the range alone rarely changes the gas service if the furnace or water heater still uses it. The electrical side may need a panel or service upgrade, which the electrician coordinates with the utility."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034, B25040); MassGIS utilities"
+}

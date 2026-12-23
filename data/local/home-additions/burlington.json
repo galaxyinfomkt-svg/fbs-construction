@@ -1,0 +1,47 @@
+{
+  "meta": "Home additions in Burlington, MA: second stories on 1960s-1970s ranches and over garages, framed for a 50 psf ground snow load. CSL CS-117744.",
+  "answer": "A Burlington house built around the typical year of 1972 usually sits on a lot that leaves little room to build outward, under a roof that was never framed to carry another floor. FBS Construction plans additions here, from second stories over ranches to rooms above an attached garage, starting with the foundation, the framing below and the 50 psf ground snow load Massachusetts sets for the town.",
+  "sections": [
+    {
+      "heading": "Going up on a ranch or raised ranch",
+      "paragraphs": [
+        "The 1960s gave Burlington 17% of its homes, and many are one-story ranches or raised ranches where setbacks block a large rear or side extension. Going up is often the only direction left. Feasibility is decided below the first floor: the width of the footings, the condition of the poured or block foundation, and whether the exterior walls and the center girder can take a second set of floor loads. An engineer's review of those three items belongs before any design drawing.",
+        "On a raised ranch the upper floor rests on a girder and a line of steel or wood columns in the lower level. A full story on top concentrates new load on those columns, and the pads under them were often poured for one floor. Expect new column footings or a deeper girder in the structural plan once the lower ceiling is opened."
+      ]
+    },
+    {
+      "heading": "Snow load and valleys",
+      "paragraphs": [
+        "780 CMR gives Burlington a 50 psf ground snow load, which the designer converts into the roof load for new rafters or trusses. Where a second story steps back from the floor below, or where a new roof meets the old one in a valley, snow drifts deeper than average and the framing in that zone must be heavier. Low-slope tie-ins between an addition and the original roof are the spots most likely to leak after a long winter, so ask exactly how the valley and step flashing will be built."
+      ]
+    },
+    {
+      "heading": "Rooms over the garage",
+      "paragraphs": [
+        "No FBS addition in Burlington is published yet. The closest documented job is in Groton, where a second story went up over an attached garage and was carried from winter framing to finished bedrooms, a hallway, a walk-in closet and a laundry room: [second-story addition over the garage](/projects/second-story-addition-over-garage). Garage additions bring their own checklist: the garage ceiling becomes a fire separation, the slab edge and its footings must carry new bearing walls, and the floor over an unheated bay needs insulation and air sealing so the bedroom above is not cold underfoot."
+      ]
+    },
+    {
+      "heading": "Adding on or moving, and what the estimate must show",
+      "paragraphs": [
+        "With a Census median home value of 740,600, Burlington owners often weigh an addition against selling and buying a larger house in town. That choice is personal, but the estimate should make the comparison possible. It should separate foundation work, framing, roofing, windows, siding, insulation, mechanical extensions and interior finishes, and say who carries the engineering and the architectural drawings. Structural work on an addition must run under a licensed Construction Supervisor; FBS Construction holds CSL CS-117744 and HIC 179686.",
+        "Heating the new rooms is a separate decision. Extending ducts from an older furnace, adding a ductless heat pump or running a new zone off a boiler each changes the electrical or mechanical scope. Read the [home additions service](/services/home-additions), the [Burlington service area](/service-areas/burlington), or nearby [Bedford](/service-areas/bedford) and [Lexington](/service-areas/lexington)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Burlington ranch foundation hold a second floor?",
+      "answer": "Sometimes as built, often with reinforcement. An engineer checks the footing size, the foundation walls and the girder columns, and that answer decides whether the project goes up or out."
+    },
+    {
+      "question": "Can we live in the house while a second story is built?",
+      "answer": "Many families stay for part of the job, but the stage when the roof is open and the new floor is framed is disruptive and exposed to weather. Plan that stage around the season, with a temporary cover ready."
+    },
+    {
+      "question": "Who draws the plans for an addition permit?",
+      "answer": "An architect or designer prepares the plans, and an engineer stamps the structural parts when the building department asks for it. The estimate should say who hires each one."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); ACS 2020-2024"
+}

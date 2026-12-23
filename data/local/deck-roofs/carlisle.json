@@ -1,0 +1,45 @@
+{
+  "meta": "Deck roofs in Carlisle, MA: covering a deck for a 30 psf flat-roof snow load and 117 mph design wind, with footings, posts and flashing checked first.",
+  "answer": "Putting a roof over a deck in Carlisle means building for a 30 psf flat-roof snow load and a 117 mph design wind, more than most existing decks were framed to carry. FBS Construction checks the footings, beam and ledger of a Carlisle deck first, then designs a roof that ties into the house and keeps water out of the wall below.",
+  "sections": [
+    {
+      "heading": "Why the deck frame comes first",
+      "paragraphs": [
+        "An open deck carries people and furniture. A covered deck adds rafters, sheathing, roofing and snow, all delivered through a few posts to a few footings. Those footings often have to be replaced with larger ones set below frost, and the beam under the posts may need upgrading. The ledger is the other weak spot: older decks were often nailed to the band joist with no flashing, and a roof makes that connection matter more."
+      ]
+    },
+    {
+      "heading": "Uplift on an open-sided roof",
+      "paragraphs": [
+        "At a 117 mph design wind, an open-sided roof behaves like a wing; wind gets under it and tries to lift it. Hurricane ties at every rafter, post caps and bases rated for uplift, and through-bolted connections into the house framing keep it in place. Ask which hardware the drawings call for, and make sure the posts are tied to the footings, not just resting on them."
+      ]
+    },
+    {
+      "heading": "Where the new roof meets the house",
+      "paragraphs": [
+        "The cover can tie into the main roof, run as a shed under the eave, or stand on its own beam beside the house. Each option has a weak point: a valley that collects ice, a shallow pitch that holds snow, or a joint at the wall that depends on flashing. Ice-and-water membrane on low-slope sections, kickout flashing at the bottom of every roof-to-wall line, and gutters sized for the added area keep water off the deck and away from the foundation."
+      ]
+    },
+    {
+      "heading": "Ceiling, lighting and the estimate",
+      "paragraphs": [
+        "A finished ceiling of bead board or PVC planks hides the framing, holds a fan and recessed lights, and stays cleaner than open rafters. The estimate should list footing upgrades, post and beam sizes, roofing material and connection hardware. The FBS [Groton exterior project](/projects/groton-siding-windows-deck-and-front-porch) includes a new covered deck with white railings. FBS Construction holds CSL CS-117744 and HIC 179686. More on [deck roofs](/services/deck-roofs) and [Carlisle](/service-areas/carlisle); [Chelmsford](/service-areas/chelmsford) is also served."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can any Carlisle deck take a roof?",
+      "answer": "Not without an inspection. Many decks need new footings and a heavier beam, and some are simpler to rebuild together with the roof."
+    },
+    {
+      "question": "Should a deck roof match my house shingles?",
+      "answer": "On a pitched cover, usually yes. A low-slope section often needs a membrane instead of shingles to stay watertight."
+    },
+    {
+      "question": "Will a covered deck make the room behind it dark?",
+      "answer": "It can. Skylights in the cover, a higher pitch or covering only part of the deck keep daylight reaching the house."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

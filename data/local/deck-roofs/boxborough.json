@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Boxborough, MA: gable or shed roofs over new and existing decks, sized for a 35 psf flat-roof snow load and flashed to the house.",
+  "answer": "The state code sets a 35 psf flat-roof snow load for Boxborough, which is the figure a low shed roof over a deck must carry. FBS Construction builds roofs over new and existing Boxborough decks, choosing the roof shape, posts and footings to carry that weight and tying the roof into the house without opening a leak.",
+  "sections": [
+    {
+      "heading": "Shed, gable or hip",
+      "paragraphs": [
+        "A shed roof is the simplest: one slope, rafters bearing on a ledger at the house and a beam at the outside edge. On a two-story colonial it fits under the second-floor windows. Its weakness is pitch. A shallow shed holds snow longer and needs a low-slope membrane instead of shingles in most cases, and it is the roof the flat-roof snow figure was written for.",
+        "A gable roof gives a taller, vaulted ceiling and sheds snow better, but it needs room on the wall to tie in and creates two valleys where it meets the main roof. A hip roof looks finished from every side and handles wind well, at the price of more framing. On a ranch, the choice usually depends on whether the new roof can tie into the existing eave or must sit on its own ledger below it."
+      ]
+    },
+    {
+      "heading": "Carrying the weight down",
+      "paragraphs": [
+        "A roof over a deck adds dead load, snow and wind to posts that were sized only for people. Every post that carries the roof needs a footing sized for it, below frost, and a connector at top and bottom. The beam under the rafters spans between those posts, so fewer posts means a deeper beam. Ask the estimate to show the footing size, the beam material and how the posts connect to it, and whether the existing deck footings were dug up and measured or just assumed.",
+        "Snow also slides. A gable or steep shed roof over a deck can dump its load onto the stairs or the path, so place the stairs on a gable end when possible, or plan a snow guard."
+      ]
+    },
+    {
+      "heading": "The flashing at the house wall",
+      "paragraphs": [
+        "Leaks happen where the new roof meets the old wall. The siding is removed along that line, the ledger is bolted to the house framing with a spacer or drainage gap, and step flashing or a continuous metal flashing is woven behind the siding and house wrap. Ice-and-water membrane runs up the wall and across the low edge. On vinyl-sided Boxborough homes, the J-channel and trim should be reinstalled above the flashing, not caulked over it.",
+        "Under the roof, a finished ceiling of beadboard or composite panels hides the framing and gives a clean place for lights and a fan; vent the roof above it like any other roof."
+      ]
+    },
+    {
+      "heading": "A documented example",
+      "paragraphs": [
+        "In Groton, FBS took out an old deck and built a [new covered deck with white railings](/projects/groton-siding-windows-deck-and-front-porch) as part of a whole-house exterior job. There is no covered deck from FBS published in Boxborough yet. Licensed under CSL CS-117744 and HIC 179686, FBS gives a written estimate free after seeing the deck. See the [deck roof service](/services/deck-roofs), our [Boxborough page](/service-areas/boxborough), or covered decks near [Westford](/service-areas/westford)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a shed roof over my Boxborough deck strong enough for snow?",
+      "answer": "It can be, if the rafters, beam and posts are sized for the town's flat-roof snow figure. Low slopes also need a membrane rated for that pitch."
+    },
+    {
+      "question": "Can a deck roof tie into my existing roof instead of the wall?",
+      "answer": "Often on a ranch, where the eave is low. It means valleys and careful flashing. On a two-story house, a ledger on the wall is usually simpler."
+    },
+    {
+      "question": "Will a covered deck make my kitchen darker?",
+      "answer": "It can. Skylights or a higher gable with a glazed end keep light coming into the rooms behind the deck."
+    }
+  ],
+  "sources": "780 CMR, Table 301.2(2)"
+}

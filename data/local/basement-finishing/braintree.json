@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Braintree, MA: planning around oil tanks and boilers, low beams and ducts, with moisture, radon and egress checked before framing.",
+  "answer": "Oil still heats 4,532 Braintree homes, and in most of them the tank and boiler sit in the basement that the owners would like to finish. FBS Construction finishes basements in Braintree as family rooms, offices and guest suites, planning the mechanical space, headroom and moisture control before any wall is framed.",
+  "sections": [
+    {
+      "heading": "Sharing the floor with the tank and boiler",
+      "paragraphs": [
+        "In an oil-heated house the first decision is what happens to the equipment. A steel tank near the end of its life is a good candidate to replace or remove before finishing, because getting a new one in later means taking apart finished walls. Some owners use the project to switch fuels entirely; with National Grid gas on many Braintree streets, the tank can come out and free up a whole corner.",
+        "If the boiler stays, it needs its own enclosed room with service clearance in front, combustion air, and a door wide enough to replace the unit someday. The chimney or vent connection, the fill and vent pipes for the tank, and the oil line must remain accessible. Ask that the drawing shows this room first and the finished space around it second."
+      ]
+    },
+    {
+      "heading": "Headroom under beams, ducts and pipes",
+      "paragraphs": [
+        "Basements under 1950s Braintree houses usually have workable clear height between the slab and the joists, but the main beam, heating pipes and ducts hang lower. Measure under each of them, not just in the open middle of the room. Ducts can often be rerouted into joist bays; a steel or wood beam cannot move, so the layout puts hallways or soffits under it and keeps the main room where the ceiling is highest.",
+        "A finished ceiling can be drywall for a cleaner look or a suspended grid where shutoff valves, cleanouts and junction boxes need to stay reachable."
+      ]
+    },
+    {
+      "heading": "Materials that tolerate a foundation",
+      "paragraphs": [
+        "Concrete stays cool and slightly damp, so the wall assembly has to handle that. Rigid foam board glued or fastened directly to the foundation, with seams taped, keeps warm room air off the cold concrete. Framing goes inside the foam with a treated bottom plate. The rim joist along the top of the wall is the leakiest spot in most basements and should be sealed with foam before the ceiling closes.",
+        "On the floor, choose products that are rated for below-grade use, such as luxury vinyl plank over a dimpled underlayment or a floating engineered floor. A dehumidifier with a drain to the sump or a condensate pump keeps the room comfortable through humid summers."
+      ]
+    },
+    {
+      "heading": "Tests and permits before framing",
+      "paragraphs": [
+        "Run a radon test before finishing, since a finished basement becomes living space and a mitigation fan is easier to install while walls are open. A finished basement needs a building permit, and any bedroom must have an egress opening. Read more about the [basement finishing service](/services/basement-finishing) and the [Braintree area](/service-areas/braintree); the same visit schedule reaches [Randolph](/service-areas/randolph)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I replace my oil tank before finishing the basement?",
+      "answer": "If it is old or you plan to switch fuels, yes. Doing it before the walls go up avoids opening finished space later."
+    },
+    {
+      "question": "Can the boiler be closed into its own room?",
+      "answer": "Yes, with service clearance, combustion air and a door large enough to remove the unit. The room should be planned before the rest of the layout."
+    },
+    {
+      "question": "Is a radon test needed in a Braintree basement?",
+      "answer": "It is cheap and worth doing before finishing. If levels are high, a mitigation system is simpler to install while the walls are still open."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utilities"
+}

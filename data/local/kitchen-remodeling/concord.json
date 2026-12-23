@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Concord, MA: gas from National Grid or induction on Concord Light, venting, cabinets and layout in older and postwar houses.",
+  "answer": "About half of Concord homes, 53%, heat with gas from National Grid, while electricity comes from the town's own Concord Municipal Light Plant. That split shapes most kitchen remodels here: keep a gas range on the existing line or move to induction on the light plant's service. FBS Construction plans the fuel, the hood and the layout before a cabinet is ordered.",
+  "sections": [
+    {
+      "heading": "Choosing between the gas line and an induction circuit",
+      "paragraphs": [
+        "Keeping gas is straightforward when the supply already reaches the range wall. If the range moves to an island, the line has to run under the floor, be sized for the appliance and pass a pressure test, and a plumber or gas fitter pulls a separate permit for it. Induction trades that work for a heavy dedicated circuit. On an older panel that circuit can be the one that does not fit, so the electrician should run a load calculation that counts the dryer, any heat pump and a future car charger.",
+        "If the service has to grow, the request goes to Concord Municipal Light Plant rather than a private utility. Build that into the schedule, because cabinets can arrive long before a meter change is done."
+      ]
+    },
+    {
+      "heading": "Venting that actually leaves the house",
+      "paragraphs": [
+        "A recirculating hood does little for a gas cooktop. Plan a ducted hood with the shortest run to an outside wall, smooth rigid duct, a damper at the wall cap and a fan sized to the cooktop rather than the biggest number on the box. Large fans in a tight house pull air from somewhere, and in a home with a fuel-burning water heater or boiler that can mean backdrafting. Ask whether makeup air is needed and where it will come from."
+      ]
+    },
+    {
+      "heading": "Old kitchens and postwar kitchens",
+      "paragraphs": [
+        "A kitchen in a pre-1940 Concord house is often a later addition at the back, with a floor a step lower than the dining room, a chimney in one corner and windows set where nobody would place uppers. Leveling that floor and squaring the walls is part of the job. In a 1960s or 1970s colonial the kitchen is usually square, but closed off from the family room by a bearing wall, so opening it means a beam and posts that reach the foundation.",
+        "Plan the work triangle around the island, not the other way round. Leave enough aisle for two people at the range and sink, plan island outlets with the electrician under the current electrical code, and keep the dishwasher next to the sink so the drain stays short. Cabinet boxes in plywood hold screws better near a sink than particleboard does."
+      ]
+    },
+    {
+      "heading": "Starting the project",
+      "paragraphs": [
+        "A good estimate lists cabinets, counters, appliances, who supplies each, and what happens if rot shows up under the sink. FBS Construction writes it free after a visit and works under CSL CS-117744 and HIC 179686. See the [kitchen remodeling service](/services/kitchen-remodeling) and [what we do in Concord](/service-areas/concord); we also serve [Carlisle](/service-areas/carlisle) and [Maynard](/service-areas/maynard)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move my gas range to an island in a Concord kitchen?",
+      "answer": "Usually, if the floor framing allows a line underneath. The gas fitter sizes and tests the new run and files a separate permit."
+    },
+    {
+      "question": "Who do I call to upgrade service for an induction range in Concord?",
+      "answer": "Your electrician applies to Concord Municipal Light Plant after confirming the load calculation. Start early, since meter work has its own schedule."
+    },
+    {
+      "question": "Do I need makeup air for a big range hood?",
+      "answer": "Large hoods in tight houses often do. It matters more when a boiler or water heater burns fuel in the basement."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utilities"
+}

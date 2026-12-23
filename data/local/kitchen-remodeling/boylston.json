@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Boylston, MA: utility gas, propane or induction, cabinets, islands and range hoods, with the panel and chimney draft checked first.",
+  "answer": "In Boylston the cooking fuel is often the first kitchen decision, because only 19% of homes are on utility gas and another 6% run on bottled propane. FBS Construction remodels Boylston kitchens, from new cabinets in the same footprint to full layout changes, and settles fuel, circuits and venting before anything is ordered.",
+  "sections": [
+    {
+      "heading": "Utility gas, propane or induction",
+      "paragraphs": [
+        "Eversource gas reaches 374 Boylston homes. Another 119 rely on bottled gas, which means a tank outside and appliances set up for LP rather than natural gas. Most ranges convert with an orifice kit, but the conversion, the regulator and a pressure test belong to a licensed gas fitter. If a new deck or addition will crowd the tank, plan its new location with the propane supplier at the same time.",
+        "Where there is no gas, induction is the usual choice. It needs a dedicated heavy circuit, and an older panel may have no room left. Power in town comes from the Boylston Municipal Light Department, so if the service has to grow, the meter and drop are coordinated with the light department. Get the electrician's load calculation before picking appliances."
+      ]
+    },
+    {
+      "heading": "Newer kitchens have different problems",
+      "paragraphs": [
+        "Not every kitchen here sits in an old house. The Census dates 8% of Boylston homes to the 2000s and 10% to the 2010s. Kitchens from those years usually have workable layouts but builder-grade cabinets with particleboard boxes, entry-level tops and a microwave that blows cooking air back into the room. Those remodels are about plywood boxes, soft-close hardware, a real ducted hood and more outlets on the island, not about moving walls.",
+        "In the capes and ranches from the 1950s and 1970s the issue is room to work. Gaining it may mean a peninsula, a pantry wall or opening into the dining room, which brings in the beam questions covered on [interior remodeling in Boylston](/service-areas/boylston/interior-remodeling)."
+      ]
+    },
+    {
+      "heading": "Hoods, makeup air and chimney draft",
+      "paragraphs": [
+        "A recirculating hood with a charcoal filter does little against steam and grease. Ducting to an outside wall or through the roof, with the shortest straight run and a damper that seals, is worth the effort. Insulate the duct where it passes through cold space so it does not drip.",
+        "Fan size needs judgment in this town. Most Boylston houses burn oil, and the Census counts 57 that heat mainly with wood. A powerful exhaust fan in a tightened house can pull air back down a boiler flue or stove chimney. Match the hood to the range and the house, and ask about makeup air before buying a large unit."
+      ]
+    },
+    {
+      "heading": "What the estimate should spell out",
+      "paragraphs": [
+        "A useful kitchen estimate names the cabinet line and box construction, the counter material and edge, who supplies each appliance, the electrical and plumbing scope, the flooring, and what happens if rot turns up under the sink. In Massachusetts the electrical, plumbing and gas portions each carry their own permit, pulled by the licensed trade.",
+        "More on scope is on the [kitchen remodeling](/services/kitchen-remodeling) page, and the town overview is at [Boylston](/service-areas/boylston). FBS Construction, licensed under CSL CS-117744 and HIC 179686, writes the estimate after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I have a gas range in Boylston if my street has no gas main?",
+      "answer": "Yes, with propane from an outdoor tank. The range must be converted for LP, and the fitter checks the line, the regulator and the connection."
+    },
+    {
+      "question": "Could a new range hood affect my wood stove or oil boiler?",
+      "answer": "A strong fan can depressurize a tight house and pull exhaust back down a chimney. Size the hood sensibly and add makeup air for large fans."
+    },
+    {
+      "question": "Is a builder kitchen from the 2000s worth a full gut?",
+      "answer": "Not always. If the layout works, better cabinets, counters, lighting and a ducted hood in the same footprint usually fix what bothers people."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25034); MassGIS utilities"
+}

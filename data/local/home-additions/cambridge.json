@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Cambridge, MA: second stories, dormers and rear bump-outs on tight lots, framed for 40 psf ground snow and 120 mph wind.",
+  "answer": "An addition in Cambridge usually means going up or pushing a few feet off the back, because lots are small and houses stand close together. FBS Construction designs and builds additions here under a Massachusetts Construction Supervisor License, with new framing sized for the city's 40 psf ground snow load and 120 mph design wind.",
+  "sections": [
+    {
+      "heading": "Who can actually add on",
+      "paragraphs": [
+        "Detached houses are a minority in this city: the Census counts 5,416 of them, plus 3,549 attached single-family homes such as row houses and townhouses. Single-family housing makes up just 10% of the total, so the owners in a position to add on mostly hold one of those buildings, or a two-family where both units agree to the change.",
+        "Zoning is the first gate, before any framing plan. Cambridge limits how much floor area a lot may carry and how near a building may come to its lot lines, and many older houses already exceed one limit or another. Ask the designer to check your lot against the district rules and to say plainly whether the plan needs relief from the Board of Zoning Appeal, because that hearing, not the carpentry, sets the calendar."
+      ]
+    },
+    {
+      "heading": "Going up on an old frame",
+      "paragraphs": [
+        "A second story or a large dormer puts new weight on walls and footings sized for a single roof. On a pre-war house, open a few test spots early: balloon framing with studs running from sill to rafters, undersized headers over wide openings and rotted sills on the shady side are all common. Balloon-framed walls are also open from basement to attic, so fire blocking goes in at each floor line while the walls are exposed.",
+        "An engineer should trace the path each new load takes to the ground. Where the old foundation is brick or fieldstone, new posts may need their own footings poured in the basement. The [second story built over a garage](/projects/second-story-addition-over-garage) in Groton shows the sequence from winter framing to finished bedrooms, a walk-in closet and laundry; it is our closest documented example, since no Cambridge addition is published yet."
+      ]
+    },
+    {
+      "heading": "Snow drift, uplift and the tie-in",
+      "paragraphs": [
+        "Where a new lower roof meets a taller existing wall, snow piles up against it, so the rafters and headers in that strip are designed for drift above the flat ground value. The wind figure drives the hold-down hardware: continuous straps from rafter to stud to sill, and sheathing nailed on a tighter pattern at edges and corners.",
+        "The joint between old roof and new is where additions leak. The estimate should show step flashing and counterflashing at every wall intersection, self-adhered ice barrier along eaves and valleys, and how the new siding laps over the old so water always runs outward."
+      ]
+    },
+    {
+      "heading": "Abutters, heat and paperwork",
+      "paragraphs": [
+        "On a dense block, abutters are notified of a zoning hearing, and their questions about shadow and privacy are easier to answer with elevations than with promises. Plan the mechanical side at the same time: the existing boiler may not reach the new rooms, and a separate ductless heat pump changes the electrical load.",
+        "FBS Construction holds CSL CS-117744 and HIC registration 179686 and visits before writing a free estimate. Read more about the [home additions service](/services/home-additions) and the [Cambridge service area](/service-areas/cambridge), or nearby work in [Belmont](/service-areas/belmont) and [Arlington](/service-areas/arlington)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I add a third floor to my Cambridge two-family?",
+      "answer": "Only if zoning allows the added floor area and height on that lot, and many lots are already at or past the limit. Have zoning reviewed before paying for full construction drawings; the structural question comes second."
+    },
+    {
+      "question": "Does a dormer count as an addition for zoning?",
+      "answer": "If it creates usable headroom, it usually adds countable floor area and is reviewed the same way. A shed dormer on the rear slope is often the least visible way to gain a bedroom."
+    },
+    {
+      "question": "Who signs for the structural work on an addition?",
+      "answer": "Massachusetts expects a licensed construction supervisor on the permit for structural work. Ask to see the license number before signing a contract."
+    }
+  ],
+  "sources": "ACS 2020-2024; 780 CMR 10th ed."
+}

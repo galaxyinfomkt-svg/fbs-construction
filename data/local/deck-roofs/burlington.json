@@ -1,0 +1,47 @@
+{
+  "meta": "Deck roofs in Burlington, MA: covered decks framed for a 30 psf flat-roof snow load and 118 mph design wind, posts on real footings, flashed tie-ins.",
+  "answer": "Putting a roof over a Burlington deck means designing for weight and for wind: 780 CMR lists a 30 psf flat-roof snow load and a 118 mph design wind for the town. FBS Construction builds roofs over new and existing decks, with the posts, footings and house connection checked before the roof itself is designed.",
+  "sections": [
+    {
+      "heading": "Snow sitting on a low-slope roof",
+      "paragraphs": [
+        "Deck roofs are often low-slope sheds tucked under second-floor windows, which is exactly where snow collects. The 30 psf flat-roof value is the starting point the designer adjusts for pitch and for drift sliding off the higher main roof, which can pile snow against the house wall. That drift zone gets heavier rafters or tighter spacing, and the outer beam has to carry the result down to the posts.",
+        "A low slope also limits the roofing. Below the shingle maker's minimum pitch, a membrane or standing-seam metal is used instead, and the design slope should be checked against that minimum before framing."
+      ]
+    },
+    {
+      "heading": "Wind lifts as hard as snow presses",
+      "paragraphs": [
+        "A covered deck is open underneath, so wind gets below the roof and pulls it up. With a 118 mph design wind, rafters need rated ties to the beam and ledger, posts need connectors at the beam and at the footing, and the footings must be heavy enough or anchored to resist uplift. Toenailed rafters and posts resting loose in a base are frequent faults in older covered decks."
+      ]
+    },
+    {
+      "heading": "The joint between new roof and house",
+      "paragraphs": [
+        "Most leaks start at the tie-in. If the roof attaches to a wall, the siding comes off along that line, a ledger is bolted to the framing, and step and head flashing go in behind the siding before it is reinstalled. If the roof ties into the existing roof, shingles are woven or flashed into the valley. On vinyl-sided Burlington houses, the J-channel and trim are reset to follow the new roof line."
+      ]
+    },
+    {
+      "heading": "A documented covered deck",
+      "paragraphs": [
+        "Burlington does not yet have a published FBS deck roof. A comparable job is in Groton, where the old deck came out and a new covered deck with white railings and a vaulted ceiling was built as part of a whole-house exterior: [Groton siding, windows, deck and portico](/projects/groton-siding-windows-deck-and-front-porch). On an existing deck the same order applies: check the footings and beam first, then decide between reinforcing and rebuilding.",
+        "A building permit is needed, plus an electrical permit for a ceiling fan or lights. FBS Construction holds CSL CS-117744 and HIC 179686. See the [deck roofs service](/services/deck-roofs) and the [Burlington service area](/service-areas/burlington)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof go over my existing Burlington deck?",
+      "answer": "If the footings, posts and beam can carry the added load and resist uplift. Many older decks need larger footings or new posts under the roof line."
+    },
+    {
+      "question": "Gable or shed roof over a deck?",
+      "answer": "A shed is simpler and fits under upstairs windows. A gable gives more height and light and matches the house, but needs more clearance at the wall."
+    },
+    {
+      "question": "What ceiling finish suits a covered deck?",
+      "answer": "Tongue-and-groove PVC, painted wood or vented vinyl soffit panels. Set a fan-rated box and run the wire before the ceiling is closed."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

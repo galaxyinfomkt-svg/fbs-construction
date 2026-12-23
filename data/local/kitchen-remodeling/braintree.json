@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Braintree, MA: opening 1950s ranch and cape kitchens, removing soffits, and planning gas or induction with Boston Gas and BELD.",
+  "answer": "Braintree's most common house is a postwar ranch or cape, and its kitchen is usually a narrow room at one end with a wall separating it from the living space. FBS Construction remodels kitchens in Braintree, from new cabinets in the same footprint to a full gut with the wall removed and beamed, with the gas, electrical and venting planned before anything is ordered.",
+  "sections": [
+    {
+      "heading": "The postwar kitchen and why it feels small",
+      "paragraphs": [
+        "Houses from the 1940s and 1950s make up more than a quarter of Braintree, and their kitchens were drawn for one cook. Typical problems: a single run of counter broken by the back door, a window placed where the upper cabinets should go, a radiator or baseboard under the only free wall, and a doorway to the dining area that leaves no room for an island.",
+        "There are three common fixes. Removing or shortening the wall to the living or dining room, with a beam if it carries ceiling joists. Moving the back door so the counter can run unbroken. Or borrowing space from a pantry, back hall or half bath next to the kitchen. A simple sketch of the room with every door, window and heat source marked is the right start for any of them."
+      ]
+    },
+    {
+      "heading": "Soffits and what hides above the cabinets",
+      "paragraphs": [
+        "Many kitchens from that era have boxed soffits over the wall cabinets. Some are empty, some hide a duct, a drain from the bath upstairs or a run of wiring. Cut a small inspection hole before deciding to remove them. If they are empty, taking them out allows taller cabinets that reach the ceiling; if a pipe or duct runs through, it can be rerouted or the soffit can be kept and trimmed to look intentional.",
+        "The same goes for the ceiling. Recessed lights in a kitchen under an attic need fixtures rated for insulation contact and air sealed at the housing, or they become small chimneys that pull warm air into the attic all winter."
+      ]
+    },
+    {
+      "heading": "Cooking fuel in a town with its own light department",
+      "paragraphs": [
+        "Gas heats 51% of Braintree homes, supplied by National Grid (Boston Gas), so many kitchens already have a gas line near the range. Power, though, comes from the Braintree Electric Light Department, a municipal utility rather than Eversource or National Grid electric. If the new kitchen adds an induction range, a second oven or a larger panel, the service question goes to BELD, and that conversation should happen before the appliance order.",
+        "Whatever the fuel, a range hood should exhaust outdoors through rigid duct with as few turns as possible. Recirculating hoods are a last resort when no wall or roof route exists."
+      ]
+    },
+    {
+      "heading": "Reading a kitchen estimate",
+      "paragraphs": [
+        "A useful estimate separates cabinets, counters, appliances, plumbing, electrical and finish work, and says who supplies each. It should state whether the floor goes back to the subfloor and how a wall removal will be supported. Electrical, plumbing and gas work each need their own permit in Massachusetts. See the [kitchen remodeling service](/services/kitchen-remodeling), and the [Braintree area page](/service-areas/braintree) for nearby towns."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the soffits above my Braintree kitchen cabinets be removed?",
+      "answer": "Often, once an inspection hole shows what is inside. Empty soffits come out easily; ones hiding a drain or duct need rerouting or a redesign around them."
+    },
+    {
+      "question": "Who handles a service upgrade for an induction range in Braintree?",
+      "answer": "The Braintree Electric Light Department, the town's own electric utility. An electrician files the request after a load calculation shows the panel needs more capacity."
+    },
+    {
+      "question": "Is it worth moving the kitchen to another room?",
+      "answer": "Rarely in a ranch or cape, because plumbing, venting and the gas line all have to follow. Opening walls around the existing kitchen usually gets more for the effort."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS utility layers"
+}

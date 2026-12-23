@@ -1,0 +1,52 @@
+{
+  "meta": "Kitchen remodeling in Burlington, MA: soffits, split-level drain paths, propane and all-electric homes, cabinets, counters and islands. Free written estimate.",
+  "answer": "Most Burlington kitchens being remodeled sit in a ranch or split-level from the 1950s through the 1970s, and the work turns on three things: what hides in the soffits, where a drain can run, and how the house is fueled. FBS Construction rebuilds kitchens in town, from cabinet and counter replacement in the same footprint to full layout changes with an island.",
+  "sections": [
+    {
+      "heading": "Soffits, ducts and the cabinet line",
+      "paragraphs": [
+        "Kitchens of that era often have a boxed soffit above the wall cabinets. Sometimes it is empty framing, but often it hides a duct, a bath fan line or a drain from the floor above. Taking soffits out to run cabinets to the ceiling is a frequent request; cut a small inspection hole first and plan the reroute if something live is inside.",
+        "Upper cabinets in a ranch usually stop at the window over the sink, which faces the backyard. A wider window or a garden window changes the cabinet run, so settle the window before the cabinet order goes in."
+      ]
+    },
+    {
+      "heading": "The middle-level kitchen of a split-level",
+      "paragraphs": [
+        "In a split-level the kitchen sits on the middle level, often right over the lower family room or partly over the garage. Moving the sink into an island means the drain has to slope through the joists to the main stack and needs its own vent, usually an island loop or, where the plumbing code allows it, an air admittance valve. Over a garage, the supply lines also need protection from freezing."
+      ]
+    },
+    {
+      "heading": "Propane and all-electric houses",
+      "paragraphs": [
+        "Gas service is common in town, yet Census counts 307 homes heated with bottled gas and 1,174 heated with electricity. In a propane house a new range or cooktop needs its propane conversion kit and a line check by the supplier, and a tank that also feeds the furnace has a capacity to consider. In an all-electric house, the Eversource service size and the open breaker slots decide whether an induction range, a wall oven and under-cabinet lighting all fit without a service upgrade; ask for the load calculation in writing."
+      ]
+    },
+    {
+      "heading": "Newer kitchens need a different project",
+      "paragraphs": [
+        "Burlington also added 14% of its housing in the 2010s and 9% in the 2000s. Those kitchens rarely need rewiring or a gutted layout. The usual project replaces builder-grade cabinets and laminate or entry-level stone with sturdier boxes, a larger island and a hood that vents outdoors, often keeping the plumbing where it is. That keeps the scope tighter and the permits simpler."
+      ]
+    },
+    {
+      "heading": "Before the cabinet order",
+      "paragraphs": [
+        "A written estimate should list cabinets, counters, sink and faucet, appliances and who supplies each, the flooring decision, and what happens if the subfloor under the old sink is soft. Electrical and plumbing permits apply to that work. FBS Construction holds CSL CS-117744 and HIC 179686. See the [kitchen remodeling service](/services/kitchen-remodeling) and the [Burlington page](/service-areas/burlington); [Woburn](/service-areas/woburn) owners have a page too."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the soffit above my Burlington kitchen cabinets come out?",
+      "answer": "Usually. Empty framing comes out quickly; if it hides a duct or pipe, that line is rerouted into the ceiling or a smaller chase first."
+    },
+    {
+      "question": "My house runs on propane. Can I still cook on gas?",
+      "answer": "Yes. The range is converted for propane, and the supplier confirms that the line size and the tank can serve it along with the other appliances."
+    },
+    {
+      "question": "Does the new floor go in before or after the cabinets?",
+      "answer": "Either works. Running the floor under the cabinets makes later layout changes easier; stopping at the cabinet base saves material. Decide before ordering appliances, since floor height affects the dishwasher opening."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25034); MassGIS utilities"
+}

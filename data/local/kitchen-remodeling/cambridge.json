@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Cambridge, MA: gas or induction, hood ducts through brick and shared walls, galley kitchens and stacked drains in older flats.",
+  "answer": "In Cambridge, 31,452 occupied homes heat with Eversource gas, and in those buildings the range often runs on the same supply, so a kitchen remodel here starts with fuel and exhaust before cabinets. FBS Construction plans and builds Cambridge kitchens in condos, flats and houses, with licensed plumbing, gas and electrical work coordinated inside the job.",
+  "sections": [
+    {
+      "heading": "Keep the burners or go electric",
+      "paragraphs": [
+        "Another 13,765 homes already heat with electricity, so an all-electric kitchen is ordinary here. Induction needs a dedicated range circuit, and in a unit fed by a small subpanel a load calculation decides whether it fits or the service must grow, which in a multi-unit building can involve the utility and the other owners.",
+        "Staying with gas means a licensed gas fitter inspects the supply and connector, and any section that moves is pressure tested. Either way, settle the appliance list before the electrician lays out counter circuits, so there is no second round of cutting into new walls."
+      ]
+    },
+    {
+      "heading": "Where the exhaust can leave",
+      "paragraphs": [
+        "A recirculating hood traps grease but leaves moisture and cooking byproducts in the room. Ducting outdoors does far more, and in a row of three-deckers the route is usually a short run to the rear or side wall. On masonry, a core-drilled hole and wall cap are straightforward; on a condo exterior the wall is usually a common element, and on a protected street the cap may be visible.",
+        "Pick the exit point first, then size the hood to the duct you can actually run. A very large fan in a newly air-sealed unit can raise a makeup air question, so match fan capacity to the cooktop rather than to a showroom model."
+      ]
+    },
+    {
+      "heading": "Galleys, conversions and stacked drains",
+      "paragraphs": [
+        "Many units have a narrow galley, or a kitchen carved from a back bedroom when the building was converted. Measure after the walls are straightened, plan fillers at crooked corners and level the floor before setting base cabinets. Kitchens in stacked flats share drain stacks, so the sink usually stays near its current wall unless a new vent can be routed.",
+        "With a median home value of $1,092,100 across the city, finishes get attention at resale, yet the parts that hold up longest are the hidden ones: plywood cabinet boxes, a stone or quartz top supported along its full length, GFCI protection and enough small-appliance circuits for the counter."
+      ]
+    },
+    {
+      "heading": "Permits and the written estimate",
+      "paragraphs": [
+        "Gas, plumbing and electrical work are each permitted by the licensed trade doing them, with a building permit added when walls move. The estimate should name the cabinet line, counter material, who supplies each appliance, the permits, and what happens if rot or old wiring appears behind the sink.",
+        "FBS Construction holds CSL CS-117744 and HIC 179686 and estimates at no charge after a visit. See the [kitchen remodeling service](/services/kitchen-remodeling), [our Cambridge service area](/service-areas/cambridge) and nearby [Watertown](/service-areas/watertown). No Cambridge kitchen appears among our published projects yet."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a range hood vent out through a brick wall in Cambridge?",
+      "answer": "Usually, with a core drill and a proper damper cap. In a condo, get association approval first, since the exterior wall is typically shared property."
+    },
+    {
+      "question": "Will an induction range force a panel upgrade?",
+      "answer": "Not necessarily. A load calculation on your unit's service shows whether there is capacity; ask for it before buying the appliance."
+    },
+    {
+      "question": "Can I move the kitchen to another room in a three-decker?",
+      "answer": "It is possible, but the drain must slope to a stack and be vented, and the new spot sits over or under a neighbor's rooms. Expect plumbing and structural review, plus the other owners' consent if common pipes change."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utilities"
+}

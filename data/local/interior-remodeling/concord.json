@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Concord, MA: opening walls in 1960s and 1970s houses, beams, old plaster and paint, and winter scheduling.",
+  "answer": "The typical Concord house was built in 1969, and a large share went up in the 1960s and 1970s, so most interior remodels here start with a postwar plan of closed rooms. FBS Construction opens walls, carries loads on new beams and rebuilds finishes, and the work keeps going through the cold months when exterior jobs pause.",
+  "sections": [
+    {
+      "heading": "What a 1969 floor plan looks like from inside",
+      "paragraphs": [
+        "Concord built 15% of its housing in the 1960s and 14% in the 1970s. Those decades gave the town garrison colonials, raised ranches and a good number of contemporaries tucked into wooded lots. The garrison usually has a center hall with the living room on one side and a formal dining room on the other, the kitchen at the back, and a wall between kitchen and family room that is almost always bearing. Raised ranches put the main floor on a beam line that runs the length of the house, and the stair sits in the middle of everything.",
+        "Contemporaries from that era are a different problem. Exposed beams, tongue-and-groove ceilings and clerestory windows look open already, but the ceiling is often the roof deck itself, with little insulation and wiring stapled in shallow chases. Changing a wall there means thinking about the roof above it."
+      ]
+    },
+    {
+      "heading": "Taking out a bearing wall properly",
+      "paragraphs": [
+        "Removing a wall that carries a floor or roof is structural work, and in Massachusetts it runs under a building permit with a licensed construction supervisor responsible. The sequence is temporary shoring on both sides, demolition, a beam sized by span and load, and posts that carry that load all the way to the foundation. A flush beam hidden in the ceiling looks cleaner but needs hangers for every joist; a dropped beam is simpler and can be trimmed out as a design feature.",
+        "Ask where the point loads land. In a raised ranch the new post may sit on the slab in the lower level, and a slab alone is not a footing. Cutting in a proper pad is part of the job, not an extra discovered later."
+      ]
+    },
+    {
+      "heading": "Old surfaces and the dust they make",
+      "paragraphs": [
+        "Some 65% of Concord homes predate 1980, which means lead in the paint, asbestos in some joint compound, textured ceilings and vinyl tile is a real possibility. Older houses in the town center add horsehair plaster on wood lath. A remodel in any home painted before the federal ban on lead paint should follow lead-safe work practices, with containment and cleanup that the estimate actually describes. When opening plaster walls, decide early whether to patch with a skim coat or strip to the studs; mixing the two in one room rarely looks right."
+      ]
+    },
+    {
+      "heading": "Why winter suits interior work in Concord",
+      "paragraphs": [
+        "Concord averages 28 days a year that never get above freezing. Siding and decks slow down then, while interior rooms can be framed, wired, drywalled and trimmed. A project that starts with demolition in late fall can have its rough inspections done before spring. Keep the heat on in the work area so drywall compound and wood flooring acclimate.",
+        "FBS Construction works under CSL CS-117744 and HIC 179686 and gives a free written estimate after walking the house. See the [interior remodeling service](/services/interior-remodeling) and our [Concord page](/service-areas/concord); we also work in [Bedford](/service-areas/bedford) and [Lincoln](/service-areas/lincoln)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the wall between my kitchen and family room load-bearing?",
+      "answer": "In most Concord garrison colonials it is, because it sits under the floor joists of the bedrooms. Check the joist direction in the basement or attic before planning around it."
+    },
+    {
+      "question": "Can I keep my plaster walls during a remodel?",
+      "answer": "Often yes. Sound plaster can be patched and skimmed. Cracked, loose plaster that has pulled off the lath is usually replaced."
+    },
+    {
+      "question": "Does a contemporary with a beamed ceiling need special planning?",
+      "answer": "Yes. The ceiling is often the roof, so new lights, vents or a moved wall can affect insulation and the roof structure."
+    }
+  ],
+  "sources": "ACS 2020-2024 (year built); NOAA 1991-2020"
+}

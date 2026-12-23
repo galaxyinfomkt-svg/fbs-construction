@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Chelmsford, MA: galley and L-shaped postwar kitchens opened up, gas lines from National Grid, ducted hoods, cabinets and floors.",
+  "answer": "With 10,367 Chelmsford homes on utility gas, most kitchen remodels here keep a gas range and spend the planning on layout: opening a closed galley, adding an island, moving the sink. FBS Construction rebuilds Chelmsford kitchens from the subfloor up, with gas, drain and electrical routes decided before cabinets are ordered.",
+  "sections": [
+    {
+      "heading": "The kitchen a postwar ranch came with",
+      "paragraphs": [
+        "Kitchens in the town's ranches and capes were laid out for one cook: a galley or an L along two walls, a window over the sink, a door to the back steps and often a second doorway to the dining room. Two openings and a window leave little wall for cabinets. The usual fixes are closing the dining doorway, widening it into a peninsula, or removing the wall, which becomes a structural job if ceiling joists bear on it.",
+        "Lay out the work triangle between sink, range and refrigerator on the new plan, and keep the aisle beside any island wide enough for two people and an open dishwasher door."
+      ]
+    },
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "National Grid supplies both the gas, through its Boston Gas division, and the electricity, so fuel choice comes down to how you cook and how much room is left in the panel. Moving a gas range is usually a short line extension, and in Massachusetts it is done by a licensed gas fitter under a gas permit. The Census counts 304 homes on bottled gas; a propane range needs its conversion kit installed and the regulator checked. Induction needs a dedicated heavy circuit, and an older panel with no open spaces may need a subpanel or a service upgrade."
+      ]
+    },
+    {
+      "heading": "A hood that vents outdoors",
+      "paragraphs": [
+        "Recirculating microwaves over the range are common in these kitchens. A ducted hood is the better partner for gas, which adds combustion moisture and byproducts to the room. Run the duct the shortest way out, ideally straight through the exterior wall behind the range, with a backdraft damper and an insulated section through the wall so the duct does not sweat in January."
+      ]
+    },
+    {
+      "heading": "Floors, cabinets and the estimate",
+      "paragraphs": [
+        "Many of these kitchens have layers stacked underfoot: old sheet vinyl, a plywood underlayment, then later tile. Strip to the subfloor so the new floor, the dishwasher opening and the counter height line up, and check the joists under the sink wall for old leak damage.",
+        "The estimate should separate cabinets, counters, appliances, trades and allowances, and say who supplies each item. FBS writes it free after a visit. Read about the [kitchen remodeling service](/services/kitchen-remodeling), return to the [Chelmsford page](/service-areas/chelmsford), or see neighboring [Carlisle](/service-areas/carlisle)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is it worth moving the sink off the window wall in a Chelmsford kitchen?",
+      "answer": "It can be, when an island sink frees the window wall for cabinets. The island drain needs its own venting arrangement, worked out by the plumber before cabinets are ordered."
+    },
+    {
+      "question": "Can I switch from gas to induction without a new electrical service?",
+      "answer": "Often, if a load calculation shows room in the panel. Ask for that calculation before buying the range."
+    },
+    {
+      "question": "Do cabinets go in before or after the new floor?",
+      "answer": "Many installers lay the floor first so appliances slide out later; others stop it at the cabinet line. Ask which method the estimate assumes."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utilities"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Clinton, MA: natural gas, propane or induction ranges, cabinets in narrow flats and layouts for owner-occupied units.",
+  "answer": "In Clinton, 2,803 homes cook and heat with utility gas from National Grid and another 472 use bottled gas, so the fuel at the range wall shapes most kitchen plans. FBS Construction remodels Clinton kitchens, from refreshed cabinets in a rented flat to a full new layout with an island, with the fuel, venting and floor sorted out first.",
+  "sections": [
+    {
+      "heading": "Natural gas, propane or electric cooking",
+      "paragraphs": [
+        "A home on the National Grid gas main can keep a gas range with little change, as long as the line is sized for the new appliance and any old flexible connector is replaced. Homes on bottled gas have the same choice with an extra step: the propane supplier should confirm the regulator and tank can handle a larger cooktop. Moving the range across the room means running new pipe, which is a licensed gas fitter's work and is inspected.",
+        "Switching to induction removes the fuel question but adds an electrical one. A large range needs its own heavy circuit, and in a building where several units share an old service, there may not be capacity. Ask for a load calculation before the appliance is chosen."
+      ]
+    },
+    {
+      "heading": "Narrow kitchens in old flats",
+      "paragraphs": [
+        "Kitchens on the floors of Clinton's older multi-family houses tend to be long and narrow, often with a door to the back porch, a door to the hall and a window on the third wall. That leaves little continuous counter. Common fixes are to close one doorway, move the refrigerator into a tall cabinet run, or turn a pantry into part of the kitchen. A galley that is too tight for an island can still take a narrow peninsula with seating on one side.",
+        "In an upper flat, the sink drain ties into a stack shared with the units below. Keep the sink near that stack when you can. Moving it far away needs a new vent path, and the ceiling of the kitchen below may have to be opened."
+      ]
+    },
+    {
+      "heading": "Cabinets, counters and the floor underneath",
+      "paragraphs": [
+        "Old walls in these houses lean and bow, so cabinets are set to a level line and scribed to the wall rather than pushed tight to it. Upper cabinets need solid blocking; plaster alone will not hold them. Before ordering, check the floor. Several layers of vinyl over plywood can lift the kitchen above the next room, and removing them to the original boards gives a flat, known base.",
+        "For counters, quartz and solid surface handle daily abuse; butcher block needs regular oiling near the sink. A range hood should exhaust outside through the shortest route to an exterior wall, not recirculate into the room."
+      ]
+    },
+    {
+      "heading": "Permits and the written estimate",
+      "paragraphs": [
+        "Plumbing, gas and electrical changes each carry their own permit in Massachusetts, separate from the building permit when walls move. The estimate should name the cabinet line, the counter material, who supplies the appliances and how hidden damage behind the sink will be handled. See the [kitchen remodeling service](/services/kitchen-remodeling) and the page on [our work in Clinton](/service-areas/clinton). FBS Construction holds CSL CS-117744 and HIC 179686, and the estimate is free after a visit. Nearby, we also cover [West Boylston](/service-areas/west-boylston)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Clinton house is on propane. Can I add a bigger gas cooktop?",
+      "answer": "Usually, once the propane supplier confirms the regulator and tank size and a gas fitter checks the pipe size to the kitchen."
+    },
+    {
+      "question": "Can the back porch door in my kitchen be closed off?",
+      "answer": "Often yes, if another exit serves the unit. In a multi-family house, check the egress requirements before removing a door to a rear porch."
+    },
+    {
+      "question": "What should I do before ordering cabinets?",
+      "answer": "Fix the walls and floor first and measure afterward. A cabinet order based on a crooked room leads to gaps and fillers no one planned for."
+    }
+  ],
+  "sources": "ACS heating fuel; MassGIS utilities"
+}

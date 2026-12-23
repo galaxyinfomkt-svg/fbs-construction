@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Cambridge, MA: pitched or low-slope roofs over rear decks, framed for 30 psf flat-roof snow, tied into century-old walls without leaks.",
+  "answer": "A roof over a Cambridge deck has to carry the 30 psf flat-roof snow load that 780 CMR sets for the city and tie into a house wall that is often a century old. FBS Construction designs and builds deck roofs here, pitched or low-slope, with posts, beam and flashing worked out before any roofing is chosen.",
+  "sections": [
+    {
+      "heading": "Pitch is limited by the windows above",
+      "paragraphs": [
+        "On a two- or three-story house the deck usually sits below second-floor windows, which caps how high the roof can start at the wall. A shed roof at low slope then needs a membrane such as EPDM or TPO, because shingles need more pitch to shed water. Where height allows, a pitched roof with shingles matches the house and lets snow slide off.",
+        "Choose by what the window sills above permit, not by a catalog photo. A section drawing showing the new roof against the window is worth asking for."
+      ]
+    },
+    {
+      "heading": "The roof gets its own load path",
+      "paragraphs": [
+        "Existing deck posts and footings were sized for people on the boards, not for snow on a roof. A roof needs posts on footings below frost depth, a beam sized for the design snow plus the drift that builds where the roof meets the wall, and uplift connectors at every rafter and post.",
+        "The ledger should be bolted through flashing into the house rim joist, never nailed through siding or attached to face brick. Rim joists behind old decks are often rotted, so open that area during demolition and plan for repair."
+      ]
+    },
+    {
+      "heading": "Light, gutters and the room behind",
+      "paragraphs": [
+        "Any covered deck darkens the room behind it. Skylights, a light painted beadboard ceiling, or a roof that stops short of the window keep a kitchen or living room bright. Gutters on the outer edge, with downspouts led away from the foundation, stop roof water from sheeting onto the stair.",
+        "If the plan includes a ceiling fan or lights, run wiring before the ceiling closes and use damp-rated fixtures."
+      ]
+    },
+    {
+      "heading": "Example, permit and estimate",
+      "paragraphs": [
+        "The closest documented example is in Groton, where a covered deck with white railings was built as part of a [whole-house exterior renovation](/projects/groton-siding-windows-deck-and-front-porch). No Cambridge deck roof is published yet. A roof structure needs a building permit with framing details.",
+        "FBS Construction holds CSL CS-117744 and HIC 179686 and provides a free written estimate after a site visit. See [deck roofs](/services/deck-roofs), [Cambridge](/service-areas/cambridge) and nearby [Belmont](/service-areas/belmont)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a roof over my existing Cambridge deck?",
+      "answer": "Often, if the deck is sound, but the roof is carried on its own posts and footings. The deck may stay, rebuilt around the new structure."
+    },
+    {
+      "question": "What roofing goes on a low-slope deck roof?",
+      "answer": "A single-ply membrane such as EPDM or TPO, or modified bitumen, because shingles leak at shallow pitch. Flashing at the house wall matters more than the material."
+    },
+    {
+      "question": "Will a deck roof make my kitchen dark?",
+      "answer": "It can. Skylights, a light ceiling and keeping the roof edge clear of the window head reduce the effect; check the roof height against your window in the drawings."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

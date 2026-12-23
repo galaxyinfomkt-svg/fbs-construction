@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Burlington, MA: 62% of homes predate 1980, so plan for lead paint, asbestos tile and older wiring before the walls open.",
+  "answer": "Interior remodeling in Burlington usually means reworking rooms in a house from the 1950s to the 1970s: 62% of the town's homes were built before 1980. FBS Construction reconfigures those interiors, from moving partitions and closets to stripping a floor to the studs, and the planning starts with what older materials may sit inside the walls and floors.",
+  "sections": [
+    {
+      "heading": "Materials hiding in a pre-1980 house",
+      "paragraphs": [
+        "Houses of that age can carry lead paint on trim, doors and window parts, and any renovation that sands, cuts or demolishes painted surfaces falls under federal lead-safe work rules, with containment and a cleaning check at the end. Vinyl floor tiles and the black mastic under them, some sprayed ceiling textures and old pipe or duct wrap can contain asbestos. A lab sample takes little time compared with stopping a project halfway through demolition.",
+        "Walls in Burlington homes from the 1950s are often gypsum lath with a plaster skim, while the 1970s houses are mostly drywall. The difference changes how a new doorway is cut, how patches are blended, and whether stripping a whole wall and re-boarding it beats repairing it in pieces."
+      ]
+    },
+    {
+      "heading": "Wiring and ducts that come along with the remodel",
+      "paragraphs": [
+        "Some houses wired in the late 1960s and early 1970s have aluminum branch circuits, which need compatible devices or approved connectors wherever an outlet or switch is replaced. Two-prong ungrounded outlets, small panels and missing arc-fault protection belong to the same era. Open walls are the easiest moment to correct them, under an electrical permit.",
+        "Ductwork sets limits too. In many ranches the trunk line runs down the middle of the basement and branches up through interior walls, so moving a partition may mean rerouting a supply or return. A good plan marks every duct, drain and vent inside a wall before the layout is final."
+      ]
+    },
+    {
+      "heading": "Few 1940s houses, more engineered floors later",
+      "paragraphs": [
+        "Census data puts just 1% of Burlington homes in the 1940s, against 23% in the 1950s and 9% in the 1980s. That means fewer true antiques and more houses with standard stud spacing and level ceilings. The 1980s houses often have I-joists or floor trusses that cannot be notched for a new drain, so any plumbing move across those floors should be designed with the joist maker's hole chart in hand."
+      ]
+    },
+    {
+      "heading": "Staying home during the work",
+      "paragraphs": [
+        "Interior projects keep going through a Massachusetts winter, which is when many owners schedule them. Dust control matters more when the family stays: zipper walls, sealed returns on the heating system, and a debris path that avoids finished rooms. Ask the estimate to name the containment, the debris route and which rooms will be out of use, and when.",
+        "FBS Construction works under CSL CS-117744 and HIC 179686 and writes a free estimate after a visit. Details are on the [interior remodeling service](/services/interior-remodeling) page and the [Burlington projects](/service-areas/burlington) page; owners in [Winchester](/service-areas/winchester) have their own."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does my Burlington house need a lead test before remodeling?",
+      "answer": "If it predates 1980, assume lead on some painted surfaces. A test or an assessment by a lead-safe certified renovator shows which ones, and the work method follows from that."
+    },
+    {
+      "question": "Are the old square vinyl floor tiles a problem?",
+      "answer": "They can contain asbestos, as can the adhesive beneath. Leave them in place or covered until a lab sample says otherwise; removal of asbestos material follows state rules."
+    },
+    {
+      "question": "Can a new outlet go on aluminum wiring?",
+      "answer": "Yes, with devices rated for aluminum or approved connectors that join it to copper. A licensed electrician should make those connections."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034)"
+}
