@@ -1,0 +1,57 @@
+{
+  "meta": "How a basement gets finished in Worcester County: water diagnosis, permits, insulation suited to concrete and stone, egress, and what the estimate should list.",
+  "answer": "Finishing a basement in Worcester County, MetroWest or the Blackstone Valley is a sequence: diagnose the water, plan around the heating plant, pull permits, frame and insulate for a cold foundation, pass the rough inspections, then close in and finish. The order matters more than the finishes, because a mistake hidden behind drywall is the costly one to undo.",
+  "sections": [
+    {
+      "heading": "The sequence, from walk-through to final sign-off",
+      "paragraphs": [
+        "A good project begins with a slow look at the empty space: walls at floor level, the sill where the house rests on the foundation, the joists, the electrical panel, drain lines and the heating plant. A walk-out ranch with full-height concrete can take almost any layout; a low stone cellar under an old farmhouse may only support storage and laundry.",
+        "A drawn layout follows, showing walls, the mechanical enclosure, lighting, outlets, any bath and any bedroom. Massachusetts requires a building permit for this work, plus electrical and plumbing permits where those trades are involved. Then the order is fixed: water fixes, framing and insulation, rough wiring, plumbing and ducts, rough inspections, fire blocking and drywall, then flooring, trim and the final inspection."
+      ]
+    },
+    {
+      "heading": "How the foundation changes the plan",
+      "paragraphs": [
+        "Poured concrete, typical under newer colonials and ranches, is the friendliest base, yet it still leaks at tie holes, at the joint where wall meets slab and around pipe penetrations. Concrete block under many mid-century capes holds water in its cores and can bow inward when wet soil freezes; a bowed wall needs an engineer's opinion before anyone frames against it.",
+        "Fieldstone and rubble sit under the oldest farmhouses and many triple-deckers, sometimes with a thin skim of concrete or bare dirt underfoot. Those walls need to breathe, so the room is framed a few inches away, insulated with foam that never traps water against the stone, and drained at the base. In a multifamily house, every unit's meter and heating equipment must stay reachable."
+      ]
+    },
+    {
+      "heading": "What an older basement tends to hide",
+      "paragraphs": [
+        "Expect some of these once the space is opened: cloth-insulated or ungrounded wiring spliced into newer circuits, a full panel, cast-iron drains cracked along the bottom, a sill or rim joist softened by rot or insects, and an abandoned fuel line. Old pipe wrap and floor tiles can contain asbestos, and painted stair treads and trim can carry lead, so test before demolition.",
+        "Radon can enter any basement in the state, and a finished room is where people will spend hours breathing it. Test before the walls go up; a mitigation pipe is far easier to route while the space is open."
+      ]
+    },
+    {
+      "heading": "Materials chosen for life below grade",
+      "paragraphs": [
+        "The wall should let the foundation dry inward without letting warm room air touch cold masonry. Rigid foam board with taped seams, or closed-cell spray foam, does that. Fiberglass batts pressed against concrete behind a plastic sheet are the classic failure: condensation and hidden mold. Use a rot-resistant bottom plate on a sill gasket and moisture-resistant drywall at the base.",
+        "A drywall ceiling looks finished; a suspended ceiling keeps valves, cleanouts and junction boxes reachable, and many owners combine the two. Luxury vinyl plank, porcelain tile, engineered flooring over an insulated subfloor, or carpet tiles tolerate a damp day. Solid hardwood on a slab does not."
+      ]
+    },
+    {
+      "heading": "Winter work, the estimate and common mistakes",
+      "paragraphs": [
+        "A basement suits a New England winter because almost all of it happens indoors. The exceptions are grading, downspout extensions and digging an egress well, which are hard in frozen ground, so do those first or in the shoulder seasons. The spring thaw shows a basement's real behavior better than a dry January week.",
+        "The estimate should list the moisture work separately, the wall assembly by name, any egress window, the heat source for the new room, circuits and lights, ceiling type, flooring product, who tests for asbestos, lead and radon, and which permits are included. Ask how a bath below the sewer line will drain and what happens if rot turns up at the sill. Typical mistakes: framing tight to a damp wall, boxing in a cleanout, calling a room a bedroom without legal egress or height, and leaving it without its own heat.",
+        "Town-by-town notes: [Worcester](/service-areas/worcester/basement-finishing), [Grafton](/service-areas/grafton/basement-finishing), [Framingham](/service-areas/framingham/basement-finishing) and [Whitinsville](/service-areas/whitinsville/basement-finishing), or see all [service areas](/service-areas). FBS Construction has worked from Whitinsville since 2010 under CSL CS-117744 and HIC 179686, and the written estimate after a visit is free. [Request a site visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a finished basement need its own heat?",
+      "answer": "Usually; one register borrowed from upstairs rarely keeps up. Options include a new boiler zone, extended furnace ducts with a return, electric baseboard or a ductless heat pump, matched to the equipment already in the house."
+    },
+    {
+      "question": "Can part of the basement stay unfinished?",
+      "answer": "Often it should. Keeping the furnace or boiler, water heater, panel, laundry and main shutoff in an unfinished utility area makes service easy and keeps the finished space for rooms people use. The plan should show how a technician gets in and how an appliance would be swapped later."
+    },
+    {
+      "question": "Is a basement bathroom possible without a drain in the slab?",
+      "answer": "In many houses, yes. If fixtures sit below the sewer line, the choices are breaking the slab to reach the existing drain, an up-flush unit, or a sewage ejector pit. Each needs venting and a plumbing permit."
+    }
+  ],
+  "sources": "780 CMR; US EPA radon guidance"
+}

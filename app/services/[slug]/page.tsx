@@ -8,6 +8,8 @@ import { RemodelingServicePage } from '@/components/RemodelingServicePage';
 import { PageHero } from '@/components/PageHero';
 import { Reveal } from '@/components/Reveal';
 import { Lightbox } from '@/components/Lightbox';
+import { LocalBody } from '@/components/local/LocalBody';
+import { getWrittenService } from '@/lib/local-written';
 import { CtaBanner } from '@/components/sections/CtaBanner';
 import { serviceIconMap, CheckIcon, ArrowRightIcon, PhoneIcon } from '@/components/icons';
 
@@ -96,7 +98,7 @@ export default async function ServicePage({ params }: Params) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(remodelingJsonLd) }}
         />
-        <RemodelingServicePage service={remodeling} content={remodelingContent} />
+        <RemodelingServicePage service={remodeling} content={remodelingContent} written={getWrittenService(remodeling.slug)} />
       </>
     );
   }
@@ -105,6 +107,7 @@ export default async function ServicePage({ params }: Params) {
   if (!service) notFound();
 
   const Icon = serviceIconMap[service.icon];
+  const written = getWrittenService(service.slug);
   const others = services.filter((s) => s.slug !== service.slug);
 
   const jsonLd = {
@@ -132,6 +135,7 @@ export default async function ServicePage({ params }: Params) {
   };
 
   return (
+    <>
     <main id="main">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
@@ -256,6 +260,10 @@ export default async function ServicePage({ params }: Params) {
         </div>
       </section>
 
+      {written && <LocalBody doc={written} faqTitle={`${service.title}: questions we hear`} />}
+    </main>
+
+    <aside aria-label="More from FBS">
       {/* Project gallery */}
       <section className="bg-gray-50 py-20 lg:py-28">
         <div className="container-x">
@@ -322,6 +330,7 @@ export default async function ServicePage({ params }: Params) {
       </section>
 
       <CtaBanner />
-    </main>
+    </aside>
+    </>
   );
 }

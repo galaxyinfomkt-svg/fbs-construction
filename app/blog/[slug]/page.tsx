@@ -91,7 +91,7 @@ export default async function BlogPostPage({ params }: Params) {
   };
 
   return (
-    <main id="main" className={geist.variable}>
+    <div className={geist.variable}>
       <HomeHero
         eyebrow={`${post.category} · ${post.readTime}`}
         title={post.title}
@@ -122,9 +122,11 @@ export default async function BlogPostPage({ params }: Params) {
       {/* Body */}
       <section className="bg-white py-14 font-geist sm:py-16">
         <div className="container-x grid gap-12 lg:grid-cols-12">
-          <article className="lg:col-span-8">
-            <Prose blocks={post.content} />
-          </article>
+          <main id="main" className="lg:col-span-8">
+            <article>
+              <Prose blocks={post.content} />
+            </article>
+          </main>
 
           <aside className="space-y-8 lg:col-span-4">
             {service && (
@@ -215,6 +217,6 @@ export default async function BlogPostPage({ params }: Params) {
       <WinterBand />
       <FinalCta />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    </main>
+    </div>
   );
 }

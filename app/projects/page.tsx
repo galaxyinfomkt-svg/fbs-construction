@@ -60,6 +60,7 @@ export default function ProjectsPage() {
   };
 
   return (
+    <>
     <main id="main">
       <WorkHero
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Our Work' }]}
@@ -103,9 +104,12 @@ export default function ProjectsPage() {
         </div>
       </section>
 
-      <Credentials />
-      <FinalCta />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </main>
+    <aside aria-label="More from FBS">
+      <Credentials />
+      <FinalCta />
+    </aside>
+    </>
   );
 }

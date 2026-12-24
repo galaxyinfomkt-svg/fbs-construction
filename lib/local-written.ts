@@ -54,3 +54,9 @@ export function getWrittenProject(slug: string): WrittenPage | null {
   if (!/^[a-z0-9-]+$/.test(slug)) return null;
   return read(path.join('_projects', `${slug}.json`));
 }
+
+/** Written text for /services/<slug> (data/local/_services/<slug>.json), or null. */
+export function getWrittenService(slug: string): WrittenPage | null {
+  if (!/^[a-z0-9-]+$/.test(slug)) return null;
+  return read(path.join('_services', `${slug}.json`));
+}

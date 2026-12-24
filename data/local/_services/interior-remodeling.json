@@ -1,0 +1,56 @@
+{
+  "meta": "Interior remodeling in central Massachusetts: how walls come out, what older houses hide, permits, phasing a lived-in home and what the scope should list.",
+  "answer": "Interior remodeling in Worcester County and MetroWest means reworking rooms inside houses that were often built long before open plans, modern wiring or insulation standards. The work goes well when the structure, the hidden systems and the order of trades are settled on paper before demolition, and this guide explains how that planning is done.",
+  "sections": [
+    {
+      "heading": "From walkthrough to a buildable plan",
+      "paragraphs": [
+        "A good remodel starts with measured drawings of the existing rooms, not a sketch over the old layout. They show where joists run, where the plumbing stack and duct trunks travel, and which walls sit on a girder or a basement wall below. With that in hand, the layout can be tested against what it will take to build, and selections such as flooring, doors, trim profile and fixtures can be made early enough to order.",
+        "Expect a building permit when structure changes, plus electrical and plumbing permits pulled by licensed trades. Massachusetts ties work on bearing walls to a licensed Construction Supervisor; FBS works under CSL CS-117744 and HIC 179686."
+      ]
+    },
+    {
+      "heading": "Taking out a wall the right way",
+      "paragraphs": [
+        "When a bearing wall goes, its load has to travel somewhere else: into a beam, down through posts, and onto footings or a foundation that can carry it. Engineered lumber such as LVL handles most residential spans, and steel appears where depth is limited. A flush beam disappears into the ceiling, while a dropped beam is simpler to install and can be cased to look intentional. Temporary shoring walls hold the floor above until the new beam is in place.",
+        "Older houses add their own puzzles. Balloon-framed walls run open from basement to attic, so fire blocking belongs in any cavity that gets opened. Farmhouses may hide timber posts and summer beams that cannot simply be removed. Two-family and triple-decker buildings carry fire separation between units that a remodel must keep intact."
+      ]
+    },
+    {
+      "heading": "What demolition usually uncovers",
+      "paragraphs": [
+        "Plaster walls reveal knob-and-tube or cloth cable, splices without junction boxes and galvanized water lines. Old floor tile, its mastic and pipe insulation can contain asbestos and should be tested before anyone sands or breaks them. Painted trim and plaster in older homes call for lead-safe containment and cleanup. Leaving a contingency in the scope for these findings keeps the project moving when they appear.",
+        "An opened exterior wall is also the easiest moment to insulate and air seal it. Check the cavity for moisture staining or rot at the sill before closing it up, since condensation and slow leaks often show up first inside old framing."
+      ]
+    },
+    {
+      "heading": "Living in the house during the work",
+      "paragraphs": [
+        "Most interior projects happen in occupied homes, so phasing matters. Keep one bathroom and some way to cook working, seal the work zone with plastic and zipper doors, and protect the floors along the path the crew walks. HVAC returns near the work should be covered so dust does not spread through the ducts.",
+        "Winter is a practical season for this work because nothing depends on the weather outside. Keep the house heated during drywall finishing so compound dries properly, and give new hardwood time to acclimate indoors before installation. The finish stage of the documented [second-story addition in Groton](/projects/second-story-addition-over-garage), with its hallway drywall, bedrooms, closet and laundry room, shows the same interior trades in sequence."
+      ]
+    },
+    {
+      "heading": "What the written scope should spell out",
+      "paragraphs": [
+        "Ask for line items covering demolition and disposal, shoring, beam and post specifications, each trade's rough-in, inspections, insulation, wall finish method, flooring with how it meets the existing boards, trim, doors and paint. The scope should say who supplies fixtures and finishes and what happens if testing finds asbestos. Ask how dust will be controlled and which rooms stay usable each week.",
+        "Local notes live on the pages for [interior remodeling in Worcester](/service-areas/worcester/interior-remodeling), [Grafton](/service-areas/grafton/interior-remodeling) and [Milford](/service-areas/milford/interior-remodeling), and the full list of [towns FBS serves](/service-areas) is one click away. FBS has been based in Whitinsville since 2010, and the estimate is written and free after a visit; [book the walkthrough](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is an open floor plan always possible in an older home?",
+      "answer": "Almost any wall can come out with the right beam and support below it, but plumbing stacks, chimneys and duct runs inside the wall can make some openings impractical. Those are found by inspecting the attic, basement and wall cavity before design is final."
+    },
+    {
+      "question": "Should old plaster be repaired or replaced with drywall?",
+      "answer": "Sound plaster can stay and be patched with a skim coat where walls change. When a room is gutted for wiring, insulation or layout, new drywall is usually the practical choice."
+    },
+    {
+      "question": "Do I need an engineer to remove a bearing wall?",
+      "answer": "Many beams can be sized from manufacturer tables, but long spans, point loads from above or a doubtful foundation below call for an engineer's calculation, and some building departments ask for one regardless."
+    }
+  ],
+  "sources": "780 CMR; EPA lead-safe renovation rule"
+}

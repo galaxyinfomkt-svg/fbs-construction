@@ -18,6 +18,7 @@ export const metadata: Metadata = {
 
 export default function ServicesPage() {
   return (
+    <>
     <main id="main">
       <PageHero
         title="Our Services"
@@ -142,9 +143,12 @@ export default function ServicesPage() {
         </div>
       </section>
 
+    </main>
+    <aside aria-label="More from FBS">
       <Process />
       <StatsBand />
       <CtaBanner />
-    </main>
+    </aside>
+    </>
   );
 }

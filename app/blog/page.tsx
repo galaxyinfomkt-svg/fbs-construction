@@ -68,6 +68,7 @@ export default function BlogIndexPage() {
   };
 
   return (
+    <>
     <main id="main" className={geist.variable}>
       <HomeHero
         eyebrow="Licensed MA builder · plain answers"
@@ -151,10 +152,13 @@ export default function BlogIndexPage() {
         </div>
       </section>
 
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+    </main>
+    <aside aria-label="More from FBS">
       <Credentials />
       <WinterBand />
       <FinalCta />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    </main>
+    </aside>
+    </>
   );
 }

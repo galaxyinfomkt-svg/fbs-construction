@@ -16,6 +16,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
+    <>
     <main id="main">
       <PageHero
         title="About FBS Construction"
@@ -26,10 +27,13 @@ export default function AboutPage() {
       />
       <About />
       <WhyUs />
+    </main>
+    <aside aria-label="More from FBS">
       <StatsBand />
       <Process />
       <Reviews />
       <CtaBanner />
-    </main>
+    </aside>
+    </>
   );
 }

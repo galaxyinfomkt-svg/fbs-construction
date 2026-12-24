@@ -22,6 +22,7 @@ export default function ServiceAreasPage() {
   const regions = citiesByRegion();
 
   return (
+    <>
     <main id="main" className={geist.variable}>
       <HomeHero
         eyebrow={`Licensed MA builder · ${cities.length} towns`}
@@ -85,9 +86,12 @@ export default function ServiceAreasPage() {
         </div>
       </section>
 
+    </main>
+    <aside aria-label="More from FBS">
       <Credentials />
       <WinterBand />
       <FinalCta />
-    </main>
+    </aside>
+    </>
   );
 }

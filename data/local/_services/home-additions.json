@@ -1,0 +1,56 @@
+{
+  "meta": "Planning a home addition in Worcester County or MetroWest: feasibility, foundation choices, tying into an older house, permits and a written scope.",
+  "answer": "A home addition in central Massachusetts succeeds or fails on decisions made before anyone digs: what the lot and zoning allow, what the existing house can carry, and how the new roof, walls and floors will join the old ones. This guide walks through that sequence the way a licensed builder plans it, from the first site walk to the final inspection.",
+  "sections": [
+    {
+      "heading": "Feasibility comes before floor plans",
+      "paragraphs": [
+        "Start with the plot plan. Setbacks, lot coverage and height limits come from the town zoning bylaw, and they differ from one community to the next, so a rear addition that fits easily in one town can need a variance in the one next door. On a lot served by a private septic system, adding bedrooms usually triggers a review of whether the system is sized for them, and that answer can shape the design more than any wish list.",
+        "Next, look at the existing structure. Pull back insulation in the attic, look at the sill and joists from the basement, and find out how the house was framed. A cape with undersized rafters, a ranch whose bearing wall runs down the middle, and a farmhouse with a fieldstone foundation each lead to different addition designs."
+      ]
+    },
+    {
+      "heading": "Matching the house you already have",
+      "paragraphs": [
+        "The additions that look original share a few traits with the main house: the same roof pitch or one that is clearly deliberate, eaves and window heads that line up, siding with the same exposure, and trim of the same width. Capes usually grow most naturally with a full dormer or a rear ell. Colonials take a family room off the back or rooms over an attached garage. Ranches can go up, but only after someone confirms the walls and footing below were built for a second floor.",
+        "Inside, the new floor should meet the old one at the same height with no step, which means planning joist depth and subfloor thickness from the start. Old farmhouses are rarely level or square, so the transition needs to be designed rather than forced. The documented [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage) shows the full run of a tie-in, from the framed wall opening into the house to matching siding outside."
+      ]
+    },
+    {
+      "heading": "Foundation, structure and what the old walls hide",
+      "paragraphs": [
+        "Below the new rooms you have three common options. A full basement adds storage and room for mechanicals. A frost wall with a crawlspace needs less excavation and still keeps the floor above grade. Helical piles suit tight sites or soils where a big dig is impractical. Each has to reach below frost depth, and ledge, high groundwater or a buried oil tank can change the plan once the excavator arrives.",
+        "Opening the exterior wall of an older house tends to expose rot at the sill, old wiring spliced without boxes, and paint that may contain lead. Lead-safe work practices apply to that demolition, and the electrician should decide whether the circuits feeding the new space can stay. Leave room in the scope for these discoveries rather than treating them as surprises."
+      ]
+    },
+    {
+      "heading": "Permits, inspections and a New England winter",
+      "paragraphs": [
+        "Structural additions in Massachusetts are built under a building permit with a licensed Construction Supervisor responsible for the work. Expect inspections at footing, framing, insulation and final, plus separate electrical and plumbing sign-offs. FBS holds CSL CS-117744 and HIC 179686 and has worked from Whitinsville since 2010.",
+        "Frozen ground slows excavation and concrete, so many additions pour foundations before the cold and frame afterward. Once framing starts, the priority is getting the shell sheathed, wrapped and roofed quickly so snow and rain never sit on open subfloor. The Groton addition was framed and closed in through a winter for exactly that reason."
+      ]
+    },
+    {
+      "heading": "Reading the estimate and asking the right questions",
+      "paragraphs": [
+        "A useful written estimate separates foundation, framing, roofing, windows, exterior finish, insulation, mechanical, electrical, plumbing, drywall and finish carpentry. It should name who produces the drawings and any beam calculations, how the new roof laps into the old one, and how heat reaches the new rooms. Ask who pulls each permit, what happens if the excavation finds ledge, and how the house stays weather-tight while the wall between old and new is open.",
+        "For town-specific notes, see the pages for [additions in Whitinsville](/service-areas/whitinsville/home-additions), [additions in Shrewsbury](/service-areas/shrewsbury/home-additions), [additions in Sutton](/service-areas/sutton/home-additions) and [additions in Groton](/service-areas/groton/home-additions), or browse every [area FBS serves](/service-areas). The estimate is written and free after a site visit; [schedule one here](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I build up or build out?",
+      "answer": "Building out is simpler when the lot has room and the zoning allows it, because the existing roof stays mostly intact. Building up saves yard space but depends on whether the lower walls and foundation can take the extra load, which an engineer or builder should verify first."
+    },
+    {
+      "question": "Can we live in the house while the addition is built?",
+      "answer": "Usually yes. Most of the work happens outside the existing walls until the connection is cut open near the end, and a temporary dust wall keeps that stage contained."
+    },
+    {
+      "question": "Who draws the plans for an addition?",
+      "answer": "An architect, a residential designer or a design-build contractor can prepare them. The building department needs drawings complete enough to review framing, egress and energy compliance, and some beams or foundations need an engineer's stamp."
+    }
+  ],
+  "sources": "780 CMR; MassDEP septic rules"
+}

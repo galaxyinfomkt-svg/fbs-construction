@@ -5,6 +5,8 @@ import type { RemodelingPage } from '@/lib/remodeling-pages';
 import { PageHero } from '@/components/PageHero';
 import { Reveal } from '@/components/Reveal';
 import { CtaBanner } from '@/components/sections/CtaBanner';
+import { LocalBody } from '@/components/local/LocalBody';
+import type { WrittenPage } from '@/lib/local-written';
 import { remodelingIconMap, CheckIcon, ArrowRightIcon, PhoneIcon } from '@/components/icons';
 
 /** Label shown on each job photo. */
@@ -25,15 +27,18 @@ const stageLabel = { before: 'Before', during: 'During', after: 'After' } as con
 export function RemodelingServicePage({
   service,
   content,
+  written,
 }: {
   service: RemodelingService;
   content: RemodelingPage;
+  written?: WrittenPage | null;
 }) {
   const Icon = remodelingIconMap[service.icon];
   const others = remodelingServices.filter((s) => s.slug !== service.slug).slice(0, 3);
 
   return (
     <>
+      <main id="main">
       <PageHero
         title={service.title}
         subtitle={content.heroTagline}
@@ -191,6 +196,10 @@ export function RemodelingServicePage({
         </div>
       </section>
 
+      {written && <LocalBody doc={written} faqTitle={`${service.title}: questions we hear`} />}
+      </main>
+
+      <aside aria-label="More from FBS">
       {/* Other remodeling services */}
       <section className="bg-gray-50 py-20 lg:py-28">
         <div className="container-x">
@@ -226,6 +235,7 @@ export function RemodelingServicePage({
       </section>
 
       <CtaBanner />
+      </aside>
     </>
   );
 }
