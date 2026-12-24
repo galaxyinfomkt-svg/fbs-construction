@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Needham, MA: gas lines and range hoods, layouts for mid-century houses, and finishes that fit a high-value market.",
+  "answer": "Most Needham kitchens sit in houses heated with gas, and many already have a gas line to the range, which shapes where the cooktop, the hood and the island can go. A good kitchen remodel here settles the layout, the gas and electrical work and the ventilation before anyone picks a cabinet door.",
+  "sections": [
+    {
+      "heading": "Gas in the kitchen, and what moving it involves",
+      "paragraphs": [
+        "Gas heats 56% of occupied homes in Needham, 6,447 households, supplied by Eversource (NSTAR Gas). Where there is gas service there is often a gas range, and relocating it to an island or another wall means a new line run by a licensed gas fitter under its own permit. Running that line through a finished basement ceiling is straightforward; running it across a slab or through a joist bay full of ductwork is not.",
+        "Some owners use a remodel to switch to induction. That trades the gas line for a dedicated electrical circuit, so the panel needs room and the service needs capacity. Decide early, because the choice changes the cabinet layout around the cooktop."
+      ]
+    },
+    {
+      "heading": "Hoods, ducts and make-up air",
+      "paragraphs": [
+        "A hood only works if it is ducted to the outside, with the shortest straight run the framing allows. Recirculating hoods move grease around; they do not remove moisture or combustion byproducts. On an island the duct usually goes up through the ceiling joists, so check what is above before committing to the island cooktop.",
+        "Large, high-capacity hoods can pull enough air to trigger a make-up air requirement, especially in a tight house built or renovated to a current energy code. Ask the estimate to name the hood size and say whether make-up air is included."
+      ]
+    },
+    {
+      "heading": "Layouts in mid-century Needham houses",
+      "paragraphs": [
+        "A 1950s or 1960s colonial usually has a narrow kitchen at the back with a door to the yard, a window over the sink and a wall separating it from the dining room. The two common moves are opening that wall with a beam, or borrowing a few feet from a mudroom, pantry or back hall. Either one changes where the plumbing, the range and the refrigerator can land.",
+        "Work out the triangle between sink, range and refrigerator first, then the landing space next to each, then storage. Islands need clearance on every side to be useful, and a too-large island is the most common layout mistake in an opened-up kitchen."
+      ]
+    },
+    {
+      "heading": "Finishes for a high-value housing market",
+      "paragraphs": [
+        "The Census puts Needham's median owner-estimated home value at $1,188,500. In a market like that, buyers and appraisers notice the kitchen, so it makes sense to spend on what lasts: full-extension drawers, plywood or solid cabinet boxes, a durable counter such as quartz, and a backsplash carried to the underside of the upper cabinets. Trendy colors can change later; the layout and the boxes are harder to redo.",
+        "The [kitchen remodeling service](/services/kitchen-remodeling) describes what FBS builds, and the [Needham service area page](/service-areas/needham) covers the town's houses in general. [Request a visit](/contact) for a free written estimate after we measure the room."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a gas range move to an island in a Needham kitchen?",
+      "answer": "Usually, if a gas line can reach it through the basement ceiling. It needs a licensed gas fitter, a permit and a ducted hood above the island."
+    },
+    {
+      "question": "Is induction a reasonable swap for gas in a remodel?",
+      "answer": "It can be. Check panel space and service capacity first, since the cooktop needs its own circuit."
+    },
+    {
+      "question": "What should a kitchen estimate list line by line?",
+      "answer": "Demolition, framing, electrical, plumbing, gas, ventilation, cabinets, counters, backsplash, flooring, paint and permits, so you can compare bids on the same scope."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25077); MassGIS utilities"
+}

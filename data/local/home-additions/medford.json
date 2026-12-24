@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Medford, MA: rear bump-outs, dormers and second stories framed for a 40 psf ground snow load on tight city lots.",
+  "answer": "A Medford addition has to fit a narrow city lot, carry a 40 psf ground snow load and satisfy the specialized energy code the city adopted on July 1, 2024. FBS Construction plans rear bump-outs, dormers and second-story additions in Medford, starting with what the existing foundation and framing can actually support.",
+  "sections": [
+    {
+      "heading": "Going up when the lot will not let you go out",
+      "paragraphs": [
+        "Only 8,648 of the city's homes are detached houses, and plenty of those stand a driveway's width from the neighbor. Side setbacks usually rule out a wide extension, so the realistic choices are a shallow rear bump-out, a shed or gable dormer, or a new floor over a garage or a single-story ell. Ask the zoning office about height, lot coverage and whether a nonconforming house needs a special permit before anyone draws plans.",
+        "Raising a roof adds weight to walls and footings sized for a lighter building. On a pre-war frame the first things to expose are the sill and the foundation under the bearing walls, because a rotted sill or a shallow rubble footing changes the whole design. An engineer's letter on the existing structure is worth having in hand before the architect finishes."
+      ]
+    },
+    {
+      "heading": "Snow on the new roof and the old one",
+      "paragraphs": [
+        "The state code assigns Medford a ground snow load of 40 psf and a flat-roof figure of 30 psf. Those numbers set rafter, header and beam sizes, and they matter most where new roof meets old. A valley or a low-slope tie-in collects drifting snow, so the drawings should show that extra load, ice barrier membrane at the eaves and valleys, and a clear path for meltwater away from the original wall.",
+        "When the addition sits lower than the main house, look at what slides off the upper roof. Snow dropping onto a lower roof can double up on it, and that one detail often decides whether the lower framing goes a size heavier."
+      ]
+    },
+    {
+      "heading": "Heat, insulation and paperwork for new rooms",
+      "paragraphs": [
+        "New conditioned space in a specialized-code city must show energy compliance on paper before the permit is issued. In practice that means deeper wall cavities or exterior rigid foam, careful air sealing where new studs meet old ones, and a heating plan for the rooms. Stretching an old radiator loop into an addition rarely heats it evenly; a separate zone or a ductless heat pump is usually simpler, and the electrical service should be checked at the same visit.",
+        "Plan the stair early. A second floor over a garage or a raised attic needs a code-compliant stair, and finding room for it inside a compact Medford house is often harder than framing the addition itself."
+      ]
+    },
+    {
+      "heading": "A documented job and how to begin",
+      "paragraphs": [
+        "FBS has not published a Medford addition yet. The closest documented project is the [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), followed from winter framing to finished bedrooms, a walk-in closet and a laundry room. The order of work there, framing, dry-in, rough systems, then finishes, is the same order a Medford garage or ell conversion follows.",
+        "FBS Construction holds CSL CS-117744 and HIC 179686 and writes a free estimate after walking the property. See the [home additions service](/services/home-additions), the [Medford overview](/service-areas/medford), or neighboring [Winchester](/service-areas/winchester)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Medford two-family get another story?",
+      "answer": "Sometimes. Zoning height limits come first, then a structural review of the footings and bearing walls. Both units' plumbing and heat have to be routed around the work, and the upstairs household usually moves out during the roof phase."
+    },
+    {
+      "question": "Does a dormer count as an addition for the building department?",
+      "answer": "Yes. It needs drawings and a building permit, and the new room is treated as new conditioned space for energy purposes. It is often the least disruptive way to gain a usable top floor."
+    },
+    {
+      "question": "Why does the estimate spend so much time on the roof tie-in?",
+      "answer": "Leaks and snow loads concentrate there. The estimate should describe the flashing, the ice barrier and exactly how the new rafters connect to the old ones."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; ACS 2020-2024; Mass. DOER"
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Lincoln, MA: 40 psf ground snow, the specialized energy code since 2024, septic and lot questions, and how to plan a second story.",
+  "answer": "An addition in Lincoln is designed for a 40 psf ground snow load and, since January 1, 2024, for the specialized energy code, which is stricter than the stretch code most towns used before. FBS Construction plans and builds additions here from foundation to finished rooms, with the structural and energy decisions made on paper before any digging starts.",
+  "sections": [
+    {
+      "heading": "Snow load decides the roof before the floor plan does",
+      "paragraphs": [
+        "The Massachusetts building code assigns Lincoln 40 pounds per square foot of ground snow. That figure drives rafter or truss size, the header over every new opening and the posts that carry the load down to footings. It matters most where a new roof sits below an existing one, because snow slides off the upper roof and piles into the valley or onto the lower eave. A good set of drawings shows those drift areas and sizes the framing for them instead of using a generic span table.",
+        "Many Lincoln houses from the 1950s through the 1970s have low-pitch or shed roofs. Tying a new section into one of those means matching a shallow slope that sheds snow slowly, so ask how the designer handles ice and water membrane, crickets at the joint and the gutter line where old and new roofs meet."
+      ]
+    },
+    {
+      "heading": "Building new rooms under the specialized code",
+      "paragraphs": [
+        "Lincoln was an early stretch code town, adopting it in January 2011, and it moved to the specialized code at the start of 2024. For an addition, that usually means a modeled energy path rather than a simple checklist, a blower-door test at the end, and early thought about whether the new space will be all-electric. The insulation strategy (thicker walls, exterior rigid foam or dense-pack cellulose) is easier to choose at the framing stage than to fix after the inspector asks.",
+        "Electricity comes from Eversource. A heat pump for the new rooms, an induction range or a car charger can each push an older service past its limit, so have an electrician look at the panel during the first site visit."
+      ]
+    },
+    {
+      "heading": "Lot, septic and neighbors",
+      "paragraphs": [
+        "Large wooded lots make Lincoln look easy to build on, but conservation restrictions, wetlands buffers and setbacks often narrow the buildable area. If the house is on a septic system, adding a bedroom brings a review of the system's design capacity under the state septic rules, and that answer can decide whether the addition is a bedroom suite or a family room. Check this before paying for full architectural drawings.",
+        "In one of the seven local historic districts, a visible addition also goes before the historic district commission, so keep the massing modest and set it back from the street facade."
+      ]
+    },
+    {
+      "heading": "A documented example and the order of work",
+      "paragraphs": [
+        "We have not published an addition in Lincoln. The closest documented job is the [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), followed from winter framing to finished bedrooms, a walk-in closet and a laundry room. The sequence there is the one to expect anywhere: structure verified, framing and sheathing closed in, mechanical rough-in, inspections, insulation, then drywall and trim.",
+        "FBS Construction holds Construction Supervisor License CS-117744 and HIC registration 179686. Read more on our [home additions service](/services/home-additions) page or see the [Lincoln town overview](/service-areas/lincoln) for the rest of what we do here."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I build up instead of out on a Lincoln lot?",
+      "answer": "Often yes, and it avoids new foundation work near wetlands. The existing walls and footings have to be checked for the added load first, which takes an engineer's review on most houses."
+    },
+    {
+      "question": "Does an addition in Lincoln need a blower-door test?",
+      "answer": "Under the specialized code, plan for one. Ask the builder to include air sealing details in the drawings so the test is a formality instead of a surprise."
+    },
+    {
+      "question": "What should the addition estimate itemize?",
+      "answer": "Foundation, framing, roofing, windows, mechanical, electrical, insulation and finishes as separate lines, plus who pulls the permit and who pays for engineering and energy modeling."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; Mass. DOER; MassGIS; MACRIS"
+}

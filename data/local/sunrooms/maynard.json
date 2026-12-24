@@ -1,0 +1,49 @@
+{
+  "meta": "Sunrooms in Maynard, MA: three-season vs four-season rooms, glass for nights at or below zero, heat pumps, and the energy code since 2012.",
+  "answer": "A sunroom in Maynard has to be decided as three-season or four-season before anything else, because a room meant for January has to meet the energy code and handle about 5 nights a year at or below zero. FBS Construction designs and builds both kinds here, after a free written estimate at the house.",
+  "sections": [
+    {
+      "heading": "Three seasons or four",
+      "paragraphs": [
+        "A three-season room is built like a porch with windows: lighter framing, single or basic insulated glass, and no permanent heat. It is pleasant from spring to fall and is closed off from the house by an exterior door in winter. A four-season room is part of the heated house, with an insulated floor, walls and roof, high-performance windows and its own heat source.",
+        "The choice changes the permit drawings. Maynard has followed the stretch energy code since July 2012, so a heated sunroom is held to the same insulation and window standards as any other addition. Glass covers so much of the wall that the window rating carries most of the energy calculation, and the designer may have to trade some glass area for insulated wall to pass."
+      ]
+    },
+    {
+      "heading": "Glass and the coldest nights",
+      "paragraphs": [
+        "NOAA's normals show roughly 5 nights a year in Maynard at or below zero Fahrenheit. On those nights a large window with an ordinary double pane will feel cold to sit near and can fog or frost at the bottom edge. Low-emissivity coatings, warm-edge spacers and argon fill reduce both. Triple glazing is worth pricing for the largest units in a four-season room.",
+        "In summer the problem flips. A glass roof or skylights over a sunroom make it hard to keep cool, so many owners choose a solid insulated roof with windows on the walls only. South and west exposures gain the most heat, and an overhang or shades help."
+      ]
+    },
+    {
+      "heading": "Heating the room",
+      "paragraphs": [
+        "Electricity is the main heat source in 665 Maynard homes, and for a sunroom a ductless mini-split heat pump is a common fit regardless of how the rest of the house is heated. It heats in winter, cools in summer and needs only a refrigerant line and a circuit. Extending a baseboard loop from an existing boiler is another route if the boiler has capacity.",
+        "Avoid relying on a portable heater as the plan. If the room will be used daily in winter, the heat source belongs in the design and on the permit."
+      ]
+    },
+    {
+      "heading": "Building on an existing deck",
+      "paragraphs": [
+        "Many sunrooms start as an enclosed deck. The deck's footings and joists were sized for an open platform, not for walls, a roof and snow, so they usually need to be replaced or reinforced. Our [Pepperell sun room rebuild](/projects/pepperell-sun-room-siding-and-windows) shows a tired deck-side room opened up and rebuilt with new sliders, windows, house wrap and siding.",
+        "The [sunrooms service page](/services/sunrooms) explains the options in more detail, and the [Maynard service area page](/service-areas/maynard) covers local housing. We also build sunrooms in [Sudbury](/service-areas/sudbury)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use my Maynard sunroom in January?",
+      "answer": "Only if it is built as a four-season room, with insulation, code-rated windows and a permanent heat source. A three-season room is meant to be closed off in deep winter."
+    },
+    {
+      "question": "Is a glass roof a good idea on a sunroom?",
+      "answer": "It looks bright but makes the room hard to heat and cool. A solid insulated roof with skylights or walls of windows is easier to live with."
+    },
+    {
+      "question": "Will my old deck hold a sunroom?",
+      "answer": "Rarely without changes. The footings and framing usually need reinforcement or replacement to carry walls, a roof and snow."
+    }
+  ],
+  "sources": "NOAA 1991-2020; Census ACS 2020-2024; Mass. DOER"
+}

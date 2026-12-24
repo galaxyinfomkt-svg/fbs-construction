@@ -1,0 +1,47 @@
+{
+  "meta": "Bathroom remodeling in Littleton, MA: condo baths in 344 multi-unit homes, waterproofing behind tile, venting and the steps of a gut renovation.",
+  "answer": "Bathroom remodeling in Littleton covers both single-family homes and condos: Census counts 344 homes in buildings of five or more units and 121 attached townhouse units. FBS Construction guts and rebuilds bathrooms in either setting, and the written estimate after a visit costs nothing.",
+  "sections": [
+    {
+      "heading": "Condo and townhouse baths",
+      "paragraphs": [
+        "In a condo, the bathroom shares walls, stacks and sometimes shutoff valves with neighbors. Before any design work, read the master deed and rules: many associations want written approval, a copy of the contractor's license and registration, set working hours and proof that the waste and supply lines stay where they are. Moving a toilet in a stacked building is often off the table, so a smart layout works with the existing drain.",
+        "Sound and water travel between units. A new floor should go over an underlayment rated for impact noise if the association requires it, and the shower pan has to be watertight, because a leak here lands in someone else's ceiling."
+      ]
+    },
+    {
+      "heading": "What happens behind the tile",
+      "paragraphs": [
+        "Tile and grout are not waterproof. A durable shower has a sloped pan, a waterproof membrane on the walls and floor (sheet or liquid applied), and sealed seams at niches, benches and the valve. Cement board alone is a substrate, not a barrier. Ask the estimate to name the system and to say that the pan will be flood tested before tile.",
+        "Plumbing in an exterior wall is a risk in a cold house. If the shower valve or supply lines sit on an outside wall, insulate on the cold side of the pipes, or reroute them to an interior wall during the gut."
+      ]
+    },
+    {
+      "heading": "Ventilation and electrical",
+      "paragraphs": [
+        "A bath fan should vent through the roof or a wall, never into the attic, and run on a timer or humidity switch so it actually clears steam. Outlets near water need GFCI protection, and heated floors need their own circuit and thermostat. Lighting at the mirror from both sides gives better light than one fixture overhead."
+      ]
+    },
+    {
+      "heading": "The order of a gut renovation",
+      "paragraphs": [
+        "Demolition to the studs and subfloor, framing repairs, rough plumbing and electrical, inspection, insulation, cement board and waterproofing, tile, then fixtures, glass and trim. Each step depends on the one before, so choose fixtures and tile early; a missing valve trim or vanity can stall the room. See the [bathroom remodeling service page](/services/bathroom-remodeling) and the [Littleton service area page](/service-areas/littleton). We renovate bathrooms in [Groton](/service-areas/groton) and [Acton](/service-areas/acton) as well."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does my Littleton condo association have to approve a bathroom remodel?",
+      "answer": "Most do, especially when plumbing or flooring changes. Get the approval in writing before ordering materials, and share the contractor's paperwork with the manager."
+    },
+    {
+      "question": "Is cement board enough to keep a shower dry?",
+      "answer": "No. Cement board holds the tile but lets water through. A membrane over it, and a properly sloped pan, keeps water out of the wall."
+    },
+    {
+      "question": "Can I convert a tub to a walk-in shower?",
+      "answer": "Usually yes. The drain often moves or changes size, the floor may need to be lowered for a low curb, and the valve is relocated for a shower height."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024)"
+}

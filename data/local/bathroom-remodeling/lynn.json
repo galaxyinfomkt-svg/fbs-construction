@@ -1,0 +1,48 @@
+{
+  "meta": "Bathroom remodeling in Lynn, MA: triple-decker baths on shared cast-iron stacks, rental units, waterproofing and exhaust that vents outdoors.",
+  "answer": "A Lynn bathroom remodel is often one of three bathrooms stacked in a triple-decker, draining into an old cast-iron stack that serves every floor. FBS Construction plans the stack connection, the waterproofing and the exhaust path first, then the tile and fixtures.",
+  "sections": [
+    {
+      "heading": "Three baths, one stack",
+      "paragraphs": [
+        "Lynn has 6,453 homes in buildings with three or four units, the city's triple-deckers and their cousins. Their bathrooms are usually small, stacked one above another near the back of the building, all tied into one vertical cast-iron drain and vent. When one floor is remodeled, the joint where the new drain meets that old stack is the piece that matters most.",
+        "Ask the plumber to inspect the stack where it is exposed. Cast iron rusts from the inside and can crack along its length; a section that looks sound outside may be thin within. Replacing a length between floors is far easier while one bathroom is open than after it is tiled."
+      ]
+    },
+    {
+      "heading": "Remodeling a bath in a rented unit",
+      "paragraphs": [
+        "Fewer than half of Lynn's occupied homes are lived in by their owners, about 48%, so many bathroom projects here are in rental units. That changes priorities. Choose fixtures with parts sold locally, a pressure-balancing valve that protects against scalding when someone flushes upstairs, a tub with a tiled or solid-surface surround that cleans easily, and a floor that tolerates standing water.",
+        "Tenants have to be told before work begins, and the unit usually stays without a working toilet for at least part of the job. Plan whether they will move out, use another bathroom in the building, or stay with a temporary arrangement."
+      ]
+    },
+    {
+      "heading": "Waterproofing under the tile",
+      "paragraphs": [
+        "Tile and grout are not waterproof. In a shower, the layer that keeps water out of the wall is a membrane over cement board or foam board, lapped into the drain and sealed at every corner and niche. Old Lynn baths often have tile set on plaster or drywall with nothing behind it, which is why rotten studs and sagging floors appear when they are torn out.",
+        "Before tile goes on, ask for a flood test of the shower pan, and keep photos of the membrane in place. Those photos are the only record of work that is about to be hidden forever."
+      ]
+    },
+    {
+      "heading": "Getting the moisture out",
+      "paragraphs": [
+        "An exhaust fan should vent outdoors through the wall or roof, never into the attic or a ceiling cavity. In a stacked building that sometimes means a longer duct run across the ceiling to the nearest exterior wall. A fan on a humidity sensor or timer keeps mold off the ceiling in rooms with no window. Details on the service are on the [bathroom remodeling page](/services/bathroom-remodeling), and other work in the city is on the [Lynn page](/service-areas/lynn)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does remodeling one bathroom affect the other units in my Lynn building?",
+      "answer": "It can. Work on the shared stack may need a short water shutdown for the whole building, and the ceiling of the unit below sometimes has to be opened. Coordinate dates with every occupant."
+    },
+    {
+      "question": "Should I replace the cast-iron drain while the bathroom is open?",
+      "answer": "Have it inspected first. If it is cracked, rusted through or badly scaled inside, replacing the section between floors during the remodel is the sensible time."
+    },
+    {
+      "question": "What is the most common hidden problem in an old Lynn bathroom?",
+      "answer": "Water damage under the tub or behind shower tile set without a waterproof membrane. Expect to repair subfloor or studs when that wall comes down."
+    }
+  ],
+  "sources": "Census ACS 2020-2024"
+}

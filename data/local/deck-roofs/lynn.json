@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Lynn, MA: covering an existing deck, sizing for 30 psf of flat-roof snow, anchoring against coastal uplift and flashing to the house.",
+  "answer": "A deck roof in Lynn puts a permanent roof over an existing or new deck, framed for the 30 psf flat-roof snow load in 780 CMR and tied down against wind off the water. FBS Construction checks whether the deck below can carry posts and roof weight before it designs the roof.",
+  "sections": [
+    {
+      "heading": "Can the deck you have hold a roof",
+      "paragraphs": [
+        "Most decks are built for people and furniture, not for a roof. Adding one puts concentrated loads on a few posts, and each of those posts needs a footing sized for the roof's snow and its own weight. On older Lynn decks the footings are often shallow concrete blocks or short piers, and the beam may be undersized for new point loads.",
+        "Ask for the existing footings to be dug out and measured. If they are too small or not below frost depth, new footings go in beside the old ones and the posts go to the ground independently, so the deck frame is not asked to carry the roof."
+      ]
+    },
+    {
+      "heading": "Snow on a low-slope roof",
+      "paragraphs": [
+        "The state code assigns Lynn a flat-roof snow load of 30 psf. Deck roofs are often low-slope or nearly flat so they fit under the second-floor windows of the house, which is exactly the shape where snow sits instead of sliding off. Rafters, ledger and beam must be sized for that, and the roof surface on a low slope should be a membrane such as EPDM or a modified bitumen, not asphalt shingles that leak below their minimum pitch.",
+        "Where the deck roof sits below a taller house roof, snow sliding from above can land on it and pile up. That extra drift load belongs in the design."
+      ]
+    },
+    {
+      "heading": "Holding it down near the shore",
+      "paragraphs": [
+        "Open-sided roofs catch wind from underneath, and Lynn is close to the ocean along Lynn Shore Drive and Red Rock Park. The posts should be anchored to the footings with engineered bases, the beam strapped to the posts, and each rafter tied to the beam and ledger with metal connectors. Ask for stainless or heavy galvanized connectors, since salt air eats plain hardware.",
+        "The ledger connection is the second weak point. Bolt it through the house rim joist, never just nail it to siding, and flash above it so water running down the house wall cannot reach the rim."
+      ]
+    },
+    {
+      "heading": "Ceilings, gutters and light",
+      "paragraphs": [
+        "A beadboard or vented soffit ceiling under the rafters finishes the space and hides wiring for a fan and lights. Put a gutter on the low edge so rain does not sheet onto the steps. A comparable FBS job is the [covered deck and front portico in Groton](/projects/groton-siding-windows-deck-and-front-porch). The service is described on the [deck roofs page](/services/deck-roofs), and other Lynn work is on the [Lynn page](/service-areas/lynn)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need new footings to put a roof over my Lynn deck?",
+      "answer": "Usually. Roof posts carry snow and roof weight to the ground, and existing deck footings are rarely sized or deep enough for that."
+    },
+    {
+      "question": "What roofing goes on a low-slope deck roof?",
+      "answer": "A membrane such as EPDM or modified bitumen. Shingles need a steeper pitch than most deck roofs have and leak when snow sits on them."
+    },
+    {
+      "question": "Does a deck roof in Lynn need a building permit?",
+      "answer": "Yes. Adding a roof changes the structure, so footings and framing are reviewed and inspected."
+    }
+  ],
+  "sources": "780 CMR"
+}

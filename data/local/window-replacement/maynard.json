@@ -1,0 +1,49 @@
+{
+  "meta": "Window replacement in Maynard, MA: pre-1980 houses and lead-safe removal, insert vs full-frame windows, condensation on 137 frost nights, Eversource rebates.",
+  "answer": "Most window jobs in Maynard happen in older houses, since 69% of the town's homes were built before 1980. FBS Construction removes old sash and frames and installs new insert or full-frame windows here, with lead-safe methods where the paint calls for it, after a free written estimate at the house.",
+  "sections": [
+    {
+      "heading": "Old paint around old windows",
+      "paragraphs": [
+        "In a house of that age, the window is usually where lead paint does the most harm, because sash rubbing in the jamb grinds paint into dust. Taking old windows out disturbs that paint. Work on homes built before the federal ban on lead paint for housing falls under the EPA lead renovation rule, so ask whether the crew is certified, how the room will be contained and how cleanup will be checked.",
+        "Replacing old sash removes a source of that dust. That is a real benefit of the job, as long as removal itself is done carefully."
+      ]
+    },
+    {
+      "heading": "Insert or full-frame",
+      "paragraphs": [
+        "An insert window fits inside the existing frame. It saves the interior trim and the exterior casing and is quicker, but the glass area gets a little smaller, and any rot in the old frame stays hidden. A full-frame replacement takes everything out to the rough opening, which allows new flashing, insulation around the unit and a check of the framing.",
+        "On older Maynard houses with weight-and-pulley sash, the empty weight pockets beside each window are a large air leak. With an insert, those pockets should be filled with insulation before the new unit goes in. With full-frame, they come out entirely."
+      ]
+    },
+    {
+      "heading": "Cold glass and condensation",
+      "paragraphs": [
+        "NOAA's normals give Maynard about 137 frost nights a year. On those nights the inside surface of single glass or an old storm window combination gets cold enough for moisture to condense and run down onto the sill, which over time rots the wood. New double-pane units with low-emissivity coatings and warm-edge spacers keep the inner surface warmer.",
+        "If condensation still appears on new windows, the cause is usually indoor humidity, not the window. Bathroom and kitchen fans that vent outside help."
+      ]
+    },
+    {
+      "heading": "Rebates, sizes and scheduling",
+      "paragraphs": [
+        "Eversource supplies electricity and gas in Maynard, and its energy efficiency programs sometimes offer incentives for windows or for weatherization done alongside. Check what is available before ordering, since some programs require approval first.",
+        "Replacement windows are made to measured sizes, so the order follows an accurate measurement of each opening. Our [Groton exterior job](/projects/groton-siding-windows-deck-and-front-porch) added a new bay window during a full re-side. The [window replacement service page](/services/window-replacement) lists window types, and the [Maynard service area page](/service-areas/maynard) covers local houses. We also replace windows in [Stow](/service-areas/stow)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need lead-safe work to replace windows in my Maynard home?",
+      "answer": "If the house predates the federal ban on lead paint for housing, yes. The contractor must use a certified renovator and follow lead-safe work practices during removal."
+    },
+    {
+      "question": "Should I choose insert or full-frame replacement windows?",
+      "answer": "Inserts work where the old frames are sound. Choose full-frame if there is rot, poor flashing or air leaks around the frame."
+    },
+    {
+      "question": "Why do my windows get wet inside on cold mornings?",
+      "answer": "Warm indoor air meets cold glass. Better glazing reduces it, and lowering indoor humidity with exhaust fans helps."
+    }
+  ],
+  "sources": "Census ACS 2020-2024; NOAA 1991-2020; MassGIS; EPA RRP"
+}

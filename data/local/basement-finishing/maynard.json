@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Maynard, MA: working around oil tanks and boilers, fieldstone foundation walls, egress windows, and moisture control.",
+  "answer": "Finishing a basement in Maynard often means planning around the heating plant first: 920 homes in town still burn oil, and the tank usually sits in the basement. FBS Construction frames, insulates and finishes basements here once the moisture and mechanical questions are settled, after a free written estimate at the house.",
+  "sections": [
+    {
+      "heading": "The oil tank and boiler come first",
+      "paragraphs": [
+        "Oil heats 19% of Maynard homes. A basement tank needs clear access for filling lines, inspection and eventual replacement, and the boiler or furnace needs combustion air and service clearance on all sides. Walling them into a small closet without a planned air supply is a common mistake that causes poor burning and soot.",
+        "Before finishing, look at the tank's age, any rust at the seams or legs, and the fill and vent pipes outside. Some owners decide to replace an old tank or switch fuels before the room is built, since doing it after means taking down new walls. If the plan includes a new tank location, the rules for oil installations should be confirmed with the fire department."
+      ]
+    },
+    {
+      "heading": "Fieldstone and block walls",
+      "paragraphs": [
+        "Older Maynard houses often sit on fieldstone or brick foundations, while later houses have poured concrete or block. Fieldstone walls are irregular and let moisture through, so framing tight against them does not work well. The usual approach is a stud wall set slightly away from the stone, with rigid foam or closed-cell spray foam that does not absorb water, and no plastic sheet that traps moisture against wood.",
+        "Block and poured walls are flatter, and rigid foam glued to the masonry with a stud wall in front is common. Whatever the wall type, keep the bottom plate on a pressure-treated sill with a gasket underneath."
+      ]
+    },
+    {
+      "heading": "A floor that stays dry",
+      "paragraphs": [
+        "A concrete slab wicks moisture even when it looks dry. A subfloor system with a dimpled membrane or insulated panels lets air move underneath and adds a little warmth. Carpet straight on concrete is the finish most likely to develop odors. Luxury vinyl plank and tile handle occasional dampness better.",
+        "Tape a square of plastic to the slab for a couple of days before choosing the floor. Droplets underneath mean moisture is coming up through the concrete and the floor system needs to handle it."
+      ]
+    },
+    {
+      "heading": "Bedrooms, ceilings and exits",
+      "paragraphs": [
+        "A finished room used for sleeping needs a way out other than the stairs, usually an egress window with a well dug outside. Low ceilings under ducts and girders are typical, so decide early whether to box them in or raise the duct runs. Smoke and carbon monoxide alarms are part of any basement permit.",
+        "The [basement finishing service page](/services/basement-finishing) lists what we do, and the [Maynard service area page](/service-areas/maynard) covers the town's housing and water issues. We also finish basements in [Boxborough](/service-areas/boxborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I build a wall around my oil tank and boiler?",
+      "answer": "Yes, if the room gives service access to all sides and has a planned supply of combustion air. A louvered or ducted opening is usually part of the design."
+    },
+    {
+      "question": "How do I insulate a fieldstone foundation wall?",
+      "answer": "Keep framing away from the stone and use insulation that tolerates moisture, such as closed-cell foam or rigid board. Avoid fiberglass and plastic against the wall."
+    },
+    {
+      "question": "Does a basement bedroom need its own exit?",
+      "answer": "Yes. A sleeping room needs an emergency escape opening, typically an egress window with a window well, in addition to the stairs."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25040)"
+}

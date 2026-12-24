@@ -1,0 +1,49 @@
+{
+  "meta": "Bathroom remodeling in Maynard, MA: small baths in three- and four-unit buildings, old cast iron and galvanized pipe, and keeping supply lines from freezing.",
+  "answer": "A bathroom remodel in Maynard often happens in a tight room inside an older or multi-unit building, where the plumbing behind the tile is the real project. FBS Construction rebuilds bathrooms here down to the studs when needed, after a free written estimate at the house.",
+  "sections": [
+    {
+      "heading": "Small baths in three- and four-unit buildings",
+      "paragraphs": [
+        "The Census counts 185 Maynard buildings with three or four units. Bathrooms in these houses were often fitted into a former closet or the end of a hall, so a standard tub may be the only thing that fits the length of the room. Before choosing fixtures, measure the room, the door swing and the clearance in front of the toilet, because the code sets minimums that a cramped layout can fail.",
+        "A curbless shower or a larger walk-in can work in a small room, but the floor has to be recessed or built up to slope to the drain, and that depends on the joists underneath. In an older building the joists may already be notched for earlier plumbing, so the floor framing is checked before any tile design is locked in."
+      ]
+    },
+    {
+      "heading": "What is usually behind the walls",
+      "paragraphs": [
+        "Houses from the mill era commonly have cast iron drains, galvanized steel water lines and, in some, lead or brass sections near the meter. Galvanized pipe corrodes from the inside and narrows over time, which shows up as weak pressure upstairs. A remodel with the walls open is the practical time to replace it with copper or PEX back to a sound connection.",
+        "Cast iron can last a long time, but a cracked hub or a rusted-through section near a joint is common. A camera inspection of the main drain before the remodel tells you whether the problem ends at the bathroom or continues to the street."
+      ]
+    },
+    {
+      "heading": "Keeping pipes warm through the cold stretch",
+      "paragraphs": [
+        "NOAA's normals give Maynard 28 days a year when the temperature never climbs above freezing. A supply line run inside an exterior wall, especially under a window, is the one most likely to freeze in that stretch. When a bathroom is gutted, move those lines to an interior wall if possible, or insulate on the cold side of the pipe so it stays inside the heated envelope.",
+        "The exhaust fan matters too. It should duct all the way outside through the roof or wall, not into the attic, and the duct should be insulated where it crosses cold space so condensation does not drip back into the ceiling."
+      ]
+    },
+    {
+      "heading": "Planning the work in an occupied house",
+      "paragraphs": [
+        "If the house has only one bathroom, ask how many days it will be out of service and whether a temporary toilet can stay connected during demolition. In a building with tenants, any shutoff of shared water lines needs notice. Plumbing in Massachusetts is done by a licensed plumber under a separate permit, and the estimate should show it.",
+        "See the [bathroom remodeling service page](/services/bathroom-remodeling) for the scope we handle and the [Maynard service area page](/service-areas/maynard) for more on local houses. We also take on bathroom work in [Stow](/service-areas/stow)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why is the water pressure weak in my upstairs bathroom?",
+      "answer": "In older Maynard houses the usual cause is galvanized pipe that has corroded inside. Replacing it during the remodel normally restores pressure."
+    },
+    {
+      "question": "Can I fit a walk-in shower where my tub is now?",
+      "answer": "Usually, since a tub space is a good shower footprint. The drain may need to move, and the floor has to slope correctly, so the framing below is checked first."
+    },
+    {
+      "question": "Where should a bathroom fan vent in an older house?",
+      "answer": "Straight outside through the roof or a wall. Venting into the attic puts moisture where it causes mold and rot."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25024); NOAA 1991-2020"
+}

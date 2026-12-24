@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Lunenburg, MA: opening walls in postwar houses, old plaster and wiring, lead-safe work in pre-1980 homes. FBS Construction.",
+  "answer": "Interior remodeling in Lunenburg, MA usually happens inside a house older than it looks: 37% of local homes were built before 1960 and 60% before 1980. FBS Construction scopes wall removals, new layouts and finish carpentry around what those older walls tend to hide.",
+  "sections": [
+    {
+      "heading": "What sits behind the drywall, or the plaster",
+      "paragraphs": [
+        "A house from the 1940s or 1950s typically has plaster on wood or rock lath, cloth-jacketed or early two-wire wiring, and galvanized supply pipe in some walls. By the 1960s and 1970s builders had moved to drywall and sheathed cable, but those rooms often have thin or missing insulation in the outside walls and ceilings framed around a central chimney or a forced-air trunk.",
+        "Opening a wall exposes all of it. A careful interior estimate separates the work you can see, such as framing, drywall, trim, flooring and paint, from allowances for what you cannot, such as an ungrounded circuit that has to be rewired or a duct that has to be rerouted."
+      ]
+    },
+    {
+      "heading": "Removing the wall between kitchen and living room",
+      "paragraphs": [
+        "The most requested change in a ranch is opening the kitchen to the living area. In most ranches that wall carries the ceiling joists, so taking it out means a beam, either dropped below the ceiling or set flush inside it, with posts that carry the load down to footings in the basement. A flush beam looks cleaner but takes more work from the attic side. Ask to see where each post lands and whether a new footing is needed under it.",
+        "In a cape, the stair and the chimney usually dictate the plan. Moving either one is possible but heavy in structure, so most good cape layouts work around them."
+      ]
+    },
+    {
+      "heading": "Lead-safe work in pre-1980 rooms",
+      "paragraphs": [
+        "Paint applied before the late 1970s may contain lead, and that covers a large share of the town's older houses. Federal rules call for a certified renovator and lead-safe practices when that paint is disturbed: plastic containment, HEPA vacuums and a verified cleanup. Ask for the certification and how the work zone will be sealed off from the rooms you are still living in."
+      ]
+    },
+    {
+      "heading": "Floors, trim and the finish",
+      "paragraphs": [
+        "Older homes in town often have oak strip floors under carpet. They can usually be sanded, and where a wall came out, new boards should be woven into the old ones rather than butted in a straight seam. Trim matters too: matching the original casing profile in the rooms you keep makes the remodel read as part of the house.",
+        "The [interior remodeling service](/services/interior-remodeling) lists what FBS takes on, and the [Lunenburg page](/service-areas/lunenburg) gives the town's overview. FBS also works in neighboring [Lancaster](/service-areas/lancaster) and Leominster."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the wall between my kitchen and living room load-bearing?",
+      "answer": "In most ranches it is, because the ceiling joists rest on it. A look from the attic and the basement confirms it, and a beam sized for the span replaces it."
+    },
+    {
+      "question": "Can I keep the old plaster walls?",
+      "answer": "Yes, where the plaster is sound it can be patched and skim-coated. Where it has pulled away from the lath, replacing that wall with drywall is usually cleaner."
+    },
+    {
+      "question": "How do I find out whether my paint contains lead?",
+      "answer": "Test kits and lab samples will tell you. In a house built before 1980, plan as if it does until a test says otherwise."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034)"
+}

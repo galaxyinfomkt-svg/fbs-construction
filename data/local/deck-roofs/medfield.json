@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Medfield, MA: covered decks framed for a 35 psf roof snow load, with ledger flashing, beam sizing and shingle tie-in explained.",
+  "answer": "FBS Construction designs and builds roofs over new and existing decks in Medfield, from shed roofs off a ranch to gabled covers on a colonial. The code sets a flat-roof snow load of 35 pounds per square foot for Medfield, and a low-slope deck roof holds snow longer than the steeper main roof, so the beam, rafters and posts are sized for that weight.",
+  "sections": [
+    {
+      "heading": "Sizing a cover for Medfield snow",
+      "paragraphs": [
+        "Under 780 CMR, Medfield's flat-roof snow value is 35 psf. Deck roofs are often shallow because they have to fit under a second-floor window or an eave, and a shallow pitch sheds snow slowly. Where the deck roof sits below the main roof, snow sliding off the upper roof can pile onto it, and that extra load belongs in the calculation.",
+        "In practice that means a beam sized by span tables or an engineer, rafters at a spacing that matches the load, and posts on footings that go below frost. Reusing the existing deck footings almost never works: they were built to carry a floor, and a roof post concentrates weight in one place."
+      ]
+    },
+    {
+      "heading": "Attaching to the house without a leak",
+      "paragraphs": [
+        "A deck roof either ties into the house wall with a ledger or tucks under the existing roof edge. The ledger is the riskier detail. It must be bolted into the band joist or wall framing, the siding removed behind it, and step and head flashing installed so water running down the wall goes over the roof, not into the house. On a two-story wall, the flashing has to be tied into the house wrap above.",
+        "When the new roof meets the old one, the shingles, drip edge and ice barrier should be woven together. A cricket or a valley may be needed so water does not pond where the two roofs meet."
+      ]
+    },
+    {
+      "heading": "Finishes under the roof",
+      "paragraphs": [
+        "Most owners finish the underside with a beadboard or tongue-and-groove ceiling, which hides the framing and gives a place for a ceiling fan and recessed lights rated for damp locations. A covered deck also changes the decking: boards under a roof dry slower, so composite or well-sealed wood is worth considering.",
+        "Our documented example is the [Groton exterior project](/projects/groton-siding-windows-deck-and-front-porch), which included a new covered deck with white railings alongside siding, a bay window and a rebuilt front portico. It is in Groton, not Medfield, but the covered-deck framing is the same kind of work."
+      ]
+    },
+    {
+      "heading": "Getting started",
+      "paragraphs": [
+        "A roof over a deck needs a building permit, and the inspector checks footings, framing and flashing. See our [deck roofs service](/services/deck-roofs) and the [Medfield service area](/service-areas/medfield), or ask about covered decks in [Medway](/service-areas/medway)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Medfield deck support a roof?",
+      "answer": "Rarely as is. The roof posts usually need new, deeper footings, and the deck frame may need reinforcing where the posts land. An inspection tells you before you commit."
+    },
+    {
+      "question": "Should a deck roof match my house shingles?",
+      "answer": "For a sloped roof, yes, so it reads as part of the house. A very low slope may need a membrane roof instead of shingles to stay watertight."
+    },
+    {
+      "question": "Can I add lights and a fan under a deck roof?",
+      "answer": "Yes, with fixtures rated for damp locations and wiring run by a licensed electrician under a permit. Plan the wiring before the ceiling is installed."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

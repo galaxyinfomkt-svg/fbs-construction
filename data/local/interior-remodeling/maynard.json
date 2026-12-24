@@ -1,0 +1,49 @@
+{
+  "meta": "Interior remodeling in Maynard, MA: opening walls in pre-1960 houses, plaster and lath, bearing walls, and wood stove clearances in a new floor plan.",
+  "answer": "Interior remodeling in Maynard usually means working inside an older frame: the Census shows 44% of the town's homes were built before 1960. FBS Construction opens up floor plans, rebuilds rooms and redoes finishes in these houses, and the work starts with a free written estimate after we see the rooms.",
+  "sections": [
+    {
+      "heading": "Before a wall comes down",
+      "paragraphs": [
+        "In a house from the first half of the last century, the wall you want gone between the kitchen and dining room is often carrying the floor above. Look in the basement: a girder or a line of posts directly under the wall is a strong hint that it bears load. Removing it means a new beam, sized by someone qualified, with posts that carry the weight down to footings rather than onto a basement slab.",
+        "Ask whether the beam can sit flush in the ceiling or will hang below it. A flush beam keeps the ceiling line clean but takes more work, because the joists have to be cut and hung from it. A dropped beam is simpler and can be trimmed out to look intentional."
+      ]
+    },
+    {
+      "heading": "Plaster, lath and what hides behind them",
+      "paragraphs": [
+        "Original plaster on wood or metal lath is heavy, dusty to remove and often thicker than modern drywall, so a patched wall can end up out of plane with its neighbor. In many rooms it is cleaner to remove the plaster on a whole wall than to cut and patch around a new opening.",
+        "Once walls are open, expect to find older wiring, abandoned gas or heating pipe and gaps in insulation. The estimate should say how those finds are handled: a set allowance, a change order with a written price, or a pause for the owner to decide. Plan for lead-safe work practices on any painted surface of that age, because the dust from sanding or demolition is the hazard."
+      ]
+    },
+    {
+      "heading": "Wood heat in an open plan",
+      "paragraphs": [
+        "Wood is the main heat source in 144 Maynard homes, and many more keep a stove or insert for backup. A remodel that moves walls near a stove has to respect the clearances listed on the stove's label, the hearth extension in front of it and the chimney's path through the floors above. Moving a stove to a new spot usually means a new flue, not just a longer pipe.",
+        "Open plans also change how heat moves. A stove that once warmed one closed room now feeds a larger space, which can help or leave a far corner cold. Talk through where the heat comes from in each room before the layout is fixed."
+      ]
+    },
+    {
+      "heading": "Finishes that suit the house",
+      "paragraphs": [
+        "Older Maynard interiors often have wide casings, tall baseboards and solid wood doors. Matching that trim in new rooms, or saving and reinstalling the original pieces, keeps the house reading as one. Floors are similar: oak strip flooring can often be patched and refinished instead of covered.",
+        "The [interior remodeling service page](/services/interior-remodeling) explains what we handle. For finished rooms built from bare framing, the [Groton addition project](/projects/second-story-addition-over-garage) shows a hallway, bedrooms and laundry completed inside. More about local houses is on the [Maynard service area page](/service-areas/maynard), and we also work in [Hudson](/service-areas/hudson)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I tell if a wall in my Maynard house is load-bearing?",
+      "answer": "Check what sits under it and over it. Posts or a girder below, or joists that end on top of it, point to a bearing wall. Have it confirmed before any demolition."
+    },
+    {
+      "question": "Should I patch my old plaster or replace it with drywall?",
+      "answer": "Sound plaster with small cracks can be repaired. If a wall is getting several new openings or wiring runs, replacing the whole wall surface often gives a flatter result."
+    },
+    {
+      "question": "Can I keep my wood stove after opening up the floor plan?",
+      "answer": "Usually, if the new walls and furniture stay outside the clearances on its label and the hearth stays intact. Moving the stove itself is a bigger job involving the chimney."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034, B25040)"
+}

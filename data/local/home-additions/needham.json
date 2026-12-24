@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Needham, MA: second floors and garage suites on detached houses, framed for the 40 psf ground snow load, with permits pulled by a CSL.",
+  "answer": "In Needham most additions go onto a detached single-family house, so the real decision is whether to build up, build over the garage or push out into the yard. The roof and every new floor have to be framed for the town's 40 psf ground snow load, and the existing foundation has to prove it can take the weight.",
+  "sections": [
+    {
+      "heading": "The house you are adding onto",
+      "paragraphs": [
+        "The Census counts 8,869 detached houses in Needham, and 74% of all homes are single-family. That is a lot of capes, garrison colonials and ranches on lots that were drawn generously after the war but have since filled up with patios, sheds and wider driveways. Before anyone draws a room, the surveyor's plot plan should show the setbacks, the septic or sewer line and any easements, because those lines decide the footprint more than taste does.",
+        "Each direction has a trade-off. A rear bump-out keeps the upstairs untouched but eats yard and needs new footings below frost depth. A full second story keeps the yard but opens the roof and usually means moving out for a stretch. An over-garage suite sits in between: the footprint already exists, and the work is mostly above the car bay."
+      ]
+    },
+    {
+      "heading": "Snow load decides the framing",
+      "paragraphs": [
+        "Massachusetts sets the ground snow load for each town, and Needham's is 40 psf. Where a new roof meets the old one at a lower level, snow drifts into the valley and piles up well past the flat-roof figure, so the rafters, headers and the posts beneath them are sized for that drift, not for an average winter. Ask to see the load path on the drawings: roof to rafters, rafters to walls, walls to beams, beams to posts, posts to footings.",
+        "On a postwar house the weak links are predictable. Ceiling joists that were sized only for drywall cannot become a bedroom floor without sistering or replacement. Old block foundations may have no footing under the spot where a new post lands. Both are fixable, but they belong on the estimate, not on a change order after demolition."
+      ]
+    },
+    {
+      "heading": "An over-garage example from Groton",
+      "paragraphs": [
+        "FBS has not published a Needham addition. The closest documented job is in Groton, where a [second story was framed over an attached garage](/projects/second-story-addition-over-garage) in winter and finished with bedrooms, a hallway, a walk-in closet and a laundry room. The photos follow the sequence from open framing to paint, and the same layout questions come up on a Needham colonial with an attached one-car garage.",
+        "Rooms over a garage need three things the rest of the house does not: a fire-rated separation between the car bay and the living space, a well-insulated floor over a space that stays cold all winter, and a heat source sized for that floor. A ductless heat pump is a common answer, but the electrical panel should be checked for capacity first."
+      ]
+    },
+    {
+      "heading": "Permits and who signs for the structure",
+      "paragraphs": [
+        "Structural work in this state has to be supervised by a licensed construction supervisor, and the building permit is filed under that license. FBS holds CSL CS-117744 and HIC 179686. The [home additions service](/services/home-additions) explains the addition types in more detail, and the [Needham town page](/service-areas/needham) covers the local housing stock. To start, [book a site visit](/contact) for a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will a Needham second-story addition force us out of the house?",
+      "answer": "Usually for part of the job, while the roof is open and the new floor is framed. A garage suite or rear bump-out often lets the family stay in place throughout."
+    },
+    {
+      "question": "Who prepares the structural drawings for an addition?",
+      "answer": "An architect or engineer, depending on the scope. The drawings should carry the snow load, beam sizes and footing details the building department will review."
+    },
+    {
+      "question": "Can an existing garage slab carry rooms above it?",
+      "answer": "The slab carries the car, not the walls. New loads usually come down on the garage foundation walls or on new footings, which the engineer confirms before framing."
+    }
+  ],
+  "sources": "ACS 2020-2024; 780 CMR snow tables"
+}

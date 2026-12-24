@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Maynard, MA: uplift on open roofs at a 118 mph design wind, a 35 psf flat-roof snow load, post connections and roof pitch choices.",
+  "answer": "A roof over a deck in Maynard has to resist being lifted as much as being pushed down: the state code assigns a 118 mph design wind and a 35 psf flat-roof snow load here. FBS Construction designs and builds roofs over new and existing decks, after a free written estimate at the house.",
+  "sections": [
+    {
+      "heading": "Wind under an open roof",
+      "paragraphs": [
+        "A deck roof is open on three sides, so wind blows underneath it as well as over it. That creates uplift, a force that tries to pull the roof off its posts and the posts out of their footings. At the 118 mph design wind in 780 CMR, the connections matter more than the lumber size: metal ties from rafter to beam, post caps and bases rated for uplift, and anchor bolts set in the footing.",
+        "Ask the estimate to name the connectors, not just say framing. A beam that simply rests on a post, held by a couple of toenails, is the most common weak point in older covered decks."
+      ]
+    },
+    {
+      "heading": "Snow and the shape of the roof",
+      "paragraphs": [
+        "The 35 psf flat-roof figure sets the minimum the rafters and beam must carry. A low shed roof under a second-floor window collects snow and whatever slides from the main roof above, so the framing there is sized for that extra load. A steeper gable or hip roof sheds more snow and gives a taller ceiling, but it needs a clean tie-in to the house roof or wall.",
+        "Pitch decides the roofing. Asphalt shingles need a minimum slope set by the manufacturer. On a nearly flat roof, a membrane or standing-seam metal is the correct choice."
+      ]
+    },
+    {
+      "heading": "Posts, footings and the old deck",
+      "paragraphs": [
+        "Posts under a roof carry far more weight than deck posts. Most existing deck footings were never sized for that, and many older ones were not dug below frost. Expect new footings at each roof post, set deep and wide enough for the load, with the post on a standoff base so the end grain does not sit in water.",
+        "Where the roof meets the house, step flashing and a kickout at the bottom keep water out of the wall. Siding near the joint usually comes off so the flashing can be lapped correctly."
+      ]
+    },
+    {
+      "heading": "Under the roof",
+      "paragraphs": [
+        "A finished ceiling of beadboard or tongue-and-groove hides wiring for a fan and lights. Choose damp-rated fixtures and leave the cavity above vented. Our [Groton exterior project](/projects/groton-siding-windows-deck-and-front-porch) includes a new covered deck with white railings built alongside a full re-side. The [deck roofs service page](/services/deck-roofs) explains roof styles, and the [Maynard service area page](/service-areas/maynard) covers local houses. We also build in [Acton](/service-areas/acton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does wind matter so much on a covered deck in Maynard?",
+      "answer": "The open sides let wind get under the roof and lift it. Rated metal connectors at every rafter, beam and post resist that uplift."
+    },
+    {
+      "question": "Can I use shingles on a low roof over my deck?",
+      "answer": "Only if the slope meets the shingle maker's minimum. For flatter roofs, use a membrane or standing-seam metal."
+    },
+    {
+      "question": "Do roof posts need different footings than deck posts?",
+      "answer": "Usually, yes. They carry roof and snow loads, so the footings are typically larger and must sit below frost."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

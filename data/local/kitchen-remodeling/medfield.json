@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Medfield, MA: gas line and hood planning, layouts for owner-occupied homes and finishes matched to a $911,100 median home value.",
+  "answer": "FBS Construction remodels kitchens in Medfield, from layout changes to new cabinets, counters, lighting and appliance hookups. Eversource supplies natural gas in town and most homes cook or heat with it, so the gas line, the range hood path and makeup air belong in the plan before anyone picks a cabinet color.",
+  "sections": [
+    {
+      "heading": "Gas ranges, hoods and makeup air",
+      "paragraphs": [
+        "A pro-style gas range is a common Medfield request, and it changes more than the countertop. The gas line may need a larger pipe from the meter, the hood should be ducted outside rather than recirculating, and a powerful hood in a tight, newer envelope can pull air back down a water heater or furnace flue. Mass. code ties larger hoods to makeup air, so ask the estimate to state the hood rating and how replacement air comes in.",
+        "Duct routing is the hidden part. On an outside wall the run is short. On an island, it climbs through a ceiling with joists in the way, and that decides whether the island cooktop is practical."
+      ]
+    },
+    {
+      "heading": "Kitchens in homes people plan to keep",
+      "paragraphs": [
+        "Medfield is a town of owners: 86% of homes are owner-occupied and the median home value is $911,100. A kitchen here is usually built for the long run, so the money is better spent on drawer boxes, hinges, a well-supported counter and good task lighting than on a trend finish that dates fast.",
+        "In a 1960s or 1970s house, the kitchen is often small and closed. The two layouts that work most often are opening it to the old dining room with a beam, or pushing it into a small bump-out at the back. Either way, check how far the sink can move from the existing drain stack, because that limits the layout more than most people expect."
+      ]
+    },
+    {
+      "heading": "Materials worth asking about",
+      "paragraphs": [
+        "Quartz counters need a template after the cabinets are set, and the fabricator controls part of the schedule. Plywood cabinet boxes hold up better than particleboard near the sink. Under-cabinet LED strips on their own switch make more difference to daily use than extra ceiling cans. For floors, wide-plank engineered wood or porcelain tile both work over radiant or forced-air heat if the subfloor is flat and stiff.",
+        "Electrical is usually the largest change in an older kitchen: dedicated circuits for the dishwasher, disposal, microwave and refrigerator, GFCI and AFCI protection, and outlets spaced along every counter run."
+      ]
+    },
+    {
+      "heading": "Getting a clear scope",
+      "paragraphs": [
+        "A good estimate lists demolition, any structural work, plumbing and gas, electrical, drywall, cabinets, counters, backsplash, flooring and painting as separate lines, plus who supplies the appliances. See our [kitchen remodeling service](/services/kitchen-remodeling) and the [Medfield page](/service-areas/medfield), or [request a free written estimate](/contact) after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I switch my Medfield kitchen from electric to gas cooking?",
+      "answer": "If the street has Eversource gas service and the house has a meter, yes. A licensed gas fitter runs the line and the town inspects it. Without gas service, a propane tank or an induction range are the alternatives."
+    },
+    {
+      "question": "Is induction a reasonable choice instead of gas?",
+      "answer": "Many owners choose it for speed, easy cleaning and no combustion indoors. It needs a dedicated electric circuit, so check panel capacity first."
+    },
+    {
+      "question": "What should a Medfield kitchen estimate include for the hood?",
+      "answer": "The hood model and airflow, the duct size and route to the outside, the wall or roof cap, and whether makeup air is required for that rating."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS utilities"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Lincoln, MA: 35 psf flat-roof snow and 118 mph design wind, posts, ledgers, uplift ties and low-slope roofing over an existing deck.",
+  "answer": "Putting a roof over a deck in Lincoln means framing for a 35 psf flat-roof snow load and a 118 mph design wind, both set by the state building code. FBS Construction designs and builds deck roofs here, checking whether the deck below can carry posts and adding footings where it cannot.",
+  "sections": [
+    {
+      "heading": "Two forces: snow pushing down, wind pulling up",
+      "paragraphs": [
+        "A covered deck roof catches snow like any roof, and a low-slope design holds it longer. The 35 psf flat-roof value from the code sets the rafter size, the beam that spans between posts and the footing area beneath each post. Wind is the less obvious load. An open-sided roof acts like a wing, and at a 118 mph design speed the uplift on the underside can lift a poorly tied roof off its posts. Metal hurricane ties at every rafter, post caps and bases rated for uplift, and a continuous load path down to the footings are what keep it in place.",
+        "Ask the designer to show the connectors on the drawings, by type, instead of leaving them to the framer's judgment."
+      ]
+    },
+    {
+      "heading": "Whether the existing deck can stay",
+      "paragraphs": [
+        "Roof posts concentrate load on a few points. A typical deck was built with small footings, sometimes just precast blocks, and its beams were sized for foot traffic. In most cases the roof gets its own posts on new footings dug below frost, either outside the deck or cut through the decking. Check the ledger too: if it is nailed rather than bolted, or lacks flashing, fix it while the deck is opened up.",
+        "If the house has shallow or hip roofs, tying a new roof into the existing one needs care, so it does not create a valley that traps snow against the wall."
+      ]
+    },
+    {
+      "heading": "Roofing a low-slope cover",
+      "paragraphs": [
+        "Many Lincoln houses already have flat or shed roofs, and a matching deck roof often ends up below the pitch where shingles are allowed. That calls for a membrane roof such as EPDM or TPO, or standing seam metal, over solid sheathing. A tapered layout and a gutter on the low edge carry water away from the steps. Under the roof, a finished ceiling of tongue-and-groove boards or PVC beadboard hides the framing and gives a place for lights and a fan.",
+        "Skylights or polycarbonate panels can keep the room under the roof from feeling dark, which matters on houses that rely on that deck side for daylight."
+      ]
+    },
+    {
+      "heading": "Permits and next steps",
+      "paragraphs": [
+        "A deck roof is a structure and needs a permit with framing details. FBS Construction holds CSL CS-117744 and HIC 179686. See our [deck roofs service](/services/deck-roofs), the [Lincoln page](/service-areas/lincoln), or our work in neighboring [Bedford](/service-areas/bedford), and use the [contact page](/contact) to set up a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a deck roof attach to my house's existing roof?",
+      "answer": "Often, by tying into the wall below the eave or extending the main roof. The connection must be flashed and the framing checked for the added load."
+    },
+    {
+      "question": "Is a metal roof a good choice over a Lincoln deck?",
+      "answer": "Standing seam metal sheds snow well at low slopes and lasts a long time. Plan snow guards above the steps so sliding snow does not fall on the entry."
+    },
+    {
+      "question": "Will a roof make my house darker inside?",
+      "answer": "It can, especially through glass doors. Higher ceilings, skylights or translucent panels near the house reduce the effect."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Malden, MA: second stories, rear additions and dormers on tight city lots, framed for the 40 psf ground snow load in 780 CMR.",
+  "answer": "Only 6,622 of Malden's homes are detached houses, and most sit on narrow city lots, so an addition here usually goes up or out the back instead of to the side. FBS Construction designs and builds Malden additions with zoning checked first and roof framing sized to the 40 psf ground snow load the state code assigns to the city.",
+  "sections": [
+    {
+      "heading": "Going up versus going back",
+      "paragraphs": [
+        "On a small lot the first question is what zoning allows: side and rear setbacks, lot coverage, height and the number of stories. A rear addition eats yard and often runs into the setback line within a few feet. A second story keeps the footprint but asks a lot of the house below it, because the existing foundation, first-floor bearing walls and girders must carry a whole new floor plus its roof. A full shed dormer sits between the two and is often the quickest way to turn a cramped attic into usable bedrooms.",
+        "Before anyone draws plans, open a small inspection hole or two. Old balloon framing, undersized ceiling joists sold as attic floor and footings that are only brick piers all change the design. The [Groton second-story addition](/projects/second-story-addition-over-garage) shows the kind of build-over job where that structural check comes first."
+      ]
+    },
+    {
+      "heading": "Snow, drift and the roof tie-in",
+      "paragraphs": [
+        "Massachusetts code sets Malden's ground snow load at 40 psf, and the designer turns that into rafter, ridge and header sizes. The trouble spot on an addition is where a lower new roof meets a taller existing wall: snow slides and drifts into that corner and stacks well past the flat average. Ask that the framing plan account for drift at every step-down, and that the valley or wall junction get ice barrier membrane and step flashing tied under the existing siding, not caulked to its face.",
+        "Where the addition roof is low-slope, the membrane choice and the slope toward the drain matter more than the shingle color. Water that sits on a nearly flat roof in a thaw will find any lap that was rushed."
+      ]
+    },
+    {
+      "heading": "New rooms under the stretch code",
+      "paragraphs": [
+        "An addition is new construction, so its walls, ceiling and windows are built to the energy code Malden follows, the stretch code, from the start. That usually means thicker or continuous insulation, careful air sealing at the joint between old and new framing, and a blower door or similar verification. Heat is a separate decision: extending the existing boiler or furnace can work if it has capacity, while a ductless heat pump keeps the new rooms independent of an old system."
+      ]
+    },
+    {
+      "heading": "Additions on two-family houses",
+      "paragraphs": [
+        "Many Malden buildings hold two units, and adding space to one of them changes more than square footage. A bigger upper unit may need its second means of egress rethought, and fire separation between units has to continue into the new framing. If the units are owned as condominiums, the association agreement usually controls exterior changes, so get that consent in writing before paying for drawings.",
+        "The written estimate FBS Construction prepares after a visit should separate design, foundation, framing, roofing, exterior finish, mechanical work and interior finish, and say how unknown conditions found during demolition will be priced. Read more on the [home additions service](/services/home-additions), the overview of [work in Malden](/service-areas/malden), and nearby [Melrose](/service-areas/melrose)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Malden house carry a second story?",
+      "answer": "Sometimes. An engineer has to check the footings, foundation walls and first-floor bearing lines. Brick piers or undersized girders often need reinforcing before a new floor goes on top."
+    },
+    {
+      "question": "Does a dormer count as an addition for zoning?",
+      "answer": "It can, because it adds floor area and may change building height or the story count. Have zoning reviewed before design starts."
+    },
+    {
+      "question": "Where do additions most often leak?",
+      "answer": "At the junction between the new roof and the existing wall. Step flashing tucked behind the old siding and ice barrier in that corner prevent most of it."
+    }
+  ],
+  "sources": "Census ACS 2020-2024; 780 CMR 10th ed.; Mass. DOER"
+}

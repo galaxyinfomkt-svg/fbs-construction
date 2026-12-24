@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Lynn, MA: stacked two-family kitchens, gas ranges on National Grid service and layouts that fit narrow pre-war rooms.",
+  "answer": "Most kitchen remodels in Lynn happen in a two-family or a narrow single where the kitchen sits at the back, stacked over or under another kitchen, often with a gas range. FBS Construction plans the gas, drain and vent lines and the neighbor below before choosing cabinets.",
+  "sections": [
+    {
+      "heading": "The stacked kitchen in a Lynn two-family",
+      "paragraphs": [
+        "The Census counts 5,873 Lynn homes in two-unit buildings. In the classic up-and-down two-family, the second-floor kitchen sits directly over the first-floor kitchen, sharing a drain stack and often a chimney chase. That makes the layout less free than it looks: the sink wants to stay near the stack, and moving it across the room means a new drain run through the floor framing with enough slope, without notching joists that carry the floor.",
+        "Work on the upper unit also affects the people living below. Before demolition, agree on water shutoff windows, protect the downstairs ceiling, and check whether the units have separate shutoffs at all. Many older two-families share one main valve, so turning off the water stops both kitchens."
+      ]
+    },
+    {
+      "heading": "Gas cooking and the service in the basement",
+      "paragraphs": [
+        "Utility gas heats about 57% of Lynn's occupied homes, some 20,599 of them, and National Grid's Boston Gas territory covers the city. Where gas already reaches the house, a gas range is the usual choice. Relocating it is permit work for a licensed gas fitter, and in a two-family the new line has to come off the correct unit's meter.",
+        "If you plan to switch to induction, check the electrical panel first. A dedicated range circuit on a small older service may force a panel upgrade, which is a decision to make before the cabinet order, not after the counters are templated."
+      ]
+    },
+    {
+      "heading": "Getting more out of a narrow room",
+      "paragraphs": [
+        "Pre-war Lynn kitchens are often long and narrow, with a back door, a pantry and a doorway to the dining room cutting into wall space. Gains come from closing an unused door, absorbing the pantry into the kitchen, or running cabinets to the ceiling to recover storage. A galley with two facing runs works well in narrow rooms if the aisle leaves space to open the dishwasher with someone standing behind it.",
+        "Ventilation is harder in a multi-unit building. A range hood should exhaust outdoors through the nearest exterior wall, not into a shared chase or the attic. Ask where the duct will exit and how the wall cap is sealed against wind-driven rain."
+      ]
+    },
+    {
+      "heading": "Matching the kitchen to the house",
+      "paragraphs": [
+        "Lynn's median owner-occupied home value is $510,100. For an owner who rents the other unit, durable cabinet boxes, a hard-wearing counter and sheet vinyl or tile that tolerates mopping usually make more sense than delicate finishes. The service is described on the [kitchen remodeling page](/services/kitchen-remodeling), and the [Lynn service area page](/service-areas/lynn) covers what else FBS does locally."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move the sink to a different wall in my Lynn kitchen?",
+      "answer": "Often, but the drain must slope back to the stack and the vent has to be solved, sometimes with an air admittance valve where allowed. In stacked two-family kitchens, the further the sink moves from the stack, the more floor framing is involved."
+    },
+    {
+      "question": "Will remodeling my upstairs kitchen disturb the downstairs tenant?",
+      "answer": "Some. Expect a few planned water shutoffs and possible ceiling access below. Agree on dates and notice in writing before work begins."
+    },
+    {
+      "question": "Does a new gas line need a permit in Lynn?",
+      "answer": "Yes. Any new or relocated gas piping is a permitted job inspected by the city, installed by a licensed gas fitter."
+    }
+  ],
+  "sources": "Census ACS 2020-2024; MassGIS utility layers"
+}

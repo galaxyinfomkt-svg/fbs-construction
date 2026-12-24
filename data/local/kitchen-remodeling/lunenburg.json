@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Lunenburg, MA: gas, propane or induction, layout fixes in ranches and capes, hood venting and circuits. FBS Construction.",
+  "answer": "A kitchen remodel in Lunenburg, MA starts with the cooking fuel, because only some streets have a gas main and many houses rely on propane or electricity. FBS Construction settles the fuel, the layout and the circuits first, then cabinets, counters and finishes.",
+  "sections": [
+    {
+      "heading": "Gas main, propane tank or induction",
+      "paragraphs": [
+        "The Census counts 931 Lunenburg homes heated by utility gas, 525 by bottled gas and 488 by electricity. Gas comes from National Grid on some streets and Unitil on others, so the first call when switching a range is to the right utility to confirm a service can reach the house. Where no main exists, a propane range means a tank, a regulator and a line run by a licensed gas fitter.",
+        "Induction skips all of that but needs its own heavy circuit, and an older panel may have no room for it. Have the panel checked before buying the cooktop."
+      ]
+    },
+    {
+      "heading": "Fixing ranch and cape layouts",
+      "paragraphs": [
+        "A postwar kitchen here was built for one cook: a galley or an L along two walls, a window over the sink, and a doorway on almost every side. The usual fixes are closing one doorway to gain a run of cabinets, moving the refrigerator out of the path between sink and range, and adding an island only where there is aisle space around it. If an island is planned, the drawing should show the clearance on each side and how power reaches it.",
+        "In a cape the kitchen often sits beside the stair or the chimney, and the plan works around them. In a newer colonial the layout is usually sound, and the job becomes cabinets, counters, lighting and appliances."
+      ]
+    },
+    {
+      "heading": "Venting and power",
+      "paragraphs": [
+        "A range hood that exhausts outdoors is worth the duct. Plan the route before the cabinets are ordered, since an exterior wall, a soffit or the roof are the only exits, and the duct must be sealed where it passes through insulated space. In a house tightened by new windows and air sealing, a large hood may also need makeup air.",
+        "Countertop receptacles need ground-fault protection, and the refrigerator, dishwasher, disposal and microwave each want a dedicated circuit. Many older kitchens in town still share one or two circuits for everything."
+      ]
+    },
+    {
+      "heading": "Planning the job",
+      "paragraphs": [
+        "The [kitchen remodeling service](/services/kitchen-remodeling) describes what FBS builds, and the [Lunenburg overview](/service-areas/lunenburg) covers the town's houses and climate. Bring appliance model numbers to the visit; the written estimate that follows is free."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I have a gas range if my street has no gas main?",
+      "answer": "Yes, with propane. A tank and a line installed by a licensed gas fitter supply the range, and the tank location must meet the supplier's clearance rules."
+    },
+    {
+      "question": "Is induction a good fit for an older Lunenburg kitchen?",
+      "answer": "It cooks quickly and adds no combustion to the house. The deciding factor is the electrical panel, so have it evaluated first."
+    },
+    {
+      "question": "Should the hood vent through the wall or the roof?",
+      "answer": "The shortest, straightest run performs well and stays quiet. A wall exit is simpler on a ranch; a cape with the range on an interior wall may need the roof."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS"
+}

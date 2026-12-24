@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Lynn, MA: drying old fieldstone foundations, working around oil tanks and boilers, and egress for a legal bedroom.",
+  "answer": "Finishing a basement in Lynn starts with water and the heating plant: old stone or brick foundations take on moisture, and many basements here still hold an oil tank and a boiler. FBS Construction deals with drainage, clearances and egress first, then frames and finishes the room.",
+  "sections": [
+    {
+      "heading": "Low ground, wet walls",
+      "paragraphs": [
+        "Lynn sits at about 36 ft above sea level and gets roughly 48 inches of precipitation a year in NOAA's 1991-2020 normals. In the lower neighborhoods groundwater can sit close to the slab after storms, and pre-war foundations of fieldstone or brick were never built to keep it out. Efflorescence on the walls, a musty smell and rust at the base of the boiler are the usual signs.",
+        "Fix the outside before the inside. Gutters should discharge well away from the house, and soil next to the foundation should slope down from it. Inside, a perimeter drain to a sump pump, a vapor-open wall assembly and rigid foam rather than fiberglass against the masonry keep a finished room from turning into a mold problem."
+      ]
+    },
+    {
+      "heading": "Oil tanks and boilers in the room",
+      "paragraphs": [
+        "Oil heats about 17% of Lynn's occupied homes, some 6,348 of them, and in most of those the tank sits in the basement. A finished basement has to leave the tank and burner reachable for service and fill, with the clearances the fire code and the equipment maker require. Ask whether the tank is old enough to plan its replacement now, since swapping it later through a finished room is harder.",
+        "Many owners use the remodel to move off oil altogether. If you are considering a heat pump or a gas conversion, decide before framing so the old tank can be removed and the space reclaimed."
+      ]
+    },
+    {
+      "heading": "A bedroom that passes inspection",
+      "paragraphs": [
+        "A sleeping room below grade needs an emergency escape opening: a window or door big enough to climb out of, with a sill low enough to reach and a window well that drains. In a stone foundation cutting that opening is masonry work with a new header, so price it early. Smoke and carbon monoxide alarms are also required, and the ceiling height under ducts and beams has to meet code for habitable space.",
+        "Measure the clear height under the lowest pipe or beam before planning a bedroom or a playroom. Low ceilings in older Lynn basements sometimes push the plan toward a hobby room or storage instead."
+      ]
+    },
+    {
+      "heading": "Finish materials that forgive moisture",
+      "paragraphs": [
+        "Pick finishes that tolerate a damp day. Luxury vinyl plank over a dimpled underlayment, mold-resistant drywall kept off the slab, and composite baseboard last longer than carpet and MDF. The scope of the service is on the [basement finishing page](/services/basement-finishing), and the [Lynn page](/service-areas/lynn) covers other work FBS does in the city."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Lynn basement be finished if it gets water after heavy rain?",
+      "answer": "Yes, once the water is controlled. Fix grading and gutters, then add a perimeter drain and sump if needed, and only finish after the basement stays dry through a few storms."
+    },
+    {
+      "question": "What do I do about the oil tank before finishing the basement?",
+      "answer": "Keep clear access for service and fill, or replace or remove it now if it is near the end of its life or you plan to change heating fuel."
+    },
+    {
+      "question": "Can a basement in a Lynn house be a legal bedroom?",
+      "answer": "If it has a code-sized escape window or door, enough ceiling height, and smoke and CO alarms. The window often means cutting the foundation."
+    }
+  ],
+  "sources": "NOAA 1991-2020; USGS; Census ACS 2020-2024"
+}

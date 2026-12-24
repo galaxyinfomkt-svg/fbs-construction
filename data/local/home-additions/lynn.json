@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Lynn, MA: building on tight urban lots, framing for a 40 psf ground snow load and meeting the stretch energy code. Licensed MA builder.",
+  "answer": "A home addition in Lynn is usually a second story or a rear bump-out on a narrow lot, framed for the 40 psf ground snow load in 780 CMR and permitted under the stretch energy code the city adopted in 2020. FBS Construction plans the structure, the zoning questions and the tie-in to the old house before any price is written.",
+  "sections": [
+    {
+      "heading": "Where an addition fits on a Lynn lot",
+      "paragraphs": [
+        "Only about 35% of Lynn's homes are single-family, and the Census counts 13,280 detached houses in the city. Those detached houses are the usual candidates for an addition, and many stand close to the side lines with a driveway down one side. That leaves three directions to grow: up, back toward the yard, or over an existing garage or porch.",
+        "Before drawing anything, pull the zoning sheet for the lot. Setbacks, lot coverage and height limits decide whether a rear addition is allowed as of right or needs relief from the zoning board. Going up often avoids the setback problem entirely, which is why second stories and full dormers are common requests on older capes and bungalows here."
+      ]
+    },
+    {
+      "heading": "Snow, wind and the new roof",
+      "paragraphs": [
+        "The state building code sets Lynn's ground snow load at 40 psf and its design wind at 119 mph. An addition roof has to carry that snow, and where the new roof meets the old one, drifting snow piles up in the valley and adds load the original rafters never saw. The engineer or designer should size the new rafters or trusses and check whether the existing roof framing beside the addition needs sistering.",
+        "Wind matters as much as snow two miles from the ocean. Ask that the drawings show hurricane ties or straps at every rafter, hold-downs where the new walls meet the foundation, and sheathing nailed to the pattern the design calls for, all hard to add after drywall."
+      ]
+    },
+    {
+      "heading": "Stretch code requirements for new space",
+      "paragraphs": [
+        "Because Lynn follows the stretch energy code, the addition is inspected against tighter insulation and air-sealing targets than the house it attaches to. Expect continuous exterior insulation or a thicker wall, careful sealing at the rim joist and the window openings, and a blower-door or similar test where the inspector asks for it.",
+        "The heating plan deserves a decision early. Extending an old boiler loop into new rooms can overload it, so many owners choose a separate ductless heat pump for the addition. Either way, put it on the plans."
+      ]
+    },
+    {
+      "heading": "Joining new framing to a house built around 1946",
+      "paragraphs": [
+        "Lynn's typical home dates from the mid-1940s, so the addition is tying into dimensional lumber that was cut fuller than today's and floors that are rarely level. The estimate should explain how floor heights will be matched, whether the old foundation can take the new load, and how the siding and trim will be woven together at the seam so water cannot follow the joint inside.",
+        "A comparable FBS job is the [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), documented from winter framing to finished bedrooms. The scope of the service is on the [home additions page](/services/home-additions), and the [Lynn service area page](/service-areas/lynn) covers the other work FBS takes on in the city."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is it easier to add a second floor or build out the back of a Lynn house?",
+      "answer": "On a narrow lot, a second floor often avoids setback limits, but it depends on whether the foundation and first-floor walls can carry the extra weight. An engineer's review of the existing framing answers that before design goes further."
+    },
+    {
+      "question": "Do I need zoning approval for an addition in Lynn?",
+      "answer": "Only if the addition breaks a setback, coverage or height rule for your zone. Check the zoning sheet first; if relief is needed, the board hearing has to happen before the building permit is issued."
+    },
+    {
+      "question": "Will the new rooms be warmer than the rest of my house?",
+      "answer": "Usually, since they are built to the stretch code with better insulation and air sealing. Plan the heat source for the addition separately so it does not borrow capacity the older rooms already need."
+    }
+  ],
+  "sources": "Census ACS 2020-2024; 780 CMR; Mass. DOER"
+}

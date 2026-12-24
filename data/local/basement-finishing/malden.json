@@ -1,0 +1,47 @@
+{
+  "meta": "Basement finishing in Malden, MA: water control at 11 feet of elevation and 49 inches of yearly precipitation, oil tanks, egress and low ceilings.",
+  "answer": "Malden sits about 11 feet above sea level and gets roughly 49 inches of precipitation a year, so water control decides every basement project here before any framing goes in. FBS Construction finishes Malden basements by fixing moisture first, then insulating, framing and adding light and egress where the space allows.",
+  "sections": [
+    {
+      "heading": "Low ground and a wet climate",
+      "paragraphs": [
+        "At that elevation the water table in low spots of the city can sit close to the basement floor. There groundwater rises after long rain and snowmelt, and rubble stone or early poured foundations let it in through the joints. Watch the basement through one wet season if you can: efflorescence on the walls, a tide line, rust at the bottom of the boiler or a damp smell after storms all tell you where water enters.",
+        "Outside fixes come first and cost the least: gutters that are clean and sized properly, downspouts carried well away from the wall, and soil sloped away from the house. If water still comes in, an interior perimeter drain to a sump pump with a check valve and a battery backup is the usual answer. Check whether your sump discharge is allowed where it ends; tying it into a sanitary drain is not."
+      ]
+    },
+    {
+      "heading": "The oil tank question",
+      "paragraphs": [
+        "The census still counts 2,553 Malden homes heating with oil, and many more switched to gas and left the old tank behind. An indoor tank in the area you plan to finish should be emptied and removed by a licensed company, with the fill and vent pipes taken off the outside wall. If the house still runs on oil, the tank needs clearance and access, so frame around it rather than boxing it in."
+      ]
+    },
+    {
+      "heading": "Walls, floor and headroom",
+      "paragraphs": [
+        "Old foundation walls should not get fiberglass batts against bare masonry. Rigid foam board, taped and sealed, goes against the wall first, then a stud wall that carries wiring. On the floor, a dimpled membrane or insulated subfloor panels keep a cold, slightly damp slab from reaching the finish flooring; carpet straight on old concrete is a common regret.",
+        "Headroom is often the limit. Low ducts, beams and drain lines can sometimes be moved or boxed tight to the joists; lowering the slab is possible but is a structural job. If a bedroom is planned, it needs an egress window or door that meets code, and that means cutting the foundation and digging a window well."
+      ]
+    },
+    {
+      "heading": "Scope and estimate",
+      "paragraphs": [
+        "Ask the estimate to list water work separately from finishing, name the insulation method, and include electrical, a bathroom rough-in if wanted, smoke and carbon monoxide alarms and the egress cut. FBS Construction writes it after a visit to the basement. Read the [basement finishing service](/services/basement-finishing), see [Malden](/service-areas/malden) for the city overview, and [Melrose](/service-areas/melrose) if your house is just north of the line."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a Malden basement too wet to finish?",
+      "answer": "Usually not, once gutters, grading and if needed a perimeter drain and sump are in place. Finish only after the space stays dry through a wet season."
+    },
+    {
+      "question": "Can a basement bedroom be legal in Malden?",
+      "answer": "Yes, if it has an egress window or door of code size, adequate ceiling height and smoke and carbon monoxide alarms. The building permit confirms it."
+    },
+    {
+      "question": "Do I have to remove an unused oil tank?",
+      "answer": "It should come out before finishing, along with the fill and vent pipes outside, so it cannot be filled by mistake and does not leak later."
+    }
+  ],
+  "sources": "USGS; NOAA 1991-2020; Census ACS 2020-2024"
+}

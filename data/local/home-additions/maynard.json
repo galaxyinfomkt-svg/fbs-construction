@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Maynard, MA: rafters sized for a 50 psf ground snow load, the specialized energy code in force since 2024, and options for small lots.",
+  "answer": "An addition in Maynard is drawn around two numbers from the state: a 50 psf ground snow load and the specialized energy code the town has followed since January 1, 2024. FBS Construction frames second-story, rear and over-garage additions here, starting with a free written estimate after a look at the house.",
+  "sections": [
+    {
+      "heading": "Which energy rules the new rooms follow",
+      "paragraphs": [
+        "Maynard is on the state's list of towns that opted into the specialized code. That code is written mainly for brand-new houses, while an addition to an existing home is normally reviewed under the rules for additions. A large project that replaces most of the house can be treated more like new construction, so ask the building department which path your drawings fall under before the design is finished.",
+        "The answer shapes real choices: how thick the new walls are, what insulation goes in them, the window performance on the plans, and how the rooms get heated. Many owners find that a ductless heat pump for the new space is simpler than stretching an old boiler loop across the house, and the plans should show that decision up front."
+      ]
+    },
+    {
+      "heading": "Snow where the old roof meets the new one",
+      "paragraphs": [
+        "The 50 psf ground load is the starting point for every rafter, header and beam in the addition. The harder spot is the joint. A one-story bump-out tucked under a two-story eave will collect drifting snow and whatever slides off the main roof, so its framing near the wall carries more than the open middle does. The engineer or designer should mark that drift zone on the plans.",
+        "Older Maynard houses add a second check. When a new floor sits on top of an existing one, the first-floor walls, the girder in the basement and the footings under it all take new weight. On a house set on a fieldstone or brick foundation, have someone look at the bearing points before committing to a full second story. Sometimes a partial second floor or a rear addition on its own new foundation is the sounder plan."
+      ]
+    },
+    {
+      "heading": "Finding space on a tight village lot",
+      "paragraphs": [
+        "Many streets near downtown Maynard were laid out with narrow frontages, so setbacks decide what fits. A certified plot plan shows how much room is left before the side and rear lines, and that drawing is the first thing to order. Building above an attached garage uses ground that is already covered and avoids digging a new foundation.",
+        "Our [Groton second-story addition over a garage](/projects/second-story-addition-over-garage) shows that approach from winter framing to finished bedrooms, a walk-in closet and a laundry room. The [home additions service page](/services/home-additions) lists the other addition types we build."
+      ]
+    },
+    {
+      "heading": "Sizing the project to the street",
+      "paragraphs": [
+        "The Census puts the median owner-occupied home value in Maynard at $527,400. That figure is a useful sanity check: an addition that pushes a house far past its neighbors is harder to recover at sale than one that brings it in line with them.",
+        "Ask for an estimate that separates the foundation, framing and roof tie-in, mechanical and electrical work, and interior finishes. Those lines show where the money actually goes and where a design change would save the most. For more on the houses in town, see the [Maynard service area page](/service-areas/maynard), or the pages for nearby [Sudbury](/service-areas/sudbury) and [Concord](/service-areas/concord)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does the specialized energy code apply to my Maynard addition?",
+      "answer": "It is aimed at new homes. Additions are usually reviewed under the addition rules, but a very large project can be treated differently. Confirm the path with the building department while the plans are still in draft."
+    },
+    {
+      "question": "Can my existing furnace or boiler heat the addition?",
+      "answer": "Sometimes, if it has spare capacity and the piping or ducts can reach. A heat load calculation answers that. A separate heat pump for the new rooms is a common alternative."
+    },
+    {
+      "question": "What drawing should I get before talking to a builder?",
+      "answer": "A certified plot plan showing the house, lot lines and setbacks. It tells you right away whether a rear addition fits or whether building up is the only option."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; Mass. DOER; Census ACS 2020-2024"
+}

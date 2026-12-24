@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Medfield, MA: working around oil tanks and boilers, moisture control, insulation and egress in older and 1970s homes.",
+  "answer": "FBS Construction finishes basements in Medfield, turning unused lower levels into family rooms, offices, guest rooms and bathrooms. About 26% of occupied Medfield homes still heat with oil, and in most of them the tank and boiler sit in the basement, so the layout has to start with where that equipment is and what it needs around it.",
+  "sections": [
+    {
+      "heading": "Planning around an oil tank and boiler",
+      "paragraphs": [
+        "Census counts 1,207 Medfield homes on fuel oil. A basement oil tank needs clear access for the fill and vent pipes and for inspection, the boiler needs combustion air, and the whole area should stay unfinished or be enclosed in a mechanical room with a door, not boxed into drywall. Check the tank's age and condition before finishing; replacing an old tank after the room is built means taking a wall apart.",
+        "Some owners use the project as the moment to change fuel. Moving to gas where Eversource has a main in the street, or to a heat pump, frees floor space and removes the tank, but it is a separate decision that affects the heating plan for the whole house, so compare the options on paper before framing begins."
+      ]
+    },
+    {
+      "heading": "Dry first, then insulate",
+      "paragraphs": [
+        "Finishing traps whatever moisture the foundation lets in. Look for white mineral deposits, damp corners after a storm and a musty smell. Fixes start outside: grading that slopes away, downspouts carried well clear of the foundation. Inside, a perimeter drain to a sump or a dehumidifier may still be needed.",
+        "On concrete or block walls, rigid foam board glued or fastened directly to the wall, with seams taped, keeps warm indoor air off the cold surface where it would condense. Fiberglass batts pressed against bare concrete are the classic mistake behind moldy finished basements. Under the floor, a dimpled membrane or insulated subfloor panels help if the slab is cold."
+      ]
+    },
+    {
+      "heading": "Rooms, ceilings and code",
+      "paragraphs": [
+        "A sleeping room in a basement needs an emergency escape window or door, and the town inspects framing, wiring, insulation and smoke and CO alarms before drywall. Ceilings are where most designs compromise: soffits can wrap ducts and pipes, while a drop ceiling keeps shutoffs and junction boxes reachable.",
+        "Adding a bathroom below the main sewer line usually means a sewage ejector pump. Locate it in a closet with access, and confirm the pump is vented."
+      ]
+    },
+    {
+      "heading": "Where to go from here",
+      "paragraphs": [
+        "Our [basement finishing service](/services/basement-finishing) explains the stages in detail, and the [Medfield service area](/service-areas/medfield) page covers local housing. We also finish lower levels in [Medway](/service-areas/medway) and [Millis](/service-areas/millis), under CS-117744 and HIC 179686."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a Medfield basement that has an oil tank?",
+      "answer": "Yes, if the tank stays accessible, its fill and vent lines are clear and the boiler area remains a separate mechanical space. Many owners also decide whether to replace or remove the tank first."
+    },
+    {
+      "question": "What insulation works on Medfield basement walls?",
+      "answer": "Rigid foam in direct contact with the concrete, sealed at the seams, with a framed wall inside it. It resists moisture far better than batts against the foundation."
+    },
+    {
+      "question": "Is a sump pump required to finish a basement?",
+      "answer": "Not always. If the basement has stayed dry through heavy rain for years, grading and gutters may be enough. If water has ever come in, a drain and sump before finishing is the safer plan."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS"
+}

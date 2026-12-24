@@ -1,0 +1,47 @@
+{
+  "meta": "Deck roofs in Littleton, MA: framing for 35 psf flat-roof snow and 117 mph design wind, tying into the house roof and new posts and footings.",
+  "answer": "A roof over a deck in Littleton is designed for a 35 psf flat-roof snow load and a 117 mph design wind under 780 CMR, so the posts, beams and connections are sized as a structure, not as a shade cover. FBS Construction builds gable, hip and shed roofs over new and existing decks, with a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Snow on a low-slope roof",
+      "paragraphs": [
+        "Shed roofs over decks are often fairly flat, and a flat roof holds the snow that a steep one would shed. The roof framing, the beam at the outer edge and the posts beneath it all carry that weight. Undersized rafters sag over the years and let water pond, which is how a deck roof starts to leak at the house wall.",
+        "Most existing decks were framed only for people and furniture. Before a roof goes on, check whether the posts land on footings that reach below frost and are wide enough for the new load. Often the answer is new footings and thicker posts at the roof line, separate from the old deck posts."
+      ]
+    },
+    {
+      "heading": "Wind pulls up as well as pushes",
+      "paragraphs": [
+        "An open roof catches wind from underneath, so uplift can try to lift it off its posts. The defense is a chain of metal connectors: rafter ties at the beam, post caps and bases, and a solid attachment at the house, each rated for the job. Ask the estimate to name the connectors rather than say the roof will be secured."
+      ]
+    },
+    {
+      "heading": "Tying into the house",
+      "paragraphs": [
+        "Where the new roof meets the house is where most problems start. A shed roof that attaches to the wall needs a ledger bolted to the house rim, flashing tucked behind the siding above it, and a minimum pitch suited to the roofing material; low slopes call for a membrane instead of shingles. A gable roof that ties into the main roof needs valley flashing and ice barrier at the valleys, and sometimes reworking a gutter that used to drain onto the deck.",
+        "Check the second-floor windows on that wall too. A roof that rises too high can block a bedroom window or make it a code problem, so measure before you choose the pitch."
+      ]
+    },
+    {
+      "heading": "Ceilings, lights and finish",
+      "paragraphs": [
+        "An open-beam ceiling shows the rafters; a finished ceiling of tongue-and-groove or vinyl beadboard hides wiring for a fan and lights. Run the wiring before the ceiling closes. Read the [deck roofs service page](/services/deck-roofs) and the [Littleton service area page](/service-areas/littleton). We build deck roofs in [Harvard](/service-areas/harvard) and [Westford](/service-areas/westford) as well."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof be added to my existing deck in Littleton?",
+      "answer": "Usually, but the deck almost always needs new posts and footings at the roof line, because it was built for floor loads, not snow on a roof."
+    },
+    {
+      "question": "Shed roof or gable roof over a deck?",
+      "answer": "A shed roof is simpler and fits under second-floor windows. A gable gives more height and sheds snow better but needs a more involved tie-in to the house."
+    },
+    {
+      "question": "Does a deck roof need a building permit?",
+      "answer": "Yes. A roof is a structure with its own loads, and the building department reviews the framing and footings before and during construction."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

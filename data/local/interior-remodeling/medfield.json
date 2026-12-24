@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Medfield, MA: opening walls, new layouts and finishes in a town where the typical house dates to 1970 and the 1960s led building.",
+  "answer": "FBS Construction remodels interiors in Medfield, reworking layouts, removing or opening walls and replacing tired finishes. The typical Medfield house was built around 1970 and the 1960s alone account for 23% of the stock, so most interior projects here start with a closed-off floor plan, original wiring and materials that need testing before demolition.",
+  "sections": [
+    {
+      "heading": "The 1960s floor plan and why people change it",
+      "paragraphs": [
+        "Houses from the 1960s (23% of Medfield homes) and 1970s (15%) were drawn with a formal living room, a separate dining room and a kitchen tucked at the back. Families now want those rooms to work together. The usual request is to open the kitchen to the dining room, widen a cased opening into the living room, or turn a little-used formal room into an office.",
+        "Which wall can go depends on what it holds. In a raised ranch or a colonial of that era, a central bearing wall often carries the ceiling joists and sometimes a point load from the roof. Removing it means a beam, either dropped below the ceiling or flush with it, plus posts that carry the weight down to a footing. The estimate should say who sized the beam (an engineer or a span table) and show where the posts land."
+      ]
+    },
+    {
+      "heading": "Test before you tear out",
+      "paragraphs": [
+        "A house built before 1980, and 64% of Medfield's are, can have lead paint on trim and doors, and some textured ceilings, vinyl floor tiles and their mastic from that period contain asbestos. A sample sent to a lab before demolition costs far less trouble than stopping a job halfway. If lead is present, Massachusetts requires renovators to use lead-safe work practices on that work.",
+        "Original electrical is the other surprise. Two-prong outlets, small panels and few circuits are common, and opening walls is the simplest moment to add circuits, grounded outlets and smoke and CO alarms."
+      ]
+    },
+    {
+      "heading": "Finishes that suit the house",
+      "paragraphs": [
+        "Not every interior has to look new. Many Medfield homes have oak floors hidden under carpet that can be sanded and refinished, and solid wood doors worth keeping. Where the plan opens rooms, the floors will need to be patched or woven where a wall used to stand, so ask how that seam will be handled before choosing a finish.",
+        "For drywall, ceilings in older rooms are often uneven. Skim coating or a new layer of board over strapping gives a flat ceiling for recessed lights. Our [interior remodeling service](/services/interior-remodeling) lists the trades we coordinate, and the [Medfield service area page](/service-areas/medfield) covers the town as a whole."
+      ]
+    },
+    {
+      "heading": "Planning the order of work",
+      "paragraphs": [
+        "Structure, then rough plumbing, electrical and heating, then insulation and inspections, then drywall and finishes. Changing the layout after drywall is the most common and most avoidable expense. We work under CS-117744 and HIC 179686, also in nearby [Sherborn](/service-areas/sherborn) and [Dover](/service-areas/dover)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I know if a wall in my Medfield house is load-bearing?",
+      "answer": "Look in the basement or attic: a wall that sits over a beam or girder, or where ceiling joists overlap or break, is usually bearing. A contractor or engineer should confirm before any cut."
+    },
+    {
+      "question": "Do I need a permit to remove a wall in Medfield?",
+      "answer": "Yes for bearing walls and for any new electrical or plumbing. A non-bearing partition may still need one if wiring runs through it. The town building department decides."
+    },
+    {
+      "question": "Can I keep living in the house during an interior remodel?",
+      "answer": "Usually, if work is sealed off with dust barriers and a working kitchen or bathroom stays available. Lead or asbestos work changes that and may require the area to be empty."
+    }
+  ],
+  "sources": "ACS 2020-2024; Mass. lead-safe rules"
+}

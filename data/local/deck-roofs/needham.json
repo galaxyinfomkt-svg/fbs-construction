@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Needham, MA: shed, gable or hip roofs over decks, framed for a 35 psf flat-roof snow load and flashed to the house wall.",
+  "answer": "A roof over a Needham deck keeps rain off the grill and shade on the table, but it also holds snow all winter. The state code gives the town a 35 psf flat-roof snow load, so the posts, beams and the connection to the house have to be sized for weight the deck alone was never built for.",
+  "sections": [
+    {
+      "heading": "Snow on a roof that has no heat under it",
+      "paragraphs": [
+        "Needham's flat-roof snow load under the state code is 35 psf. A deck roof has no heated space beneath it, so snow does not melt off and can sit for weeks. A low-slope shed roof keeps more of that snow than a steeper gable, and where the new roof ties in below an existing eave, sliding snow from the main roof lands on it and piles up.",
+        "That load travels down through the rafters to a beam, then to posts, then to footings. The deck's original footings are usually too small and too shallow for that path, so most covered decks get new footings under each roof post even if the deck boards stay."
+      ]
+    },
+    {
+      "heading": "Shed, gable or hip",
+      "paragraphs": [
+        "A shed roof is the simplest: one slope, tied to the house wall with a ledger. It suits a two-story wall where there is room for the pitch. A gable roof gives a higher ceiling and a peak that can carry a fan and lights, and it suits a single-story ranch. A hip roof slopes on all sides, sheds wind and snow evenly and fits a house that already has hip roofs.",
+        "Match the roofing to the house. Asphalt shingles to match the main roof are the usual choice; standing-seam metal sheds snow faster but needs snow guards over walkways."
+      ]
+    },
+    {
+      "heading": "Where the new roof meets the old house",
+      "paragraphs": [
+        "Most leaks on a covered deck start at the wall. The siding should come off where the ledger or the roof tie-in goes, so the flashing can be lapped behind the house wrap, and step flashing goes where the roof meets the wall along a slope. Caulk alone does not stop water here.",
+        "At 164 feet of elevation, Needham sees plenty of freeze and thaw, so ice dams can form at the eave of a deck roof where it meets a heated wall. Ice and water membrane at the eaves and valleys is a sensible precaution."
+      ]
+    },
+    {
+      "heading": "Permits and the estimate",
+      "paragraphs": [
+        "A deck roof is a structure and needs a building permit with framing drawings. The [deck roofs service](/services/deck-roofs) covers the roof types FBS builds, and the [Needham service area page](/service-areas/needham) explains the local housing. [Schedule a visit](/contact) for a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Needham deck support a roof?",
+      "answer": "Rarely without changes. The deck was built for people and furniture, not for a roof with snow, so new footings and beams are common."
+    },
+    {
+      "question": "Is a shed roof or a gable roof better over a deck?",
+      "answer": "It depends on the wall height and the look. A shed roof needs room above the deck for its slope; a gable fits under lower eaves."
+    },
+    {
+      "question": "Should the deck roof have gutters?",
+      "answer": "Yes, in most cases. Gutters keep runoff away from the deck stairs and the foundation and stop splash-back onto the boards."
+    }
+  ],
+  "sources": "780 CMR snow tables; USGS"
+}

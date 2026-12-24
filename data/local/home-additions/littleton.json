@@ -1,0 +1,47 @@
+{
+  "meta": "Home additions in Littleton, MA: framing sized for a 50 psf ground snow load, rear bump-outs on postwar capes and a Groton garage-top addition to compare.",
+  "answer": "A home addition in Littleton starts from a 50 psf ground snow load under 780 CMR, and that figure sets rafter, header and beam sizes before the floor plan is final. FBS Construction designs and builds rear additions, second floors and rooms over garages in town, with a free written estimate after we walk the lot.",
+  "sections": [
+    {
+      "heading": "Snow load decides the lumber",
+      "paragraphs": [
+        "The ground snow figure is the starting point the engineer or plan designer uses for every roof member on the new section. Where a one-story addition meets a taller existing wall, wind piles snow against that wall and the low roof carries a drift on top of the base load. That drift zone is the most common miss on homeowner sketches, and it is why the plans may call for deeper rafters or a flush beam close to the old house.",
+        "The load does not stop at the roof. It travels down through posts and headers into the footing, so the drawings should show a continuous load path, with blocking under point loads and a footing sized for what lands on it. Ask to see that path on paper before framing starts."
+      ]
+    },
+    {
+      "heading": "Growing a postwar house outward",
+      "paragraphs": [
+        "About 16% of Littleton houses were built in the 1950s, and many sit on modest lots where the only open side is the back yard. A rear bump-out of a family room or a larger kitchen keeps the original roofline intact and avoids reworking the stairs. The tie-in is where the skill shows: the new floor should land at the same height as the old one, the existing sill and rim joist need checking for rot once the siding comes off, and the old exterior wall often becomes a bearing wall with a wide opening that needs a properly sized header.",
+        "If the house is on a septic system, the leach field and tank location limit where the footprint can go, and adding bedrooms brings a Title 5 capacity review before a building permit is issued."
+      ]
+    },
+    {
+      "heading": "A garage-top addition in Groton",
+      "paragraphs": [
+        "Littleton has no published FBS addition yet. The closest documented job is next door: a [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), followed from winter framing through the finished bedrooms, walk-in closet and laundry. Rooms over a garage raise three questions: whether the garage walls and slab footings can carry a full floor, how the floor over the cold garage gets insulated and air sealed, and how the fire separation between garage and living space is built."
+      ]
+    },
+    {
+      "heading": "What the estimate should spell out",
+      "paragraphs": [
+        "A useful estimate names the foundation type (full basement, crawl space or slab), how the new roof ties into the old one, how heat and cooling reach the new rooms, and whether siding and windows will be matched or replaced across the whole wall. Read the [home additions service page](/services/home-additions) for the full process, and the [Littleton service area page](/service-areas/littleton) for how the town's housing shapes other projects. We also build additions in [Westford](/service-areas/westford) and [Boxborough](/service-areas/boxborough)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why do my Littleton addition plans show larger beams than I expected?",
+      "answer": "Spans are sized for the town's design snow load plus any drift where the new roof sits below an existing wall. A longer opening into the old house also needs a deeper header."
+    },
+    {
+      "question": "Can a room over my garage legally be a bedroom?",
+      "answer": "Yes, if it has a code egress window, proper fire separation from the garage, heat and insulation. On a septic lot the bedroom count also has to fit the system's approved design."
+    },
+    {
+      "question": "Does a new addition need its own heating system?",
+      "answer": "Not always. Ducts or a boiler loop can sometimes be extended, but if the existing equipment is at capacity a ductless heat pump for the new rooms is a common choice."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; ACS 2020-2024; Mass. Title 5"
+}
