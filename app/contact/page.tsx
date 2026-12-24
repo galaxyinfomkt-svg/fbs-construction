@@ -12,16 +12,20 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
+    <>
     <main id="main">
       <PageHero
         title="Get In Touch"
-        subtitle="Ready to transform your home? Request your free, no-obligation estimate today."
+        subtitle="Call, email or send the form. The written estimate after a visit is free and carries no obligation."
         image="/images/project-deck-white.webp"
         imageAlt="Contact FBS Construction for a free estimate"
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Contact' }]}
       />
       <Contact showForm={false} />
-      <Faq />
     </main>
+    <aside aria-label="Common questions">
+      <Faq />
+    </aside>
+    </>
   );
 }

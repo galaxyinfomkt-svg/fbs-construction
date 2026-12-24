@@ -15,20 +15,22 @@ export function LegalPage({ title, subtitle, children }: { title: string; subtit
         <div className="mx-auto max-w-3xl space-y-10 px-5 text-base leading-relaxed text-ink-muted">
           <p className="text-sm">Last updated: {LEGAL_UPDATED}</p>
           {children}
-          <Block title="Contact us">
-            <p>
-              FBS Construction, Inc.
-              <br />
-              {site.address.street}, {site.address.city}, {site.address.region} {site.address.postalCode}
-              <br />
-              Phone: <a className="font-semibold text-ink underline" href={`tel:${site.phoneRaw}`}>{site.phone}</a>
-              <br />
-              Email: <a className="font-semibold text-ink underline" href={`mailto:${site.email}`}>{site.email}</a>
-            </p>
-            <p>
-              <A href="/privacy">Privacy Policy</A> · <A href="/terms">Terms &amp; Conditions</A> · <A href="/sms-terms">SMS Terms</A>
-            </p>
-          </Block>
+          {/* Contact details: a <footer> of this page body (same look), not part of the policy text. */}
+          <footer className="space-y-4">
+            <h2 className="text-2xl font-semibold tracking-[-0.02em] text-ink">Contact us</h2>
+              <p>
+                FBS Construction, Inc.
+                <br />
+                {site.address.street}, {site.address.city}, {site.address.region} {site.address.postalCode}
+                <br />
+                Phone: <a className="font-semibold text-ink underline" href={`tel:${site.phoneRaw}`}>{site.phone}</a>
+                <br />
+                Email: <a className="font-semibold text-ink underline" href={`mailto:${site.email}`}>{site.email}</a>
+              </p>
+              <p>
+                <A href="/privacy">Privacy Policy</A> · <A href="/terms">Terms &amp; Conditions</A> · <A href="/sms-terms">SMS Terms</A>
+              </p>
+          </footer>
         </div>
       </section>
     </>

@@ -114,24 +114,24 @@ export default async function CityPage({ params }: Params) {
     faq: <LocalFaq key="faq" page={page} />,
   };
 
-  // Page's own words (fase 2): only this goes inside <main>. The blocks that
+  // Page's own words (fase 2): only this goes inside <main> (hero and quote strip sit above it). The blocks that
   // repeat on every town page (other services, process, gallery, credentials,
   // nearby towns, winter band, final call) sit after it in an <aside>.
   const own = ['local-intro', 'why-this-town', 'faq'];
   return (
     <div className={geist.variable}>
+      <HomeHero
+        eyebrow={`Licensed MA builder · serving ${found.name}`}
+        title={page.heroTitle}
+        subtitle={page.heroSubtitle}
+        ariaLabel={`FBS Construction in ${found.name}, Massachusetts`}
+      />
+      <QuoteSection
+        title={`Free quote in ${found.name}`}
+        text={page.cta}
+        instance={`city-${found.slug}`}
+      />
       <main id="main">
-        <HomeHero
-          eyebrow={`Licensed MA builder · serving ${found.name}`}
-          title={page.heroTitle}
-          subtitle={page.heroSubtitle}
-          ariaLabel={`FBS Construction in ${found.name}, Massachusetts`}
-        />
-        <QuoteSection
-          title={`Free quote in ${found.name}`}
-          text={page.cta}
-          instance={`city-${found.slug}`}
-        />
         {written ? (
           <LocalBody doc={written} faqTitle={page.faqTitle} />
         ) : (
