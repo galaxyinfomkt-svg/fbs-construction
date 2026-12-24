@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Stoughton, MA: framing sized for 35 psf ground snow, stretch energy code compliance since 2015, and foundations tied to the existing house.",
+  "answer": "A home addition in Stoughton is engineered for 35 pounds per square foot of ground snow and permitted under the stretch energy code the town adopted on July 1, 2015. FBS Construction plans the structure, foundation and insulation package together so the plan reviewer sees a complete design on the first submission.",
+  "sections": [
+    {
+      "heading": "Snow load decides the roof framing",
+      "paragraphs": [
+        "The state building code, 780 CMR, assigns Stoughton a ground snow load of 35 psf. That figure drives rafter or truss size, spacing, the header over every new opening and the beam that carries the roof where the addition meets the old wall. Where a new gable roof ties into an existing one at a lower pitch, snow drifts into the valley and the framing there has to be checked for the added weight, not just the flat number.",
+        "Ask the designer to show the load path on paper: roof to wall, wall to header, header to foundation. On a 1960s or 1970s house the existing rim joist and sill are often undersized for a second story, so a dormer or an over-garage bedroom may need new posts and footings inside the old structure before the new floor goes on."
+      ]
+    },
+    {
+      "heading": "Building to the stretch code from day one",
+      "paragraphs": [
+        "Because Stoughton runs on the stretch energy code, a new addition is held to tighter envelope and testing rules than the base code. In practice that shapes the wall: thicker framing or continuous exterior foam, careful air sealing at the joint between old and new construction, and a blower door or energy rating at the end depending on the compliance path chosen.",
+        "The mistake that costs the most is designing a conventional addition, then trying to add insulation after the plan reviewer flags it. Decide the wall and roof assembly before the drawings are finished, and confirm how the heating for the new rooms will be handled, since a heat pump, an extended boiler loop or ducted air all affect the energy calculation."
+      ]
+    },
+    {
+      "heading": "Bump-out, second story or full wing",
+      "paragraphs": [
+        "A bump-out adds a few feet to a kitchen or bath without a new roof line of its own. A second-story addition uses the footprint you already have, which keeps the yard but demands a careful look at the first-floor framing and foundation. A full wing on a new foundation gives the most room and the most freedom of layout, plus excavation, a frost-depth footing and a new roof that has to read as part of the house.",
+        "The closest documented example is a [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), followed from winter framing to finished bedrooms, walk-in closet and laundry. FBS has no published addition in Stoughton yet."
+      ]
+    },
+    {
+      "heading": "What the addition estimate should show",
+      "paragraphs": [
+        "Separate lines for foundation, framing, roofing, windows and doors, insulation, mechanical extensions, electrical, drywall and finishes, plus who pulls each permit and who stamps the structural drawings if engineering is required. Ask how the existing siding and roofing will be matched where the two meet.",
+        "FBS Construction holds Massachusetts CSL CS-117744 and HIC registration 179686 and has built from Whitinsville since 2010. Read about the [home additions service](/services/home-additions) and the [Stoughton service area](/service-areas/stoughton), or request a free written estimate after a visit through [the contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Stoughton ranch support a second story?",
+      "answer": "Sometimes. It depends on the existing footings, the sill and the first-floor walls. An engineer or the builder should open a few spots and check before anything is drawn."
+    },
+    {
+      "question": "Does the stretch code apply to a small bump-out?",
+      "answer": "New conditioned space in Stoughton falls under the stretch code. The compliance path for a small bump-out can be simpler than for a whole wing, so ask which one the design follows."
+    },
+    {
+      "question": "Why does the roof valley matter on an addition?",
+      "answer": "Snow collects where a new roof meets the old one. That spot needs framing checked for drift weight, plus ice barrier and flashing that carry water past the joint."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; Mass. DOER stretch code list"
+}

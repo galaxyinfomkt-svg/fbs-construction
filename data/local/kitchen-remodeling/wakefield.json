@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Wakefield, MA: single-family and condo kitchens, gas or induction cooking, and layouts that respect plumbing and association rules.",
+  "answer": "Wakefield has 2,388 homes in buildings of five or more units alongside its detached houses, so a kitchen remodel here is often a condo project as much as a house project. FBS Construction plans Wakefield kitchens around the fuel at the range, the plumbing stack and, in condos, the association's rules.",
+  "sections": [
+    {
+      "heading": "Condo kitchens follow two sets of rules",
+      "paragraphs": [
+        "In a building with shared walls and floors, the town permit is only half the paperwork. Most associations want a written description of the work, proof of licensing, and sometimes the contractor's certificate on file before demolition. They may set work hours, require floor protection in hallways and limit when the elevator or stairs can be used for debris.",
+        "The physical constraints matter too. The sink usually has to stay near the shared drain stack, a range hood may not be allowed to vent through an exterior wall the association owns, and a new floor over concrete may need a sound-control underlayment. Read the master deed and the rules before choosing a layout, because moving the sink across the room may simply not be possible."
+      ]
+    },
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "Gas heats 48% of occupied Wakefield homes, 5,462 of them, and gas service in town comes from the Wakefield Municipal Light Department or National Grid (Boston Gas), depending on the street. Another 235 homes run on bottled gas. A house already on gas can keep a gas range with a short extension of the line; relocating the range means a new run, a pressure test and a gas fitter's permit.",
+        "Induction is the alternative many owners raise during design. It needs a dedicated heavy circuit, so the panel should be checked before cabinets are ordered, not after."
+      ]
+    },
+    {
+      "heading": "Layout and the order of work",
+      "paragraphs": [
+        "A good kitchen plan begins with clearances: room to open the dishwasher while someone is at the sink, landing space beside the refrigerator and the cooktop, and an aisle wide enough for two people. Islands are popular, but an island squeezed into a narrow room can make it harder to use.",
+        "The sequence after demolition usually runs framing, rough plumbing and electrical, inspection, insulation and drywall, flooring, cabinets, countertop templating, then backsplash, trim and paint. Countertops are measured only after the base cabinets are set, which is why that step sits in the middle of the schedule."
+      ]
+    },
+    {
+      "heading": "Estimates and next steps",
+      "paragraphs": [
+        "FBS Construction works from Whitinsville, has been in business since 2010 and is licensed under CSL CS-117744 and HIC 179686. The written estimate is free after a site visit and should say who orders cabinets and appliances, who receives them, and who inspects deliveries for damage. See the [kitchen remodeling service](/services/kitchen-remodeling) and the [Wakefield service area](/service-areas/wakefield) for more. We also work in neighboring [Melrose](/service-areas/melrose)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does my Wakefield condo association have to approve a kitchen remodel?",
+      "answer": "Usually yes, through a written request before work starts. Check the master deed and rules for limits on hours, venting, plumbing moves and flooring."
+    },
+    {
+      "question": "Can I move the sink to an island in a condo?",
+      "answer": "Only if a drain can reach the shared stack with proper slope and venting. In many units the floor structure or the association rules make that impractical."
+    },
+    {
+      "question": "Who supplies gas to a Wakefield kitchen?",
+      "answer": "Either the Wakefield Municipal Light Department or National Grid (Boston Gas), depending on the address. A licensed gas fitter handles any change to the piping."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024, B25040); MassGIS utilities"
+}

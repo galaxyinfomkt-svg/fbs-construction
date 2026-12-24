@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Wakefield, MA: walls opened, floors rebuilt and layouts changed in older houses with plaster, balloon framing and dated wiring.",
+  "answer": "About a third of Wakefield homes, 32%, were built before 1940, and their walls hide plaster, lath and framing methods that newer houses never used. FBS Construction remodels interiors in Wakefield by opening a test section first, so beams, wiring and fire blocking are planned from what is actually inside.",
+  "sections": [
+    {
+      "heading": "What older walls tend to hold",
+      "paragraphs": [
+        "Wakefield's recorded history is deep. The state inventory lists 242 local properties dated to the 1800s and 110 dated between 1900 and 1949, which matches what the Census shows: well over half the town predates 1960. Rooms in those houses are often defined by plaster on wood lath, with tall baseboards and door casings that are hard to match once removed.",
+        "Many houses from the late 1800s into the early 1900s were balloon framed, with studs running from the sill to the roof and open cavities between floors. Opening one of those walls is the moment to add fire blocking at each floor line, because an open stud bay can carry fire straight to the attic. Knob-and-tube wiring and ungrounded circuits also turn up regularly in houses of that age, and the electrician should see them before the layout is final."
+      ]
+    },
+    {
+      "heading": "Taking out a bearing wall",
+      "paragraphs": [
+        "Removing the wall between a kitchen and a front parlor is a frequent request in older homes. The load from the floor above has to land somewhere: a dropped beam, a flush beam set into the joists, or a beam with new posts carried to new footings in the basement. A flush beam keeps the ceiling clean but needs temporary shoring and more labor; a dropped beam is simpler and shows below the ceiling.",
+        "Ask the contractor to show where each post lands and what sits beneath it. A post that bears on an old basement floor slab with no footing is one of the most common mistakes in this kind of job."
+      ]
+    },
+    {
+      "heading": "Plaster, lead and dust",
+      "paragraphs": [
+        "Demolishing plaster is heavy, dusty work, and older layers of paint may contain lead. Painted surfaces in a house of that age should be tested before demolition, and the job should follow lead-safe practices: containment, plastic on the floors, HEPA vacuums and careful cleanup. If only one wall comes down, patching the surrounding plaster or skimming it can keep the original character in the rooms that stay.",
+        "Floors bring their own decisions. Old fir or oak strip flooring can often be patched where a wall is removed and then refinished to blend; a layered floor with vinyl over plywood over hardwood should be opened to see what is worth saving."
+      ]
+    },
+    {
+      "heading": "Planning and licensing",
+      "paragraphs": [
+        "Interior jobs continue straight through the winter, which makes them a practical project when exterior work stops. FBS Construction, based in Whitinsville since 2010 and licensed under CSL CS-117744 and HIC 179686, writes a free estimate after visiting the house. Details on scope are on the [interior remodeling service page](/services/interior-remodeling), and the [Wakefield town page](/service-areas/wakefield) covers local housing and utilities."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I know if a wall in my Wakefield house is load-bearing?",
+      "answer": "Look at what sits above and below it: joists resting on top, a beam or girder under it in the basement, or a wall stacked directly above. A contractor or engineer should confirm before anything is cut."
+    },
+    {
+      "question": "Can original plaster be kept during a remodel?",
+      "answer": "Often, in the rooms that are not being changed. Cracks can be re-secured and skimmed. Where a wall is removed, new drywall is usually blended into the old plaster at the edges."
+    },
+    {
+      "question": "What is fire blocking and why does it matter in older homes?",
+      "answer": "It is solid framing that closes open stud cavities at each floor. Balloon-framed houses often lack it, so walls opened during a remodel are the right time to add it."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MHC MACRIS"
+}

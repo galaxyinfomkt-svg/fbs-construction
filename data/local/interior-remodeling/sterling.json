@@ -1,0 +1,49 @@
+{
+  "meta": "Interior remodeling in Sterling, MA: opening walls in 1960s and 1970s houses, beams sized properly, lead-safe demolition and wood stove clearances.",
+  "answer": "Half of Sterling's homes were built before 1980, so an interior remodel there usually opens walls framed under older codes, with older wiring and finishes inside. FBS Construction reworks Sterling floor plans with the structure, the systems and the lead question settled before demolition.",
+  "sections": [
+    {
+      "heading": "Ranches and split-levels of the 1960s and 1970s",
+      "paragraphs": [
+        "Census tables show 13% of Sterling homes dating to the 1960s and the same share to the 1970s. These houses tend to have a central bearing wall running the length of the house, a kitchen closed off from the living room and a stair in the middle. Owners usually want the kitchen open to the living space. That is possible, but the bearing wall then needs a beam, either dropped below the ceiling or flush with the joists, and posts carried down to proper footings.",
+        "A flush beam looks cleaner and takes more labor, because the ceiling joists are cut and hung from it with metal hangers. A dropped beam is simpler and often the sensible choice in a ranch with a low ceiling. Ask to see both drawn before deciding."
+      ]
+    },
+    {
+      "heading": "Plaster, old wiring and lead paint",
+      "paragraphs": [
+        "Sterling houses from the 1940s (6%) and 1950s (4%), and the farmhouses before them, often have plaster on wood lath. Taking it down is dusty and heavy, and opening it can reveal wiring that predates grounding. If the house was built before the late 1970s, treat the paint as lead until a test says otherwise; federal rules call for lead-safe practices by a certified renovator on those homes.",
+        "The estimate should say how dust will be contained, whether plaster is patched or replaced with drywall, and what happens if the electrician finds circuits that must be replaced."
+      ]
+    },
+    {
+      "heading": "Wood stoves in a newly opened room",
+      "paragraphs": [
+        "Wood is the main heat in 179 Sterling homes. A stove or insert in a room about to be opened changes the plan: the manufacturer's listed clearances to combustible walls, the hearth extension in front, and the chimney or listed pipe that rises through the floors above. Relocating a stove is a permit item of its own.",
+        "Removing a wall can also change how stove heat moves through the house, often a welcome side effect in a closed-off ranch."
+      ]
+    },
+    {
+      "heading": "Remodeling through a Sterling winter",
+      "paragraphs": [
+        "Interior work keeps going when the ground freezes. Plan dust walls and a protected path from the door to the work area, since crews and materials come through the house all season.",
+        "FBS Construction has built since 2010 under HIC 179686. The [interior remodeling service](/services/interior-remodeling) lists the scope, the [Sterling town page](/service-areas/sterling) gives local context, and [kitchen remodeling in Sterling](/service-areas/sterling/kitchen-remodeling) covers fuel and power for the cooking side."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the long wall down the middle of my Sterling ranch load-bearing?",
+      "answer": "Very often, since it usually carries the ceiling joists. If joists overlap or splice above it in the attic, treat it as bearing until a licensed builder or engineer confirms otherwise."
+    },
+    {
+      "question": "Should we keep the plaster walls?",
+      "answer": "Sound plaster can be kept and patched. Where large areas are cracked or loose, or walls must open for wiring, replacing with drywall is usually more practical."
+    },
+    {
+      "question": "Can a remodel move our wood stove?",
+      "answer": "Yes, with a permit and a new chimney or listed pipe route. The new spot must meet the stove's listed clearances and hearth requirements."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024 (year built, heating fuel)"
+}

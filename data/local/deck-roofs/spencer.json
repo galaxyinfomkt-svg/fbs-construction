@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Spencer, MA: covers framed for a 50 psf ground snow load at 864 ft, with posts, footings and roof tie-ins sized for the weight.",
+  "answer": "Spencer sits at 864 feet, 53 miles inland, and the state code assigns it a 50 psf ground snow load. A roof over a deck in Spencer has to carry that weight down through posts and footings, and FBS Construction designs and builds those roofs with the full load path checked.",
+  "sections": [
+    {
+      "heading": "What the snow figure means for a deck cover",
+      "paragraphs": [
+        "Under 780 CMR, the town's design values are 50 psf of ground snow and 35 psf on a flat roof. A shed roof over a deck is often shallow because it has to fit under the eave or a second-story window, and the lower the pitch, the more of that snow stays put. Snow sliding off the main roof onto the cover adds more.",
+        "So the rafters, beam, posts and footings of a deck roof are sized as a roof, not as a deck. Ask the designer what snow load the drawings use and whether sliding snow from the house roof was considered."
+      ]
+    },
+    {
+      "heading": "Why existing posts usually need work",
+      "paragraphs": [
+        "A typical deck spreads its load over many joists and posts. A roof gathers its load and drops it onto a few posts at the outer beam. Those posts and their footings usually have to be bigger than the deck's originals, and the footing pads may need to be replaced with wider ones that reach below frost depth.",
+        "Look underneath before you commit: how deep the footings are, whether posts sit on proper bases or are buried in soil, and how the beam is attached to them. Rot at the post base is common on decks of any age and is far easier to fix now than after the roof is on."
+      ]
+    },
+    {
+      "heading": "Tying the roof to the house",
+      "paragraphs": [
+        "There are three common shapes. A shed roof lands against the house wall with a ledger and step or counter flashing. A gable roof meets the main roof in valleys and has to be framed into it. A hip roof is the most work and sheds snow in every direction. Each has its own leak points, and every one needs ice-barrier membrane at the eaves and where the new roof meets the old.",
+        "Under the roof, a finished ceiling of beadboard or vented soffit material hides the framing and carries a damp-rated fan and lights. Leave room for gutters, or the drip line will land on the steps."
+      ]
+    },
+    {
+      "heading": "Before you start",
+      "paragraphs": [
+        "We have no Spencer deck roof on the site yet. The closest documented job is the [Groton project with a new covered deck and white railings](/projects/groton-siding-windows-deck-and-front-porch).",
+        "Read the [deck roofs service](/services/deck-roofs) for options, and the [Spencer service area page](/service-areas/spencer) for local context. A free written estimate comes after a visit from FBS, licensed under CSL CS-117744 and HIC 179686, in business since 2010."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a roof on my deck without new footings?",
+      "answer": "Rarely. A roof concentrates weight on a few posts, and the original footings were sized for a deck. Expect at least the outer footings to be enlarged."
+    },
+    {
+      "question": "Which roof shape sheds snow fastest over a deck?",
+      "answer": "Steeper roofs shed snow faster. A gable or hip usually beats a shallow shed, if the house leaves room for the height."
+    },
+    {
+      "question": "Does a deck roof need a permit in Spencer?",
+      "answer": "Yes. A roof is a structural addition to the deck, so the building department reviews the framing plan and inspects it."
+    }
+  ],
+  "sources": "780 CMR 10th ed. Table 301.2(2); USGS elevation"
+}

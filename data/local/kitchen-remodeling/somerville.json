@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Somerville, MA: back-of-flat kitchens, stacked plumbing, per-unit gas meters and hood ducts through old masonry and porches.",
+  "answer": "In an older Somerville two- or three-family, the kitchen is often at the back of the flat, stacked over or under another kitchen, with gas from Eversource or National Grid depending on the street. FBS Construction remodels Somerville kitchens with the shared stack, the meter and the hood exhaust planned before cabinets are chosen.",
+  "sections": [
+    {
+      "heading": "A kitchen stacked on a kitchen",
+      "paragraphs": [
+        "Two- and three-family houses were built with the kitchens lined up floor over floor so one waste stack could serve them all. That stack is the fixed point of the design. Moving the sink a few feet along the same wall is simple; moving it to an island across the room means a new drain with proper slope, a vent solution and often a trip through the ceiling of the unit below.",
+        "Ask early what condition the stack is in. Old cast iron and galvanized branch lines are often replaced during a kitchen remodel, and the section shared with other units may need the other owners' agreement and a water shutdown they know about in advance."
+      ]
+    },
+    {
+      "heading": "Gas service and the meter in the basement",
+      "paragraphs": [
+        "Census counts 24,824 Somerville homes heated with utility gas and another 1,108 using bottled gas. In a multifamily, each unit's meter usually sits in the shared basement, and a new range location means extending that unit's line up through the building. A licensed gas fitter pulls the permit and pressure-tests the run.",
+        "Confirm which company serves the address, Eversource (NSTAR Gas) or National Grid (Boston Gas), before scheduling, since any meter work or service upgrade goes through them. If the plan is to switch to induction, the electrician checks whether the unit's panel and service can carry a dedicated range circuit."
+      ]
+    },
+    {
+      "heading": "Getting the range hood outside",
+      "paragraphs": [
+        "In a rear kitchen the hood duct usually exits through the back wall onto or beside the porch. Keep the cap clear of porch ceilings, windows and the stair above, so grease and moisture are not blown into a neighbor's space. On an interior wall, the route may cross joists or masonry, and a recirculating hood sometimes ends up being the honest choice. Larger hoods can bring makeup air into the conversation under state code.",
+        "Put the duct route, size and exterior termination on the drawing so nobody improvises it after the cabinets are hung."
+      ]
+    },
+    {
+      "heading": "Layout inside a narrow flat",
+      "paragraphs": [
+        "Rear kitchens in old flats tend to have a door to the porch, a door to the hall or pantry and a chimney or radiator in the way. A galley along one wall with a peninsula often works better than forcing in an island. Measure the path from the back door to the hall, because tenants and owners carry everything through it.",
+        "The estimate should list demolition, plumbing, gas, electrical, ventilation, drywall, cabinets, countertop templating, backsplash, flooring and paint, and say who orders appliances. FBS Construction gives a free written estimate after a visit. More on the [kitchen remodeling service](/services/kitchen-remodeling) and the [Somerville service area](/service-areas/somerville); nearby [Medford](/service-areas/medford) has its own page."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I add an island to a kitchen in a Somerville three-family?",
+      "answer": "Sometimes. The sink or range on an island needs a drain and vent route through the floor, which may mean opening the ceiling below. Check that before committing to the layout."
+    },
+    {
+      "question": "Who do I call about gas service for my Somerville kitchen?",
+      "answer": "Either Eversource or National Grid, depending on the address. Your gas fitter handles the permit and the line inside the building; the utility handles the meter and service."
+    },
+    {
+      "question": "Does replacing the kitchen in my unit affect my neighbors?",
+      "answer": "It can, through shared stacks, water shutdowns, noise and the hood exhaust location. Tell the other owners or tenants the plan before work begins."
+    }
+  ],
+  "sources": "ACS 2020-2024 B25040; MassGIS utilities"
+}

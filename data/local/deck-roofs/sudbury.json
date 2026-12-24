@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Sudbury, MA: covered decks framed for a 118 mph design wind and 30 psf flat-roof snow, with flashing done right at the house wall.",
+  "answer": "A roof over a Sudbury deck is framed to the state code's local design values: 30 pounds per square foot of snow on a flat or low-slope roof and a design wind of 118 mph. FBS Construction builds roofs over new and existing decks, with footings, posts and flashing checked before a number is written down.",
+  "sections": [
+    {
+      "heading": "Low slope or pitched",
+      "paragraphs": [
+        "Many deck roofs have to fit under a second-floor window or an existing eave, which pushes them toward a shallow pitch. Below a certain slope, asphalt shingles stop shedding water reliably, and the roof needs a membrane such as EPDM or modified bitumen, or standing-seam metal rated for low pitch. The roofing material should be chosen from the slope, not the other way around.",
+        "A pitched roof with a gable or hip end takes more framing but gives a higher ceiling, sheds snow faster and lets the shingles match the house."
+      ]
+    },
+    {
+      "heading": "Wind lifts as well as pushes",
+      "paragraphs": [
+        "Sudbury sits 23 miles from the coast, and 780 CMR assigns it a design wind of 118 mph. An open-sided roof catches wind underneath like an umbrella, so the hardware has to resist uplift as well as gravity. Look for rated post bases anchored to the footings, post-to-beam connectors and rafter ties at every bearing point.",
+        "The estimate should name that hardware. A covered deck framed only with toenails and lag screws may hold through ordinary weather and fail in the one storm that matters."
+      ]
+    },
+    {
+      "heading": "Where the new roof meets the house",
+      "paragraphs": [
+        "Leaks on covered decks almost always start at the house wall. If the new rafters attach to a ledger on the siding, that ledger needs flashing above it and sealed fasteners through it. If the new roof ties into the existing roof, step flashing and counterflashing go in where the planes meet, and the old shingles are woven or cut back cleanly.",
+        "Gutters on the new roof keep runoff off the deck boards and away from the footings. A finished ceiling of beadboard or tongue-and-groove hides the framing and gives a clean place for lights and a fan box."
+      ]
+    },
+    {
+      "heading": "Will the existing deck carry it",
+      "paragraphs": [
+        "Deck footings are sized for people and furniture. Roof posts bring snow and wind loads straight down, and they usually need new footings of their own placed below the frost line. If the deck itself is near the end of its life, building deck and roof together is often the cleaner job.",
+        "Our [Groton covered deck](/projects/groton-siding-windows-deck-and-front-porch) replaced an old deck with a new roofed one and is the nearest published example, as no Sudbury deck roof is on our project pages yet. See the [deck roofs service page](/services/deck-roofs) and the [Sudbury service area](/service-areas/sudbury) for more. FBS Construction, licensed under CSL CS-117744 and HIC 179686 since 2010, gives a free written estimate after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof go over my existing Sudbury deck?",
+      "answer": "Often, once the framing is checked. Expect new footings under the roof posts, since original deck footings rarely account for roof loads."
+    },
+    {
+      "question": "Shingles or metal on a shallow deck roof?",
+      "answer": "It depends on the pitch. Very low slopes need a membrane or a metal panel made for low pitch, because shingles can let wind-driven rain back up under them."
+    },
+    {
+      "question": "Can a ceiling fan go under a covered deck?",
+      "answer": "Yes, with a wet- or damp-rated fan, a fan-rated box and a circuit run by an electrician."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; distance to coast"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Stow, MA: moisture control, oil tank and boiler clearances, and egress for rooms in homes where half burn heating oil.",
+  "answer": "In Stow, 1,376 occupied homes heat with oil, and in most of them the boiler and tank share the basement you want to finish. FBS Construction finishes Stow basements by dealing with water, fuel equipment and egress first, then framing and drywall.",
+  "sections": [
+    {
+      "heading": "Planning around the boiler and the tank",
+      "paragraphs": [
+        "Census data puts oil heat in 50% of Stow homes, with another 296 using bottled gas and 19 burning wood. A finished basement has to leave the burner and tank accessible for service, keep combustible finishes back from the flue and the appliance, and give the equipment enough combustion air once the open space is walled in. A sealed utility room with a louvered or ducted air supply is the usual answer.",
+        "Look hard at the tank before building around it. An aging steel tank, a weeping fill line or a vent pipe that runs through the future room is easier to fix while the space is still open. If a fuel switch is likely in the next few years, plan the utility room around the new equipment, not the old."
+      ]
+    },
+    {
+      "heading": "Keep the water out before you keep the heat in",
+      "paragraphs": [
+        "Stow averages 49 inches of precipitation a year. Check the basement after a heavy rain and during snowmelt: efflorescence on the block, damp corners and a musty smell all point to water that drywall will trap. Gutters, downspout extensions and grading that slopes away from the house come first. Interior drainage and a sump are the next step if the walls still weep.",
+        "For the walls, rigid foam board glued or fastened to the concrete, with seams taped, keeps warm indoor air off the cold foundation. Fiberglass batts pressed against bare concrete are the classic mistake, since they hold condensation against the wall."
+      ]
+    },
+    {
+      "heading": "Cold nights and pipes in the rim",
+      "paragraphs": [
+        "NOAA normals give Stow 5 nights a year at or below zero. Those are the nights when a supply line run along the rim joist freezes. Spray foam or cut-and-sealed foam at the rim, and rerouting water lines away from exterior walls during the framing stage, prevent a burst pipe behind new drywall."
+      ]
+    },
+    {
+      "heading": "Bedrooms, ceilings and permits",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape opening, either a code-sized egress window with a well or a door to the outside, plus a smoke alarm. Ceilings around ducts and beams can be soffited, but leave access panels at valves and cleanouts.",
+        "Full details are on our [basement finishing service](/services/basement-finishing). The [Stow overview](/service-areas/stow) covers local housing and utilities. FBS Construction, licensed under CSL CS-117744 and HIC 179686, provides a written estimate after visiting the space."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish around an oil tank in my Stow basement?",
+      "answer": "Yes, if the tank and burner stay accessible, clearances to the appliance and flue are kept, and the utility room gets a combustion air supply. Replace a tank that is near the end of its life before walls go up."
+    },
+    {
+      "question": "Does a finished basement need a vapor barrier?",
+      "answer": "Avoid plastic sheeting directly on the concrete. Rigid foam with taped seams controls vapor and keeps the wall surface warm."
+    },
+    {
+      "question": "What makes a basement room legal as a bedroom?",
+      "answer": "An escape opening sized to code, a smoke alarm and adequate ceiling height. The building inspector confirms each at final."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); NOAA 1991-2020"
+}

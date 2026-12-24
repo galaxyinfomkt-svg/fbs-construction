@@ -1,0 +1,49 @@
+{
+  "meta": "Custom decks in Wakefield, MA: composite and wood decks with footings, ledgers, railings and stairs built for hard New England winters.",
+  "answer": "Wakefield sees a wide swing in winter: frost nights have ranged from 97 to 135 a year, and about 2 nights a year fall to zero or below in NOAA's 1991-2020 normals. FBS Construction builds custom decks in Wakefield with footings, fasteners and boards chosen to handle that freeze and thaw.",
+  "sections": [
+    {
+      "heading": "Footings and frost",
+      "paragraphs": [
+        "Freeze and thaw moves soil. A deck footing that does not reach below the frost line can heave, and the deck will lean, crack its stairs or pull from the house. Footings should be dug to the depth the code requires and sized for the posts and load above.",
+        "Helical piles are an option where digging is difficult. Either way, the post should sit on a bracket above the concrete, not buried in it, so the wood does not sit in water."
+      ]
+    },
+    {
+      "heading": "The ledger and the house",
+      "paragraphs": [
+        "The ledger board where the deck attaches to the house is the point that causes the most failures. It must be bolted through the rim joist with structural fasteners, not nailed, and flashed so water cannot run behind it. Siding is removed at the ledger so it fastens directly to the framing.",
+        "Older houses sometimes have a rim board that is not strong enough to hold a ledger. In that case, a freestanding deck with its own beam and posts along the house is the safer choice."
+      ]
+    },
+    {
+      "heading": "Composite, PVC or wood",
+      "paragraphs": [
+        "Pressure-treated wood is the usual framing material. For decking, composite and PVC boards resist rot and need little care beyond cleaning; wood boards need stain or sealer. The Census dates 8% of Wakefield homes to the 2000s and another 8% to the 2010s; if a house of that age still has its original wood deck, check for popped fasteners, soft board ends and loose rail posts before deciding to resurface or rebuild.",
+        "FBS documented a [deck replacement in North Andover](/projects/north-andover-deck-renovation) where a weathered stained deck was rebuilt with composite decking, white rails with black balusters and wide steps. FBS has no deck job on record in Wakefield, so that is the closest example."
+      ]
+    },
+    {
+      "heading": "Railings, stairs and estimate",
+      "paragraphs": [
+        "Railings must meet height and baluster spacing rules, and stairs need consistent risers and a solid landing. Lighting on stairs and posts makes a deck safer at night.",
+        "FBS Construction, licensed under CSL CS-117744 and HIC 179686, works from Whitinsville and has been in business since 2010. A free written estimate follows a site visit. See the [custom deck construction service](/services/custom-deck-construction) and the [Wakefield service area](/service-areas/wakefield)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does my Wakefield deck shift every spring?",
+      "answer": "Frost is likely moving footings that are too shallow. The fix is new footings below the frost line."
+    },
+    {
+      "question": "Is composite worth it over wood?",
+      "answer": "Composite skips the staining and resists rot in the boards, while wood needs stain or sealer on a regular cycle. The framing below is pressure-treated wood in both cases."
+    },
+    {
+      "question": "Can a deck be attached to an older house?",
+      "answer": "If the rim joist is sound and accessible. If not, a freestanding deck with its own beam along the house avoids relying on old framing."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS 1991-2020; ACS 2020-2024"
+}

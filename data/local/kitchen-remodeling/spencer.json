@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Spencer, MA: gas, propane or induction settled early, cabinets set in out-of-square rooms, durable kitchens for rental units.",
+  "answer": "Utility gas heats only 19% of Spencer homes, so a gas range is not a given in a Spencer kitchen remodel. FBS Construction plans the cooking fuel, the circuits and the cabinet layout together, in single-family houses and in the town's apartment buildings.",
+  "sections": [
+    {
+      "heading": "Gas main, propane tank or electric",
+      "paragraphs": [
+        "Census figures show 976 Spencer homes heated by utility gas, supplied by National Grid (Boston Gas), and 355 on bottled gas. Electricity heats 1,486. That spread matters in the kitchen. A house on the main can feed a new range location with a short extension. A propane house needs the range converted with the manufacturer's LP kit, and any new line must be run, pressure-tested and permitted by a licensed gas fitter.",
+        "Induction is the third road. It wants a dedicated heavy circuit, and in an older panel there may be no room for one. Have the panel looked at during design, before the cooktop is chosen."
+      ]
+    },
+    {
+      "heading": "Kitchens that tenants use hard",
+      "paragraphs": [
+        "Spencer has 798 homes in buildings with five or more units, plus many smaller multi-family houses. A kitchen rebuilt for a rental unit is judged on different terms than an owner's kitchen. Plywood cabinet boxes hold up to a leaking sink trap far better than particleboard. A sheet or rigid-core floor that runs under the appliances survives a dishwasher failure. Standard sizes for the range, refrigerator and sink mean the next replacement is a same-day swap.",
+        "Shutoff valves that actually turn, a GFCI at every counter outlet and a range hood that vents outdoors also save calls later."
+      ]
+    },
+    {
+      "heading": "Setting cabinets in an old room",
+      "paragraphs": [
+        "Older kitchens are rarely square or level. Floors slope toward a center beam, walls bow and corners miss ninety degrees by enough to show. A careful installer finds the high point of the floor, sets the base cabinets to a level line from there, and scribes filler strips to the wall instead of leaving a gap behind trim.",
+        "Countertops should be templated only after the cabinets are fastened and level. Stone fabricated from paper measurements taken before installation is a frequent source of seams in the wrong place and overhangs that do not match."
+      ]
+    },
+    {
+      "heading": "What to look for in the estimate",
+      "paragraphs": [
+        "Expect separate lines for demolition, any wall or framing change, plumbing, gas or electrical work, drywall, cabinets, counter templating and fabrication, backsplash, flooring, trim and paint. The document should also say who orders and receives the cabinets and appliances, and who handles a damaged delivery.",
+        "Read the [kitchen remodeling service](/services/kitchen-remodeling) page for the scope FBS covers, and the [Spencer service area](/service-areas/spencer) page for the rest of the town's picture. FBS also works in [Leicester](/service-areas/leicester) and [Oxford](/service-areas/oxford). Estimates are free and in writing after a visit, under CSL CS-117744 and HIC 179686."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Spencer kitchen switch from propane to induction?",
+      "answer": "Yes, if the electrical panel can take a dedicated high-amperage circuit. The propane line to the old range should be shut and capped by a licensed gas fitter."
+    },
+    {
+      "question": "What cabinet material lasts longest in a rental unit?",
+      "answer": "Plywood boxes with a durable finish tolerate water and rough use better than particleboard. Standard widths make later repairs and replacements simple."
+    },
+    {
+      "question": "Why should countertops be measured after the cabinets go in?",
+      "answer": "Old floors and walls shift cabinets slightly during leveling and scribing. Templating the installed cabinets gives the fabricator the real dimensions."
+    }
+  ],
+  "sources": "ACS 2020-2024 heating fuel and structure type; MassGIS utilities"
+}

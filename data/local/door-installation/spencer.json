@@ -1,0 +1,49 @@
+{
+  "meta": "Door installation in Spencer, MA: entry doors fitted to old, out-of-square openings, sill pans that stop rot, patio sliders and storm doors.",
+  "answer": "The oldest dated property in Spencer's state inventory goes back to 1742, and 20 inventoried properties predate 1800. Entry openings in houses that old rarely match a stock door, so FBS Construction measures the frame, the sill and the trim in Spencer before a door is ordered.",
+  "sections": [
+    {
+      "heading": "Old openings and odd sizes",
+      "paragraphs": [
+        "Houses settle, and a front door frame that was square when built can be out by a visible margin now. A prehung door forced into that opening binds, leaks air at the top corner and lets the latch miss the strike. Depending on the frame, the answer is either a custom-sized prehung unit with the rough opening trued up, or a new slab hung in the existing jamb.",
+        "Greek Revival entries, and MACRIS records 67 Greek Revival properties in town, often have sidelights and a transom around a central door. Second Empire houses (17 recorded) and Colonial Revival houses (13) have their own formal entries. Replacing only the slab keeps those surrounds; replacing the whole unit means rebuilding them to match."
+      ]
+    },
+    {
+      "heading": "Where doors actually fail",
+      "paragraphs": [
+        "Most exterior door problems start at the bottom. Water runs down the door face, gets behind the threshold and soaks the subfloor and sill plate. The fix is a sill pan: a formed or membrane pan under the threshold with a back dam and turned-up ends, so any water that gets in is sent back out.",
+        "Ask whether the estimate includes a pan, how the side jambs are flashed into the weather barrier, and what happens if the sill under the old door is rotted. On older houses it often is, and repairing it is part of hanging the door, not an extra."
+      ]
+    },
+    {
+      "heading": "Patio sliders and French doors",
+      "paragraphs": [
+        "Widening an opening for a slider or a pair of French doors means a new header sized for what sits above, and sometimes new support to the foundation. On a back wall that carries a second floor, that is a structural change with a permit. The [Pepperell sun room rebuild](/projects/pepperell-sun-room-siding-and-windows) included new sliding doors set with house wrap and siding around them.",
+        "For sliders, compare the rollers, the interlock seal and the lock. A weak slider usually shows itself in how it rolls after the first winter."
+      ]
+    },
+    {
+      "heading": "Storm doors and getting started",
+      "paragraphs": [
+        "A storm door over a wood entry protects the finish, but in full sun a solid-glass storm can trap enough heat to damage the door behind it. Ask about vented or screened storm panels for south- and west-facing entries.",
+        "See the [door installation service](/services/door-installation) for options and the [Spencer service area](/service-areas/spencer) page for the town picture. FBS has worked since 2010 under CSL CS-117744 and HIC 179686, and the estimate is free and written after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I keep my old door frame and replace only the door?",
+      "answer": "If the frame is sound and close to square, a new slab can be fitted to it. That keeps original trim, sidelights or a transom in place."
+    },
+    {
+      "question": "What is a sill pan, and does my door need one?",
+      "answer": "It is a waterproof tray under the threshold that sends leaks back outside. Every exterior door benefits from one, especially on exposed walls."
+    },
+    {
+      "question": "Why did my wood front door warp behind a storm door?",
+      "answer": "Sun on a sealed glass storm door can overheat the space between them. A vented or screened storm panel prevents that."
+    }
+  ],
+  "sources": "MHC MACRIS via MassGIS; FBS project archive"
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Waltham, MA: covered decks designed for a 119 mph design wind and 30 psf flat-roof snow, with leak-free tie-ins to the house.",
+  "answer": "A roof over a Waltham deck has to resist uplift as well as weight: the state code assigns the city a 119 mph design wind and a 30 psf flat-roof snow load. FBS Construction checks the deck frame first, then builds a covered deck with posts, beams, connectors and flashing sized for those forces.",
+  "sections": [
+    {
+      "heading": "Wind under an open roof",
+      "paragraphs": [
+        "Under 780 CMR, Waltham's design wind speed is 119 mph. An open-sided deck roof acts like a wing: wind can push up from below as hard as it presses down from above. That is why post bases, beam-to-post connectors and rafter ties matter as much as the rafters themselves. The estimate should list the hardware by type, such as hurricane ties at every rafter and post caps and bases rated for uplift.",
+        "Posts also need a load path all the way to the footing. A roof post set on top of decking, rather than on a beam or its own footing, is a common mistake."
+      ]
+    },
+    {
+      "heading": "Snow on a low-slope cover",
+      "paragraphs": [
+        "Many deck roofs are shed roofs at a low pitch to fit under a second-floor window. The code's flat-roof snow figure for Waltham is 30 psf, and drifting against the house wall can add to it. Rafters, headers and the beam along the outer edge are sized for that load, and the roofing material has to suit the pitch: shingles on steeper slopes, a membrane or standing-seam metal on shallow ones.",
+        "A gable or hip roof tied into the main roof sheds snow better and looks more like part of the house, but it needs more framing at the tie-in."
+      ]
+    },
+    {
+      "heading": "Where the roof meets the house",
+      "paragraphs": [
+        "Leaks on covered decks start at the ledger or at the wall line. The roof ledger should be through-bolted to the house frame, flashed over the top with metal and membrane, and the siding cut back and reinstalled so water runs over the flashing, not behind it. Where the new roof slopes against the wall, step flashing goes in course by course with a kickout at the bottom.",
+        "If the existing deck below has an old ledger that was nailed on or never flashed, fix that at the same time."
+      ]
+    },
+    {
+      "heading": "Ceilings, light and the next step",
+      "paragraphs": [
+        "A finished ceiling hides the framing, carries a fan and lights and keeps birds out. Ask for a fan-rated box and a vented ceiling if the roof is enclosed. FBS Construction builds deck roofs under CSL CS-117744 and HIC 179686 and also serves [Belmont](/service-areas/belmont) and [Lexington](/service-areas/lexington).",
+        "Read the [deck roofs service](/services/deck-roofs), see the [Waltham service area page](/service-areas/waltham) or request a free written estimate after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What hardware does a covered deck need for wind in Waltham?",
+      "answer": "Rated post bases, post caps and rafter ties that resist uplift, with a continuous load path to the footings. The plans should name each connector."
+    },
+    {
+      "question": "Can a deck roof be built at a low pitch under a window?",
+      "answer": "Yes, with roofing rated for low slopes, such as a membrane or standing-seam metal, and framing sized for snow that will not slide off."
+    },
+    {
+      "question": "Does a deck roof need a permit in Waltham?",
+      "answer": "Yes. A roof is a structure, so it needs a building permit, plans showing the framing and footings, and inspections."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

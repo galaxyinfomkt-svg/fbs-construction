@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Stoughton, MA framed for a 122 mph design wind and 35 psf flat-roof snow: posts, uplift ties, ledger and low-slope roofing.",
+  "answer": "Under the Massachusetts building code, Stoughton is designed for a 122 mph wind and 35 psf of snow on flat roofs. A roof over a deck catches both, so FBS Construction frames Stoughton deck roofs with uplift connections, sized posts and a ledger detail that keeps water out of the house wall.",
+  "sections": [
+    {
+      "heading": "Wind pulls up, snow pushes down",
+      "paragraphs": [
+        "An open-sided deck roof acts like a wing. Wind from below lifts it, so each rafter needs a metal tie to the beam, each beam a connector to the post, and each post an anchor into the footing. The 122 mph design wind in 780 CMR is what those connectors are chosen for.",
+        "In winter the load reverses. A low-slope deck roof holds snow instead of shedding it, and the 35 psf flat-roof figure sets the rafter size and spacing. Ask to see the connector schedule and the rafter span on the plan."
+      ]
+    },
+    {
+      "heading": "Shed, gable or hip",
+      "paragraphs": [
+        "A shed roof slopes away from the house and is the simplest tie-in, but its low pitch limits the roofing options to a membrane or a metal panel rated for low slope. A gable gives headroom and a vaulted ceiling and can be shingled to match the house. A hip roof sheds wind well and suits a deck at the corner of the house, with more framing complexity.",
+        "Match the gutter to the roof size. A deck roof without a gutter drops a sheet of water right where people walk down the steps."
+      ]
+    },
+    {
+      "heading": "The ledger and the house wall",
+      "paragraphs": [
+        "Where the roof meets the house, the new rafters hang from a ledger bolted to the wall framing, or the roof ties into the existing roof above. Either way, the siding is opened, the ledger is flashed with a metal or membrane flashing that laps under the house wrap, and the siding is fit back around it. A ledger fastened over siding with no flashing is one of the most common causes of rot in the rim joist.",
+        "If the deck below is older, check that its posts and footings can carry the new roof before building on them."
+      ]
+    },
+    {
+      "heading": "What to ask before signing",
+      "paragraphs": [
+        "Which roof shape, what roofing material, how the roof attaches to the house, whether the deck footings are reused or replaced, and whether the ceiling will be finished with beadboard or left open. A building permit is required for a new roof structure.",
+        "FBS Construction holds CSL CS-117744 and HIC 179686 in Massachusetts, operates from Whitinsville since 2010 and provides a free written estimate following a site visit. See the [deck roofs service](/services/deck-roofs) and the [Stoughton area page](/service-areas/stoughton). For a deck built from scratch, read [custom decks in Stoughton](/service-areas/stoughton/custom-deck-construction)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does a Stoughton deck roof need hurricane ties?",
+      "answer": "An open roof can be lifted by wind. Metal ties at every rafter, beam and post keep the structure connected under the design wind in the state code."
+    },
+    {
+      "question": "Can a shed roof over my deck use shingles?",
+      "answer": "Only if the pitch meets the shingle maker's minimum. Very low slopes need a membrane or a metal panel made for that pitch."
+    },
+    {
+      "question": "Do I need a gutter on a deck roof?",
+      "answer": "Usually yes. Without one, water falls along the drip edge and onto the steps or walkway."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

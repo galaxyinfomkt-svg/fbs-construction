@@ -1,0 +1,56 @@
+{
+  "meta": "Deck roofs in Shirley, MA: covered decks framed for 116 mph design wind uplift, post footings, ledger and roof tie-in. FBS Construction.",
+  "answer": "FBS Construction builds roofs over new and existing decks in Shirley, MA. The state code gives Shirley a 116 mph design wind speed, and an open-sided roof acts like a wing in a storm, so the connections that hold it down matter as much as the ones that hold it up.",
+  "sections": [
+    {
+      "heading": "Why wind is the real test of a deck roof",
+      "paragraphs": [
+        "An enclosed room resists wind with its walls. A covered deck has only posts, so wind blowing under the roof pushes it upward and sideways. At the design wind speed 780 CMR assigns to Shirley, every rafter needs a hurricane tie or a rated connector at the beam, every beam needs a post cap, and every post needs a base anchored to a footing. Toe-nailed rafters and posts simply resting on deck boards fail this test.",
+        "Knee braces or a solid connection to the house wall keep the structure from racking. Ask the designer to show how lateral load gets from the roof down to the ground."
+      ]
+    },
+    {
+      "heading": "Footings and posts under an existing deck",
+      "paragraphs": [
+        "A roof adds weight the original deck footings never saw. The posts that will carry the roof need footings sized for that load and taken below frost depth. Often new footings go in right beside the old ones, with the new posts running straight from footing to roof beam instead of stopping at the deck frame.",
+        "Hidden rot is common where old deck posts meet the joists and where the ledger meets the house. Those spots should be opened and inspected before a quote is final."
+      ]
+    },
+    {
+      "heading": "Tying the roof into the house",
+      "paragraphs": [
+        "A shed roof usually hangs from a ledger on the house wall or rests on the existing eave. Either way, the siding must be cut back, the wall flashed, and the new roofing lapped under the existing siding or shingles so water runs out, not in. A gable roof gives more headroom and a brighter ceiling but needs its own ridge and valleys where it meets the main roof.",
+        "In Groton, the town next door, FBS documented a [whole-house exterior project with a new covered deck](/projects/groton-siding-windows-deck-and-front-porch), white railings and a rebuilt front portico. It shows how a covered deck reads when its trim and siding match the rest of the house."
+      ]
+    },
+    {
+      "heading": "Ceilings, gutters and light",
+      "paragraphs": [
+        "Under the roof, a finished ceiling of beadboard or tongue-and-groove hides the framing and holds a fan or recessed lights. Leave the ceiling ventilated so moisture does not collect above it. A gutter on the low edge keeps roof water from splashing onto the deck surface and the steps below.",
+        "If the deck sits below a bedroom window, check that the new roof leaves the window usable as an emergency exit."
+      ]
+    },
+    {
+      "heading": "Starting a covered deck in Shirley",
+      "paragraphs": [
+        "Bring the deck permit or plot plan if you have one. The estimate should list footings, posts, beams, rafters, roofing, flashing, gutters, ceiling and electrical, and say whether the deck surface is part of the job.",
+        "FBS Construction works under Massachusetts CSL CS-117744 and HIC 179686, from Whitinsville since 2010, and offers a free written estimate after a site visit. See the [deck roofs service](/services/deck-roofs) and the [Shirley service area](/service-areas/shirley)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a roof over my existing deck in Shirley?",
+      "answer": "Usually, once the footings, posts and ledger are checked. New footings are often needed where the roof posts land."
+    },
+    {
+      "question": "Why does a deck roof need hurricane ties so far inland?",
+      "answer": "The code sets a design wind speed for every Massachusetts town, and an open roof catches wind from below. Ties and post connectors keep it attached in a storm."
+    },
+    {
+      "question": "Shed roof or gable over my deck?",
+      "answer": "A shed roof is simpler and fits under second-floor windows. A gable gives more height and a lighter feel but adds valleys to flash."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

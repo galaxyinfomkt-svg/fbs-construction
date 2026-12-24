@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Sherborn, MA: gas, propane or induction decided before cabinets, panel capacity checked, layouts fitted to colonials and ranches.",
+  "answer": "Only 26% of Sherborn homes heat with utility gas, so plenty of kitchens in town have no gas line to cook on. FBS Construction remodels Sherborn kitchens with the cooking fuel settled first: an existing Eversource gas service, a propane tank, or an electric range or induction cooktop.",
+  "sections": [
+    {
+      "heading": "Gas, propane or electric cooking",
+      "paragraphs": [
+        "The Census counts 393 Sherborn homes heated by utility gas, supplied by Eversource (NSTAR Gas), and 60 heated by bottled gas. The rest rely on oil, electricity or wood, which means a gas range is never a given. Where gas already enters the house, extending it to a new range spot is a short run by a licensed gas fitter, with a permit and a pressure test.",
+        "Without a gas service, the options are a propane tank set by the supplier or electric cooking. Propane needs a tank spot that meets clearance rules from windows, vents and lot lines, plus a regulator and a line to the kitchen. Electric and induction need a dedicated circuit and room for it in the panel."
+      ]
+    },
+    {
+      "heading": "Look at the panel before choosing appliances",
+      "paragraphs": [
+        "Electric service in Sherborn comes from Eversource (NSTAR Electric). In an older house the panel may already be crowded, especially after a heat pump or a car charger went in. An induction cooktop, a wall oven and a microwave drawer can each want their own circuit. Have the electrician run a load calculation early. If the service must grow, the utility schedules its part, and that coordination belongs in the plan rather than at the end."
+      ]
+    },
+    {
+      "heading": "Fitting the layout to the house",
+      "paragraphs": [
+        "Kitchens in center-hall colonials tend to sit in a back corner with one doorway to the dining room and another to a family room. All those openings cut cabinet runs short, and closing a doorway nobody uses often gains more storage than adding an island. In ranches the kitchen is smaller but usually sits under an open attic, which makes moving lights and ducting a hood upward easier.",
+        "Plan counter space on both sides of the cooktop and next to the refrigerator, keep the dishwasher beside the sink, and draw the hood duct on the plan all the way to its exterior cap."
+      ]
+    },
+    {
+      "heading": "Reading a kitchen estimate",
+      "paragraphs": [
+        "A useful estimate breaks out demolition, framing, plumbing, gas or electrical work, drywall, cabinet installation, counter templating, backsplash, flooring and paint. It names the party responsible for ordering cabinets and appliances and for inspecting them on arrival. FBS Construction provides that in writing, free, after a site visit, under CSL CS-117744 and HIC 179686.",
+        "See the [kitchen remodeling service](/services/kitchen-remodeling) for what we build and the [Sherborn town page](/service-areas/sherborn) for other local work. We also remodel kitchens in [Millis](/service-areas/millis)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Sherborn house heated with oil have a gas range?",
+      "answer": "Yes, through a propane tank or, where Eversource gas runs on the street, a new gas service. Either way a licensed gas fitter does the piping under a permit."
+    },
+    {
+      "question": "Is induction possible without a panel upgrade?",
+      "answer": "Sometimes. It depends on the panel's capacity and open spaces. An electrician's load calculation settles it before you buy the cooktop."
+    },
+    {
+      "question": "Where can a propane tank go on my lot?",
+      "answer": "Placement follows clearance rules from openings, ignition sources and lot lines. The propane supplier sets the spot and should sign off before the kitchen design is final."
+    }
+  ],
+  "sources": "ACS 2020-2024 heating fuel; MassGIS utilities"
+}

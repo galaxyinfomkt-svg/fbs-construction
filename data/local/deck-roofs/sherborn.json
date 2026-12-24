@@ -1,0 +1,47 @@
+{
+  "meta": "Deck roofs in Sherborn, MA framed for a 40 psf ground snow load and 120 mph design wind, with the tie-in to the house flashed against leaks.",
+  "answer": "The Massachusetts building code sets Sherborn's ground snow load at 40 pounds per square foot and its flat-roof snow load at 35, and a roof over a deck must carry that weight to the ground. FBS Construction designs Sherborn deck roofs from the footings up, sized for snow and for the town's 120 mph design wind.",
+  "sections": [
+    {
+      "heading": "The snow and wind figures behind the framing",
+      "paragraphs": [
+        "The 780 CMR table for Sherborn lists a ground snow load of 40 psf, a flat-roof snow load of 35 psf and a design wind speed of 120 mph. A deck roof is usually low-pitched and often sits below a taller house roof, so drifting snow and snow sliding off the main roof can pile onto it. Rafters, beams and the house connection are sized with that in mind, and the permit drawings should state the loads used.",
+        "Wind works the other way. An open-sided roof catches gusts from underneath, so posts need connectors that resist uplift and rafters need hurricane ties at each bearing point. Toenails alone will not hold."
+      ]
+    },
+    {
+      "heading": "Checking the deck below",
+      "paragraphs": [
+        "Covering an existing deck adds load its builder never planned for. Posts that land on deck beams may need to continue down to new footings of their own. Check the footing size and depth, the beam span and how the ledger is fastened; nails or widely spaced lag screws are a warning sign. Sometimes the roof is framed on independent posts and footings, separate from the deck."
+      ]
+    },
+    {
+      "heading": "Where the new roof meets the house",
+      "paragraphs": [
+        "Most covered-deck leaks start at the junction. If the roof ties into a wall, siding comes off along that line so step flashing or continuous metal flashing can lap under the house wrap. If it ties into the existing roof, shingles are lifted and the new underlayment is woven in, with a cricket where the two roofs form a pocket.",
+        "Underneath, a ceiling of beadboard or tongue-and-groove with damp-rated lights and a fan turns the space into an outdoor room. Our [Groton project](/projects/groton-siding-windows-deck-and-front-porch) built a new covered deck with white railings as part of a whole-house re-side, a roof planned together with the exterior around it."
+      ]
+    },
+    {
+      "heading": "Starting a Sherborn deck roof",
+      "paragraphs": [
+        "FBS Construction works under CSL CS-117744 and HIC 179686. See our [deck roofs service](/services/deck-roofs), the [Sherborn service area](/service-areas/sherborn) overview, or neighboring [Medfield](/service-areas/medfield). A free written estimate follows a look at the deck and the house wall it will meet."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a deck roof tie into my house roof instead of the wall?",
+      "answer": "Often, if the pitch and eave height allow it. The tie-in then runs through the shingles and needs careful underlayment and flashing."
+    },
+    {
+      "question": "Do I need new footings for a covered deck?",
+      "answer": "Usually under the new roof posts. Footings sized for a deck floor may be too small for a roof carrying snow."
+    },
+    {
+      "question": "Which ceiling finishes hold up on a covered deck?",
+      "answer": "Materials that tolerate humidity, such as PVC or painted wood beadboard, paired with damp-rated fixtures and fans."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Somerville, MA: dormers and upward additions on two-families, framed for 40 psf ground snow under the specialized energy code.",
+  "answer": "Only 3,959 Somerville homes are detached houses, so most additions here go up rather than out, onto a two- or three-family building with a tight lot. FBS Construction plans Somerville additions around shared roofs, zoning limits and a design ground snow load of 40 psf.",
+  "sections": [
+    {
+      "heading": "Up is usually the only direction",
+      "paragraphs": [
+        "A rear bump-out needs yard, and many Somerville lots have little to spare between the back wall, the driveway and the neighbor's fence. That pushes owners toward the attic: a shed dormer across the rear slope, a pair of gable dormers at the front, or a full added story on a flat-roofed two-family. Before anyone draws, pull the zoning district rules on height, lot coverage and setbacks, because those decide whether the addition is possible at all, not just what it looks like.",
+        "In a condominium, settle who owns the attic and the roof first. If the attic is common area, the top-floor owner may need a vote of the association and an amendment to the master deed before the space can become part of the unit."
+      ]
+    },
+    {
+      "heading": "Snow load on the new roof and the old floor",
+      "paragraphs": [
+        "Massachusetts sets Somerville's design values at 40 psf of ground snow and 30 psf on a flat roof. A dormer changes how snow sits: the valley where new roof meets old collects drift, and a low dormer roof under a taller main ridge catches what slides off. The rafters, headers and the valley flashing should be sized and detailed for that, and the drawings should show it.",
+        "The floor matters as much as the roof. Attic joists in older houses were often framed for storage, not bedrooms, and plumbers and electricians have cut through them for decades. Open a section of the attic floor during the estimate visit so the engineer can see joist depth, spacing and damage before sizing new members."
+      ]
+    },
+    {
+      "heading": "Energy rules for new square footage",
+      "paragraphs": [
+        "Somerville adopted the state's specialized energy code on July 1, 2023, so a new addition is designed under it from the start. Which compliance path applies depends on the scope, and the designer should state it on the plans along with the insulation, air barrier and heating approach for the new rooms. Extending an old radiator loop into a dormer is not always the right answer; a ducted or ductless heat pump for the addition is a common alternative to discuss.",
+        "Ask how the new wall and roof assemblies meet the existing structure, since the joint between old framing and new insulation is where drafts and condensation usually start."
+      ]
+    },
+    {
+      "heading": "Reading an addition estimate",
+      "paragraphs": [
+        "A sound estimate separates structural engineering, shoring, demolition of the roof section, framing, temporary weather protection while the roof is open, roofing, windows, siding, insulation, drywall, trim and the trades. It should say how the tenants or owners in the unit below are protected from dust and water during the open-roof stage.",
+        "We have not yet published a Somerville addition. The closest documented example is a [second story built over a garage in Groton](/projects/second-story-addition-over-garage), followed from winter framing to finished bedrooms. See the [home additions service](/services/home-additions) for scope, and the [Somerville service area](/service-areas/somerville) for how the city's housing shapes other projects."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the top-floor owner of a Somerville two-family condo add a dormer?",
+      "answer": "Only after the association confirms who owns the attic and roof and approves the change. Zoning and the building permit come after that, so start with the master deed."
+    },
+    {
+      "question": "Will the existing foundation carry an added story?",
+      "answer": "That is an engineering question for each house. The engineer checks footings, bearing walls and the load path down through every floor before the addition is designed."
+    },
+    {
+      "question": "Can a dormer go on while people live in the unit below?",
+      "answer": "Often yes, with the roof opened in sections and tarped each night. The plan should say how the ceilings below are protected and who to call if weather turns."
+    }
+  ],
+  "sources": "ACS 2020-2024 B25024; 780 CMR 10th ed.; Mass. DOER"
+}

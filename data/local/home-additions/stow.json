@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Stow, MA: second stories, bump-outs and in-law wings framed for a 50 psf ground snow load under the specialized energy code.",
+  "answer": "An addition in Stow has to carry a 50 psf ground snow load and, since January 1, 2024, meet the town's specialized energy code. FBS Construction designs and builds second stories, rear bump-outs and in-law wings in Stow with those two requirements settled on paper before framing starts.",
+  "sections": [
+    {
+      "heading": "Snow on the new roof, and on the old one beside it",
+      "paragraphs": [
+        "Massachusetts code sets the Stow ground snow value at 50 pounds per square foot. That figure drives rafter size, header size and how the new roof bears on the old wall. The trickier problem is the drift: when a one-story bump-out sits under a two-story wall, wind piles snow into the corner, and the lower roof has to be framed for that extra load, not just the flat value.",
+        "When you review drawings, look for a drift note at every step in the roofline, rafter or truss specs that name the load, and a hold-down or connector schedule. If the plan is silent on those items, ask the designer to add them before the permit goes in."
+      ]
+    },
+    {
+      "heading": "Which energy path the addition follows",
+      "paragraphs": [
+        "Stow adopted the stretch code in 2016 and moved to the specialized code on January 1, 2024. The specialized code reaches hardest at whole new houses, while additions usually follow a prescriptive or performance route set by the building department. The answer decides wall thickness, window performance and whether a blower-door test is part of the final inspection, so get it in writing from the building office during design rather than at rough framing.",
+        "Heat is the second decision. The new room can tie into the existing system or carry its own. With a boiler that is already working hard, a separate zone or a stand-alone unit is often the cleaner choice. Electricity in Stow comes from the Hudson Light and Power Department, so ask them about rebates before choosing equipment."
+      ]
+    },
+    {
+      "heading": "Over the garage, behind the kitchen, or up a story",
+      "paragraphs": [
+        "A garage addition is the most common way to gain bedrooms without new foundation work, as long as the garage walls and footings can take the load. Our [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage) went from winter framing to finished bedrooms, a walk-in closet and a laundry room, and it shows the order of work well: structure, dry-in, mechanicals, then interiors.",
+        "A rear bump-out needs its own footing below frost depth and a careful tie to the existing sill. A full second story asks the most of the house below it, so an engineer should confirm the first-floor walls and the foundation before anyone commits to the idea."
+      ]
+    },
+    {
+      "heading": "Making it look like it was always there",
+      "paragraphs": [
+        "Additions look stuck on when the roof pitch, eave depth or window head height do not match the original. Carry those lines across, match siding exposure and trim width, and plan the new foundation so its exposed face lines up with the old one.",
+        "The full scope of what we build is on our [home additions service page](/services/home-additions). For Stow housing history, energy service and climate figures, see the [Stow service area overview](/service-areas/stow). A free written estimate follows a site visit; FBS has worked under CSL CS-117744 and HIC 179686 since 2010."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Stow garage hold a second story?",
+      "answer": "Sometimes. The footings, the garage walls and the header over the door all have to carry the new floor and roof. An engineer's review answers it before design money is spent."
+    },
+    {
+      "question": "Does a Stow addition need a blower-door test?",
+      "answer": "It depends on the compliance path the building department accepts for your plans. Ask during design, because the answer changes how walls and penetrations are sealed."
+    },
+    {
+      "question": "Who pulls the permit for an addition in Stow?",
+      "answer": "Structural work in Massachusetts runs under a licensed Construction Supervisor, and the contractor holding that license normally files the application with stamped or detailed drawings."
+    }
+  ],
+  "sources": "780 CMR; Mass. DOER; MassGIS utilities"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Sterling, MA: framing around oil tanks and boilers, handling moisture from 47 inches of yearly precipitation, egress for bedrooms.",
+  "answer": "In Sterling, 66% of homes heat with oil, so a basement being finished usually shares space with a boiler or furnace and a fuel tank. FBS Construction plans Sterling basements around that equipment, the moisture picture and egress before any framing.",
+  "sections": [
+    {
+      "heading": "Living with the oil tank and burner",
+      "paragraphs": [
+        "That share is 2,171 Sterling households on fuel oil, and in most of them the tank and burner sit in the basement. Finishing around them takes planning. The equipment needs service clearance, combustion air and an enclosure a technician can open fully. Walls around a boiler room may call for fire-rated drywall, and the tank's fill and vent pipes must stay reachable for deliveries.",
+        "If the tank is old, finishing is a good moment to replace it, relocate it or remove it in favor of a heat pump. Deciding before framing saves tearing out new walls later."
+      ]
+    },
+    {
+      "heading": "Water first, framing second",
+      "paragraphs": [
+        "Sterling averages 47 inches of precipitation a year. Look for white mineral deposits on the foundation, stains at the base of the walls and a sump pump that cycles often. Grading and downspout extensions cure many damp basements; others need an interior drain and a sump. Wall assemblies should start with rigid foam against the concrete, not fiberglass and plastic sheeting, which hold moisture against the wall.",
+        "A dehumidifier with a drain line is usually part of a finished basement, even a dry one."
+      ]
+    },
+    {
+      "heading": "Bedrooms, egress and headroom",
+      "paragraphs": [
+        "A basement bedroom in Massachusetts needs an emergency escape opening, usually an egress window with a well, plus a code-compliant ceiling height. Low beams and ducts under the floor above decide whether the room qualifies. Measure before planning a bedroom; if the ceiling is short, an office or family room may be the realistic use.",
+        "If the stair is being rebuilt, it must meet current headroom and handrail rules."
+      ]
+    },
+    {
+      "heading": "Reading the estimate",
+      "paragraphs": [
+        "Ask for line items covering moisture work, insulation, framing, electrical, heat, ceiling type, flooring rated for below grade and any bathroom plumbing, including whether a below-grade toilet needs a pump. FBS Construction pulls permits under CSL CS-117744. Read the [basement finishing service](/services/basement-finishing) and the [Sterling service area](/service-areas/sterling); we also work in [Holden](/service-areas/holden)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish the corner where my oil tank sits?",
+      "answer": "Usually only part of it. The tank needs clear access for inspection and the fill pipes for delivery, so many owners frame a separate mechanical room with a wide door."
+    },
+    {
+      "question": "How can I tell if my Sterling basement is dry enough to finish?",
+      "answer": "Tape plastic squares to the floor and wall for a few days, watch the walls after heavy rain and check how often the sump runs. Moisture under the plastic means the water plan comes first."
+    },
+    {
+      "question": "Does a basement bedroom need a window?",
+      "answer": "It needs an emergency escape and rescue opening, either an egress window or a door straight outside, meeting minimum size and sill height rules."
+    }
+  ],
+  "sources": "ACS 2020-2024 heating fuel; NOAA RCC-ACIS 1991-2020"
+}

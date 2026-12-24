@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Sterling, MA: second stories, bump-outs and in-law suites framed for a 50 psf ground snow load and tied into existing houses.",
+  "answer": "A home addition in Sterling has to carry the town's 50 psf ground snow load from 780 CMR and meet the existing house cleanly at the roof, the foundation and the siding line. FBS Construction plans Sterling additions from the plot plan through framing, roof and finished rooms, under Massachusetts CSL CS-117744.",
+  "sections": [
+    {
+      "heading": "Up, out the back or over the garage",
+      "paragraphs": [
+        "The Census counts 2,702 detached houses in Sterling, and the median owner-occupied home is valued at $498,800. When a family outgrows a house like that, building onto it keeps the lot, the neighbors and the school district. The real question is direction.",
+        "Each direction has a different first step. Going up means opening the existing ceiling and confirming that the walls and footings below can take another floor. Going out means a new foundation and a survey of setbacks from the lot lines. Building over an attached garage usually means reinforcing the door header and the ceiling framing before anything new goes on top."
+      ]
+    },
+    {
+      "heading": "Framing for 50 pounds of ground snow",
+      "paragraphs": [
+        "That design value drives rafter or truss sizing, the headers over wide openings and the beam that picks up the old roof where the addition breaks through. Ask the builder to show the snow load on the framing plan. If the drawing never mentions it, the engineering has not been done.",
+        "The tie-in is where additions leak. A new roof that meets the old one at a valley collects drifting snow, and meltwater can back up under shingles at that joint. If the design creates a valley, the estimate should include ice-and-water membrane well up both slopes and flashing woven under the existing shingles, not caulk smeared on top of them."
+      ]
+    },
+    {
+      "heading": "Matching a house from around 1980",
+      "paragraphs": [
+        "Sterling's median year built is 1980, and houses from the 1980s alone are 15% of the stock. Before design, note the wall thickness, the siding material and whether the window pattern is still made. An addition that looks original needs the same eave height or a deliberate break, trim profiles copied from the house, and siding that either matches or is replaced across the whole elevation.",
+        "Inside, the new floor should land flush with the old one. A small step at a doorway is a common complaint, and it comes from not measuring the existing framing before the new sill plate is set."
+      ]
+    },
+    {
+      "heading": "Sequence, permits and an example",
+      "paragraphs": [
+        "Structural work in Massachusetts runs under a building permit and a licensed construction supervisor. A typical order for a Sterling addition: plot plan and drawings, zoning review, permit, foundation inspection, framing inspection, insulation inspection, then final.",
+        "Our [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage) is documented from winter framing to finished bedrooms, a walk-in closet and laundry. The [home additions service](/services/home-additions) lists the types FBS builds, and the [Sterling service area page](/service-areas/sterling) covers the town's housing as a whole."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Sterling garage hold a second story?",
+      "answer": "Sometimes. The footings, the garage door header and the ceiling joists are checked first. Many garages need a new beam or added posts before they can carry rooms."
+    },
+    {
+      "question": "What belongs in an addition estimate besides framing?",
+      "answer": "Foundation or structural reinforcement, roofing with the tie-in detail, windows, siding, insulation, drywall, electrical, heat for the new rooms, and the permit and inspection steps."
+    },
+    {
+      "question": "How do new rooms get heat?",
+      "answer": "Either by extending the existing system, if it has spare capacity, or with a separate unit such as a ductless heat pump. Decide during design so wall and ceiling space is planned for it."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; US Census ACS 2020-2024"
+}

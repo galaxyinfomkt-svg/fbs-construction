@@ -1,0 +1,49 @@
+{
+  "meta": "Window replacement in Spencer, MA: tighter glass for electric-heat homes, lead-safe work on older frames, insert or full-frame units chosen per opening.",
+  "answer": "Electric heat warms 1,486 Spencer homes, 29% of the town, so leaky windows show up directly on the National Grid bill in a lot of houses. FBS Construction replaces windows in Spencer with the unit type, the glass and the lead-safe steps matched to the age of each house.",
+  "sections": [
+    {
+      "heading": "Electric heat and the window under it",
+      "paragraphs": [
+        "Electric baseboard usually runs along the outside walls, right below the windows. Cold glass chills the air in front of it, that air falls, and the baseboard spends its energy fighting a draft it can never win. A tighter, lower U-factor unit reduces that downdraft, which is why window work tends to register on an electric-heat bill.",
+        "Look for the NFRC label on any quote. It lists the U-factor, the solar heat gain coefficient and the air leakage rating, and it is the only fair way to compare one manufacturer to another. Low-E coatings and gas-filled insulated glass are standard choices; triple glazing is worth pricing for the north and west walls."
+      ]
+    },
+    {
+      "heading": "Lead paint in older frames",
+      "paragraphs": [
+        "The Census shows 68% of Spencer's homes were built before 1980. Window sash, stops and sills from that era are some of the likeliest places to find lead paint, and replacing them disturbs every painted surface at once.",
+        "Federal lead-safe renovation rules apply to that kind of work in older housing. Ask how the job will be contained: plastic sheeting inside and on the ground outside, no dry scraping or open-flame stripping, HEPA vacuuming and a cleaning check before the room is handed back."
+      ]
+    },
+    {
+      "heading": "Insert or full-frame",
+      "paragraphs": [
+        "An insert window fits inside the existing frame, keeping the interior trim and the exterior casing. It is quick and tidy, but it gives up some glass area and depends on the old frame being sound. A full-frame replacement removes everything down to the rough opening, which lets the installer fix rotted sills, insulate the old sash-weight pockets and flash the opening properly.",
+        "Tall, narrow windows on nineteenth-century houses often call for custom sizes either way. Measure each opening rather than assuming a standard size, and decide unit by unit: a sound frame on the porch side may take an insert, while a rotted one on the weather side needs full-frame."
+      ]
+    },
+    {
+      "heading": "An example and the next step",
+      "paragraphs": [
+        "We have not published Spencer window work. The [Groton exterior project](/projects/groton-siding-windows-deck-and-front-porch) included a new bay window set during a whole-house re-side, which is the cleanest moment to replace windows with full flashing.",
+        "Read the [window replacement service](/services/window-replacement) and the [Spencer service area page](/service-areas/spencer). FBS, licensed under CSL CS-117744 and HIC 179686, gives a free written estimate after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will new windows lower my electric heating bill?",
+      "answer": "They reduce drafts and heat loss at the glass, which matters most in rooms heated by baseboard below the window. Results depend on the old windows and the rest of the house."
+    },
+    {
+      "question": "What should I check on a window quote?",
+      "answer": "The NFRC label values for each unit, whether it is insert or full-frame, how the opening will be flashed, and how lead-safe work will be handled on an older house."
+    },
+    {
+      "question": "Can my old sash-weight pockets be insulated?",
+      "answer": "Yes, during a full-frame replacement. The weights come out and the empty pockets are filled with insulation before the new unit is set."
+    }
+  ],
+  "sources": "ACS 2020-2024 heating fuel and year built; MassGIS utilities"
+}

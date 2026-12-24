@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Somerville, MA: covering a deck or porch for 119 mph design wind and 30 psf flat-roof snow, with uplift ties and tight-lot drainage.",
+  "answer": "A roof over a Somerville deck has to resist a 119 mph design wind and a flat-roof snow load of 30 psf under state code. FBS Construction designs Somerville deck roofs with the post bases, uplift ties and the connection to an older house checked before quoting.",
+  "sections": [
+    {
+      "heading": "Wind pulls up, snow pushes down",
+      "paragraphs": [
+        "A deck roof is open underneath, so wind gets under it and tries to lift it. The 780 CMR table puts Somerville's design wind speed at 119 mph and its flat-roof snow load at 30 psf, and a low-slope porch roof is designed for both. That means metal connectors at the rafters, beams and post tops, posts anchored into footings rather than resting on them, and a ledger tied to the house with structural screws or bolts.",
+        "Ask to see the connectors on the drawing. A roof that looks solid but is only toe-nailed together is the common failure."
+      ]
+    },
+    {
+      "heading": "Attaching to an old wall",
+      "paragraphs": [
+        "Older houses with balloon-frame walls often have rim boards or sills that were never meant to carry a roof ledger. Before fastening anything, open a section of siding to confirm what is behind it: solid framing, a rotted sill, or a gap. In some cases a freestanding roof on its own beam and posts, set just off the house, is simpler than trying to hang it on weak framing.",
+        "The roof also has to meet the house without trapping water. Step and counter flashing where it meets the wall, and a cricket if it sits under a window, keep the joint dry."
+      ]
+    },
+    {
+      "heading": "Drainage on a small lot",
+      "paragraphs": [
+        "A new roof sends all the rain that once fell across the deck to one edge. On a narrow Somerville lot, that edge may be right next to a neighbor's driveway or the foundation. Plan gutters and downspouts with the same care as the roof, and send water toward the street or a drywell, not toward a basement wall.",
+        "For a stacked porch, the roof over the top level is the only one exposed. The levels below need their ceilings and floor drainage handled so water does not run down through the porch."
+      ]
+    },
+    {
+      "heading": "Matching the house",
+      "paragraphs": [
+        "A shed roof with a shallow pitch suits a porch under second-floor windows. A gable or hip roof can echo the main house, but needs height. Choose roofing that matches what is already on the house, and use a membrane on low-slope sections where shingles are not allowed by the manufacturer.",
+        "No Somerville deck roof is on our published list yet. FBS Construction, licensed under CSL CS-117744 and HIC 179686, gives a free written estimate after a site visit. More on the [deck roofs service](/services/deck-roofs) and the [Somerville service area](/service-areas/somerville); nearby [Medford](/service-areas/medford) has its own page."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Somerville deck carry a roof?",
+      "answer": "Maybe. The footings, posts and beams have to be checked for the added roof and snow load. Shallow footings or undersized posts usually need upgrading first."
+    },
+    {
+      "question": "Do deck roofs need a permit in Somerville?",
+      "answer": "A roof over a deck is a structural addition to the house and normally needs a building permit, with drawings showing the framing and connections."
+    },
+    {
+      "question": "What roofing works on a low-slope porch roof?",
+      "answer": "Below the pitch the shingle maker allows, a membrane such as EPDM or a modified bitumen roof is the usual choice."
+    }
+  ],
+  "sources": "780 CMR 10th ed. Table 301.2(2)"
+}

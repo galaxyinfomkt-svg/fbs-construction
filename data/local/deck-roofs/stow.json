@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Stow, MA: covered decks framed for 35 psf flat-roof snow and 117 mph design wind, with posts, beams and flashing to match.",
+  "answer": "A low-slope roof over a Stow deck is designed for 35 psf of snow and a 117 mph design wind under the state building code. FBS Construction builds covered decks and deck roofs in Stow with posts, beams, uplift connectors and flashing sized to those two numbers.",
+  "sections": [
+    {
+      "heading": "The two loads that shape a deck roof",
+      "paragraphs": [
+        "780 CMR lists a flat-roof snow value of 35 pounds per square foot for Stow and a design wind of 117 mph. Snow pushes down on the rafters and beam; wind does the opposite, lifting a roof that is open underneath like a wing. An open-sided cover needs hurricane ties or structural screws at every rafter-to-beam joint and post bases that resist uplift, not just gravity.",
+        "Low-slope roofs collect more snow than steep ones and are slower to clear, so rafter depth and spacing should be specified for the snow value, and the beam sized for its full span. Ask the builder to show those sizes on the permit drawing."
+      ]
+    },
+    {
+      "heading": "Pitch, roofing and where the water goes",
+      "paragraphs": [
+        "A roof under a second-floor window may only allow a shallow pitch. Below the slope where shingles are rated, the choice is a membrane roof such as EPDM or TPO, or standing-seam metal. Shingles on too low a slope will leak when ice builds at the edge. A gutter on the outer edge with downspouts carried away from the deck footings keeps water off the stairs and out of the soil around the posts.",
+        "Where the roof meets the house, the tie-in should have a ledger bolted through the rim or a freestanding beam, step flashing behind the siding, and ice and water membrane under the first courses."
+      ]
+    },
+    {
+      "heading": "Checking the deck underneath",
+      "paragraphs": [
+        "A roof turns a deck into a structure that holds snow for weeks. The original footings were probably sized for people and furniture. Expect new footings at each roof post, and look at the joists and ledger for rot before adding weight. Our [deck replacement in North Andover](/projects/north-andover-deck-renovation) shows composite decking, white rails and wide steps on a rebuilt frame, a good model for the deck surface that sits under a new roof.",
+        "Ceilings can stay open to show rafters or be finished with beadboard or vinyl soffit panels. Wire for a fan, lights and an exterior outlet while the framing is exposed."
+      ]
+    },
+    {
+      "heading": "Next steps in Stow",
+      "paragraphs": [
+        "Read the details on our [deck roofs service page](/services/deck-roofs) and the [Stow overview](/service-areas/stow). FBS Construction works under CSL CS-117744 and HIC 179686 and provides a free written estimate after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof be added to an existing Stow deck?",
+      "answer": "Usually, with new footings under the roof posts and a beam sized for snow. The ledger and joists should be inspected first."
+    },
+    {
+      "question": "What roofing works on a low-slope deck cover?",
+      "answer": "A membrane such as EPDM or TPO, or standing-seam metal. Asphalt shingles need more pitch than many deck roofs can get."
+    },
+    {
+      "question": "Why does wind matter for a covered deck?",
+      "answer": "An open-sided roof can be lifted by wind gusting underneath. Uplift connectors at rafters and post bases hold it down."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Interior remodeling in Spencer, MA: opening walls in 1950s to 1970s ranches and split-levels, reworking plaster rooms, beams sized and inspected.",
+  "answer": "The 1970s produced 17% of Spencer's homes, and the 1950s and 1960s added 10% each. Houses from those decades often have closed kitchens, narrow halls and a bearing wall right where an owner wants an opening, and FBS Construction reworks those layouts with the structure checked first.",
+  "sections": [
+    {
+      "heading": "Three decades of floor plans",
+      "paragraphs": [
+        "A typical ranch from the 1950s carries its roof on a central bearing wall that runs the length of the house, usually the one between the kitchen and the living room. Split-levels and raised ranches from the 1960s and 1970s add a second complication: the wall beside the half-flight of stairs tends to support the upper floor, and it often hides ducts or plumbing.",
+        "Before a wall comes out, someone has to answer three questions: what it carries, what runs inside it, and where the new load will land. A licensed supervisor should look from the attic down to the basement, because the answer is rarely visible from the room itself."
+      ]
+    },
+    {
+      "heading": "Following the load down",
+      "paragraphs": [
+        "Removing a bearing wall means a beam, and a beam concentrates weight at its two ends. Each end needs a post that continues straight down to a footing able to carry it. In many basements that means cutting the slab and pouring a new pad under a steel column, not resting a post on whatever concrete is there.",
+        "There are two common beam choices. A dropped beam hangs below the ceiling and is simpler to install. A flush beam sits inside the ceiling plane, with the joists hung from it, so the room reads as one open space. The estimate should name the beam type, size and material, the temporary shoring used during the swap, and the inspection that will see it before drywall."
+      ]
+    },
+    {
+      "heading": "Plaster, lath and the older houses",
+      "paragraphs": [
+        "Spencer also has a large stock of pre-war homes with plaster on wood lath. Cutting into those walls makes far more dust than drywall, and painted trim and plaster from that era may contain lead, so ask how the work area will be sealed and cleaned. Patching plaster to blend with a new wall is a craft of its own; sometimes skim-coating a whole room looks better than patching.",
+        "If the house is balloon-framed, the stud cavities can run from the cellar to the attic with nothing to stop a fire. When those walls are open, the inspector may ask for fireblocking at each floor line, and it is the right moment to add it anyway."
+      ]
+    },
+    {
+      "heading": "Planning the work and the winter",
+      "paragraphs": [
+        "Interior remodels keep going when the ground freezes, which makes them a natural winter project in a town as cold as Spencer. The details that separate a clean job from a patched one: hardwood laced in where a wall used to stand, heating runs rerouted rather than abandoned, and outlets and switches moved to sensible places in the new layout.",
+        "Read the [interior remodeling service](/services/interior-remodeling) page for the full scope, or the [Spencer service area](/service-areas/spencer) page for local context. FBS has held CSL CS-117744 and HIC 179686 and has worked out of Whitinsville since 2010; a free written estimate follows a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I know if the wall I want gone is load-bearing?",
+      "answer": "Check what sits above it and below it. A wall under the middle of the ceiling joists, or one with a beam or wall directly beneath it in the basement, is usually carrying load. A licensed supervisor should confirm before demolition."
+    },
+    {
+      "question": "Is a flush beam worth the extra work?",
+      "answer": "If the goal is one continuous ceiling, yes. A dropped beam is simpler and can look intentional with trim, but it does divide the space visually."
+    },
+    {
+      "question": "Can I live in the house during an interior remodel?",
+      "answer": "Usually, if the work area is sealed with plastic, the HVAC returns in that zone are covered, and the kitchen or one bathroom stays usable. Plan the sequence before demolition."
+    }
+  ],
+  "sources": "ACS 2020-2024 year built"
+}

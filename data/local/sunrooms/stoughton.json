@@ -1,0 +1,49 @@
+{
+  "meta": "Sunrooms in Stoughton, MA built for winters with 26 days below freezing: three-season or four-season, glazing, heat and the National Grid electric load.",
+  "answer": "Stoughton averages 26 days a year when the temperature never climbs above freezing, which is the line between a three-season room and one you use in January. FBS Construction builds and rebuilds sunrooms in Stoughton with the glass, insulation and heat matched to how many months the room has to work.",
+  "sections": [
+    {
+      "heading": "Three-season or four-season",
+      "paragraphs": [
+        "A three-season room is framed and glazed but not built to the insulation standard of the house, and it is not heated as living space. It works from spring through fall. A four-season room is built like an addition: insulated floor, walls and roof, high-performance glass, and a heat source. In Stoughton that version falls under the stretch energy code like any other conditioned space.",
+        "Decide this first. Converting a three-season room to four-season later usually means replacing the windows, the roof and often the floor system."
+      ]
+    },
+    {
+      "heading": "Heating a room that is mostly glass",
+      "paragraphs": [
+        "Census figures show 1,471 Stoughton homes, about 13%, heat with electricity, and National Grid is the electric utility in town. A ductless heat pump is the common choice for a sunroom because it heats and cools without extending a boiler loop or duct run. Check the electrical panel for capacity and ask where the outdoor unit will sit so it stays clear of drifting snow.",
+        "Glass loses heat fast. Low-e coatings and gas-filled insulated units reduce it; ask the builder for the window rating, not just the brand."
+      ]
+    },
+    {
+      "heading": "Rebuilding an old sunroom",
+      "paragraphs": [
+        "Many sunrooms were added over an existing deck. When the deck framing was never sized for a roof and walls, the floor bounces and the posts settle. A rebuild often starts with new footings and beams before the walls go back up.",
+        "A documented example is the [Pepperell sun room rebuild](/projects/pepperell-sun-room-siding-and-windows), where a deck-side room was opened up and finished with new sliding doors, windows, house wrap and siding. FBS has not published a sunroom in Stoughton."
+      ]
+    },
+    {
+      "heading": "Questions for the sunroom estimate",
+      "paragraphs": [
+        "Is the room on a frost-depth foundation or on the deck below? What glass is specified, and how is the roof flashed into the house wall? How will the floor be insulated, and what heats the room? The answers decide whether you get a porch with windows or a real room.",
+        "FBS Construction, based in Whitinsville since 2010 and licensed under CSL CS-117744 and HIC 179686, writes the estimate free after a site visit. See the [sunrooms service](/services/sunrooms) and the [Stoughton area page](/service-areas/stoughton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a three-season room in Stoughton be used in winter?",
+      "answer": "Only on mild days with a portable heater. For regular winter use, the room has to be insulated and heated like an addition."
+    },
+    {
+      "question": "Can my existing deck support a sunroom?",
+      "answer": "Rarely as is. Most decks were not framed for walls and a roof, so the footings and beams need to be checked and often rebuilt."
+    },
+    {
+      "question": "What is the simplest way to heat a sunroom?",
+      "answer": "A ductless heat pump is common because it does not tie into the house heating system. Confirm panel capacity first."
+    }
+  ],
+  "sources": "NOAA 1991-2020; ACS 2020-2024 (B25040); MassGIS utilities"
+}

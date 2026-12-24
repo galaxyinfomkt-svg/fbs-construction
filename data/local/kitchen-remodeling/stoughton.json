@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Stoughton, MA where 58% of homes use Eversource gas: range choice, gas piping, hood ducts, cabinets and layout changes.",
+  "answer": "About 58% of occupied Stoughton homes heat with utility gas supplied by Eversource, so many kitchens already have a gas line nearby. FBS Construction remodels Stoughton kitchens by settling the cooking fuel, the hood duct and the circuits first, then ordering cabinets.",
+  "sections": [
+    {
+      "heading": "Utility gas, propane or electric",
+      "paragraphs": [
+        "The Census counts 6,517 Stoughton homes on utility gas and 252 on bottled gas. On a gas house, keeping a gas range in the same spot is a short extension; moving it to an island means a new pipe run under the floor, a pressure test and a permit pulled by a licensed gas fitter. A propane house adds the question of tank capacity if a larger range or a second appliance joins the line.",
+        "Induction is the other route. It needs its own heavy circuit, so open the electrical panel during design to see whether there is room, and price the panel work before choosing the range."
+      ]
+    },
+    {
+      "heading": "Getting the hood air outside",
+      "paragraphs": [
+        "Ask exactly where the duct exits. A wall cap directly behind the range is the shortest run; a duct climbing through a cabinet and the attic to a roof cap is longer and needs insulation where it passes through cold space, or it will drip condensation back toward the hood. A recirculating hood moves grease but not moisture.",
+        "High-volume hoods can require makeup air under state code, which means a powered damper tied to the hood. Confirm this before buying a large hood."
+      ]
+    },
+    {
+      "heading": "Cabinet layout before cabinet style",
+      "paragraphs": [
+        "Start with the sink, range and refrigerator positions and the aisle between counters. Then check the small things that ruin a plan: a dishwasher door that blocks the sink, a corner where two drawers collide, a fridge door that cannot swing fully open against a wall, no landing counter next to the oven.",
+        "Builder-grade kitchens from the 1970s often have soffits above the uppers. Sometimes they are empty; sometimes they hide a duct or a pipe. Opening one early tells you whether full-height cabinets are possible."
+      ]
+    },
+    {
+      "heading": "Reading the kitchen proposal",
+      "paragraphs": [
+        "Look for separate lines covering demolition, framing, plumbing, gas, electrical, drywall, cabinets, countertop template and install, backsplash, flooring, lighting and paint. The proposal should name who orders and receives cabinets and appliances and who inspects the boxes when they arrive.",
+        "FBS Construction is licensed under CSL CS-117744 and HIC 179686, has worked from Whitinsville since 2010 and writes estimates after a site visit at no charge. Read the [kitchen remodeling service](/services/kitchen-remodeling) and the [Stoughton service area](/service-areas/stoughton). Owners in [Canton](/service-areas/canton) are served too."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a gas range move to an island in a Stoughton kitchen?",
+      "answer": "Yes, with a new gas run below the floor, a pressure test and a licensed gas fitter's permit. The island also needs a plan for the hood duct."
+    },
+    {
+      "question": "Is there anything inside the soffit above my cabinets?",
+      "answer": "It may be empty framing, or it may hide ductwork or plumbing. Cutting a small inspection hole during design avoids surprises."
+    },
+    {
+      "question": "Should the panel be checked before choosing induction?",
+      "answer": "Yes. Induction ranges draw a lot of current, and an older panel may need an upgrade or a subpanel."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utility layers"
+}

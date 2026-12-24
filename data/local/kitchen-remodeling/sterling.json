@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Sterling, MA: propane or induction cooking where gas mains are scarce, and service upgrades through the municipal light plant.",
+  "answer": "Only 4% of Sterling homes heat with utility gas, so a kitchen remodel there usually means choosing between a propane range and an electric or induction cooktop. FBS Construction plans Sterling kitchens with that fuel choice, the electrical service and the layout settled before cabinets are ordered.",
+  "sections": [
+    {
+      "heading": "Cooking without a gas main",
+      "paragraphs": [
+        "Census counts show 136 Sterling homes on utility gas and 241 on bottled gas. For a propane kitchen, the range has to be built or converted for LP, the line from the tank is sized for every appliance it feeds, and the supplier usually inspects the new connection before refilling. If the same tank serves a generator or a furnace, adding a range can change the line size.",
+        "A licensed gas fitter makes that connection under a separate permit. Ask whether the estimate includes the fitter or leaves it for you to arrange."
+      ]
+    },
+    {
+      "heading": "Induction and the electric panel",
+      "paragraphs": [
+        "Power in town comes from Sterling Municipal Light Department, a town-owned utility. An induction cooktop or electric range needs a dedicated heavy circuit. In an older house with a small panel that can mean a panel replacement or a service upgrade, and the meter work is scheduled with the light department.",
+        "Electric heat already appears in 491 Sterling homes, 15% of occupied units. Those panels are often larger but may already be full, so have the electrician do a load calculation during design rather than after the appliances are chosen."
+      ]
+    },
+    {
+      "heading": "Second-round kitchens in 1990s houses",
+      "paragraphs": [
+        "Houses built in the 1990s account for 11% of Sterling's stock. Their kitchens often have oak or thermofoil cabinets, laminate tops and an island added without a proper circuit or a vent route. Rebuilding that island with outlets, a prep sink or a cooktop means running plumbing or power through the floor, so check what is below: a finished basement ceiling changes the work.",
+        "Keeping the sink where it is avoids moving drain, vent and supply lines. Moving the range is usually simpler, as long as the hood duct can still reach an outside wall."
+      ]
+    },
+    {
+      "heading": "What to settle before signing",
+      "paragraphs": [
+        "A written estimate should name the cabinet line and finish, the countertop material and who templates and installs it, each appliance with its gas or electrical requirement, and the flooring under the cabinets. FBS Construction is registered under HIC 179686, and the [kitchen remodeling service](/services/kitchen-remodeling) explains the options. The [Sterling page](/service-areas/sterling) covers the town's houses in general."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can an oil-heated Sterling house have a gas range?",
+      "answer": "Yes, on propane. You need a tank or a share of an existing one, a properly sized line, an LP-rated range and a licensed gas fitter."
+    },
+    {
+      "question": "Who handles the meter if the kitchen needs a bigger service?",
+      "answer": "Sterling Municipal Light Department. Your electrician files the request and coordinates the disconnect and reconnect with them."
+    },
+    {
+      "question": "Is a recirculating range hood acceptable?",
+      "answer": "It catches grease but leaves heat and moisture in the room. Where an exterior wall or roof route exists, a ducted hood holds up better."
+    }
+  ],
+  "sources": "ACS 2020-2024 (heating fuel, year built); MassGIS utility layers"
+}

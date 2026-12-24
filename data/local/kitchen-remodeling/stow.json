@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Stow, MA: propane, piped gas or induction, cabinets and layouts sized for owner-occupied homes with a $729,600 median value.",
+  "answer": "Stow kitchens cook on a mix of fuels: 22% of homes have Eversource piped gas and 11% run on bottled propane. FBS Construction remodels kitchens in Stow with the fuel source, ventilation and layout fixed in the plan before a single cabinet is ordered.",
+  "sections": [
+    {
+      "heading": "Propane tank, gas main or an electric cooktop",
+      "paragraphs": [
+        "The Census counts 296 Stow homes heating with bottled gas and 610 on piped gas from Eversource Energy (NSTAR Gas). A propane house can keep a gas range, but any new appliance location means a new line from the regulator, a leak test and a permit pulled by a licensed gas fitter. The propane supplier also has to confirm the tank and regulator can handle the added demand.",
+        "Induction is the cleaner route when the gas line would have to cross the house. It needs a dedicated heavy-gauge circuit and space in the panel. Since Stow's electricity comes from the Hudson Light and Power Department, a service upgrade request goes to them, not to a regional utility."
+      ]
+    },
+    {
+      "heading": "A kitchen built for the people who live there",
+      "paragraphs": [
+        "In Stow, 85% of homes are owner-occupied and the median value sits at $729,600. Kitchens here tend to be planned around long-term use: wide aisles, a real pantry, task lighting and storage that stays organized, rather than a quick refresh for the next sale.",
+        "That makes the layout stage worth the most time. Check the walk between sink, range and refrigerator, leave clear floor where the dishwasher door drops, and give every appliance landing space on the counter beside it. If an island is planned, confirm that the aisles still work when someone is at the open oven."
+      ]
+    },
+    {
+      "heading": "Cabinets, counters and the order of work",
+      "paragraphs": [
+        "Cabinet lead times often set the schedule, so lock the design and order early. Stone counters are templated only after base cabinets are set and level, and the sink, faucet and cooktop must be on site for the fabricator. A backsplash goes on after the counters, then the final electrical trim and appliance hookups.",
+        "Ventilation is where shortcuts hide. Ask where the hood duct exits the house and how large it is. A powerful hood may trigger a makeup air requirement under state code, which adds a motorized damper tied to the fan."
+      ]
+    },
+    {
+      "heading": "What to ask before signing",
+      "paragraphs": [
+        "The written estimate should separate demolition, framing, plumbing, gas, electrical, drywall, cabinets, counters, tile, flooring and paint. It should say who orders appliances and who inspects deliveries for damage. Read more on our [kitchen remodeling service](/services/kitchen-remodeling), and see the [Stow area page](/service-areas/stow) for local data.",
+        "FBS Construction, based in Whitinsville since 2010, works under CSL CS-117744 and HIC 179686."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a propane range move to a new island in Stow?",
+      "answer": "Yes, with a new gas line run under the floor, a pressure test and a permit by a licensed gas fitter. Check that the propane system has capacity for the move."
+    },
+    {
+      "question": "Who handles an electrical service upgrade for induction in Stow?",
+      "answer": "The Hudson Light and Power Department supplies Stow, so the electrician coordinates the meter and service change with that department."
+    },
+    {
+      "question": "When are stone counters measured?",
+      "answer": "After base cabinets are installed and leveled, with the sink and faucet on site so cutouts are exact."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25003); MassGIS utilities"
+}

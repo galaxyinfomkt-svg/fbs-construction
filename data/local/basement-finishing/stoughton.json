@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Stoughton, MA: moisture control for 51 inches of yearly precipitation, oil equipment clearances, insulation and egress.",
+  "answer": "Stoughton averages 51 inches of precipitation a year, and 2,763 of its homes still burn heating oil, often from a tank in the basement. FBS Construction finishes Stoughton basements by dealing with water first, then planning walls and rooms around the mechanical equipment.",
+  "sections": [
+    {
+      "heading": "Start with where water comes in",
+      "paragraphs": [
+        "NOAA normals for 1991-2020 put Stoughton's yearly precipitation at 51 inches. Before any framing, walk the foundation after a heavy rain and look for efflorescence, a stain line at the base of the wall, or damp corners near downspouts. Outside fixes come first: gutters that discharge well away from the house and soil graded to slope away from the foundation.",
+        "If water still enters, an interior perimeter drain to a sump, or exterior waterproofing where access allows, is part of the job. Finishing over an active leak only hides it behind drywall."
+      ]
+    },
+    {
+      "heading": "Insulating concrete without trapping moisture",
+      "paragraphs": [
+        "Fiberglass batts pressed against a concrete wall collect condensation and grow mold. The safer assembly is rigid foam or closed-cell spray foam directly on the concrete, sealed at the seams, with a framed wall inside it. The rim joist above the foundation is a major air leak and should be sealed and insulated in the same step.",
+        "For the floor, a dimpled membrane or insulated subfloor panels keep finished flooring off cold slab. Choose flooring that tolerates occasional dampness: luxury vinyl plank or tile rather than solid wood."
+      ]
+    },
+    {
+      "heading": "Working around the boiler and the oil tank",
+      "paragraphs": [
+        "The Census counts 2,763 Stoughton homes on fuel oil. A finished basement has to keep the burner serviceable, give the appliance the combustion air it needs, and leave the fill and vent pipes reachable. Framing a mechanical room with a wide door and a fire-rated wall where required is the usual answer.",
+        "If the tank is old, decide before finishing whether it will be replaced or the heat converted. Removing a tank after the drywall is up is harder and messier than doing it first."
+      ]
+    },
+    {
+      "heading": "Bedrooms, egress and the permit",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape opening, usually an egress window with a well dug outside, plus smoke and carbon monoxide alarms. A finished basement needs a building permit, with separate electrical and plumbing permits for those trades.",
+        "FBS Construction carries Massachusetts CSL CS-117744 and HIC 179686, has worked out of Whitinsville since 2010 and puts a free estimate in writing after a visit. Read the [basement finishing service](/services/basement-finishing) and the [Stoughton service area](/service-areas/stoughton), or [schedule a visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Stoughton basement gets damp in spring. Can it still be finished?",
+      "answer": "Usually, once the source is fixed. Gutters, grading and, if needed, a perimeter drain with a sump come before any framing."
+    },
+    {
+      "question": "Can I put a bedroom in the basement?",
+      "answer": "Only with a code-compliant emergency escape opening and the required alarms. Most basements need an egress window and well cut into the foundation."
+    },
+    {
+      "question": "What insulation works on basement walls?",
+      "answer": "Rigid foam or closed-cell spray foam against the concrete, with the seams sealed. Batts touching the concrete tend to hold moisture."
+    }
+  ],
+  "sources": "NOAA 1991-2020; ACS 2020-2024 (B25040)"
+}

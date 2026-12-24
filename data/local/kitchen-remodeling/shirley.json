@@ -1,0 +1,56 @@
+{
+  "meta": "Kitchen remodeling in Shirley, MA: propane, National Grid gas or electric cooking, panel capacity, venting and cabinet layout planned first. FBS Construction.",
+  "answer": "A Shirley kitchen remodel starts with the cooking fuel, because the town is split: 487 occupied homes heat with National Grid gas, 277 with bottled gas and 318 with electricity. FBS Construction plans the range, the venting and the electrical service before any cabinet is ordered, then builds the layout around them.",
+  "sections": [
+    {
+      "heading": "Three fuels, three different rough-ins",
+      "paragraphs": [
+        "MassGIS lists National Grid (Boston Gas) as the gas utility in Shirley, but service does not reach every street. Where it does, a gas range usually needs only a short extension and a pressure test. On a propane house, the line comes from an outdoor tank, the regulator and the appliance orifice must match propane, and moving the range far from the old spot adds pipe and a new permit.",
+        "The 14% of Shirley homes on electric heat, and many propane owners, are now choosing induction. It needs a dedicated circuit sized to the cooktop, and older panels often lack open slots. Have an electrician open the panel during design, not after the cabinets arrive. National Grid (Massachusetts Electric) handles any service upgrade at the meter."
+      ]
+    },
+    {
+      "heading": "Getting cooking air out of the house",
+      "paragraphs": [
+        "Every remodel should end with a hood ducted to the outside. Ask where the duct runs: straight through the wall behind the range, up through a wall cabinet and out the roof, or along a soffit to a side wall. A long run with several elbows loses much of the fan's pull. Gas and propane burners add combustion moisture to the room, which is one more reason the hood should exhaust and not recirculate.",
+        "Large hoods can trigger a makeup air requirement under Massachusetts code. The hood specification and the duct route belong on the drawing."
+      ]
+    },
+    {
+      "heading": "Planning the room itself",
+      "paragraphs": [
+        "Measure the room against how you cook. Keep the sink, cooktop and refrigerator within a few steps of each other, leave landing counter beside each, and give a dishwasher door room to open with someone standing at the sink. An island needs clear aisles on every side, plus power, and if it holds the sink, a vent solution under the counter.",
+        "Shirley's housing runs from timber-framed village houses to 2000s colonials. In the older group, floors are rarely level and walls are rarely square, so the installer should shim base cabinets to a laser line and scribe filler strips to the walls. In a newer house, look under the sink base for leaks from the original supply lines before new cabinets cover them."
+      ]
+    },
+    {
+      "heading": "Choosing finishes that hold up",
+      "paragraphs": [
+        "Plywood cabinet boxes resist water at the sink better than particleboard. Quartz needs no sealing; natural stone does. A tile backsplash should run to the underside of the wall cabinets, with outlets placed to fall within the tile layout.",
+        "Choose flooring before the cabinets go in, and decide whether the cabinets sit on the new floor or the floor runs to them."
+      ]
+    },
+    {
+      "heading": "What the written estimate should cover",
+      "paragraphs": [
+        "Demolition, framing, plumbing, gas or propane work, electrical, drywall, cabinets, counters, backsplash, flooring and paint should each appear as a line. The estimate should say who orders appliances and who checks deliveries for damage.",
+        "FBS Construction holds CSL CS-117744 and HIC registration 179686, has worked from Whitinsville since 2010 and gives a free written estimate after a site visit. See the [kitchen remodeling service](/services/kitchen-remodeling) and the [Shirley service area page](/service-areas/shirley)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I keep cooking with propane after my Shirley kitchen remodel?",
+      "answer": "Yes. The range must be set up for propane, and any new pipe from the tank needs a licensed gas fitter, a permit and a pressure test."
+    },
+    {
+      "question": "Will induction need a new electrical panel?",
+      "answer": "Not always. It needs a dedicated circuit and space in the panel. An electrician should check capacity during design."
+    },
+    {
+      "question": "Should cabinets go in before or after the new floor?",
+      "answer": "Either works, but decide early. Running the floor under the cabinets makes future layout changes easier; stopping at the cabinets saves material."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utilities"
+}

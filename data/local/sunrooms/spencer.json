@@ -1,0 +1,49 @@
+{
+  "meta": "Sunrooms in Spencer, MA: three-season or heated four-season rooms, glass walls braced for a 117 mph design wind, built on real footings.",
+  "answer": "Spencer's building code design wind is 117 mph, and a sunroom is mostly glass, so the bracing has to be engineered rather than assumed. FBS Construction builds three-season and four-season sunrooms in Spencer on proper foundations, tied into the house frame and roofline.",
+  "sections": [
+    {
+      "heading": "Deciding on three seasons or four",
+      "paragraphs": [
+        "NOAA's 1991-2020 averages show 38 days a year in Spencer when the temperature never rises above freezing. A three-season room spends those days closed off, and much of the shoulder months too. That is a fine choice if the room is for spring and fall mornings and summer evenings.",
+        "A four-season room is a heated, insulated part of the house. It needs an insulated floor and roof, high-performance glass and its own heat, most often a ductless heat pump. Because it is conditioned space, it is drawn and inspected to the same energy rules as any addition in town. Make the decision before design starts, since it changes the foundation, the framing depth and the window order."
+      ]
+    },
+    {
+      "heading": "Glass walls and racking",
+      "paragraphs": [
+        "Ordinary walls resist wind with long runs of sheathed framing. A sunroom has very little solid wall left between the windows, so the wind load has to travel through narrow piers, posts and the roof diaphragm. On a room that is mostly glass, ask how the walls are braced: engineered shear panels, hold-down hardware at the corners, or a portal frame around a wide opening.",
+        "The windows and doors themselves carry a design pressure rating on their labels. Check that the units specified are rated for the exposure, especially on an open hillside or a lot with no trees to break the wind."
+      ]
+    },
+    {
+      "heading": "Footings, not an old deck frame",
+      "paragraphs": [
+        "Many sunroom requests start as a plan to enclose an existing deck. A deck frame was sized for people and furniture, not for walls, glass and a roof full of snow. Its footings may be shallow or undersized, and its ledger may be fastened in ways that are not acceptable for a room. The honest route is to inspect it, then reuse what qualifies and rebuild what does not, with footings below frost depth.",
+        "The roof should tie into the house so water and snow shed away from the old wall, with flashing at the junction and ice barrier at the low edge."
+      ]
+    },
+    {
+      "heading": "A rebuilt sun room in Pepperell",
+      "paragraphs": [
+        "FBS has no Spencer sunroom on the site yet. The documented example is a [deck-side sun room in Pepperell](/projects/pepperell-sun-room-siding-and-windows) that was opened up and rebuilt with new sliding doors, windows, house wrap and siding. It shows the kind of work an aging room usually needs.",
+        "See the [sunrooms service](/services/sunrooms) for build options and the [Spencer service area page](/service-areas/spencer) for local conditions. Estimates are free and written after a visit, under CSL CS-117744 and HIC 179686, and FBS also serves [Paxton](/service-areas/paxton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I heat a three-season room later?",
+      "answer": "Only with real work. Insulation, better glass and a heat source have to be added, and the room then has to meet the energy code as conditioned space. Deciding at the start is far simpler."
+    },
+    {
+      "question": "What does a design pressure rating on a window mean?",
+      "answer": "It is the wind and water load the unit passed in testing. A room exposed to strong wind should use windows and doors whose rating matches the engineered design."
+    },
+    {
+      "question": "Is a sunroom on piers acceptable in Spencer?",
+      "answer": "It can be, if the piers reach below frost depth and are sized for the room's weight and snow. The building official sets the local frost depth."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; NOAA 1991-2020; FBS project archive"
+}

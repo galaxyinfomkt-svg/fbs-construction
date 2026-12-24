@@ -1,0 +1,48 @@
+{
+  "meta": "Sunrooms in Stow, MA: three-season and four-season rooms built on frost-depth footings, with glass and heat chosen for 136 frost nights a year.",
+  "answer": "Stow averages 136 nights a year at or below freezing and 29 days when the temperature never rises above it, so a sunroom here has to be built as a real room or accepted as a three-season space. FBS Construction designs and builds Stow sunrooms with that choice made at the start.",
+  "sections": [
+    {
+      "heading": "Three-season or four-season",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals for the town center put frost nights anywhere from 114 to 155 in a given year. A three-season room is framed and roofed like the house, with large windows and no permanent heat, and it is comfortable from spring into fall. A four-season room adds insulated walls and roof, insulated glass rated for the energy code, a sealed floor and a heat source, and it counts as conditioned living space.",
+        "The choice affects the permit, the foundation and the glass, so make it before drawings start. Converting a three-season room later usually means replacing windows and opening the walls."
+      ]
+    },
+    {
+      "heading": "Heating a room that is mostly glass",
+      "paragraphs": [
+        "Large glazed walls lose heat quickly on a still winter night. In Stow, 445 homes already heat with electricity, and a ductless heat pump head is a common way to condition a new sunroom without extending older piping. Since the Hudson Light and Power Department supplies the town's power, check its rebate program and confirm the panel has room for a new circuit.",
+        "Low-emissivity coated glass, warm-edge spacers and a roof with full insulation instead of glass panels all cut the load. A glass roof looks dramatic but overheats in summer and sheds heat in winter."
+      ]
+    },
+    {
+      "heading": "Footings, floor and the tie to the house",
+      "paragraphs": [
+        "Building a sunroom on top of an old deck frame is a frequent shortcut that tends to fail. Deck posts and joists are not sized for walls, glass and a roof. A proper room sits on frost-depth footings or a foundation wall, with an insulated floor system and flashing where the new roof meets the siding.",
+        "Our [sun room rebuild in Pepperell](/projects/pepperell-sun-room-siding-and-windows) is a documented example: a tired deck-side room opened up and rebuilt with new sliding doors, windows, house wrap and siding."
+      ]
+    },
+    {
+      "heading": "Planning a Stow sunroom",
+      "paragraphs": [
+        "Orientation matters. A south or west exposure gains the most winter sun and also the most summer heat, so plan shading or operable windows for cross-breeze. The [sunrooms service page](/services/sunrooms) explains the options we build, and the [Stow page](/service-areas/stow) has the town's climate and housing figures. FBS Construction works under CSL CS-117744 and HIC 179686 and writes every estimate after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Stow deck support a sunroom?",
+      "answer": "Rarely as built. Deck footings and framing are sized for open floor loads, not walls and a roof. Expect new footings and a new floor frame."
+    },
+    {
+      "question": "Does a four-season sunroom need to meet the energy code?",
+      "answer": "Yes. Once it is heated living space, its walls, roof and glass follow the same code path as an addition."
+    },
+    {
+      "question": "Is a glass roof a good idea in Stow?",
+      "answer": "It brings light but loses heat in winter and gains it in summer. A solid insulated roof with skylights is the more comfortable compromise."
+    }
+  ],
+  "sources": "NOAA 1991-2020; ACS 2020-2024 (B25040); MassGIS"
+}

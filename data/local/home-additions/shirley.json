@@ -1,0 +1,55 @@
+{
+  "meta": "Home additions in Shirley, MA: second stories, bump-outs and in-law suites framed for 60 psf ground snow and 35 psf flat-roof load. FBS Construction.",
+  "answer": "FBS Construction plans and builds home additions in Shirley, MA, from rear bump-outs to full second stories over a garage. The state building code assigns Shirley a 60 psf ground snow load, so the roof, the headers and the existing walls underneath are sized for that weight before anything else is designed.",
+  "sections": [
+    {
+      "heading": "Snow numbers that size the framing",
+      "paragraphs": [
+        "Table 301.2(2) of 780 CMR lists Shirley at 60 psf of ground snow and 35 psf for a flat roof. Those two figures drive rafter depth, ridge and header sizes, and how loads travel down to the foundation. Where a new roof meets an existing two-story wall, wind piles snow into a drift that weighs more than the open field figure, so the engineer or designer should show drift loading at that valley on the drawings.",
+        "A low-pitch shed roof over a family room bump-out is the classic trouble spot. Keep the pitch steep enough for the roofing you choose, put ice-and-water membrane along the eaves and the wall joint, and step-flash where the shingles meet the old siding."
+      ]
+    },
+    {
+      "heading": "Building on top of what is already there",
+      "paragraphs": [
+        "Census figures show 44% of Shirley homes predate 1980. A garage or ranch built in that era was rarely framed to carry a second floor, so a vertical addition begins with a look at the footings, the ceiling joists and the bearing walls. Expect the plans to call for new posts, a beam, or sistered joists before the new floor deck goes down.",
+        "The nearest documented FBS job of this kind is in neighboring Groton: a [second story built over the garage](/projects/second-story-addition-over-garage), followed from winter framing through finished bedrooms, a walk-in closet, a hallway and a laundry room. Over-garage rooms also need a fire-rated separation from the garage below and a stair that meets code for rise, run and headroom."
+      ]
+    },
+    {
+      "heading": "Septic, well and setbacks come first",
+      "paragraphs": [
+        "Before sketching rooms, pull the plot plan. A new bedroom can change what the septic system must handle under Title 5, and a footprint that pushes toward a lot line or a private well can stall a permit. Shirley zoning setbacks decide how far the addition can project. Checking all three early saves a redesign later.",
+        "An in-law suite raises its own questions: a separate entrance, a second kitchen, and whether the town treats it as an accessory dwelling."
+      ]
+    },
+    {
+      "heading": "Making the new part look original",
+      "paragraphs": [
+        "Additions that look tacked on usually miss three things: roof pitch, eave depth and siding exposure. Match the existing pitch where possible, carry the same overhang and use the same lap reveal or shingle course. Window heads should line up with the existing ones. On older Shirley homes with clapboard, a profile match may mean ordering a custom run."
+      ]
+    },
+    {
+      "heading": "What to ask during the Shirley estimate",
+      "paragraphs": [
+        "Ask who prepares the structural drawings, who files the building permit, and how the existing roof will be protected while it is opened. Ask how the new space will be heated: extending the existing system, adding a heat pump zone or something else. The estimate should separate foundation, framing, roofing, exterior, insulation and interior finish so each part can be compared.",
+        "FBS Construction has worked since 2010 under Construction Supervisor License CS-117744 and HIC registration 179686, and gives a free written estimate after a site visit. See the [home additions service](/services/home-additions) or return to the [Shirley service area](/service-areas/shirley)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Shirley garage carry a second-story addition?",
+      "answer": "Sometimes. The footings, slab edge and walls must be checked against the new loads. Many garages need new footings or posts before a floor can go on top."
+    },
+    {
+      "question": "Why does the drawing show a drift load where the addition meets the house?",
+      "answer": "Snow blows off the higher roof and settles against the taller wall. That area carries more weight than the rest of the roof and must be framed for it."
+    },
+    {
+      "question": "Does adding a bedroom in Shirley affect the septic system?",
+      "answer": "It can. State septic rules tie system capacity to bedroom count, so a new bedroom may require a review of the existing system."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; ACS 2020-2024"
+}
