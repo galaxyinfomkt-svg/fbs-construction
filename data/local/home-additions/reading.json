@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Reading, MA: rear wings, rooms over garages and second floors framed for a 50 psf ground snow load under the stretch code.",
+  "answer": "A Reading home addition has to carry a 50 psf ground snow load and pass review under the stretch energy code the town has used since January 1, 2021. FBS Construction plans rear wings, rooms over garages and full second floors on Reading's detached houses, beginning with a site visit and a free written estimate.",
+  "sections": [
+    {
+      "heading": "Where the extra room usually goes on a Reading lot",
+      "paragraphs": [
+        "Of Reading's 9,951 homes, 7,085 are detached single-family houses, and the typical one dates to 1960. That usually means a full foundation, a modest footprint and a backyard with some depth, so the choice narrows to three routes: build over an attached garage, add a story to a one-level house, or push a new wing toward the yard. Setbacks often decide before taste does. Pull the plot plan and confirm how close the house already sits to each lot line, because a side wing that looks obvious from the driveway can be ruled out by zoning.",
+        "A suite over the garage reuses a footprint that already exists, which is why it is the first idea worth testing. The open question is whether the garage walls and their footing can hold bedrooms. The [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage) follows that route from winter framing to a finished hallway, laundry and walk-in closet. FBS has no documented Reading addition yet, so that Groton job is the closest example."
+      ]
+    },
+    {
+      "heading": "Rafters, valleys and drifting snow",
+      "paragraphs": [
+        "Under 780 CMR, Reading's ground snow load is 50 psf. That figure drives rafter depth, header spans and how the new roof bears on its walls. The span is rarely what fails, though. The trouble spot is the junction: wherever a new slope meets the old roof, snow collects, melts against the warmer wall and refreezes at the eave. The drawings should call for ice barrier membrane through every new valley, step flashing where roof meets sidewall, and a clear answer on where the meltwater ends up.",
+        "When the addition's roof sits below the main roof, ask about drift. Snow blowing off the upper ridge settles on the lower surface, and the framing beneath it has to be sized for that deeper pile, not only the even blanket in the code table."
+      ]
+    },
+    {
+      "heading": "Energy review belongs on the drawings",
+      "paragraphs": [
+        "Reading follows the Massachusetts stretch code and has not taken up the specialized version. New conditioned space is checked against it, so wall and roof insulation, air sealing and the blower-door testing that proves it should be settled in the design set rather than at the insulation inspection.",
+        "Heat for the new rooms is the decision most often left vague. Extending the existing boiler or furnace only works if it has spare capacity; a dedicated heat pump for the wing is the other common route. A useful estimate names the approach and the equipment instead of leaving an allowance line."
+      ]
+    },
+    {
+      "heading": "What to have ready for the visit",
+      "paragraphs": [
+        "Gather the plot plan, any earlier permits for the house, and photos of the attic, the basement and the electrical panel. Our framing and tie-in method is described on the [home additions service page](/services/home-additions), and the [Reading service area page](/service-areas/reading) covers the town's housing and districts. FBS Construction works from Whitinsville under CSL CS-117744 and HIC 179686."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I tell whether my Reading ranch can take a second floor?",
+      "answer": "Someone has to inspect the footing, the bearing walls and the ceiling joists before a floor plan is drawn. Ranches of that era were seldom framed to hold a full story above, and reinforcing them changes the scope."
+    },
+    {
+      "question": "Does a lower addition roof need heavier framing in Reading?",
+      "answer": "Often. Snow that slides or drifts off the taller roof piles up on the lower one, and the rafters under that pile are sized for the extra weight."
+    },
+    {
+      "question": "Is a finished room over a Reading garage treated as new living space?",
+      "answer": "Yes. Once it is heated and finished it counts as conditioned space and goes through the same energy review as any other addition."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; DOER; ACS 2020-2024"
+}

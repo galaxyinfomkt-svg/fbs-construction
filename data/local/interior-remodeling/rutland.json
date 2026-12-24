@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Rutland, MA: open layouts, plaster walls in 1940s-1960s homes, hot-water baseboard and finishes sized to the home's value.",
+  "answer": "Rutland's median home value is $462,800 in the Census, and the houses range from 1940s and 1950s capes to 2000s colonials. FBS Construction remodels interiors in Rutland, from opened floor plans to new stairs and flooring, with a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Matching the work to the house",
+      "paragraphs": [
+        "The Census median of $462,800 is not a budget, but it is a useful reference. Finishes that match the neighborhood tend to hold value; a high-end interior in a modest house may not. A local agent's sense of recent sales helps decide where to spend: kitchens, baths and flooring are noticed first, while trim and paint carry the rest.",
+        "Make a short list of what bothers you about the layout before choosing materials. Most interior remodels succeed or fail on the plan, not the finishes."
+      ]
+    },
+    {
+      "heading": "Plaster, lath and older framing",
+      "paragraphs": [
+        "About 6% of Rutland homes date from the 1940s and another 6% from the 1950s. Many of those walls are plaster on wood or gypsum lath, which is harder and quieter than drywall but cracks when framing moves. Small repairs can be skim-coated; a wall that is being opened anyway is often stripped and drywalled. Expect knob-and-tube or early cloth wiring in some houses, which an electrician should evaluate before walls close.",
+        "Framing lumber in those houses is often a little fuller than today's, but floors may sag where earlier owners cut joists for pipes."
+      ]
+    },
+    {
+      "heading": "Opening walls in an oil-heated house",
+      "paragraphs": [
+        "Many Rutland homes heat with a boiler and hot-water baseboard along the outside walls. Removing an interior wall rarely touches the heat, but moving an exterior wall, a doorway or a run of cabinets can interrupt a baseboard loop. Plan with the plumber who will reroute it, and drain and refill the system properly.",
+        "A load-bearing wall needs a beam sized by an engineer and posts carried to the foundation. Ductwork, plumbing vents and wiring inside the wall all have to be relocated."
+      ]
+    },
+    {
+      "heading": "Next steps",
+      "paragraphs": [
+        "Options are listed under [interior remodeling](/services/interior-remodeling). For town-wide housing and climate details, see the [Rutland service area page](/service-areas/rutland), and to book a visit use the [contact page](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I repair or replace plaster walls in my Rutland cape?",
+      "answer": "Sound plaster can be patched and skim-coated. Replace it where the wall is opened for wiring or where the lath has failed."
+    },
+    {
+      "question": "Can I remove the wall between my living and dining rooms?",
+      "answer": "Usually, but if it carries load, a beam and posts are needed. Heating, wiring and plumbing in the wall also move."
+    },
+    {
+      "question": "How much should I spend on an interior remodel?",
+      "answer": "Keep finishes in line with the house and street. Comparable sales from a local agent give a better guide than the remodel alone."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034, home value)"
+}

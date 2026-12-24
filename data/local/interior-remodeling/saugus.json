@@ -1,0 +1,49 @@
+{
+  "meta": "Interior remodeling in Saugus, MA: opening walls in pre-war houses, beams sized for old framing, Italianate and Victorian rooms reworked with care.",
+  "answer": "Interior remodeling in Saugus most often means reworking a house built before the Second World War: closed rooms, narrow halls and walls nobody is sure about. FBS Construction identifies which walls carry load, sizes the beam, and rebuilds the finishes so the new layout still suits the age of the house.",
+  "sections": [
+    {
+      "heading": "Why the older houses need a closer look",
+      "paragraphs": [
+        "Census figures put 29% of Saugus homes before 1940. Interiors from that era were built room by room, with doors between every space and a center or side stair that takes up the middle of the floor. They were also altered over the decades, so a wall that looks like a partition may be holding up a joist that was cut for a later bathroom.",
+        "Before any demolition, open a small inspection hole at the ceiling line of the wall in question and follow the joists from the basement up. In houses of this age, floors often sag toward the center. That sag is a clue to where loads already travel and where a new beam has to go."
+      ]
+    },
+    {
+      "heading": "Beams, posts and the path to the ground",
+      "paragraphs": [
+        "Removing a bearing wall is a structural job. The load moves onto a beam, the beam bears on posts, and each post needs solid blocking down through every floor to a footing. A flush beam hides in the ceiling and gives the cleanest open room, but it requires cutting the joists into hangers. A dropped beam is simpler and can be cased to look like an original header.",
+        "Ask the estimate to name the beam material and where the posts land in the basement. If the answer is vague, the load path has not been worked out yet."
+      ]
+    },
+    {
+      "heading": "Keeping the character of Italianate and Victorian rooms",
+      "paragraphs": [
+        "The state's historic inventory for Saugus records Italianate and Victorian Eclectic buildings among its most common styles. Inside, those houses have tall baseboards, molded door casings, plaster cornices and wide pine or oak floors. When a wall comes out, the floor below it shows a strip of bare subfloor and the trim on both sides ends abruptly.",
+        "Good interior work plans for that seam. Salvage the casings from the removed wall and reuse them elsewhere, weave in reclaimed boards or refinish the full room so the patch disappears, and match baseboard profiles with a custom knife if stock trim is too thin. These choices cost little time when made at the start and are hard to fix later."
+      ]
+    },
+    {
+      "heading": "Old wiring and hidden surprises",
+      "paragraphs": [
+        "Opening a pre-war wall often exposes knob-and-tube conductors, ungrounded circuits or gas lines that once fed lights. Plan a contingency for an electrician to replace what is found, since an inspector will not approve new walls closed over old wiring. Dust control matters too: lead paint is common in these rooms, so ask how the work area will be sealed.",
+        "Interior projects also continue through the winter, when exterior work slows. The full scope of this service is on the [interior remodeling page](/services/interior-remodeling); the town overview is on the [Saugus page](/service-areas/saugus)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I tell if a wall in my Saugus house is load-bearing?",
+      "answer": "Check what sits on it from below and above: joists landing on it, a wall stacked over it on the next floor or a girder under it in the basement. Confirm with a contractor before cutting."
+    },
+    {
+      "question": "Will removing a wall leave a gap in my hardwood floor?",
+      "answer": "Usually, yes. The fix is weaving in matching boards or reclaimed wood, then sanding and finishing the whole room together."
+    },
+    {
+      "question": "Is lead paint a concern in an interior remodel here?",
+      "answer": "In houses painted before the late 1970s, assume it is present until tested. Renovation work on those surfaces follows lead-safe practices with containment and cleanup."
+    }
+  ],
+  "sources": "Census ACS 2020-2024; MHC MACRIS"
+}

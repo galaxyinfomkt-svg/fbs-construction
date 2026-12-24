@@ -1,0 +1,47 @@
+{
+  "meta": "Basement finishing in Reading, MA: moisture control, oil tanks and boilers, wall insulation and headroom in 1950s foundations.",
+  "answer": "In Reading, 4,088 occupied homes heat with oil, so a basement plan there often has to work around a tank and a boiler before it can lay out rooms. FBS Construction finishes basements in Reading with moisture control first and framing second, after a site visit and a free written estimate.",
+  "sections": [
+    {
+      "heading": "The tank, the boiler and the room around them",
+      "paragraphs": [
+        "The Census ACS 2020-2024 counts 4,088 Reading households on heating oil. In most of those houses the tank is in the basement, sometimes exactly where a family room would want to be. The choices are to frame a mechanical room around tank and boiler with access for delivery and service, to relocate the tank, or to remove it if the heating system is changing anyway. The fill and vent pipes on the outside wall stay put unless the tank moves, so the layout has to respect them.",
+        "Keep service clearance around the burner and a supply of combustion air; sealing a boiler into a tight closet is a frequent mistake. Have the oil service company judge the tank's age and condition before walls go up around it."
+      ]
+    },
+    {
+      "heading": "Water first: 49 inches a year",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals give Reading about 49 inches of precipitation a year, and all of it lands near the foundation somewhere. Walk the outside before planning: downspouts that empty against the wall, soil sloping toward the house, a window well with no drain. Inside, look for tide lines on the concrete, rust at the base of steel posts and a musty smell after storms. Fix grading and gutters first, then decide whether an interior drain and sump are still needed.",
+        "The wall assembly must not trap moisture. Rigid foam bonded to the concrete, then framing and drywall, keeps the cold surface from condensing. Fiberglass batts pressed against bare block behind plastic sheeting is the assembly that grows mold."
+      ]
+    },
+    {
+      "heading": "Headroom in 1950s foundations",
+      "paragraphs": [
+        "Houses from the 1950s make up 15% of Reading's stock, and many have basements with ducts and drain lines hung below the joists. Measure clear height under the lowest beam and duct before drawing rooms; a planned soffit can save headroom where people actually walk. A bedroom needs a code-sized egress opening, and a bathroom below the sewer line needs an ejector pit, so place both early."
+      ]
+    },
+    {
+      "heading": "Floors and the next step",
+      "paragraphs": [
+        "Luxury vinyl plank or tile over a vapor-tolerant underlayment handles a concrete slab well; carpet with pad and solid wood trap moisture. Our full method is on the [basement finishing page](/services/basement-finishing). For Reading's housing figures, read the [Reading service area page](/service-areas/reading). We also finish basements in [Wakefield](/service-areas/wakefield)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a Reading basement and keep the oil tank?",
+      "answer": "Yes, with a mechanical room that keeps the tank and boiler reachable and ventilated. Many owners use the project as the moment to replace an aging tank."
+    },
+    {
+      "question": "Is a sump pump required before finishing a basement in Reading?",
+      "answer": "Not always. If the walls and slab stay dry through a wet season, better grading and gutters may be enough. Signs of past water usually justify a drain and sump."
+    },
+    {
+      "question": "How much headroom does a finished basement need?",
+      "answer": "Code sets a minimum ceiling height with limited allowances under beams and ducts. Measure the lowest points first; that number decides where rooms can go."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); NOAA 1991-2020"
+}

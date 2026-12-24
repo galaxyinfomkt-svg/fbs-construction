@@ -1,0 +1,49 @@
+{
+  "meta": "Sunrooms in Salem, MA: three-season or four-season rooms for a coast with about 103 frost nights a year, built on footings like an addition.",
+  "answer": "Salem averages about 103 frost nights a year, but its coastal air rarely drops to zero, so a well-built four-season sunroom in Salem stays usable through the winter. FBS Construction builds Salem sunrooms on real footings, tied into the house, with the glass and heat chosen for the season you want to use it.",
+  "sections": [
+    {
+      "heading": "Three seasons or four",
+      "paragraphs": [
+        "NOAA normals for 1991-2020 put Salem's frost nights anywhere from 72 to 120 in a given year, with about 24 days a year that never get above freezing. A three-season room covers the shoulder months well: from early spring to late fall it is bright and dry, and in January it is a cold porch with walls.",
+        "A four-season room is insulated in floor, walls and roof, uses insulated glass, and has its own heat. Because Salem averages only about 1 night a year at or below zero, a ductless heat pump handles most four-season rooms without help from the main system. Decide this before design, because it changes the foundation, the windows and the permit drawings."
+      ]
+    },
+    {
+      "heading": "Where a sunroom fits on a Salem lot",
+      "paragraphs": [
+        "Sunrooms usually go at the back of a detached house or on the first floor of an owner-occupied two-family. Setbacks are tight on many streets, so the room often replaces an existing deck or porch rather than adding new footprint. In a local historic district, a room visible from a public way goes to the commission before the building permit.",
+        "Orientation drives comfort. A south-facing room gains free heat in winter and overheats in summer without shades or roof overhangs; a west-facing room needs low-solar-gain glass."
+      ]
+    },
+    {
+      "heading": "Built like an addition",
+      "paragraphs": [
+        "A sunroom set on an old deck frame is the most common mistake. The deck footings were sized for people, not for a roof, glass walls and snow, and they may not reach below frost. A proper room sits on frost-depth footings or a foundation, with a floor framed and insulated like the rest of the house.",
+        "Glass walls lose heat faster than framed walls, so condensation shows up first on window frames and at the roof joint. Good flashing, an insulated roof rather than glass overhead, and air sealing at the ledger keep the room dry."
+      ]
+    },
+    {
+      "heading": "A documented sunroom job",
+      "paragraphs": [
+        "FBS has not published a Salem sunroom yet. The nearest documented example is a [Pepperell sun room rebuilt with new sliding doors, windows, house wrap and siding](/projects/pepperell-sun-room-siding-and-windows), which shows what opening up and rebuilding a tired room involves.",
+        "The [sunrooms service page](/services/sunrooms) explains the three-season and four-season options and shows a four-season room in Whitinsville from framing to finish. Other Salem projects are on the [Salem service area page](/service-areas/salem)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Salem sunroom be used in January?",
+      "answer": "A four-season room with insulated walls, roof and floor and its own heat can. A three-season room is too cold for regular use in deep winter."
+    },
+    {
+      "question": "Can my existing deck become a sunroom?",
+      "answer": "Only if the footings and framing are checked and upgraded to carry a roof, walls and snow. Often new footings are needed."
+    },
+    {
+      "question": "What heats a four-season sunroom in Salem?",
+      "answer": "A ductless heat pump is the usual choice given the mild coastal lows. Extending baseboard from the main boiler is an alternative where the system has capacity."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS 1991-2020"
+}

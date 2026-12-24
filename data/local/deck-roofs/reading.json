@@ -1,0 +1,46 @@
+{
+  "meta": "Deck roofs in Reading, MA: gable, hip and shed roofs over decks, framed for 30 psf flat-roof snow and a 118 mph design wind.",
+  "answer": "A roof over a Reading deck has to hold 30 psf of snow on a low-slope surface and resist a 118 mph design wind that tries to lift it from below. FBS Construction designs gable, hip and shed roofs over decks in Reading, adding posts and footings where the deck cannot carry the load, with a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Uplift is the load people forget",
+      "paragraphs": [
+        "780 CMR assigns Reading a 118 mph design wind. An open roof catches wind from underneath as well as from above, so the connections matter as much as the rafters. Expect a hurricane tie at every rafter, structural post bases and caps, and a beam bolted or strapped to its posts rather than toenailed. On the house side, the ledger should be through-bolted or fastened with structural screws into the rim, with flashing lapped above it."
+      ]
+    },
+    {
+      "heading": "Low pitch and the 30 psf figure",
+      "paragraphs": [
+        "Where the roof is close to flat, the code table sets Reading's flat-roof snow load at 30 psf. Shed roofs tucked below a second-floor window often end up at a shallow pitch, which rules out shingles and calls for a membrane. A low slope also holds snow longer, so rafters and posts carry it through long cold spells.",
+        "A gable sheds snow better and allows a vaulted ceiling, but it needs height on the house wall to tie in. A hip handles wind from every side. The right shape usually depends on what sits above the deck: upstairs windows, an existing eave or a gutter line."
+      ]
+    },
+    {
+      "heading": "Can the deck below carry a roof?",
+      "paragraphs": [
+        "A deck framed for foot traffic was not built for the concentrated loads under roof posts. Start with the footings: their size, their depth below frost and whether they are poured piers or blocks on soil. Most deck roofs need new footings under each post, sometimes outside the deck frame. The [North Andover deck replacement](/projects/north-andover-deck-renovation) shows a full tear-out and rebuild in composite. FBS has no Reading deck roof documented, so that job is the nearest comparison."
+      ]
+    },
+    {
+      "heading": "Ceilings, gutters and next steps",
+      "paragraphs": [
+        "Ceiling finishes include beadboard, tongue-and-groove pine and vented vinyl soffit panels. Run wiring for a fan and lights before the ceiling goes up. Gutters should discharge away from the stairs so ice does not form where people step. Roof styles are compared on our [deck roofs service page](/services/deck-roofs), and town building notes are on the [Reading service area page](/service-areas/reading). We build in [Woburn](/service-areas/woburn) as well."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a roof over my Reading deck need a permit?",
+      "answer": "Yes. A roof is a structure, and the building department reviews the footings, framing and attachment to the house."
+    },
+    {
+      "question": "Can a Reading deck roof be almost flat?",
+      "answer": "It can, with a membrane roof and framing sized for the heavier snow that stays on a low slope. Shingles need more pitch than that."
+    },
+    {
+      "question": "Will a deck roof darken the room behind it?",
+      "answer": "It can. Skylights or a steeper pitch with a vaulted ceiling let light keep reaching the windows behind the deck."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

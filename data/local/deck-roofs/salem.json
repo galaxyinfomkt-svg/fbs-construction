@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Salem, MA: covering stacked two-family porches and rear decks, sized for a 30 psf flat-roof snow load and flashed into old walls.",
+  "answer": "A roof over a Salem deck has to carry the 30 psf flat-roof snow load the state code assigns to the city, and on many Salem two-families it also covers the back porches each unit relies on. FBS Construction builds deck roofs in Salem with the posts, footings and house connection checked before any rafters go up.",
+  "sections": [
+    {
+      "heading": "Low-slope roofs and snow",
+      "paragraphs": [
+        "Most deck roofs are low-slope so they fit under a second-floor window or an existing eave. Under 780 CMR, Salem's design snow load on a flat or low-slope roof is 30 psf, and a covered deck below a taller main roof also catches sliding snow. Rafters, the beam at the outer edge and the posts carrying it are sized for those loads, not for the shade cover they look like in July.",
+        "A shallow roof cannot shed water like a steep one. Asphalt shingles need a minimum slope; below that, a membrane roof such as EPDM or a standing-seam metal roof is the right choice. Ask which one the estimate assumes and why."
+      ]
+    },
+    {
+      "heading": "Stacked porches on two-families",
+      "paragraphs": [
+        "Salem has 3,743 homes in two-family houses, and many have porches stacked one above the other at the back, each one serving its unit as outdoor space and often as a second way out. Adding a roof over the top porch, or rebuilding the whole stack with a roof, changes the loads on every level down to the footings.",
+        "Old porch stacks frequently sit on brick piers or shallow posts. Replacing them with frost-depth footings, continuous posts and proper guard rails is often part of the same project. Because both units use the porches, both owners or the landlord and tenants need to know the schedule."
+      ]
+    },
+    {
+      "heading": "Tying into an old wall",
+      "paragraphs": [
+        "Where a deck roof meets the house, the ledger has to bolt into solid framing, not into rotted sheathing or a brick veneer. On older Salem houses that often means opening the siding, repairing what is behind it, then flashing the ledger and the roof joint with membrane and metal lapped under the siding above.",
+        "In a local historic district, a new roof visible from the street goes to the historical commission first. Matching the eave detail and trim of the main house makes approval easier and the result look original."
+      ]
+    },
+    {
+      "heading": "Finishing underneath",
+      "paragraphs": [
+        "A beadboard or vinyl soffit ceiling hides the framing and gives a place for lights and a fan. Gutters on the outer edge keep roof water off the steps. The [deck roofs service page](/services/deck-roofs) shows covered decks FBS has built, and the [Salem overview](/service-areas/salem) links the other work FBS does in the city under license CS-117744."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Salem deck support a roof?",
+      "answer": "Sometimes. The footings, posts and beam have to be checked for the roof and snow loads. Many older decks need new footings or posts before a roof can go on."
+    },
+    {
+      "question": "Which roofing works on a low deck roof under a second-floor window?",
+      "answer": "If the slope is too shallow for shingles, use a membrane such as EPDM or standing-seam metal. Shingles on a roof that is too flat leak."
+    },
+    {
+      "question": "Who needs to agree to a roof over a two-family porch?",
+      "answer": "Every owner of the building, and in a condominium the association. Tenants should be told because the porch is often their second exit."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); ACS B25024"
+}

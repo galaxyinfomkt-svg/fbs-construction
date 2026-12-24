@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Saugus, MA: gas lines and range hoods, kitchens stacked in two-family houses, galley layouts reworked, cabinets and counters.",
+  "answer": "A kitchen remodel in Saugus usually works around a gas range on a National Grid line and a room that was laid out decades ago as a closed galley. FBS Construction plans the cooking wall, venting, plumbing and wall changes first, then the cabinets and counters, whether the kitchen is in a single-family house or one unit of a two-family.",
+  "sections": [
+    {
+      "heading": "Planning around the gas line",
+      "paragraphs": [
+        "Census data shows utility gas heating 6,001 Saugus homes, so many houses already have a gas line in the building. Moving a range to an island or another wall means rerunning that pipe, and it must be done by a licensed gas fitter under its own permit. It is a common reason a layout costs more than expected, so decide where the range goes before choosing a cabinet line.",
+        "A gas cooktop also puts combustion moisture and fumes into the room. Plan a hood that exhausts outdoors, not a recirculating unit, and size it to the cooktop. Large hoods in a tight, newly air-sealed house may need makeup air, and that question belongs in the design stage."
+      ]
+    },
+    {
+      "heading": "Kitchens in two-family houses",
+      "paragraphs": [
+        "Saugus has 882 two-unit buildings, plus more with three or four units. In a stacked two-family, one kitchen typically sits directly above the other, with shared plumbing stacks and a floor that carries sound. That changes several decisions.",
+        "Keep the sink close to the existing stack where possible, because moving drains in an upper unit means opening the ceiling of the unit below. Put a sound mat under tile in the upstairs kitchen. If the downstairs is rented, schedule noisy demolition and water shutoffs with the tenant in mind. Work across both units also needs separate electrical circuits for each unit, never shared."
+      ]
+    },
+    {
+      "heading": "From galley to working kitchen",
+      "paragraphs": [
+        "Many Saugus kitchens from the 1950s and 1960s are narrow galleys or small rooms with a door at each end. Opening one wall to the dining room is the usual change. It gains counter length and lets an island or peninsula fit, but it may involve a beam, and it always moves outlets and switches.",
+        "Ask for a drawing with clearances between counters and the island, landing space on both sides of the range and the swing of the dishwasher and refrigerator doors. These measurements decide whether a kitchen works daily, more than the finishes do."
+      ]
+    },
+    {
+      "heading": "Cabinets, counters and the order of work",
+      "paragraphs": [
+        "Templating for stone counters happens after the base cabinets are set and level, so the counter fabricator's schedule shapes the middle of the job. Plan a temporary kitchen in another room for that stretch. The estimate should itemize cabinets, counters, plumbing, electrical and any wall work separately, so changes later are easy to price.",
+        "See the [kitchen remodeling page](/services/kitchen-remodeling) for what the service covers, and the [Saugus overview](/service-areas/saugus) for other work in town."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move my gas range to an island in a Saugus kitchen?",
+      "answer": "Yes, with a new gas line run under the floor by a licensed gas fitter and a vent plan for the island, usually a ceiling hood or a downdraft unit ducted outside."
+    },
+    {
+      "question": "What changes when the kitchen is in the upper unit of a two-family?",
+      "answer": "Drain locations matter more, sound control under the floor matters more, and access to the unit below may be needed for plumbing."
+    },
+    {
+      "question": "Do I need a permit to replace cabinets and counters only?",
+      "answer": "Swapping cabinets in place often needs no building permit, but new circuits, plumbing moves and any wall removal do."
+    }
+  ],
+  "sources": "Census ACS 2020-2024; MassGIS"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Rutland, MA for 1990s and 2000s colonials: second floors, rear wings and garage-top rooms framed for a 50 psf ground snow load.",
+  "answer": "In Rutland, 18% of homes date from the 1990s and 17% from the 2000s, so most additions are built onto fairly new colonials and capes. FBS Construction plans second floors, family-room wings and rooms over garages there, with roofs sized for the town's 50 psf ground snow load and a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Adding to a house that is only a generation old",
+      "paragraphs": [
+        "A late-century Rutland colonial is a different starting point from a farmhouse. The roof is usually built from factory trusses, the floors often from engineered I-joists, and the walls are sheathed in OSB under vinyl. Each of those changes the plan. A truss cannot be cut or re-spanned without an engineer's sign-off, so a second floor over a truss roof normally means removing that roof section and framing new. I-joists accept holes only in marked zones, which decides where new plumbing for an upstairs bath can drop through.",
+        "Siding is the other surprise. Vinyl that has faced twenty-odd winters has faded, and new panels from the same product line rarely match it. Plan on re-siding at least the full wall the addition joins, and ask the estimate to say so plainly."
+      ]
+    },
+    {
+      "heading": "Where the snow load lands",
+      "paragraphs": [
+        "Massachusetts' code, 780 CMR, sets Rutland's ground snow load at 50 psf. The figure that catches owners off guard is drift. When a one-story family room is tucked against a two-story wall, wind strips snow off the high roof and piles it on the low one, right where the two meet. The engineer adds that drift to the design, which can deepen rafters and call for heavier hangers along the ledger.",
+        "Openings cut into the old exterior wall need headers sized the same way, and every post under them must carry its load to a footing, not to a subfloor. On a hill-town lot, excavation for that footing can turn up boulders or ledge, so ask how the estimate handles it before digging starts."
+      ]
+    },
+    {
+      "heading": "Septic, setbacks and the building permit",
+      "paragraphs": [
+        "A new bedroom on a septic system goes past the Board of Health before the building department. Zoning setbacks decide how far a rear wing can reach toward the lot line, and a survey plot plan is usually part of the application. The state requires a licensed Construction Supervisor to oversee structural work of this kind; FBS holds CSL CS-117744 and HIC 179686."
+      ]
+    },
+    {
+      "heading": "A documented addition to compare",
+      "paragraphs": [
+        "FBS has no published Rutland addition yet. The nearest match is the [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), followed from winter framing to finished bedrooms, a walk-in closet and a laundry room. It shows the order that matters on a Rutland garage conversion: open the roof, frame and sheathe, get the shell weathertight, then rough wiring, plumbing and insulation before drywall.",
+        "Layouts and options are on the [home additions service page](/services/home-additions). For the town's housing, weather and heating picture, see the [Rutland service area overview](/service-areas/rutland)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Rutland house has a truss roof. Can a second floor go on top?",
+      "answer": "Yes, but the trusses in that area usually come off. They were engineered for a roof, not a floor, so the new level gets its own floor framing tied into the existing walls."
+    },
+    {
+      "question": "Why would an engineer make the roof of a low family room heavier than the main roof?",
+      "answer": "Drift. Snow blowing off the taller roof collects on the lower one beside the wall, so that strip carries more weight than open roof surface does."
+    },
+    {
+      "question": "Will the new vinyl on the addition match my existing siding?",
+      "answer": "Rarely, once the original has weathered. Re-siding the whole wall, or the whole elevation, gives an even color line."
+    }
+  ],
+  "sources": "ACS 2020-2024; 780 CMR; FBS project files"
+}

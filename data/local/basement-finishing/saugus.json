@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Saugus, MA: oil tanks and boilers in the way, split-level lower floors, damp-tolerant walls, egress for a bedroom.",
+  "answer": "Finishing a basement in Saugus often starts with what already lives down there: an oil tank, a boiler and pipes running across the ceiling. FBS Construction plans around the mechanicals, builds walls and floors that tolerate a damp foundation, and lays out egress before the first stud goes up.",
+  "sections": [
+    {
+      "heading": "The oil tank question",
+      "paragraphs": [
+        "Census data shows 2,427 Saugus homes heating with fuel oil, and in most of them the tank sits in the basement. A standard tank takes a corner of floor space and must stay accessible for the fill and vent pipes, inspection and eventual replacement. Walls cannot box it in tightly, and finished rooms should not depend on that corner.",
+        "Owners who are planning a move to gas or a heat pump anyway often do it before finishing the basement. Removing the tank and old boiler frees the space and lets the finished ceiling go higher where the supply lines used to hang. If the oil system stays, plan a utility room with a door, clearances around the burner and a combustion air source, and leave it unfinished inside."
+      ]
+    },
+    {
+      "heading": "Split-levels and raised ranches",
+      "paragraphs": [
+        "Houses from the 1960s and 1970s account for 14% and 11% of the Saugus stock, and that era produced many split-levels and raised ranches. Their lower level is half above grade, with full-size windows on one side, which makes it the easiest space in town to finish into a family room or a bedroom suite.",
+        "The weak spot is the transition from the slab to the framed walls above it. Check the sill plate for rot where it meets the foundation, and look for gaps where cold air enters at the rim joist. Sealing and insulating the rim with rigid foam or spray foam is one of the most useful steps in the whole project."
+      ]
+    },
+    {
+      "heading": "Walls and floors for a foundation that breathes",
+      "paragraphs": [
+        "A concrete wall passes moisture vapor even when it never shows liquid water. Do not put fiberglass batts and plastic sheeting directly against it; that traps moisture between the plastic and the concrete. Use rigid foam board glued and taped to the wall, with the stud wall built inside it, or a closed-cell spray foam.",
+        "On the slab, a dimpled subfloor panel or a floating floor over a vapor barrier keeps flooring dry and slightly warmer. Avoid solid hardwood and carpet pads that hold water. Luxury vinyl plank tolerates the occasional wet spot."
+      ]
+    },
+    {
+      "heading": "Making a basement bedroom legal",
+      "paragraphs": [
+        "A sleeping room below grade needs an emergency escape opening: an egress window with a large enough clear opening and a window well, or an exterior door. Smoke and carbon monoxide alarms tie into the rest of the house.",
+        "Find the full service on the [basement finishing page](/services/basement-finishing) and more about local conditions on the [Saugus area page](/service-areas/saugus)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a basement with an oil tank in it?",
+      "answer": "Yes, but the tank and boiler go in a separate utility room with access to the fill and vent lines and clearances the fire code requires. Many owners remove the tank if they are converting the heat anyway."
+    },
+    {
+      "question": "Is a raised ranch lower level a good place for a bedroom?",
+      "answer": "Often yes, because it already has large windows partly above grade. Confirm the window opening meets egress size and that the room has enough ceiling height."
+    },
+    {
+      "question": "What insulation goes on basement walls?",
+      "answer": "Rigid foam or closed-cell spray foam against the concrete, then a framed wall. Fiberglass and plastic directly on concrete trap moisture."
+    }
+  ],
+  "sources": "Census ACS 2020-2024"
+}

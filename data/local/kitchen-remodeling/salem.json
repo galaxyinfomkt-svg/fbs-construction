@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Salem, MA: gas or induction, kitchens stacked in three- and four-unit houses, and layouts that fit narrow pre-war rooms.",
+  "answer": "A Salem kitchen remodel usually begins in a house that already has a gas line: 11,117 occupied homes in the city heat with utility gas from National Grid. FBS Construction plans Salem kitchens around the cooking fuel, the plumbing shared with units above and below, and the shape of an older room.",
+  "sections": [
+    {
+      "heading": "Gas, induction or both",
+      "paragraphs": [
+        "With gas heat in most Salem homes, keeping a gas range is the easy path: the line is usually near the kitchen, and a new range or a relocated cooktop needs only a permitted extension by a licensed gas fitter. Induction is the alternative many owners now weigh. It needs a dedicated high-amperage circuit, so the first question is whether the electrical panel has room or needs an upgrade.",
+        "Whichever you pick, a strong range hood should vent outdoors through a wall or roof cap, not recirculate. Ask where the duct will run, how it is sealed, and whether the hood is large enough to call for make-up air under the mechanical code."
+      ]
+    },
+    {
+      "heading": "Kitchens stacked floor over floor",
+      "paragraphs": [
+        "The Census places 4,417 Salem homes in three- and four-unit buildings, the classic three-decker among them. In those houses each kitchen sits directly over the one below, sharing a drain stack and often a vent. Keeping the sink near that stack avoids opening a neighbor's ceiling.",
+        "The floor between units is also a fire separation. Recessed lights, new drain penetrations and a removed ceiling all have to restore it, which the inspector will check. Work hours, water shut-offs and access through the rear stair need a written agreement with the other households before demolition."
+      ]
+    },
+    {
+      "heading": "Fitting a new kitchen into an old room",
+      "paragraphs": [
+        "Pre-war Salem kitchens were planned for a stove, a sink and a table, with doors on three sides, a chimney in one corner and a radiator under the window. Floors slope, walls lean and corners are rarely square. Cabinets have to be shimmed and scribed rather than set to a laser line on the assumption the room is true.",
+        "Often the useful move is merging the kitchen with a pantry or opening it toward the dining room. That turns a cabinet project into a structural one, covered on the [Salem interior remodeling page](/service-areas/salem/interior-remodeling). Hidden behind old walls, expect galvanized supply pipes and two-wire circuits that will not pass for new counters."
+      ]
+    },
+    {
+      "heading": "Reading the kitchen estimate",
+      "paragraphs": [
+        "A complete estimate lists demolition and disposal, any wall or floor repair, plumbing and gas work, the number of new circuits, hood venting, cabinets, counters, backsplash, flooring, lighting and paint, plus the permits. If the hood duct ends on a wall visible from the street inside a local historic district, check whether the commission wants to see it.",
+        "The [kitchen remodeling service](/services/kitchen-remodeling) shows the scopes FBS takes on, from a cabinet refresh to a full gut, and the [main Salem page](/service-areas/salem) links the other services in the city. FBS gives a free written estimate after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I switch from a gas range to induction in my Salem kitchen?",
+      "answer": "Yes, if the panel can supply a dedicated circuit for the cooktop. If it cannot, the electrical upgrade becomes part of the project, and the old gas line is capped by a licensed fitter."
+    },
+    {
+      "question": "Can the sink move to another wall in a Salem three-decker?",
+      "answer": "Sometimes, if a new drain can reach the shared stack with proper slope and venting. Moving far from the stack usually means opening the ceiling of the unit below."
+    },
+    {
+      "question": "Does a new kitchen hood in Salem have to vent outside?",
+      "answer": "Venting outdoors is the sound choice for removing grease and moisture. Larger hoods can also trigger a make-up air requirement, so size the hood before ordering it."
+    }
+  ],
+  "sources": "ACS B25040, B25024; MassGIS utilities"
+}

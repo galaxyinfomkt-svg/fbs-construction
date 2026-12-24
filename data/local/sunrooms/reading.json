@@ -1,0 +1,47 @@
+{
+  "meta": "Sunrooms in Reading, MA: glass, roof, floor and heat chosen for winters with 98 to 140 frost nights, including deck conversions.",
+  "answer": "A Reading sunroom stays comfortable all year only if its glass, floor and heat are picked for winters that bring anywhere from 98 to 140 frost nights. FBS Construction builds year-round and seasonal sunrooms in Reading, often in place of an existing deck or patio, starting with a site visit and a free written estimate.",
+  "sections": [
+    {
+      "heading": "Frost range and the glass you choose",
+      "paragraphs": [
+        "PRISM data for Reading's town center, 1991-2020, puts the yearly count of frost nights between 98 and 140. A room walled in glass sheds heat fast on those nights. Double-pane low-E glass is the floor for year-round use, and argon fill with warm-edge spacers cuts condensation on the frames. Ask for the U-factor of each unit in writing, since the energy review relies on it.",
+        "The ceiling matters as much as the walls. A glass roof looks dramatic but is hard to heat in January and overheats in July. Most sunrooms built for this climate use an insulated solid roof with skylights or a band of clerestory windows."
+      ]
+    },
+    {
+      "heading": "Turning a deck into a room",
+      "paragraphs": [
+        "The most common request is enclosing an existing deck. Deck footings and joists are rarely designed to carry walls, a roof and snow, so the frame usually gets rebuilt or picked up on new footings set below frost. The [Pepperell sun room rebuild](/projects/pepperell-sun-room-siding-and-windows) shows that kind of job: a tired room beside a deck opened up and rebuilt with new sliding doors, windows, house wrap and siding. FBS has no Reading sunroom documented yet, so Pepperell is the nearest example."
+      ]
+    },
+    {
+      "heading": "Heat for a room the boiler never planned on",
+      "paragraphs": [
+        "About 10% of Reading's occupied homes, 931 of them, already heat with electricity, and a sunroom is where many other households try it first. A ductless heat pump sized to the room covers winter heat and summer cooling, and it avoids stretching a boiler loop out to a space full of glass. Electric radiant mats under tile make a pleasant supplement but rarely serve as the only heat.",
+        "Plan the floor height so the step down from the house is small, and insulate the floor whether it sits over a crawlspace or a slab. Cold feet are the most common complaint in rooms that skipped it."
+      ]
+    },
+    {
+      "heading": "Roof tie-in and next steps",
+      "paragraphs": [
+        "Look at where the new roof meets the house wall and where snow sliding off it will land: on a walkway, a bulkhead or the room's own gutter. Sunroom options are compared on our [sunrooms service page](/services/sunrooms), and the [Reading service area page](/service-areas/reading) has more on the town's houses and codes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Reading deck hold a sunroom as it stands?",
+      "answer": "Rarely. Decks are framed for people and furniture; a room adds roof, walls and snow, so new footings or a rebuilt frame are usually required."
+    },
+    {
+      "question": "How do I keep a Reading sunroom from overheating in summer?",
+      "answer": "Use an insulated roof, glass with a lower solar heat gain on south and west walls, operable windows for cross breeze and a heat pump that can also cool."
+    },
+    {
+      "question": "Why do sunroom windows fog on cold mornings?",
+      "answer": "Moisture condenses on the coldest surface. Warm-edge spacers, insulated frames and steady heat raise that surface temperature and reduce the fog."
+    }
+  ],
+  "sources": "NOAA/PRISM 1991-2020; ACS 2020-2024"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Window replacement in Rutland, MA, where 70% of homes heat with oil: insert or full-frame windows, low-E glass and tight flashing.",
+  "answer": "Oil heats 70% of Rutland homes, 2,222 of them in the Census count, so drafty windows show up directly on the fuel bill. FBS Construction replaces windows in Rutland with insert or full-frame units, flashed and air-sealed, after a free site visit and written estimate.",
+  "sections": [
+    {
+      "heading": "Insert or full-frame",
+      "paragraphs": [
+        "An insert window slides into the existing frame after the old sashes and stops are removed. It keeps interior trim and exterior casing in place and suits frames that are square and sound. A full-frame replacement removes everything to the rough opening, which allows new flashing, insulation around the unit and a look at the framing. If the sills are soft or the siding is coming off anyway, full-frame is the stronger choice.",
+        "Of Rutland's homes, 22% were built before 1960. In those houses, sash-weight pockets beside each window are empty air channels. Fill them with insulation during a full-frame job, or with low-expansion foam behind an insert."
+      ]
+    },
+    {
+      "heading": "Glass and frames for oil-heated homes",
+      "paragraphs": [
+        "Look at the NFRC label, not the brochure. U-factor measures heat loss, so lower is better for an oil-heated house. Low-E coatings and gas fill between panes cut loss without darkening the room much. Triple glazing helps more on north walls and in rooms that feel cold, though it adds weight and cost.",
+        "Frame material matters less than installation. Vinyl, fiberglass and wood-clad units all perform when the gap around the frame is sealed with low-expansion foam and backer rod, not stuffed with fiberglass."
+      ]
+    },
+    {
+      "heading": "Details that decide whether it leaks",
+      "paragraphs": [
+        "Every new window needs a sloped sill pan or flashing tape under it, side and head flashing lapped in the right order, and a drip cap above. Caulk alone fails. In bedrooms, a replacement must still meet emergency escape size, which can rule out a smaller insert in a small opening.",
+        "Older paint around windows may contain lead, so the estimate should name lead-safe work practices for older homes. Condensation on new glass in winter usually means indoor humidity is high, not that the window is defective."
+      ]
+    },
+    {
+      "heading": "A bay window as an example",
+      "paragraphs": [
+        "The [Groton exterior project](/projects/groton-siding-windows-deck-and-front-porch) included a new bay window installed along with new siding, a good picture of a full-frame job done while the walls are open. Options are on [window replacement](/services/window-replacement), and local context is on the [Rutland service area page](/service-areas/rutland)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will new windows lower my oil bill in Rutland?",
+      "answer": "They reduce drafts and heat loss through glass, which helps. How much depends on the old windows and on insulation elsewhere in the house."
+    },
+    {
+      "question": "Is triple-pane glass worth it here?",
+      "answer": "It helps most on cold, north-facing rooms. For many houses, good double-pane low-E glass with a tight install performs well."
+    },
+    {
+      "question": "Why does condensation form on my new windows?",
+      "answer": "Warm, humid indoor air meets cold glass. A tighter house holds more moisture, so a bath fan or dehumidifier often solves it."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25034)"
+}

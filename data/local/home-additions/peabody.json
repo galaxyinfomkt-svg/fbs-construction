@@ -1,0 +1,50 @@
+{
+  "meta": "Home additions in Peabody, MA: 50 psf ground snow, a stretch energy code since January 2024 and what a second story or rear wing needs here.",
+  "answer": "A Peabody home addition is designed under two rules that many owners have not met before: the stretch energy code, in force in the city since January 2024, and a 50 psf ground snow load from the state building code. FBS Construction frames, roofs and ties in second stories, over-garage rooms and rear wings on Peabody houses, with the structural and energy work planned before the first wall comes down.",
+  "sections": [
+    {
+      "heading": "Snow on the new roof, and where it piles up",
+      "paragraphs": [
+        "The 780 CMR table puts ground snow in Peabody at 50 psf. The common mistake is at the junction. When a one-story wing meets a taller house wall, wind carries snow off the upper roof and drops it in a drift against that wall. The engineer adds that drift to the lower roof's load, which can mean deeper rafters or a beam at the tie-in that a simple span chart would miss.",
+        "Ask to see the snow and drift numbers on the framing plan. If the drawing only shows rafter sizes with no loads listed, the design has not been checked for the shape of your roof."
+      ]
+    },
+    {
+      "heading": "What the stretch code adds to an addition",
+      "paragraphs": [
+        "Under the stretch code, an addition has to meet a tighter energy path than the base code that applied before 2024. In practice that pushes toward deeper or continuously insulated walls, careful air sealing at every penetration, and documentation the building department will want to see before it signs off. Plan these details on paper. Trying to add air sealing after drywall is hung costs time and rarely works.",
+        "The tie-in between old and new is where heat escapes. The old exterior wall becomes an interior wall, and the cavity at the rim joist and top plate where the new floor or roof meets it needs foam or a sealed membrane. The estimate should name the method.",
+        "Heating the new rooms deserves its own line. A ductless heat pump avoids stretching an old boiler loop."
+      ]
+    },
+    {
+      "heading": "Second story or rear wing",
+      "paragraphs": [
+        "The Census counts 11,700 detached houses in Peabody, and that is where nearly all additions happen. A postwar ranch on a narrow lot often has no room behind it once setbacks are applied, which makes building up the realistic choice. The existing footings, the foundation walls and the bearing line through the middle of the house then decide what reinforcement goes in the basement before any new floor framing is set.",
+        "A rear wing avoids opening the roof but uses yard and lot coverage. A garage with a sound slab and footings can be the simplest base of all. The [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage) shows that sequence from winter framing to finished bedrooms, a walk-in closet and a laundry room."
+      ]
+    },
+    {
+      "heading": "Paperwork and the written estimate",
+      "paragraphs": [
+        "Peabody's building department reviews the zoning setbacks, a plot plan and the construction drawings before a permit is issued. The work runs under the Construction Supervisor License CS-117744 held by FBS Construction, which has built in Massachusetts since 2010.",
+        "A useful estimate splits the job into foundation, framing, roofing, windows, insulation and air sealing, mechanical, electrical and finishes, and it says who supplies stamped drawings. The [home additions service page](/services/home-additions) explains the design-to-finish approach, and the [Peabody service area page](/service-areas/peabody) covers the city's housing stock in general. The estimate is free and written after a [site visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which energy rules apply to a Peabody addition?",
+      "answer": "Peabody adopted the stretch energy code effective January 2024, so the addition is designed to that code. Ask the designer which compliance path the drawings use and what documentation or testing the building department will expect at the end."
+    },
+    {
+      "question": "Why does the roof where my addition meets the house need extra framing?",
+      "answer": "Snow drifts against the taller wall. With 50 psf of ground snow in the code table, the drift load at a lower roof can exceed what a standard span chart assumes."
+    },
+    {
+      "question": "Is building over the garage easier than adding a rear room?",
+      "answer": "Often, if the garage footings and walls can carry a floor above. An engineer confirms that first, and it avoids digging a new foundation."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); DOER; ACS 2020-2024"
+}

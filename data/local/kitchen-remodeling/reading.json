@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Reading, MA: new layouts, cabinets, counters, gas or induction cooking and ducted hoods for 1960s and 1970s houses.",
+  "answer": "A Reading kitchen remodel usually starts from a 1960s or 1970s layout: a closed room, a short run of counter and a range on an inside wall. FBS Construction rebuilds kitchens in Reading from layout through cabinets, counters, lighting and venting, with a free written estimate after the site visit.",
+  "sections": [
+    {
+      "heading": "Kitchens from the split-level years",
+      "paragraphs": [
+        "The 1960s left 13% of Reading's housing and the 1970s another 11%, per the Census ACS 2020-2024. Kitchens from those decades were built small and closed, often with a soffit above the uppers, a window over the sink and a doorway at each end. The useful question is which of those features is structure or plumbing and which is just habit. Some soffits hide nothing but air; others carry a duct or a vent pipe that must be rerouted before cabinets can run to the ceiling.",
+        "Newer houses are part of the picture too, since the 2010s added 10% of the town's stock. Those kitchens are usually open already, so the work tends to be cabinets, counters or an island rebuild rather than moving walls."
+      ]
+    },
+    {
+      "heading": "Gas line or induction",
+      "paragraphs": [
+        "National Grid supplies natural gas in Reading and the Reading Municipal Light Department supplies electricity, so the cooking choice stays open. Keeping gas means checking the line size and shutoff and planning a hood that exhausts outdoors. Switching to induction usually means a dedicated circuit and, in an older house, a look at whether the panel has room. Settle this before the cabinet order, because it fixes where the range sits and what runs behind it.",
+        "The hood is the detail most often shortchanged. A recirculating unit pushes grease past a filter and back into the room. A ducted one needs a clear path through an outside wall or the roof, a backdraft damper and, in a tight house, possibly makeup air. Ask for the duct route to be drawn on the plan."
+      ]
+    },
+    {
+      "heading": "A kitchen for owners who are staying",
+      "paragraphs": [
+        "About 82% of Reading homes are owner-occupied, which shifts the brief away from rental-grade choices. Drawer bases instead of doored lowers, outlets built into the island, under-cabinet lights on their own switch and aisles that let two people cook at once pay off over a long ownership. Plywood boxes, full-extension slides and a durable counter edge matter more over the years than a trendy finish."
+      ]
+    },
+    {
+      "heading": "How the work is sequenced",
+      "paragraphs": [
+        "A kitchen typically moves through demolition, rough plumbing and electrical, inspection, insulation where exterior walls are open, drywall, flooring, cabinets, countertop template and install, then backsplash and trim. The counter can only be templated once cabinets are set and level, which makes it a natural pause in the job. The full process is on our [kitchen remodeling page](/services/kitchen-remodeling). See the [Reading service area overview](/service-areas/reading) for the town's housing mix, or [Stoneham](/service-areas/stoneham) and [Woburn](/service-areas/woburn) next door."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the sink move to an island in a Reading kitchen?",
+      "answer": "Often, if the drain can reach the stack with proper slope and the island sink gets its own vent. With a basement below, running the drain under the floor is usually straightforward."
+    },
+    {
+      "question": "Should a gas range in Reading have a ducted hood?",
+      "answer": "It is strongly advisable. A ducted hood carries combustion byproducts and moisture outside, where a recirculating one only filters grease."
+    },
+    {
+      "question": "Does flooring go in before or after the cabinets?",
+      "answer": "Either works. Flooring under the cabinets makes a later layout change easier; laying it after saves material. Confirm that appliance openings match the finished floor height."
+    }
+  ],
+  "sources": "Census ACS 2020-2024; MassGIS"
+}

@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Paxton, MA: planning around oil tanks and boilers, moisture control, egress for bedrooms and insulation for 1950s-1970s foundations.",
+  "answer": "In Paxton, 1,173 occupied homes heat mainly with oil, so most basements finished in town share space with a boiler and a fuel tank. FBS Construction finishes Paxton basements by setting aside that mechanical room first, solving any water problem, and then framing, insulating and finishing the rest.",
+  "sections": [
+    {
+      "heading": "Working around the tank and the burner",
+      "paragraphs": [
+        "Oil is the main heating fuel in 1,173 of Paxton's occupied homes, per the Census. In most of them the tank and boiler sit in the basement, often in the middle of the most useful floor space. Before walls are drawn, have the tank inspected; a tank near the end of its life should be replaced or moved before it is boxed in behind new drywall.",
+        "The mechanical room needs combustion air, the clearances listed by the boiler maker, a door wide enough to swap equipment, and clear access to the fill and vent pipes. A finished ceiling should not bury the oil line, shutoffs or the expansion tank. If a heat pump conversion is on the horizon, leave room and a path for the line sets now."
+      ]
+    },
+    {
+      "heading": "Dry the space before you finish it",
+      "paragraphs": [
+        "Foundation walls from the 1950s through the 1970s were rarely waterproofed on the outside. Look for efflorescence, rust on the bottom of the tank legs or water lines on stored boxes. A simple test is a square of plastic taped to the wall for a few days: droplets underneath mean moisture is coming through the concrete.",
+        "Fix the outside first: gutters, downspouts carried away from the house and soil sloped away from the foundation. Inside, rigid foam glued to the concrete keeps warm room air off the cold wall, and studs go in front of the foam. Fiberglass batts pressed against bare concrete grow mold. A sump with a battery backup and a dehumidifier finish the job."
+      ]
+    },
+    {
+      "heading": "Bedrooms, egress and septic",
+      "paragraphs": [
+        "Any basement bedroom needs an emergency escape opening, usually an egress window with a well and a ladder or steps outside it. Cutting that opening through a poured wall takes a concrete saw, a new header and drainage at the bottom of the well.",
+        "If the house is on a private septic system, adding a bedroom can trigger a review of the system's design flow by the board of health. Ask that question before you plan a guest suite downstairs."
+      ]
+    },
+    {
+      "heading": "Low ceilings, ducts and the beam",
+      "paragraphs": [
+        "Mid-century basements often have a steel or wood girder and ducts hanging below the joists. Soffits that box those runs should be planned so they line up with walls rather than cut across rooms. A building permit covers basement finishing, and smoke and carbon monoxide alarms are part of the final inspection.",
+        "Details are on the [basement finishing service page](/services/basement-finishing), and the [Paxton page](/service-areas/paxton) covers local housing. FBS also finishes basements in [Holden](/service-areas/holden) and [Leicester](/service-areas/leicester)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a basement that has an oil tank in it?",
+      "answer": "Yes, as long as the tank stays accessible for inspection and filling and sits in an unfinished mechanical area with proper clearances. Many owners replace an old tank before finishing."
+    },
+    {
+      "question": "Does a finished Paxton basement need a dehumidifier?",
+      "answer": "In most cases. Summer air condenses on cool foundation walls and slabs, and a dehumidifier draining to a pump or sump keeps the finished space dry."
+    },
+    {
+      "question": "Can a basement room count as a bedroom when I sell?",
+      "answer": "Only with a legal egress opening, adequate ceiling height and, on septic, approval for the added bedroom. A room without those is usually listed as a den or office."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040)"
+}

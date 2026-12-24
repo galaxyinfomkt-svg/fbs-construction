@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Paxton, MA: propane or induction with no gas main, panel capacity on Paxton Municipal Light, and layouts for mid-century kitchens.",
+  "answer": "Paxton has no natural gas main, so a kitchen remodel in town starts with a fuel decision: propane from a tank, or electric and induction cooking on power from the Paxton Municipal Light Department. FBS Construction plans and builds Paxton kitchens around that choice, along with the layout, cabinets and the framing behind them.",
+  "sections": [
+    {
+      "heading": "Propane range or induction cooktop",
+      "paragraphs": [
+        "The Census counts 200 Paxton homes heating mainly with bottled gas, so propane is familiar here. Cooking on it means a tank on the property, a line installed by a licensed gas fitter under its own permit, and a range ordered or converted for LP. If a tank already serves the boiler, a range is often a short branch line. If not, the tank's location, the delivery truck's reach and its distance from windows, doors and vents come first.",
+        "Induction skips the tank and boils water fast, but it needs a large dedicated circuit. With an older panel that can mean a service upgrade, and in Paxton that request goes to the municipal light department, not a statewide utility. Have the electrician run a load calculation before the appliance is ordered."
+      ]
+    },
+    {
+      "heading": "Hoods, makeup air and a tighter house",
+      "paragraphs": [
+        "A strong range hood throws a lot of indoor air outside. In a house that has new windows and an air-sealed attic, that air has to come back from somewhere, and with an oil burner or woodstove nearby it can be pulled down a flue. The mechanical code requires makeup air for larger hoods. Size the hood to the cooktop and the room, and duct it outdoors through a wall or roof cap, never into the attic."
+      ]
+    },
+    {
+      "heading": "Fitting a modern kitchen into a 1960s house",
+      "paragraphs": [
+        "Paxton kitchens from the 1950s and 1960s are often closed rooms on an outside wall, with the sink under a window and the range against the opposite wall. Moving the sink into an island means venting a drain far from any wall; whether that is a loop vent or an air admittance valve is up to the plumber and inspector. Joists running across the room decide where a wall can open without a beam.",
+        "Before new cabinets go in, check the subfloor beside the dishwasher and under the sink, where slow leaks soften plywood for years. Old floors are rarely flat, so the installer should shim base cabinets to a level line rather than follow the floor."
+      ]
+    },
+    {
+      "heading": "Getting the project on paper",
+      "paragraphs": [
+        "A kitchen in Paxton can involve four permits: building, electrical, plumbing and gas. The written estimate should list which ones apply and who pulls each. The [kitchen remodeling service](/services/kitchen-remodeling) explains layout, cabinet and counter options, and the [Paxton page](/service-areas/paxton) covers the town. FBS also works in [Leicester](/service-areas/leicester) and [Worcester](/service-areas/worcester)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I cook with gas in Paxton without a gas line in the street?",
+      "answer": "Yes, with propane. A supplier sets the tank, a licensed gas fitter runs the line, and the range must be rated or converted for LP."
+    },
+    {
+      "question": "Will an induction cooktop force a new electrical panel?",
+      "answer": "Not necessarily. A load calculation on the existing service shows whether there is room; if not, the upgrade is coordinated with Paxton Municipal Light."
+    },
+    {
+      "question": "Where can a propane tank sit near the house?",
+      "answer": "Fire code and the supplier set the distances from windows, doors, vents and property lines. Mark the tank on the plan early so it does not block a future addition or deck."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS"
+}

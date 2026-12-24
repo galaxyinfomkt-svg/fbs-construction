@@ -1,0 +1,47 @@
+{
+  "meta": "Deck roofs in Norwood, MA: uplift from a 121 mph design wind, posts and footings, tying into a cape or ranch eave, and drainage off a covered deck.",
+  "answer": "A roof over a Norwood deck has to hold down as well as hold up: the code design wind here is 121 mph, and an open-sided roof catches that wind from below. Snow, posts, footings and the tie to the house complete the list.",
+  "sections": [
+    {
+      "heading": "Why wind matters more than people expect",
+      "paragraphs": [
+        "An open deck roof behaves like a wing. Wind blowing under it pushes up, so every connection in the load path needs to resist uplift: rafters to the beam with metal ties, the beam to the posts with post caps, the posts to the footings with standoff bases anchored in concrete. Toenails alone are the usual weak link in older covered decks. Ask for the connector schedule on the plan, not just the lumber sizes.",
+        "Snow pushes the other way, and Norwood's design figure for a flat roof is 35 psf. Low-slope deck roofs hold snow longest, so their rafters and beam are sized for it; a steeper roof sheds snow onto the deck stairs, which is worth planning around."
+      ]
+    },
+    {
+      "heading": "Meeting a cape or ranch eave",
+      "paragraphs": [
+        "On many postwar Norwood houses the back eave sits low, especially on a ranch or the rear of a cape. A shed roof attached below the eave may leave too little headroom at the house wall; the alternative is a gable roof that rises above it, framed into the main roof with valleys. Each option changes flashing. A wall connection needs a ledger bolted through the band joist, step flashing up the siding and a kickout at the bottom; a tie into the main roof needs ice barrier membrane in the valleys.",
+        "If the existing deck will stay under the new roof, its footings and beam are checked first. Posts for a roof often land where the deck had none, so new footings are normal."
+      ]
+    },
+    {
+      "heading": "A covered deck FBS documented",
+      "paragraphs": [
+        "We have not published a Norwood deck roof. The closest documented work is in Groton, where the project included a [new covered deck with white railings](/projects/groton-siding-windows-deck-and-front-porch) as part of a whole-house exterior renovation, with the old deck removed first. The questions there match a Norwood job: where the roof meets the house, how the posts carry it, and how water runs off."
+      ]
+    },
+    {
+      "heading": "Drainage, ceiling and getting started",
+      "paragraphs": [
+        "Gutters on the low edge with downspouts carried away from the deck footings keep the posts dry. A finished ceiling with vented soffits hides the framing and gives a place for a fan and lights rated for damp locations. The [deck roofs service](/services/deck-roofs) lists the roof types FBS builds, and the [Norwood service area](/service-areas/norwood) describes local houses. FBS holds CSL CS-117744 and gives a free written estimate after a visit, here and in [Canton](/service-areas/canton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What hardware should hold my Norwood deck roof down?",
+      "answer": "Metal rafter ties at the beam, post caps at the top of each post and anchored post bases at the footing. The plan should name each connector, because uplift is resisted at every joint."
+    },
+    {
+      "question": "Can a deck roof attach under my ranch's low eave?",
+      "answer": "Only if there is enough headroom at the wall once the roof is pitched to drain. If not, a gable that ties into the main roof is the usual answer."
+    },
+    {
+      "question": "Do the existing deck posts carry the new roof?",
+      "answer": "Rarely as they are. Roof posts carry concentrated loads and usually need new or larger footings in different places than the deck posts."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

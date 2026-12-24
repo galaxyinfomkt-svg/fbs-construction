@@ -1,0 +1,48 @@
+{
+  "meta": "Custom decks in Rutland, MA: footings below frost, flashed ledgers and composite or pressure-treated boards for a town with 7 nights at or below 0°F.",
+  "answer": "Rutland averages 7 nights a year at or below zero, by NOAA's 1991-2020 normals, and deep cold is what lifts shallow footings and splits old boards. FBS Construction builds new decks and replaces worn ones in Rutland, with frost-depth footings and a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Footings that stay put",
+      "paragraphs": [
+        "Frost heave happens when water in the soil freezes and pushes a shallow footing upward, then lets it settle back unevenly. Footings must go below the local frost line, set by the building department. On rocky ground the auger can stop on a boulder, so ask whether the plan uses poured concrete piers, helical piles or pads on ledge, and who decides when a hole is deep enough.",
+        "Posts sit on metal bases above the concrete, not buried in it, so the end grain can dry."
+      ]
+    },
+    {
+      "heading": "The ledger and the flashing",
+      "paragraphs": [
+        "Most decks attach to the house at a ledger board. The siding is removed, the ledger bolted through the rim joist, and flashing tucked behind the siding so water runs over the ledger, not behind it. A missing flashing is the usual reason old decks rot at the house first. Free-standing decks with their own beam along the house avoid the ledger altogether and are a good answer when the rim cannot be reached."
+      ]
+    },
+    {
+      "heading": "Boards for long winters",
+      "paragraphs": [
+        "Pressure-treated pine is the classic choice and takes stain well, but it checks and splinters after several winters of freeze and thaw. Composite and PVC boards do not rot, but they expand and contract more with temperature, so the gaps and the end spacing must follow the maker's instructions. Use a plastic shovel on composite, and do not spread rock salt on it.",
+        "Hidden fasteners leave a clean surface; face screws are simpler to replace. Rails need posts blocked properly into the frame, since loose rails are the most common failure on older decks."
+      ]
+    },
+    {
+      "heading": "A replacement for reference",
+      "paragraphs": [
+        "The [North Andover deck replacement](/projects/north-andover-deck-renovation) shows a weathered stained deck torn out and rebuilt with composite boards, white rails with black balusters and wide steps. It is the closest documented FBS deck to the kind of work common on Rutland homes.",
+        "For options and materials, see [custom deck construction](/services/custom-deck-construction). The [Rutland page](/service-areas/rutland) has the town's broader housing details."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How deep do deck footings go in Rutland?",
+      "answer": "Below the frost line the building department sets for the town. The inspector checks the holes before concrete is poured."
+    },
+    {
+      "question": "Is composite worth it in Rutland's cold?",
+      "answer": "It will not rot or splinter, but it moves with temperature. Correct gapping and plastic shovels keep it in good shape."
+    },
+    {
+      "question": "Can I keep the old frame and replace just the boards?",
+      "answer": "Sometimes. If the joists, ledger and footings are sound, new boards and rails go on the existing frame."
+    }
+  ],
+  "sources": "NOAA normals 1991-2020; FBS project files"
+}

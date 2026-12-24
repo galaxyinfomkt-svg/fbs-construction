@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Reading, MA: wall removal, plaster, wiring and layout changes in a town where 51% of homes predate 1960.",
+  "answer": "Just over half of Reading's houses were built before 1960, so an interior remodel there usually means plaster walls, older wiring and framing that earlier owners already cut and patched. FBS Construction plans wall removals, layout changes and whole-floor renovations in Reading after a site visit and a free written estimate.",
+  "sections": [
+    {
+      "heading": "What turns up behind Reading plaster",
+      "paragraphs": [
+        "The Census ACS 2020-2024 puts 51% of Reading homes before 1960 and 75% before 1980. Interiors from those decades share a few habits: plaster over wood or metal lath, ungrounded circuits, cast-iron or galvanized drains, and partitions that were moved once already. None of that rules out the project. It is the reason to cut a small inspection opening before a wall comes down, so the estimate reflects what is actually inside.",
+        "Houses from the 1940s, 9% of the town, were often built fast after the war, with lighter framing and closets fitted wherever they would go. The pre-war houses tend to have heavier lumber but irregular stud spacing, which makes it harder to hang new drywall flush with the old walls."
+      ]
+    },
+    {
+      "heading": "Taking out a wall without surprises",
+      "paragraphs": [
+        "Most layout requests come down to one wall between the kitchen and the living or dining room. First find out whether it carries weight: joists that end or splice over it, a beam line in the basement right below, or a second-floor wall stacked on top. A bearing wall can still go, but it needs a beam sized for the load, posts that land on footing and a permit. A partition that carries nothing may still hide a vent stack, a heating run or a circuit that has to be rerouted.",
+        "Ask how the floor gets patched where the wall stood. Old strip oak rarely runs clean underneath, and the estimate should say whether boards will be woven in, the whole room refinished, or new flooring laid over everything."
+      ]
+    },
+    {
+      "heading": "Lead paint, dust and staying home",
+      "paragraphs": [
+        "Paint from before the late 1970s may contain lead, and with three quarters of the town built before 1980 that is the working assumption until a test says otherwise. Federal rules require certified lead-safe practices when painted surfaces are disturbed in older homes, which in practice means plastic containment, HEPA vacuums and a cleaning check before the room reopens.",
+        "If the family lives in the house during the work, settle the sequence up front: which rooms close, where a temporary kitchen goes, and how the crew comes and goes without crossing the living space. Get that plan on paper."
+      ]
+    },
+    {
+      "heading": "Wiring, panels and the next step",
+      "paragraphs": [
+        "Opening walls often leads to small electrical upgrades. Power in Reading comes from the Reading Municipal Light Department, so a service or panel change involves the department as well as the wiring permit. What we do inside the house is listed on the [interior remodeling page](/services/interior-remodeling), and the [Reading area overview](/service-areas/reading) covers the town as a whole. The same approach applies in [Wakefield](/service-areas/wakefield) and [Melrose](/service-areas/melrose)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the wall between kitchen and dining room come out in a 1950s Reading colonial?",
+      "answer": "Usually, once its load is confirmed. A bearing wall needs a beam and posts carried down to footing; a partition may only need its wiring and ducts moved."
+    },
+    {
+      "question": "Is it better to repair or replace old plaster in a Reading house?",
+      "answer": "Sound plaster can be patched and skim-coated. Where it has let go of the lath across a wide area, drywall is flatter and faster, but it changes how the trim sits at doors and windows."
+    },
+    {
+      "question": "Do I need a lead test before sanding trim in an older Reading home?",
+      "answer": "If the house predates 1980, assume lead until a test shows otherwise, and use a renovator certified for lead-safe work."
+    }
+  ],
+  "sources": "US Census ACS 2020-2024; MassGIS utilities"
+}

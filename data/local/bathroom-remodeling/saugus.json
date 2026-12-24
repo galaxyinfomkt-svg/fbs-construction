@@ -1,0 +1,49 @@
+{
+  "meta": "Bathroom remodeling in Saugus, MA: condo baths above a neighbor, tub-to-shower conversions, waterproofing, venting and accessible showers.",
+  "answer": "Bathroom remodels in Saugus split between single-family houses with one dated bath and condominium units where the floor is someone else's ceiling. FBS Construction handles tub-to-shower conversions and full gut renovations, with waterproofing, venting and drain work planned for the building the bath is in.",
+  "sections": [
+    {
+      "heading": "Condo bathrooms and the unit below",
+      "paragraphs": [
+        "The Census counts 2,050 Saugus homes in buildings of five or more units, and any of those that are condominium units answer to an association. A bath remodel in one of those units has extra steps. Most associations ask for a written scope, the contractor's license, and set work hours before approving the job.",
+        "The bigger issue is water. A failed shower pan in a condo leaks into the neighbor's ceiling, so the waterproofing has to be continuous: a sheet or liquid membrane across the floor and up the walls, sealed at every seam and around the drain. Ask for a flood test of the pan before tile goes down, and keep the photos for the association."
+      ]
+    },
+    {
+      "heading": "Converting a tub to a walk-in shower",
+      "paragraphs": [
+        "The most common request is replacing a tub-and-tile surround with a walk-in shower. The tub drain sits at one end, and a shower drain usually belongs closer to the middle or against a wall with a linear drain, so the floor gets opened. In wood-framed houses, check whether joists were notched for the original drain; cut joists under a bathroom are common and should be repaired before the new pan goes in.",
+        "A curbless entry needs the floor recessed or the shower pan built with a gentle slope from the doorway. Both depend on joist direction and depth, which is why the floor framing is inspected before the shower design is fixed."
+      ]
+    },
+    {
+      "heading": "Moving the moisture out",
+      "paragraphs": [
+        "Many older baths in town have only a window for ventilation, or a fan that exhausts into the attic. Moist air in a cold attic condenses on the roof sheathing and grows mold. The fan should be ducted to the outside through a wall or roof cap, sized for the room, and wired to a humidity sensor or timer so it runs long enough after a shower.",
+        "Grab-bar blocking costs almost nothing while the walls are open. Even if no one needs bars now, solid wood behind the shower walls and beside the toilet makes them easy to add later."
+      ]
+    },
+    {
+      "heading": "Choosing finishes that hold up",
+      "paragraphs": [
+        "Porcelain tile on floors and walls resists water and staining. Large-format tile means fewer grout lines but needs a flatter floor; old floors are often out of level and need leveling first. A solid-surface or quartz vanity top will outlast cultured marble in a busy family bath.",
+        "The [bathroom remodeling page](/services/bathroom-remodeling) explains the service in full, and the [Saugus page](/service-areas/saugus) covers the town."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does my Saugus condo association need to approve a bathroom remodel?",
+      "answer": "Most do. Read the bylaws or rules for renovation, submit the scope and the contractor's paperwork, and get written approval before demolition."
+    },
+    {
+      "question": "Why test a shower pan with water before tiling?",
+      "answer": "A flood test reveals leaks in the membrane while they are still easy to fix, before tile covers them and before water reaches the floor below."
+    },
+    {
+      "question": "Can a bath fan vent into the attic?",
+      "answer": "No. It must exhaust outdoors through a duct, or the moisture condenses in the attic and damages insulation and sheathing."
+    }
+  ],
+  "sources": "Census ACS 2020-2024"
+}

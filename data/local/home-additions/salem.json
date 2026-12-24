@@ -1,0 +1,56 @@
+{
+  "meta": "Home additions in Salem, MA: second stories and rear bump-outs on tight city lots, framed for a 50 psf ground snow load and the specialized energy code.",
+  "answer": "A home addition in Salem usually means going up, or out a few feet at the back, on a narrow lot laid out long before zoning. FBS Construction plans each Salem addition around what the site dictates: setbacks, the 50 psf ground snow load in the state structural code, and the specialized energy code the city adopted in July 2024.",
+  "sections": [
+    {
+      "heading": "Which Salem houses can take an addition",
+      "paragraphs": [
+        "The Census counts 5,145 detached houses in Salem and 1,320 attached ones such as row houses and townhouses. Those are the buildings where adding on is realistic. Most other homes are units in multi-family buildings, where the walls and roof belong to an association or a landlord and an addition becomes a shared decision.",
+        "Many Salem houses already sit closer to the side or rear line than current zoning allows. Extending a nonconforming footprint sideways or backward often requires relief from the Zoning Board of Appeals, while building straight up within the existing footprint can follow a simpler path. Confirm which route applies to your lot with the building department before paying for full construction drawings."
+      ]
+    },
+    {
+      "heading": "Building up on an older frame",
+      "paragraphs": [
+        "A second story or a full dormer gains the most floor area without new foundation work. The risk lies underneath. Older first floors were framed with smaller lumber, basement posts may rest on loose stone, and exterior walls were never sized for another level. An engineer's review of the existing structure comes before design, and any reinforcement it calls for should appear as its own line in the estimate.",
+        "Expect the old roof to come off. A clear plan for temporary weather protection during that stage matters more than finish selections."
+      ]
+    },
+    {
+      "heading": "Snow on a lower roof",
+      "paragraphs": [
+        "Salem's ground snow load in 780 CMR is 50 psf. A rear bump-out tucked under the main eaves catches snow sliding off the taller roof and drift that piles against the wall, so the rafters, the header over the new opening and the connection to the house are sized for more than the base figure.",
+        "The joint between new roof and old wall is where additions leak. Ask how step flashing will be woven behind the existing siding, whether ice-barrier membrane runs along the eaves and up the wall, and who opens the old cladding to do it properly."
+      ]
+    },
+    {
+      "heading": "Energy code paperwork",
+      "paragraphs": [
+        "Salem has been a stretch code community since January 2011 and moved to the specialized code effective July 2024. The strictest specialized rules, such as all-electric design or solar-ready wiring, are written mainly for new houses. An addition is usually documented through the stretch path: insulation levels, air sealing and, depending on size, a blower-door test or a HERS rating. Ask the designer which path the inspector expects before the plans are final.",
+        "Heat is the related question. Extending an old boiler loop into new rooms is one option; a ductless heat pump serving only the addition is another, and it avoids stressing an aging system."
+      ]
+    },
+    {
+      "heading": "A documented example and the order of work",
+      "paragraphs": [
+        "FBS has not published a Salem addition yet. The closest documented job is a [second story built over a garage in Groton](/projects/second-story-addition-over-garage), shown from winter framing to finished bedrooms, a walk-in closet and a laundry room. In Salem the usual order is survey and zoning check, structural review, drawings, historic review where the lot is in a local district, permit, foundation, framing and dry-in, rough trades, insulation inspection and finishes.",
+        "The [home additions overview](/services/home-additions) lists the addition types FBS builds under Construction Supervisor License CS-117744, and the [Salem page](/service-areas/salem) covers other work in the city."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a one-story house in Salem take a second floor?",
+      "answer": "Often, once an engineer confirms the foundation and first-floor framing can carry it or specifies the reinforcement. The height limit of the zoning district also needs checking."
+    },
+    {
+      "question": "Does my Salem addition fall under the specialized energy code?",
+      "answer": "It falls under the code in force, which in Salem is the specialized code. For most additions that means stretch-level insulation and air-sealing records rather than the all-electric rules aimed at new homes; the building department confirms the path."
+    },
+    {
+      "question": "Why size a small bump-out for extra snow?",
+      "answer": "A low roof next to a taller one collects snow that slides and drifts. Framing sized only for the base 50 psf number can sag or open the flashing at the wall."
+    }
+  ],
+  "sources": "780 CMR; DOER; ACS B25024"
+}

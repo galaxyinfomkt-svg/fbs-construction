@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Paxton, MA: low-slope covers sized for a 35 psf flat-roof snow load, tie-ins under ranch eaves, and uplift hardware for 116 mph wind.",
+  "answer": "Covering a Paxton deck means designing a low roof for the 35 psf flat-roof snow load that 780 CMR sets for the town, and fastening it against a 116 mph design wind. FBS Construction designs and builds deck roofs, gable covers and pergolas in Paxton and estimates them in writing after a site visit.",
+  "sections": [
+    {
+      "heading": "The ranch eave problem",
+      "paragraphs": [
+        "The 1950s and 1960s together built a large share of Paxton's houses, many of them ranches, capes and split-levels with low eaves. A shed roof over a deck has to start high enough on the house wall to keep headroom at the outer beam and still have pitch. Under a ranch eave there is often not enough wall, so the new roof either ties into the main roof above the eave, which means cutting back shingles and building a small valley or a cricket, or it becomes a freestanding gable with its own ridge.",
+        "Both approaches work; what fails is a roof squeezed in at almost no slope because the wall ran out. Ask to see a section drawing with the headroom, pitch and tie-in height before agreeing on a design."
+      ]
+    },
+    {
+      "heading": "Snow that never slides off",
+      "paragraphs": [
+        "A shallow roof holds snow until it melts. The code's 35 psf flat-roof load is the starting figure, and where the deck roof sits below the main roof, snow sliding off the house adds to it. Rafters, the outer beam and its connections are sized from those loads.",
+        "Roofing matters at low pitch. Below the slope where shingles are allowed, a membrane or standing-seam metal is required. Metal sheds well once snow lets go, which can drop a heavy slab on the stairs, so put the steps at a gable end or add guards. Gutters on a Paxton deck roof should be heavy gauge and fastened with hidden hangers into the rafter tails, because ice fills them every winter."
+      ]
+    },
+    {
+      "heading": "Holding it down in the wind",
+      "paragraphs": [
+        "Wind under a deck roof pushes up, so the danger is the roof lifting, not falling. Every rafter should be tied to the beam with a rated connector, the beam fastened to each post with a cap, and each post anchored to its footing with a base that resists pull. Toenails alone do not meet the 116 mph design wind the code assigns to Paxton."
+      ]
+    },
+    {
+      "heading": "Light, a documented example and next steps",
+      "paragraphs": [
+        "A solid roof darkens the room behind the deck. Skylights in the deck roof, clear polycarbonate panels over part of it, or a higher ceiling at the house wall bring daylight back.",
+        "No Paxton deck roof is published yet. The closest documented job is a [covered deck built with a whole-house exterior project in Groton](/projects/groton-siding-windows-deck-and-front-porch). Design options are on the [deck roofs service page](/services/deck-roofs), and the [Paxton page](/service-areas/paxton) covers the town's climate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Paxton ranch has low eaves. Can it still get a covered deck?",
+      "answer": "Yes. The roof can tie into the main roof above the eave or stand as its own gable. A section drawing shows which gives enough pitch and headroom."
+    },
+    {
+      "question": "Is metal or shingle roofing better over a deck?",
+      "answer": "It depends on the slope. Shingles need a minimum pitch; below it, metal or a membrane is required. Metal sheds snow faster but needs a plan for where the snow lands."
+    },
+    {
+      "question": "Do I need a permit for a pergola in Paxton?",
+      "answer": "An attached roofed structure needs a building permit. Open pergolas can fall under different rules, so confirm with the Paxton building department before you build."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2); ACS 2020-2024"
+}

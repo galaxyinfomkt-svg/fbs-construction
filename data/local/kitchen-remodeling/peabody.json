@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Peabody, MA: gas or induction cooking, galley and L-shaped layouts, cabinets, counters, islands and what to ask before demolition.",
+  "answer": "A kitchen remodel in Peabody often starts with a fuel choice. About half the city's homes heat with utility gas from National Grid, so a gas range line is usually close by, while an induction cooktop needs a dedicated circuit from the panel. FBS Construction plans the cabinets, counters, island and the plumbing and electrical behind them around that decision.",
+  "sections": [
+    {
+      "heading": "Gas line or new circuit",
+      "paragraphs": [
+        "With gas in roughly 51% of Peabody homes, keeping a gas range is the simple path: the line is extended or moved, pressure-tested and inspected. Moving the range to an island means running that line under the floor, which is easy over an open basement and harder over a slab or a finished ceiling.",
+        "Induction is the other route. It needs a large dedicated circuit, and if the panel is already full with an older range, a dryer and a heat pump, a service upgrade may come into the plan. The range hood matters either way. A hood that vents outdoors, sized to the cooktop and fitted with makeup air when the code calls for it, is worth more than a decorative one that recirculates."
+      ]
+    },
+    {
+      "heading": "Galley and L-shaped kitchens from the 1950s",
+      "paragraphs": [
+        "Kitchens in Peabody's 1950s and early 1960s houses tend to be small rooms with a window over the sink, one run of upper cabinets and a door to the back steps. Owners usually want an island or a peninsula, more counter on either side of the range and a pantry. The window and the back door set the limits, so measure clearances before choosing cabinet sizes: an aisle that is too tight between island and counter is the most common layout regret.",
+        "Look up before you plan the uppers. Bulkheads above the cabinets often hide a bath drain from upstairs or a duct run. They can sometimes be rerouted, sometimes not, and knowing which saves a redesign halfway through demolition."
+      ]
+    },
+    {
+      "heading": "Cabinets, counters and the order of work",
+      "paragraphs": [
+        "Framed cabinets suit an older house where walls are not quite square, since scribing face frames hides gaps. Frameless boxes give more interior space but need flatter walls. Countertops are templated only after base cabinets are set and level, and the sink, faucet and cooktop should be chosen before templating so cutouts are right.",
+        "A typical sequence runs demolition, rough plumbing and electrical, inspection, insulation and drywall, flooring, cabinets, templating, counters, backsplash, then fixtures and trim. Ask the estimate to show that order and which steps need an inspector."
+      ]
+    },
+    {
+      "heading": "Getting started",
+      "paragraphs": [
+        "Plumbing, gas and electrical work in Massachusetts are done by licensed trades under their own permits, while the general remodel is permitted by the contractor. The [kitchen remodeling service page](/services/kitchen-remodeling) lists what FBS Construction handles, and the [Peabody page](/service-areas/peabody) has the wider look at local houses. A free written estimate comes after a [site visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move my gas range to an island in a Peabody kitchen?",
+      "answer": "Usually, if the line can run under the floor from an unfinished basement. Over a slab or a finished ceiling it takes more work, and the gas fitter's permit and test still apply."
+    },
+    {
+      "question": "Does switching to induction mean upgrading my electrical service?",
+      "answer": "Not always. It depends on panel space and the existing load. An electrician should calculate the load before you buy the cooktop."
+    },
+    {
+      "question": "What is the most common layout mistake in a small kitchen remodel?",
+      "answer": "Squeezing in an island that leaves too narrow an aisle. Mark the island on the floor with tape and open every door and drawer before committing."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utility layers"
+}

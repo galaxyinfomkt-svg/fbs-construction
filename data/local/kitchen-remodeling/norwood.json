@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Norwood, MA: moving a gas range, venting a hood outdoors, condo kitchen rules and when cabinets and counters get measured.",
+  "answer": "Gas heats 8,215 Norwood households through National Grid, and many of those kitchens cook on it as well, so a remodel that moves the range also moves a gas pipe. In the town's 3,710 homes inside buildings of five or more units, association rules shape the layout as much as the cabinet catalog.",
+  "sections": [
+    {
+      "heading": "Gas piping, meter capacity and the range spot",
+      "paragraphs": [
+        "Relocating a gas range is routine work for a licensed gas fitter, who files the permit, runs the pipe, adds a shutoff the cook can actually reach and pressure-tests the line before the inspector signs. Flexible stainless tubing needs proper bonding to the electrical system; rigid black pipe does not, but takes more room to route. Ask which one the plan uses and where it crosses joists.",
+        "A larger range can outgrow the existing service. If the same line also feeds a dryer, a water heater or a new boiler, the fitter should total the loads and confirm the meter and pipe sizes. National Grid owns the meter, so any upgrade waits on its schedule, which is why that check comes before cabinets are ordered."
+      ]
+    },
+    {
+      "heading": "Getting a hood to the outside",
+      "paragraphs": [
+        "Postwar kitchens in Norwood often had a small fan through the wall or nothing at all. A real hood needs smooth rigid duct, the shortest run that works, a back-draft damper and a wall or roof cap. Ducting into the attic or a soffit leaves grease and moisture in the house; a recirculating unit only filters them. When the range sits on an outside wall, the duct problem nearly solves itself, which is a fair reason to keep it there."
+      ]
+    },
+    {
+      "heading": "Kitchens in Norwood condominiums",
+      "paragraphs": [
+        "Units in larger buildings come with a master deed and a renovation policy. Read both first. They usually cover work hours, elevator and dumpster booking, sound underlayment under hard flooring, and who may touch the shared water and drain risers. Many buildings have no gas to the units, so the cooktop choice is electric or induction, and the panel inside the unit sets how much load is available. A hood that cannot exhaust outdoors in a condo is common; plan the appliance list around that limit rather than discovering it at install."
+      ]
+    },
+    {
+      "heading": "Measuring, ordering and setting",
+      "paragraphs": [
+        "Appliance specifications come first, because cabinet widths, the panel-ready dishwasher and the hood liner all follow them. Cabinets are field-measured after walls are closed and before they are ordered, then set and leveled; stone counters are templated only once the cabinets are fixed, and the sink and cooktop must be on site for the template. Outlets along the counter need GFCI protection, and an island needs its own receptacle plan.",
+        "The [kitchen remodeling service](/services/kitchen-remodeling) lists what FBS handles and the [Norwood page](/service-areas/norwood) describes local housing. FBS holds HIC 179686 and gives a free written estimate after a site visit, including in [Canton](/service-areas/canton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Who runs the new gas line when my Norwood range moves?",
+      "answer": "A Massachusetts-licensed gas fitter, under a gas permit, with a pressure test and inspection. The general contractor schedules it, but the fitter's license is the one on the permit."
+    },
+    {
+      "question": "My condo building has no gas. What are my cooktop options?",
+      "answer": "Induction or a standard electric cooktop. Have the unit panel checked for a dedicated circuit first, and confirm with the association whether any new wiring has to pass through common areas."
+    },
+    {
+      "question": "Why can't the stone counter be measured when cabinets are ordered?",
+      "answer": "Because the template has to follow the cabinets as installed, including any shimming against uneven floors or walls. Measuring early is how overhangs and seams end up in the wrong place."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in Norwood, MA: opening walls in 1960s and 1970s ranches, beams, electric baseboard heat, lead paint and plaster.",
+  "answer": "Interior remodeling in Norwood mostly means reworking houses from the 1950s through the 1970s: 71% of the town's homes were built before 1980. Their age shapes the job more than the finish choices, from lead paint and plaster to baseboard heaters fixed to the very walls owners want gone.",
+  "sections": [
+    {
+      "heading": "Ranches and split-levels from the 1960s and 1970s",
+      "paragraphs": [
+        "Those two decades added 12% and 10% of Norwood's housing, much of it ranches, raised ranches and split-levels with a closed kitchen, a separate dining room and a front living room. In a ranch, the partition between kitchen and living room often holds up the ceiling joists, sometimes with attic storage on top. A split-level adds short stair runs and half walls that define each level. Taking a bearing wall out calls for a beam, dropped below the ceiling or set flush with it, plus posts that carry the load to a footing below. A flush beam looks cleaner, but every joist then hangs from a metal hanger and the beam is often deeper than people expect.",
+        "Before the design is drawn, find out what the wall contains: a vent pipe from the bath upstairs, a duct trunk, a gas line or a return-air chase. A vent can usually be rerouted; a main duct may force a soffit."
+      ]
+    },
+    {
+      "heading": "Electric baseboard and the heat plan",
+      "paragraphs": [
+        "Electricity heats 2,292 Norwood homes, 17% of the occupied stock, and in older houses that typically means baseboard units under windows and along interior walls. Opening a floor plan removes some of those runs, yet each space still needs heat sized to its new shape. The estimate should show where heaters move, whether circuits change at the panel, or whether a ductless heat pump takes over. Houses with hot-water baseboard face the same question with copper instead of wire."
+      ]
+    },
+    {
+      "heading": "Lead, plaster and old floor tile",
+      "paragraphs": [
+        "In homes old enough to fall under the EPA lead renovation rule, the contractor must be a certified firm and contain dust in a specific way; ask to see the certificate and the containment plan. Pre-war rooms in Norwood often have plaster over wood or gypsum lath, which cracks and dusts differently from drywall. Patching where a wall came out takes a skim coat so the repair disappears. Many houses mix plaster and drywall from room to room, so the finishing method can change at a doorway.",
+        "Vinyl floor tile and its black adhesive from the postwar decades, along with some old duct wrap, should be tested before demolition. A test is quick; disturbing the wrong material is not."
+      ]
+    },
+    {
+      "heading": "Order of work on a whole floor",
+      "paragraphs": [
+        "Interior projects keep moving through winter, but the sequence holds: protection and containment, demolition, beam and posts, rough plumbing and wiring, inspections, insulation while walls are open, drywall, flooring, trim, paint. Flooring causes the usual surprise. Under a removed wall there is a strip with no finish floor, so plan either to run new flooring across both rooms or to weave in salvaged boards.",
+        "The [interior remodeling service](/services/interior-remodeling) explains what FBS takes on, and the [Norwood service area page](/service-areas/norwood) covers the town's housing. FBS works under CSL CS-117744 and gives a free written estimate after a visit, here and in nearby [Dedham](/service-areas/dedham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I tell whether my Norwood kitchen wall is load-bearing?",
+      "answer": "Look above and below it. Ceiling joists that end or overlap on top of the wall, or a girder and posts directly under it in the basement, mean it carries weight. Have a contractor or engineer confirm before any plan is priced."
+    },
+    {
+      "question": "Can my electric baseboard stay when two rooms become one?",
+      "answer": "Some of it may, but the combined room needs enough heater length for its new size or a different heat source. The electrician should recalculate the space rather than reuse the old runs."
+    },
+    {
+      "question": "Is it worth saving the old hardwood when walls come out?",
+      "answer": "Only if matching boards can be found and the gap can be woven in cleanly. Otherwise new flooring across the whole open area looks better than a visible patch."
+    }
+  ],
+  "sources": "ACS 2020-2024; EPA RRP rule"
+}

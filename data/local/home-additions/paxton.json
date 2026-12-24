@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Paxton, MA: roofs framed for a 50 psf ground snow load, base energy code, wings and second floors for ranches and capes.",
+  "answer": "A home addition in Paxton has to carry the code's 50 psf ground snow load and meet the base Massachusetts energy code, which the town follows instead of the stretch code. FBS Construction plans and builds Paxton additions, from a one-room wing to a full second floor, and puts the estimate in writing after walking the property.",
+  "sections": [
+    {
+      "heading": "Adding on in a town that barely builds new",
+      "paragraphs": [
+        "Census figures show only 4% of Paxton homes went up in the 2010s and 1% since 2020. With so little new housing for sale, families who need a bedroom, an office or a first-floor suite tend to add on to the house they already own. On Paxton's generous lots the hard part is rarely room; it is placement. Before anyone sketches, the plot plan should show the well, the septic tank and leach field, the driveway and the zoning setbacks, because any of them can rule out the obvious spot.",
+        "A side wing off a ranch keeps everything on one level, which suits owners who plan to age in place. Going up over a ranch or a garage adds space without touching the yard, but it means opening the roof and proving that the existing walls, girder and footings can take another floor."
+      ]
+    },
+    {
+      "heading": "The snow number behind every rafter",
+      "paragraphs": [
+        "780 CMR gives Paxton a ground snow load of 50 psf. Rafters or trusses, headers over wide openings and every post that brings weight down to the foundation are sized from it. The risky place is the joint between old and new roofs: a valley, or a low roof tucked under a taller wall, collects snow that drifts and slides off the upper roof. Ask that the drift load at that joint be calculated, not just the even load across the roof.",
+        "Ice and water membrane should run up from the eaves and fully through any valley. Where the new roof ends against a wall, step flashing behind the siding and a kick-out at the bottom keep meltwater out of the wall."
+      ]
+    },
+    {
+      "heading": "Energy code, permit and heat",
+      "paragraphs": [
+        "Paxton has adopted the base energy code, not the stretch or specialized versions, so the addition is held to base-code insulation, air sealing and window values; a Paxton building permit and a licensed construction supervisor on the job are required. Building tighter than the minimum pays off on a hill this cold.",
+        "Most Paxton houses already run an oil or propane boiler, so the new rooms get either a zone off that boiler or a ductless heat pump. The estimate should name the system, show where its piping or line set runs, and say who pulls the mechanical permit."
+      ]
+    },
+    {
+      "heading": "What the build looks like, from a Groton job",
+      "paragraphs": [
+        "FBS has not published a Paxton addition yet. The closest documented job is a [second story built over a garage in Groton](/projects/second-story-addition-over-garage), followed from winter framing to a finished hallway, bedrooms, a walk-in closet and a laundry room. It shows the order to expect: floor and walls framed, roof sheathed and dried in, then rough wiring and plumbing, inspection, insulation and drywall.",
+        "The approach is laid out on the [home additions page](/services/home-additions), and the [Paxton town page](/service-areas/paxton) covers local housing and weather. FBS also works in nearby [Rutland](/service-areas/rutland) and [Princeton](/service-areas/princeton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should a Paxton ranch get a side wing or a second story?",
+      "answer": "It turns on the lot and the foundation. A wing needs yard clear of setbacks, the well and the septic system; a second story needs walls and footings strong enough for the added floor, which an engineer confirms."
+    },
+    {
+      "question": "Will an engineer need to review my addition?",
+      "answer": "For most additions in Paxton, yes. The snow load at roof joints, any beam over a wide opening and new floors over old walls are routine items for an engineer's letter or stamped design."
+    },
+    {
+      "question": "Can the addition share the existing heating system?",
+      "answer": "Often. A boiler with spare capacity can feed a new zone; if it is undersized or near the end of its life, a ductless heat pump for the addition is the usual alternative."
+    }
+  ],
+  "sources": "ACS 2020-2024; 780 CMR 10th ed.; DOER"
+}

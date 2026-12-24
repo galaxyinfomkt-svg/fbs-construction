@@ -1,0 +1,47 @@
+{
+  "meta": "Bathroom remodeling in Reading, MA: showers, waterproofing and fan venting, plus what condo and two-family owners should check first.",
+  "answer": "Reading has 1,856 homes in buildings of five or more units, so many bathroom remodels there involve shared plumbing, a unit below and an association. FBS Construction rebuilds bathrooms in Reading from the subfloor up, single-family or multi-unit, starting with a site visit and a free written estimate.",
+  "sections": [
+    {
+      "heading": "Shared buildings add a step",
+      "paragraphs": [
+        "According to the Census ACS 2020-2024, 1,856 Reading homes sit in buildings with five or more units, 377 in two-unit buildings and 323 in three- or four-unit buildings. If your bathroom is in one of them, read the association documents before signing anything. Many require approval for plumbing changes, set working hours and ask for protection of hallways and elevators. Moving a toilet or shower drain can affect the unit below, so the board may want drawings first.",
+        "In a two-family, the upstairs bath usually sits right over the downstairs ceiling. Water travels, so waterproofing and a shutoff each household can reach matter more there than in a detached house."
+      ]
+    },
+    {
+      "heading": "The waterproof layer behind the tile",
+      "paragraphs": [
+        "Tile and grout are not waterproof; the layer behind them is. A shower needs a continuous membrane or a properly sloped liner from the drain to above the showerhead, with seams lapped and corners preformed. Ask which system is going in and whether the pan will be flood-tested before tile. Older Reading baths often have a mortar bed over plank subfloor, and removing it shows whether the joists under the toilet have rotted."
+      ]
+    },
+    {
+      "heading": "Fans that actually leave the house",
+      "paragraphs": [
+        "A fan that blows into the attic leaves wet air on the roof sheathing, and mold follows. The duct should end at a roof or wall cap with a damper, be insulated where it crosses cold space and be sized to the room. A humidity-sensing control keeps it running after the shower is off, which a plain switch rarely does."
+      ]
+    },
+    {
+      "heading": "Deciding what goes back in",
+      "paragraphs": [
+        "Tub-to-shower conversions make sense where a second bath has a tub no one uses; keep at least one tub in the house if small children or resale are in play. A curbless shower needs the floor framing recessed, which is far easier during a full gut than a cosmetic refresh. Heated floor mats, a niche placed on an inside wall and blocking for future grab bars are cheap to add while the walls are open and hard to add later.",
+        "Our bathroom approach is laid out on the [bathroom remodeling page](/services/bathroom-remodeling), and the town's housing mix is on the [Reading area page](/service-areas/reading)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will my Reading condo association need to approve a bathroom remodel?",
+      "answer": "Most do for anything beyond paint and fixtures. Check the master deed and rules for plumbing changes, working hours and contractor paperwork."
+    },
+    {
+      "question": "Can a shower be added to a half bath in a Reading two-family?",
+      "answer": "If there is room and the drain can reach the stack with slope and a vent, yes. Waterproofing over the lower unit deserves extra care."
+    },
+    {
+      "question": "Why ask for a flood test on the shower pan?",
+      "answer": "Filling the pan before tile reveals a leak while it is still easy to fix, instead of after it shows up on the ceiling below."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024)"
+}

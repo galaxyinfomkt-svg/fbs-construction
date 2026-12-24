@@ -1,0 +1,49 @@
+{
+  "meta": "Interior remodeling in Peabody, MA: opening up 1960s floor plans, lead-safe work in older rooms, flooring, trim and whole-floor renovations.",
+  "answer": "Interior remodeling in Peabody usually means reworking a floor plan from the 1950s or 1960s: removing a wall, regrading floors, replacing trim and lighting. With 64% of the city's homes built before 1980, FBS Construction plans for lead paint, old wiring and hidden framing on almost every Peabody interior job.",
+  "sections": [
+    {
+      "heading": "The postwar plan most owners want to change",
+      "paragraphs": [
+        "Houses from the 1960s make up 18% of Peabody's stock, the largest single decade after the oldest group, and the 1950s add 13%. These rooms were laid out for a separate living room, a closed kitchen and a narrow hall. Owners today usually want one longer sightline from the front door to the back yard.",
+        "Opening that sightline is a structural question first. In a ranch, the wall that splits the house lengthwise often holds up the ceiling joists, and taking it out means a flush or dropped beam with posts carried to the basement. In a split-level, the half-wall at the stair can hide a duct trunk. Ask for an exploratory hole in the drywall before the design is final, so the plan matches what is actually inside."
+      ]
+    },
+    {
+      "heading": "Lead, plaster and wiring in older rooms",
+      "paragraphs": [
+        "In a house built before 1980, test the paint before sanding trim or cutting into walls. Federal and state rules require lead-safe practices when painted surfaces in older housing are disturbed: plastic containment, misting instead of dry sanding, HEPA cleanup and a final check. A contractor who skips the test cannot tell you which rules apply.",
+        "Plaster on wood or metal lath, common in the city's pre-war houses, behaves differently from drywall. It cracks along old lath joints when a wall next to it is cut, so the plan should say whether adjacent walls are patched, skim-coated or stripped. Older branch circuits, ungrounded outlets and buried junction boxes tend to surface once a wall is open, and the estimate should explain how surprises like these get priced and approved."
+      ]
+    },
+    {
+      "heading": "Floors, trim and finish carpentry",
+      "paragraphs": [
+        "When a wall comes down, the floor under it becomes the next problem. Oak strip flooring in two rooms rarely runs the same direction or sits at the same height, and the strip where the wall stood is bare subfloor. The options are weaving new boards into the old, refinishing to blend, or running a new floor across the whole level. Decide that before the demolition date.",
+        "Postwar trim is usually narrow ranch casing. Replacing it everywhere costs less effort than matching it in a few spots, and doors, casings and baseboards installed together read as one consistent finish."
+      ]
+    },
+    {
+      "heading": "Planning the Peabody job",
+      "paragraphs": [
+        "Interior work runs through the winter, which makes it a reasonable project for the cold months. A permit is typically required once framing, wiring or plumbing is altered, and the job is supervised under CS-117744.",
+        "See the [interior remodeling service page](/services/interior-remodeling) for the scope FBS Construction covers, and the [Peabody area overview](/service-areas/peabody) for how the city's housing breaks down. A free written estimate follows a [visit to the house](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I know if a wall in my Peabody ranch is load-bearing?",
+      "answer": "Look at which way the ceiling joists run and whether they land on that wall, then confirm from the basement. A contractor or engineer should verify before any design depends on removing it."
+    },
+    {
+      "question": "Do I need a lead test before remodeling an older Peabody house?",
+      "answer": "If the house predates 1980, yes, test first. The result decides whether lead-safe containment and cleanup apply to the work."
+    },
+    {
+      "question": "Can new flooring match the old oak after a wall comes out?",
+      "answer": "Sometimes, by weaving in boards of the same width and refinishing both rooms together. When widths or species differ, running one new floor across the level is cleaner."
+    }
+  ],
+  "sources": "Census ACS 2020-2024 (B25034)"
+}

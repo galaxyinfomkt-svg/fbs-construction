@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Saugus, MA: rear bump-outs, second floors over 1950s capes, framing for 40 psf ground snow and stretch code energy rules.",
+  "answer": "Most additions in Saugus start from a house that is short on bedrooms or living space and sits on a lot with room behind it. FBS Construction plans the foundation, the roof framing for the 40 psf ground snow load Saugus is assigned, and the energy paperwork the stretch code asks for before anything is drawn in final form.",
+  "sections": [
+    {
+      "heading": "Up, out, or over the garage",
+      "paragraphs": [
+        "There are three ways to gain room on a typical Saugus lot. A rear or side addition on its own foundation adds the most floor area but uses yard and has to respect setbacks. A full or partial second story keeps the footprint and the yard, but it depends on whether the first-floor walls and footings can take the new weight. Building over an attached garage is often the simplest of the three, since the slab and walls already exist and the new rooms connect to the upstairs hall.",
+        "FBS documented that last approach on a [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), from bare winter framing to finished bedrooms, a walk-in closet and a laundry room. The same sequence applies here: check the garage footings and headers first, then frame the floor system, walls and roof."
+      ]
+    },
+    {
+      "heading": "Raising a 1950s cape",
+      "paragraphs": [
+        "Houses built in the 1950s make up 12% of the Saugus stock, and many of them are one-and-a-half-story capes with knee walls, a steep stair and two small bedrooms tucked under the roof. Owners usually want a full-height second floor. The options are a long shed dormer across the back, which keeps the front roofline, or removing the roof and framing a true second story.",
+        "Before choosing, open a section of the first-floor ceiling and look at the joists. Cape ceiling joists were often sized only to hold plaster, not bedrooms, so a second floor may need new joists or a sistered floor. The estimate should say which, because it changes the scope more than the dormer style does."
+      ]
+    },
+    {
+      "heading": "Snow and wind in the roof design",
+      "paragraphs": [
+        "780 CMR sets the Saugus ground snow load at 40 psf. Where a new roof meets the old one at a lower height, snow drifts into the step and piles deeper than on open roof, so the lower rafters and the header beneath that valley need to be designed for the drift, not just the base load. Ask the designer how the drift was handled and see it on the framing plan."
+      ]
+    },
+    {
+      "heading": "Energy rules and heat for the new rooms",
+      "paragraphs": [
+        "Saugus adopted the stretch energy code on January 1, 2016. In practice an addition is built to current insulation and air-leakage targets, and the permit set shows how. Expect a blower-door test or energy compliance documents depending on the size of the work.",
+        "Heating the new space is a separate decision from insulating it. Extending a gas or oil boiler loop is one route; a ducted or ductless heat pump is the other, and it may require more electrical capacity. Settle that during design so the panel, wall chases and outdoor unit location are planned. More detail on this service is on the [home additions page](/services/home-additions), and the town overview is on the [Saugus service area page](/service-areas/saugus)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Saugus cape take a second floor without new footings?",
+      "answer": "Sometimes. The existing footings, foundation walls and first-floor framing are checked against the added load. If any of them falls short, the plan adds new footings or posts down to the ground."
+    },
+    {
+      "question": "Is a dormer or a full second story the better fit for a cape?",
+      "answer": "A rear shed dormer keeps the street-facing roof and needs less new structure. A full second story gives full ceiling height everywhere but changes how the house reads from the street."
+    },
+    {
+      "question": "Who pulls the building permit for an addition in Saugus?",
+      "answer": "The contractor files it with stamped or code-compliant plans. A licensed Construction Supervisor such as FBS (CS-117744) is responsible for the structural work under that permit."
+    }
+  ],
+  "sources": "Census ACS 2020-2024; 780 CMR; Mass. DOER"
+}

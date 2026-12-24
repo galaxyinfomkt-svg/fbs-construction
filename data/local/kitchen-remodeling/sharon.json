@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Sharon, MA: layouts, cabinets and gas or induction cooking planned around Eversource gas service and range-hood venting.",
+  "answer": "Most Sharon kitchens cook on natural gas, since about two-thirds of homes in town are on Eversource gas lines. FBS Construction remodels Sharon kitchens with the fuel, venting and electrical decisions made before cabinets are ordered.",
+  "sections": [
+    {
+      "heading": "Gas line, propane tank or induction",
+      "paragraphs": [
+        "Census data puts gas heat in 67% of occupied Sharon homes, or 4,308 houses, with Eversource (EGMA) as the gas utility. Another 92 homes use bottled gas. A gas house can keep a gas range with a short pipe extension, but moving the range across the room means a new run, a pressure test and a gas fitter's permit.",
+        "More owners now ask about induction. It needs a dedicated high-amperage circuit and sometimes a panel upgrade, so check the panel during design, not after the cabinets arrive. If the remodel is the moment to leave gas cooking behind, the plumber should cap the old line properly at the source."
+      ]
+    },
+    {
+      "heading": "Venting a range the right way",
+      "paragraphs": [
+        "A range hood is only as good as its duct. Ask where it exits: through the exterior wall above the counter, up through a cabinet to the roof, or down and out through the floor framing on an island. A hood that recirculates or one ducted into an attic is a common shortcut and a common source of grease and moisture trouble. Bigger hoods pull enough air that Massachusetts code may require makeup air, which adds a damper and controls.",
+        "The duct size and route belong on the drawing, with the exterior cap shown."
+      ]
+    },
+    {
+      "heading": "Layouts that fit the house",
+      "paragraphs": [
+        "Sharon kitchens range from narrow galley rooms in older capes to builder-grade layouts in eighties colonials with an island squeezed in later. Good plans start with the work triangle and clearances: room to open the dishwasher while someone stands at the sink, an aisle wide enough for two cooks, landing space beside the fridge and the cooktop.",
+        "If the kitchen grows into a dining room, the [interior remodeling page](/service-areas/sharon/interior-remodeling) covers removing the wall between them."
+      ]
+    },
+    {
+      "heading": "What a kitchen estimate should list",
+      "paragraphs": [
+        "Line items for demolition, framing changes, plumbing, gas, electrical, drywall, cabinets, countertop templating and fabrication, backsplash, flooring, trim and paint. It should also say who orders cabinets and appliances, who receives and inspects them, and what happens if a box arrives damaged.",
+        "FBS Construction, licensed under CSL CS-117744 and HIC 179686 and based in Whitinsville since 2010, gives a free written estimate after a site visit. Read the [kitchen remodeling service](/services/kitchen-remodeling) and the [Sharon service area](/service-areas/sharon) page."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Sharon kitchen switch from gas to induction?",
+      "answer": "Yes. Induction needs its own heavy circuit and a panel with room for it. The old gas line should be capped at the source by a licensed gas fitter."
+    },
+    {
+      "question": "Does a big range hood need makeup air?",
+      "answer": "High-capacity hoods can trigger a makeup air requirement under state code. Confirm the hood's rating with the builder before ordering."
+    },
+    {
+      "question": "Who orders the cabinets in a remodel?",
+      "answer": "It varies. The estimate should state it, along with who receives deliveries and checks for damage before installation."
+    }
+  ],
+  "sources": "ACS 2020-2024 heating fuel; MassGIS utilities"
+}

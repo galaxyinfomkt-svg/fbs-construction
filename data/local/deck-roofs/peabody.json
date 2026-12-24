@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Peabody, MA: a 119 mph design wind, 30 psf flat-roof snow, gable, shed and hip covers tied into the house with matching shingles.",
+  "answer": "A roof over a Peabody deck is designed for a 119 mph wind speed and a 30 psf flat-roof snow load under the state building code, so the posts, beams and the connection to the house carry far more than a shade cover would. FBS Construction builds gable, shed and hip roofs over new and existing decks in Peabody with the uplift and snow details shown on the drawings.",
+  "sections": [
+    {
+      "heading": "Wind lifts an open roof",
+      "paragraphs": [
+        "A covered deck is open on three sides, and wind blowing under it pushes up on the roof like a hand under an umbrella. With a design wind speed of 119 mph in the 780 CMR table, that uplift is the load that pulls rafters off beams and beams off posts. Metal hurricane ties at every rafter, post caps and bases rated for uplift, and through-bolted connections at the house are what keep the structure in place.",
+        "Ask whether the post bases are rated for uplift or just for keeping a post centered. Many decorative bases are not structural."
+      ]
+    },
+    {
+      "heading": "Snow on a low-slope cover",
+      "paragraphs": [
+        "A shed roof under a second-floor window often ends up nearly flat, and the code sets a 30 psf flat-roof snow load for Peabody. Snow sliding off the main roof above can pile onto the deck roof, adding to that number. The rafter size, the beam and the post spacing all follow from those loads, and the original deck footings may be too small for them.",
+        "Low slopes also change the roofing. Below a certain pitch, shingles are not allowed and a membrane roof is used instead. A gable or hip roof with real pitch sheds snow better and can carry the same shingles as the house."
+      ]
+    },
+    {
+      "heading": "Tying into the house",
+      "paragraphs": [
+        "The roof either rests on a beam and posts on both sides or hangs a ledger on the house wall. A ledger has to land on the rim or a framing member, be bolted, and be flashed so water running down the siding passes in front of it. Where the new roof meets the existing roof or a wall, step flashing and counterflashing are the details that prevent leaks into the house.",
+        "Inside the cover, a tongue-and-groove or beadboard ceiling hides the framing and gives a place for a fan and lights. Run gutters along the low edge so rain does not pour onto the deck stairs."
+      ]
+    },
+    {
+      "heading": "Planning a Peabody deck roof",
+      "paragraphs": [
+        "A roof over a deck needs a building permit and framing inspection. The [deck roofs service page](/services/deck-roofs) explains what FBS Construction builds, and the [Peabody service area page](/service-areas/peabody) gives the context on local houses and code. Get a free written estimate after a [site visit](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Peabody deck support a roof?",
+      "answer": "Often not as built. The footings and beams were sized for a floor, not for a roof that adds snow and wind uplift, so most need new or larger footings under the roof posts."
+    },
+    {
+      "question": "Which roof shape suits a deck cover?",
+      "answer": "A gable or hip roof sheds snow and matches the house. A shed roof fits under low second-floor windows but may need a membrane instead of shingles."
+    },
+    {
+      "question": "Why does a covered deck need hurricane ties?",
+      "answer": "Wind under an open roof creates uplift. Ties and rated post bases hold the rafters, beams and posts together against it."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

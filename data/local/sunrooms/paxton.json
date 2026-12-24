@@ -1,0 +1,48 @@
+{
+  "meta": "Sunrooms in Paxton, MA: insulated rooms on frost-proof foundations, glass and heat chosen for 102 to 146 frost nights a year. Written estimate.",
+  "answer": "Paxton gets between 102 and 146 frost nights in a typical year by NOAA's normals, so a sunroom here is either a heated four-season room built like the rest of the house or a three-season room you close up in fall. FBS Construction builds both as framed rooms on real foundations in Paxton, and prices them in a written estimate after a visit.",
+  "sections": [
+    {
+      "heading": "Deciding how many months you want",
+      "paragraphs": [
+        "A frost season that long cuts deeply into the use of an unheated glass room. A three-season room in Paxton is pleasant from late spring into early fall, then becomes storage. A four-season room adds insulated walls and roof, a heated floor or a heat source, and glass good enough to sit beside on a January afternoon.",
+        "The choice changes the whole build, not just the windows. Decide it before the foundation is designed, because converting a three-season room later usually means new walls, new glass and new heat."
+      ]
+    },
+    {
+      "heading": "The glass does most of the work",
+      "paragraphs": [
+        "In a sunroom the windows are most of the wall area, so their rating sets how the room feels. For a heated room, ask for double or triple glazing with a low-e coating and gas fill, warm-edge spacers and a stated U-factor; Paxton follows the base state energy code, and a heated sunroom has to meet it like any addition. Glass near the floor or a door must be tempered.",
+        "South glass brings welcome winter sun and summer overheating. A solid insulated roof with a few skylights, or a roof overhang sized to block the high summer sun, keeps the room usable in July."
+      ]
+    },
+    {
+      "heading": "Foundation, floor and the tie to the house",
+      "paragraphs": [
+        "A sunroom set on deck posts moves with the frost; the house does not, and the joint between them cracks and leaks. Frost walls or properly sized piers below frost depth, with an insulated floor over a vented or conditioned crawl space, keep the room stable. Where the roof meets the house wall, the siding comes off so flashing can go behind it."
+      ]
+    },
+    {
+      "heading": "Heat and power",
+      "paragraphs": [
+        "The Census counts 204 Paxton homes already heating mainly with electricity, and a ductless heat pump is the usual choice for a sunroom here, running on Paxton Municipal Light Department power. Extending a hot-water baseboard loop from the main boiler also works if the boiler has capacity, but a zone that sits idle on a cold night can freeze, so it needs its own thermostat and insulated piping.",
+        "FBS has not published a Paxton sunroom. The documented example is a [deck-side sun room rebuilt in Pepperell](/projects/pepperell-sun-room-siding-and-windows) with new sliding doors, windows, house wrap and siding. More is on the [sunrooms service page](/services/sunrooms) and the [Paxton page](/service-areas/paxton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a sunroom in Paxton be used all winter?",
+      "answer": "Yes, if it is built as a four-season room: insulated walls and roof, high-performance glass, a frost-proof foundation and its own heat. A three-season room is not meant for winter use."
+    },
+    {
+      "question": "Can my old deck be turned into a sunroom?",
+      "answer": "Rarely as is. Deck footings and framing are not sized for walls, glass and a roof, so the deck usually becomes the outline for a new foundation, as in the Pepperell rebuild."
+    },
+    {
+      "question": "Will a glass room overheat in summer?",
+      "answer": "It can, especially with a glass roof facing south. Solid roofing, shades, operable windows for cross-breezes and a heat pump that also cools solve most of it."
+    }
+  ],
+  "sources": "NOAA 1991-2020; ACS 2020-2024; DOER; MassGIS"
+}

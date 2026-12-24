@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Norwood, MA: shed dormers on capes, second floors on ranches, rear bump-outs, the specialized code and a 40 psf ground snow load.",
+  "answer": "An addition in Norwood is drawn under the specialized energy code the town adopted in July 2024 and framed for a 40 psf ground snow load. On the town's capes and ranches the realistic options are a dormered half story, a full second floor, a rear bump-out or rooms over an attached garage.",
+  "sections": [
+    {
+      "heading": "Matching the addition to a cape, a ranch or a garage",
+      "paragraphs": [
+        "A cape already has a half story under its steep roof. Raising the rear slope into a long shed dormer usually yields the most usable room for the least new structure, because the foundation and first floor stay as they are. A ranch is the opposite case: its shallow roof has little to give, so the choice is between going up a full floor and pushing out the back. Going up keeps the yard but needs a stair, which usually costs a closet or part of a hall downstairs.",
+        "A bump-out is the smallest version, a kitchen or bath extended into the yard on its own footings. Before choosing, have the side and rear setbacks on your lot confirmed against the town zoning bylaw, since they often decide whether a bump-out can go wide or has to go deep."
+      ]
+    },
+    {
+      "heading": "Can the first floor carry a second one",
+      "paragraphs": [
+        "Before any drawing, a few spots get opened: the foundation wall and footing, the first-floor joists at midspan, and the headers over wide openings. Postwar houses were framed lean for one story and an attic, and a new floor adds its own weight plus roof snow that now sits higher. The usual fixes are well known: sister or replace short joists, add a beam and posts in the basement, occasionally underpin a footing. They belong in the estimate before the design is locked.",
+        "Where a new roof meets an older, lower one, snow slides and drifts against the taller wall. The lower roof near that step can need heavier rafters than the rest of it, so ask whether the framing plan shows drift loads at every roof step."
+      ]
+    },
+    {
+      "heading": "The old wall becomes an inside wall",
+      "paragraphs": [
+        "Norwood used the stretch code from July 2019 before moving to the specialized code. For an addition, the practical result is a new wing with more insulation and less air leakage than the house it joins, checked at inspection. The weak point is the seam. The former exterior wall turns into an interior partition, its board sheathing has gaps, and heated air finds the cavity. Air sealing that seam and carrying the weather barrier continuously around the corner matter as much as the insulation in the new walls."
+      ]
+    },
+    {
+      "heading": "A documented example and how a project starts",
+      "paragraphs": [
+        "FBS has not published a Norwood addition. The closest documented job is a [second story built over a garage in Groton](/projects/second-story-addition-over-garage), followed from winter framing to finished bedrooms, a walk-in closet and a laundry room. A Norwood garage raises the same two questions: can its walls and header take rooms above, and how does the new roof meet the house.",
+        "Structural work of this kind is permitted under a licensed construction supervisor, and FBS holds CSL CS-117744 and HIC 179686. With a median home value of $651,700 in town, ask a local agent how a finished layout compares with nearby houses. The [home additions service](/services/home-additions) lists the addition types, the [Norwood area page](/service-areas/norwood) describes the housing, and a free written estimate follows a site visit. We also build in [Walpole](/service-areas/walpole)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a shed dormer on a Norwood cape handled as an addition?",
+      "answer": "It adds floor area and rebuilds part of the roof, so it needs a building permit and an energy-code review like any addition. The plans should show the new rafter sizes and how the dormer roof bears on the walls below."
+    },
+    {
+      "question": "Will a second story on my ranch need foundation work?",
+      "answer": "Sometimes. The footing and first-floor framing are checked first, and if either falls short, the fix, such as a new beam line, posts on new footings or reinforced joists, should appear in the estimate from day one."
+    },
+    {
+      "question": "Can the new wing use a heat pump while the house keeps its boiler?",
+      "answer": "Yes, and it is a sensible split. A separate system keeps the boiler from short-cycling on a small zone, and the new rooms gain cooling without new ductwork through the old house."
+    }
+  ],
+  "sources": "780 CMR; DOER; ACS 2020-2024"
+}

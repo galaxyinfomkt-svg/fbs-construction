@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Rutland, MA, where almost no homes have a gas main: propane or induction ranges, wall removal and a clear estimate.",
+  "answer": "A kitchen remodel in Rutland starts with the cooking fuel, because only 2% of the town's homes, 77 in the Census count, are on utility gas. FBS Construction plans Rutland kitchens around propane or electric cooking, layout changes such as removing a wall, and a written estimate after a free site visit.",
+  "sections": [
+    {
+      "heading": "Propane or induction, decided before cabinets",
+      "paragraphs": [
+        "With no gas utility in town, a gas range in Rutland runs on propane. That means a tank outside, a regulator, a line through the rim joist and a licensed gas fitter to connect and test it. If the house already has a propane tank for heat or hot water, adding a range is mostly a matter of the run; if not, tank placement and delivery access join the plan.",
+        "Induction avoids all of that but asks more of the electrical service. It needs its own heavy circuit, and in an older panel there may be no room for one. Have an electrician read the panel before you choose the appliance, since a panel or service upgrade with National Grid changes both scope and schedule."
+      ]
+    },
+    {
+      "heading": "Taking down the wall to the family room",
+      "paragraphs": [
+        "Many Rutland kitchens sit behind a wall from the family room or dining room. Whether that wall can go depends on what rests on it. If joists from the floor above land on it, it is load-bearing, and removing it means a beam, posts at each end and footings or blocking down to the foundation. A flush beam hidden in the ceiling costs more effort than a dropped one, so decide which look you want before the estimate is priced.",
+        "Check the wall for ducts, a plumbing vent or a heating pipe as well. Rerouting a vent is routine; moving a main supply or a drain stack is not."
+      ]
+    },
+    {
+      "heading": "Layout details that age well",
+      "paragraphs": [
+        "Keep the sink, range and refrigerator close enough to work between without crossing traffic to the back door. Leave landing space beside the range and the refrigerator. If the house has soffits above the upper cabinets, ask what is inside them before planning taller cabinets, since a duct or pipe may be the reason they exist.",
+        "Range hoods should vent outdoors, not back into the room. Large hoods can pull enough air in a tight house that the code asks for make-up air, so match the hood to the house, not only to the range."
+      ]
+    },
+    {
+      "heading": "Reading the estimate",
+      "paragraphs": [
+        "A useful kitchen estimate lists demolition, framing, electrical, plumbing, gas or circuit work, drywall, cabinets, counters, backsplash, flooring and trim as separate lines, with allowances named where selections are not made yet. For what FBS includes, see [kitchen remodeling](/services/kitchen-remodeling). The [Rutland town page](/service-areas/rutland) covers the area's housing in general, and the [contact page](/contact) sets up a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I have a gas range in Rutland without a gas line in the street?",
+      "answer": "Yes, on propane. You need a tank, a regulator and a run into the kitchen, installed and pressure-tested by a licensed gas fitter."
+    },
+    {
+      "question": "How do I know if the wall between my kitchen and family room is load-bearing?",
+      "answer": "Look at what sits on it from above. Joists or a wall landing on it usually make it structural, and the remodel then needs a beam and posts carried to the foundation."
+    },
+    {
+      "question": "Should new floor go under the cabinets or stop at them?",
+      "answer": "Running it under the full footprint keeps options open for a future layout and keeps the dishwasher at the right height, at the cost of more material."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS utilities"
+}

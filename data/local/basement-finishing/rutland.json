@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Rutland, MA: dry walls first, room around the oil tank or propane appliances, egress for bedrooms, and a written estimate.",
+  "answer": "Rutland basements usually hold the heating plant, often an oil boiler and tank, and 13% of the town's homes, 408 in the Census count, heat with propane. FBS Construction finishes Rutland basements around those systems, with moisture control first and a free written estimate after a site visit.",
+  "sections": [
+    {
+      "heading": "Working around the boiler, tank and propane lines",
+      "paragraphs": [
+        "A finished basement still has to let the heating system breathe and be serviced. Oil tanks, boilers and water heaters need clear access, and a fuel-burning appliance needs combustion air, so it cannot simply be walled into a closet. Plan a mechanical room with a door wide enough to change a tank or a boiler later.",
+        "Propane behaves differently from natural gas: it is heavier than air and settles in low spots. In a basement with propane appliances, keep the lines visible where they can be inspected, and put combined smoke, carbon monoxide and gas detection on the plan."
+      ]
+    },
+    {
+      "heading": "Dry before finished",
+      "paragraphs": [
+        "Look at the walls after a heavy rain and during the spring thaw. Efflorescence, a tide line or damp carpet says water arrives somewhere. Fix the outside first: gutters, downspout extensions and soil that slopes away. Inside, a perimeter drain to a sump handles what remains.",
+        "For the walls, rigid foam board glued or fastened directly to the concrete, then a stud wall, keeps the moist foundation away from wood and drywall. Fiberglass batts against bare concrete trap condensation and grow mold. Use moisture-resistant drywall low on the wall and a floor that tolerates a wet day."
+      ]
+    },
+    {
+      "heading": "Bedrooms, ceilings and heat",
+      "paragraphs": [
+        "A room used for sleeping needs an emergency escape opening, either a code-sized window with a well or a door to the outside. Raised ranches and walkouts often have one wall above grade, which makes this easier. Ceilings have to clear beams and ducts; a soffit that boxes the main duct is usually cleaner than a dropped ceiling everywhere.",
+        "For heat, a new zone off the boiler, an electric baseboard or a small heat pump can each work. Ask that the estimate name one."
+      ]
+    },
+    {
+      "heading": "Next steps",
+      "paragraphs": [
+        "The service is described on [basement finishing](/services/basement-finishing), and the [Rutland service area page](/service-areas/rutland) gives the town's broader housing picture. Massachusetts requires a building permit for finishing a basement, with electrical and plumbing permits filed by those trades."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the oil tank stay in my finished Rutland basement?",
+      "answer": "It can, inside a mechanical room with clear access for fills, service and eventual replacement. Check the tank's age and condition before finishing around it."
+    },
+    {
+      "question": "Is propane in a basement a safety concern?",
+      "answer": "It needs care, because leaking propane pools near the floor. Keep connections accessible and install gas and carbon monoxide detectors."
+    },
+    {
+      "question": "Can I finish a basement that gets damp only in spring?",
+      "answer": "Yes, once the source is fixed. Seasonal water during snowmelt points to grading, gutters or a missing perimeter drain."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040)"
+}
