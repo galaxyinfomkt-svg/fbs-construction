@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Wayland, MA: second floors on 1950s capes, rear wings and the 40 psf snow load and 2025 specialized energy code behind the framing.",
+  "answer": "A Wayland home addition is designed around two local requirements: a 40 psf ground snow load from the state building code and the specialized energy code the town adopted on January 1, 2025. FBS Construction plans and builds second-story, rear and over-garage additions in Wayland, beginning with what the existing frame can actually carry.",
+  "sections": [
+    {
+      "heading": "Adding a floor to a 1950s cape",
+      "paragraphs": [
+        "One Wayland house in five (20%) dates from the 1950s, and if yours is a cape with a half story under the roof, going up means the attic floor becomes a real floor. Original ceiling joists were usually sized for storage and drywall, not bedrooms, furniture and people, so they are either sistered, replaced or bypassed with a new floor system that bears on the outside walls.",
+        "Before any drawing, three things deserve a look: the span and spacing of those joists, the bearing line down the middle of the house, and the footing under it. An engineer reviews the load path from the new roof to the soil. If a center beam rests on a few steel columns in the basement, those columns and their pads are part of the addition, even though nobody will see them again."
+      ]
+    },
+    {
+      "heading": "Snow numbers and where the roofs meet",
+      "paragraphs": [
+        "The 10th edition of 780 CMR assigns Wayland a 40 psf ground snow load, with 35 psf on a flat roof. Those figures set rafter and header sizes, but the risky spot on an addition is usually the junction. A new gable butting into an existing roof creates a valley, and a lower shed roof tucked under a taller wall collects drifting snow that can sit well above the design average.",
+        "Ask how the plan handles each roof intersection: ice barrier at eaves and valleys, step flashing where a roof meets a sidewall, and a cricket behind any chimney that ends up downhill of the new ridge."
+      ]
+    },
+    {
+      "heading": "Energy compliance starts at the sketch",
+      "paragraphs": [
+        "Because Wayland follows the specialized code, new conditioned space is checked against an energy model rather than a simple insulation table. A HERS rater is typically brought in during design, and a blower door test closes the job. Wall thickness, window area and the heating source all feed that model, so changing any of them late can send the plan back for another round.",
+        "Heat for the new rooms is its own decision. Extending old ductwork from a furnace sized for the original house rarely works well; a dedicated heat pump zone is common. The electrical panel needs enough capacity for that equipment plus any new bath or laundry."
+      ]
+    },
+    {
+      "heading": "A documented example and next steps",
+      "paragraphs": [
+        "Our closest published example is in Groton, where we built a [second story over a garage](/projects/second-story-addition-over-garage) from winter framing to finished bedrooms, hallway and laundry. The photos show the stages an owner should expect to see inspected: framing, rough electrical and plumbing, insulation, then wallboard.",
+        "Scope options are described on the [home additions service page](/services/home-additions), and the [Wayland overview](/service-areas/wayland) covers the town as a whole. FBS Construction works under CSL CS-117744 and HIC 179686 from Whitinsville, roughly 42 min away, and also builds additions in nearby [Weston](/service-areas/weston). A site visit leads to a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Wayland cape take a full second floor?",
+      "answer": "Often, but only after the ceiling joists, center bearing line and foundation are checked by an engineer. The answer decides whether the existing first floor stays mostly untouched."
+    },
+    {
+      "question": "Why does the energy code matter so early in an addition?",
+      "answer": "Under the specialized code the new space is modeled as a whole. Window area, wall build-up and heating equipment are linked, so they are settled together during design."
+    },
+    {
+      "question": "Is an over-garage addition simpler than building out the back?",
+      "answer": "It avoids a new foundation, but the garage walls, header and slab footing must carry living space above them. That check comes first."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; Mass. DOER; ACS 2020-2024"
+}

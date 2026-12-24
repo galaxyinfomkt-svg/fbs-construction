@@ -1,0 +1,48 @@
+{
+  "meta": "Interior remodeling in West Boylston, MA: opening 1970s raised ranches, plaster walls in 1940s houses, and interior projects that keep going in winter.",
+  "answer": "Interior remodeling in West Boylston often means rethinking a 1970s raised ranch or a plaster-walled 1940s house so the rooms fit how a family lives now. FBS Construction does that work through the winter, when the town averages 33 days that never get above freezing and exterior jobs wait.",
+  "sections": [
+    {
+      "heading": "The raised ranch and the split-level",
+      "paragraphs": [
+        "Houses from the 1970s make up 15% of West Boylston's stock, and a good share are raised ranches and split-levels. The upper floor of a raised ranch usually has a kitchen, dining room and living room divided by short partitions, with a bearing wall or girder line down the middle of the house that lands on a beam and steel columns in the lower level.",
+        "Opening that floor works well when the new beam is set flush in the ceiling and its load is carried straight down to the existing columns or to new footings. A dropped beam is simpler but leaves a header across the room. Ask which one the estimate assumes, and whether the lower-level ceiling has to be opened to reach the posts. Split-levels add one more decision: the half-flight stair and its railing are often the first thing an owner wants changed, and a new open railing has to meet guard height and spacing rules."
+      ]
+    },
+    {
+      "heading": "Plaster, lath and what hides behind it",
+      "paragraphs": [
+        "In the town's 1940s houses, about 6% of the total, and in many from the 1950s, walls are plaster on wood or rock lath. Cutting a doorway through plaster cracks the surrounding wall unless the opening is scored and supported first, and patching it so it does not show takes a plasterer or a careful skim coat over drywall. On larger jobs it is usually cleaner to take a whole wall down to the studs.",
+        "Mid-century houses can also hide asbestos in old floor tile, mastic and pipe insulation, and knob-and-tube or ungrounded wiring inside the walls. A sample test before demolition and an electrician's walk-through are worth doing first, because both change the order of the work."
+      ]
+    },
+    {
+      "heading": "Wood stoves, chimneys and moving walls",
+      "paragraphs": [
+        "The Census counts 60 West Boylston homes heated mainly with wood. When a remodel moves a wall, a ceiling or a built-in near a stove or fireplace, the clearances to combustible material and the hearth extension have to be rechecked, and a chimney that passes through a reworked ceiling needs its own clearance and firestop. That belongs on the plan before framing, not on the inspector's list afterward."
+      ]
+    },
+    {
+      "heading": "Working inside during the cold months",
+      "paragraphs": [
+        "Interior work keeps going through a West Boylston winter, but the house is occupied and closed up, so dust walls, negative air on demolition days and a clear path for materials matter more. Decide early which rooms stay usable and where the temporary kitchen goes.",
+        "Removing a bearing wall requires a building permit and a licensed construction supervisor; FBS Construction works under CSL CS-117744. The [interior remodeling service](/services/interior-remodeling) lists the kinds of layout changes involved, and the [West Boylston overview](/service-areas/west-boylston) covers the town's houses decade by decade."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the kitchen and living room of a raised ranch be opened into one space?",
+      "answer": "Usually yes. The bearing line in the middle gets a beam, flush or dropped, and its load is carried to columns or footings in the lower level."
+    },
+    {
+      "question": "Should I patch plaster walls or replace them with drywall?",
+      "answer": "For one new doorway, patching is reasonable. When several walls or ceilings are opened for wiring and insulation, taking them to the studs is often cleaner and easier to inspect."
+    },
+    {
+      "question": "What should be tested before demolition in an older house?",
+      "answer": "Old floor tile, mastic and pipe wrap for asbestos, painted trim for lead, and the wiring for its type and condition."
+    }
+  ],
+  "sources": "ACS 2020-2024; NOAA 1991-2020"
+}

@@ -1,0 +1,47 @@
+{
+  "meta": "Deck roofs in Weston, MA: footings for 35 psf roof snow, uplift hardware for 119 mph design wind, low-slope membranes and leak-free tie-ins.",
+  "answer": "FBS Construction builds roofs over new and existing decks in Weston, MA. A deck roof is a small structure with large loads: the state code sets Weston's design wind at 119 mph and its flat-roof snow figure at 35 psf, and both have to travel from the roof down to footings.",
+  "sections": [
+    {
+      "heading": "Why the deck underneath matters",
+      "paragraphs": [
+        "Most decks are built for people and furniture, not for a roof. Adding one puts concentrated loads on a few posts, so the original footings, often shallow precast blocks or undersized piers, are usually replaced with footings sized for the new posts. Beams may need to be doubled or deepened, and posts set on proper bases rather than buried in soil.",
+        "When the deck itself is old, rebuilding its framing at the same time is often simpler, with the boards saved or replaced."
+      ]
+    },
+    {
+      "heading": "Wind lifts open roofs",
+      "paragraphs": [
+        "An open-sided roof catches wind from below as well as above. Connectors resist that uplift: rafter ties at each beam, post caps and bases, and a positive connection at the house. A roof that looks solid but rests on toenailed posts is the failure to avoid. The drawings should name the hardware."
+      ]
+    },
+    {
+      "heading": "Tying into the house without leaks",
+      "paragraphs": [
+        "The joint where the new roof meets the house is where water gets in. On a wall, the ledger is lagged or bolted through the band joist, with flashing above it lapped under the housewrap and siding. Where the deck roof runs into the main roof, it needs step flashing, ice barrier in the valleys and a plan for where meltwater goes. Low-pitch deck roofs tucked under second-floor windows are common, and they take a membrane rather than shingles.",
+        "Ceilings can be left open with painted rafters or finished in beadboard or soffit panels, with wiring for lights and a fan run first. Add gutters, or the roof will drop its water right on the deck stairs."
+      ]
+    },
+    {
+      "heading": "Starting the project",
+      "paragraphs": [
+        "A deck roof requires a building permit. FBS Construction does structural work under CS-117744 and writes a free estimate after measuring the deck and the house. Our [deck roof service page](/services/deck-roofs) covers the options, and the [Weston area page](/service-areas/weston) has more on the town. The [Groton exterior job](/projects/groton-siding-windows-deck-and-front-porch) includes a new covered deck with white railings."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof go on my Weston deck without rebuilding it?",
+      "answer": "Sometimes the deck frame stays and only new footings and posts are added to carry the roof. That depends on the frame's size and condition, checked at the site visit."
+    },
+    {
+      "question": "What roofing goes on a low-slope deck roof?",
+      "answer": "A membrane such as EPDM or TPO when the pitch is too shallow for shingles. Standing-seam metal is another choice on moderate slopes."
+    },
+    {
+      "question": "Will a covered deck make the inside rooms darker?",
+      "answer": "It shades the windows behind it. A steeper pitch, skylights or a light ceiling color reduce the effect."
+    }
+  ],
+  "sources": "780 CMR 10th ed."
+}

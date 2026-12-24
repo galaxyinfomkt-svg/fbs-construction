@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in Weymouth, MA: gas ranges on National Grid service, outdoor-vented hoods, cabinet layouts for ranch and cape kitchens, townhouse rules.",
+  "answer": "Gas heats 11,730 Weymouth homes, and many of those kitchens cook on a gas range supplied by National Grid's Boston Gas system. FBS Construction remodels Weymouth kitchens from cabinet swaps to full layout changes, and plans the gas line, hood duct and electrical before a single cabinet is ordered.",
+  "sections": [
+    {
+      "heading": "Gas, induction and the panel",
+      "paragraphs": [
+        "Weymouth sits on National Grid for both electricity and gas, and 46% of occupied homes heat with gas. If the range stays gas, any move of the appliance means a new supply run from a licensed gas fitter, a permit and a pressure test before the wall closes. If the range changes to induction, the question shifts to the electrical panel: is there space and capacity for a dedicated range circuit, and does the service need an upgrade to carry it alongside a heat pump or EV charger later?",
+        "Settle that early. A kitchen designed around a gas cooktop and then switched to induction after cabinets arrive often needs a different base cabinet and a new circuit pulled through finished walls."
+      ]
+    },
+    {
+      "heading": "Venting the cooking wall",
+      "paragraphs": [
+        "A range hood should exhaust outdoors. In a one-story ranch, the duct can usually go straight up through the attic and out the roof, but the attic run must be insulated and sealed so it does not drip condensation back into the cabinet in January. In a two-story colonial, the path is through a joist bay to an exterior wall, so the range ends up on or near an outside wall. A high-capacity hood may also call for makeup air, which the building inspector will raise."
+      ]
+    },
+    {
+      "heading": "Layouts in mid-century kitchens",
+      "paragraphs": [
+        "The galley and L-shaped kitchens of 1950s and 1960s houses usually have a window over the sink, a doorway at each end and a chimney or soffit taking a corner. Moving the sink away from that window means rerouting the drain with proper slope through the floor framing, so many good remodels keep the sink where it is and spend the effort on storage, counter length and lighting. Removing the wall to the dining room is a separate structural item; see the interior remodeling guidance for that.",
+        "Cabinets go in from a level line, because floors in older houses dip toward the center. Counters are templated only after the base cabinets are fastened. Tile backsplash follows the counter, and under-cabinet lighting is wired before the backsplash, not after."
+      ]
+    },
+    {
+      "heading": "Townhouses and condominiums",
+      "paragraphs": [
+        "Weymouth also counts 1,276 single-family attached homes, plus many units in larger multi-unit buildings. Where an association governs the property, it often controls exterior vents, so a new hood duct through an outside wall may need written approval, and work hours may be limited. Ask for the master deed or rules before design.",
+        "FBS holds HIC 179686 for home improvement contracts. Read the scope options on our [kitchen remodeling service](/services/kitchen-remodeling), and the town's housing details on the [Weymouth page](/service-areas/weymouth). Kitchen projects in [Randolph](/service-areas/randolph) follow the same process. After we see the room, the estimate is written and free."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I switch my Weymouth kitchen from gas to induction?",
+      "answer": "It depends on the panel. Induction needs a dedicated high-amperage circuit, so have an electrician check capacity first. If the panel is full, the switch may bring a service upgrade into the project."
+    },
+    {
+      "question": "Can a range hood vent through the roof of a ranch?",
+      "answer": "Yes, and it is often the shortest route. The duct through the attic should be rigid, insulated and sealed, with a roof cap flashed into the shingles."
+    },
+    {
+      "question": "What does a kitchen estimate need to list?",
+      "answer": "Cabinet line and finish, counter material and edge, sink, faucet, appliance allowances, flooring, lighting, which licensed trades are included, permits and who disposes of the old kitchen."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS"
+}

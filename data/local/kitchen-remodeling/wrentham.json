@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Wrentham, MA: gas from Eversource or Liberty, propane and induction options, hood venting and 1980s layouts.",
+  "answer": "In Wrentham the first kitchen decision is fuel: the gas mains belong to Eversource on some streets and Liberty Utilities on others, and many houses heat with oil and have no gas line at all. Settle the cooktop, the hood route and the electrical load first; cabinets and counters follow.",
+  "sections": [
+    {
+      "heading": "Gas, propane or induction",
+      "paragraphs": [
+        "MassGIS lists two gas utilities in town, Eversource Energy (EGMA) and Liberty Utilities, and which one serves a house depends on the street. The Census counts 1,407 Wrentham homes heated by utility gas, 188 by bottled gas and 2,019 by oil. An oil-heated house may still have a main out front, so call the utility before designing around a gas range.",
+        "Where there is no main, propane is the fallback: a tank, a regulator and an appliance converted for it. Induction skips fuel entirely but wants a dedicated circuit, and an older panel fed by National Grid may not have room for it without rearranging breakers or a service upgrade. Have an electrician run the numbers before appliances are ordered."
+      ]
+    },
+    {
+      "heading": "Getting cooking air outdoors",
+      "paragraphs": [
+        "A hood only works if it exhausts outside. Over a range on an exterior wall the duct can usually go straight back; over an island it climbs through the joists, and the second floor of a colonial may leave few clean paths. Short, straight, rigid duct beats long flex. A strong hood in a tight house can pull air down a chimney or an oil burner flue, which is why makeup air is sometimes required."
+      ]
+    },
+    {
+      "heading": "Reworking the 1980s kitchen",
+      "paragraphs": [
+        "Kitchens from the 1980s and 1990s tend to share a pattern: an L or U of oak or laminate cabinets, a short peninsula, a breakfast area with a slider and a soffit above the uppers. Typical changes are removing the soffit after checking whether it hides a duct or vent, turning the peninsula into an island, and running cabinets to the ceiling.",
+        "Order matters. Rough plumbing, gas and wiring are inspected while walls are open, the boxes go in next, and stone is measured only once the base cabinets are installed and leveled. A clear proposal lists each step and states who supplies the appliances."
+      ]
+    },
+    {
+      "heading": "Where to start",
+      "paragraphs": [
+        "Our [kitchen remodeling service](/services/kitchen-remodeling) explains what a full job includes, and the [Wrentham page](/service-areas/wrentham) covers the town's housing and code. FBS also works in [Foxborough](/service-areas/foxborough) and [Bellingham](/service-areas/bellingham), and every estimate is written and free after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My Wrentham house heats with oil. Can I still cook with gas?",
+      "answer": "Yes, if a main reaches your street or you add a propane tank. The utility can confirm whether service is available at your address."
+    },
+    {
+      "question": "What is inside the soffit above my cabinets?",
+      "answer": "Sometimes nothing, sometimes a duct, a vent pipe or wiring. A small inspection hole before demolition shows whether removing it is simple."
+    },
+    {
+      "question": "Will a new kitchen force a panel upgrade?",
+      "answer": "Not always. It depends on capacity and free breaker spaces once the range, dishwasher, microwave and counter circuits are added, which an electrician can check."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); MassGIS"
+}

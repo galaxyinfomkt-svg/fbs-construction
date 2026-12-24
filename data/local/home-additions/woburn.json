@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Woburn, MA: second stories, over-garage rooms and bump-outs on late-1960s houses, framed for 50 psf ground snow. Free written estimate.",
+  "answer": "The median Woburn home was built in 1968, so most additions here land on a raised ranch, split-level or early colonial whose framing was never sized for another floor. FBS Construction designs and builds second stories, over-garage rooms and rear bump-outs in Woburn, and the structure is checked before the plan is drawn.",
+  "sections": [
+    {
+      "heading": "What a late-1960s frame can carry",
+      "paragraphs": [
+        "Going up starts at the bottom of the house. Ceiling joists in houses of that period were usually sized to hold drywall and attic insulation, not bedrooms, so a second story typically gets new floor joists set beside or over the old ones. The bearing walls and footings that will pick up the new weight need the same scrutiny. Ask early for an engineer's letter or stamped framing plan; it tells you whether the foundation works as is or needs added footings under point loads.",
+        "A rear bump-out is the lighter route. It needs its own foundation below frost, a header where it opens into the existing room, and a roof that joins the main roof without forming a pocket where snow and meltwater sit."
+      ]
+    },
+    {
+      "heading": "Snow loads at the joint between old and new",
+      "paragraphs": [
+        "Woburn's design ground snow load is 50 psf, and a flat or very low roof is designed for 30 psf. Those two figures set rafter size and spacing on the new roof. The weak point is usually the junction: a shed-roof bump-out tucked under the eave of a two-story colonial collects whatever slides off the upper roof, so drifting has to be part of the framing calculation.",
+        "Where the new roof meets a wall, ice barrier membrane should run up the sidewall behind step flashing, and the valley between old and new roofs deserves the same treatment. These details are simple to get right during framing and miserable to fix after the first hard winter."
+      ]
+    },
+    {
+      "heading": "A documented example, and the order of work",
+      "paragraphs": [
+        "FBS has no addition documented in Woburn yet. The closest example is a [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage), photographed from winter framing to a finished hallway, bedrooms, a walk-in closet and a laundry room. A Woburn addition would follow the same sequence: tie-in and framing, roof dried in, windows and siding, then rough plumbing and wiring, inspections, insulation, drywall and trim."
+      ]
+    },
+    {
+      "heading": "Questions the estimate should answer",
+      "paragraphs": [
+        "Can the existing boiler or furnace heat the new rooms, or will they need their own system such as a ductless heat pump? Does the electrical panel have room for new circuits? Will the new siding and windows match the old ones, or is it time to re-side the whole house so the addition does not stand out? Who handles the drawings, and who meets the inspector?",
+        "Massachusetts requires structural additions to be built under a licensed Construction Supervisor, and the permit is issued by Woburn's building department. FBS Construction holds CSL CS-117744 and HIC 179686, has worked since 2010 from Whitinsville, about 60 min from Woburn, and gives a free written estimate after walking the site. More detail is on the [home additions service page](/services/home-additions) and the [Woburn overview](/service-areas/woburn); homeowners in [Winchester](/service-areas/winchester) start the same way."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Woburn split-level take a full second floor?",
+      "answer": "Sometimes. The answer comes from the footings and bearing walls rather than the floor plan. An engineer checks whether the lower walls and foundation can carry the new load or need reinforcement at specific points."
+    },
+    {
+      "question": "Is building over the garage simpler than going up over the living space?",
+      "answer": "Often, because the rooms below stay in use while the new floor is framed. The garage walls and slab edge still need a load check, and the ceiling between garage and new room needs fire-rated drywall."
+    },
+    {
+      "question": "Will the addition need its own heat?",
+      "answer": "It depends on the size of the existing system and how far the new rooms sit from it. Many additions use a ductless heat pump; the estimate should say which approach is planned and why."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25035); 780 CMR Table 301.2(2)"
+}

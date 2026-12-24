@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in West Boylston, MA: planning around oil tanks and boilers, 47 inches of yearly precipitation, egress and low ceilings.",
+  "answer": "Oil heats 1,061 West Boylston homes, and in most of them the tank and boiler sit in the basement you want to finish. FBS Construction plans those basements around the mechanical room first, then water, insulation and egress, so the finished space works with the equipment instead of hiding it badly.",
+  "sections": [
+    {
+      "heading": "The oil tank decides the floor plan",
+      "paragraphs": [
+        "In an oil-heated house the tank, the boiler or furnace, the oil line and the chimney connection set the first boundaries of the design. The mechanical room needs a door wide enough to service or replace the tank, combustion air for the burner, and walls and a ceiling built to the fire separation the inspector asks for.",
+        "An old steel tank is worth inspecting before finishing around it. If it shows weeping seams or rust at the bottom, replacing or moving it now is far easier than after walls and flooring are in. Some owners decide to convert to gas or a heat pump at this stage, and if that happens the tank comes out and the room can shrink. Bottled gas, which heats 192 homes in town, puts its tank outside, but the furnace and water heater still need the same access."
+      ]
+    },
+    {
+      "heading": "Water before walls",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals put West Boylston at 47 inches of precipitation a year, rain and melted snow together. Most basement water starts outside: short downspouts, gutters that overflow, and soil that slopes toward the foundation. Fix those first, then look inside for efflorescence, staining on the lower block courses and a damp smell after storms.",
+        "If the floor has a history of water, an interior perimeter drain to a sump with a battery backup is the usual answer. Walls are insulated with rigid foam glued to the concrete, with framing set inside it, because fiberglass batts against a cold foundation wall trap moisture and mold. A radon test before finishing is also a sensible step in any basement, since a mitigation pipe is simpler to route before the ceiling is closed."
+      ]
+    },
+    {
+      "heading": "Headroom, egress and the beam line",
+      "paragraphs": [
+        "Measure ceiling height under the ducts, the oil line and the main girder, not just at the joists. A soffit can wrap a duct run, but a low girder may decide where a room can go. Any basement bedroom needs an emergency escape opening: an egress window with a well and a ladder or steps, or a door to the outside.",
+        "Massachusetts requires a building permit for basement finishing, and bedrooms are checked for egress and smoke alarms. FBS Construction works under CSL CS-117744 and gives a free written estimate after looking at the basement."
+      ]
+    },
+    {
+      "heading": "Flooring and heat below grade",
+      "paragraphs": [
+        "Choose flooring that tolerates moisture: luxury vinyl plank or tile over a vapor-tolerant underlayment, not solid hardwood. Heat can come from a new zone off the boiler, a ducted branch or a ductless head. The [basement finishing service](/services/basement-finishing) describes the room types, and the [West Boylston page](/service-areas/west-boylston) gives context on the town's housing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish a West Boylston basement that has an oil tank in it?",
+      "answer": "Yes. The tank and boiler get their own room with a service door, combustion air and the fire separation the inspector requires."
+    },
+    {
+      "question": "Should the oil tank be replaced before finishing?",
+      "answer": "If it is old or shows rust or weeping, it is easier to replace or remove it before walls and flooring surround it."
+    },
+    {
+      "question": "Is fiberglass insulation acceptable on basement walls?",
+      "answer": "Not directly against the concrete. Rigid foam on the wall, with framing inside it, keeps moisture from condensing in the cavity."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); NOAA 1991-2020"
+}

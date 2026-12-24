@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Winchester, MA: framing for a 40 psf ground snow load, low-slope cover at 30 psf, footings, flashing and finished ceilings.",
+  "answer": "Massachusetts sets Winchester's ground snow load at 40 pounds per square foot and the flat-roof snow load at 30, and those two numbers decide the size of every rafter, beam and footing in a covered deck here. FBS Construction builds roofs over new and existing decks, tied into the house and flashed where the two meet.",
+  "sections": [
+    {
+      "heading": "Sizing for snow, then for drift",
+      "paragraphs": [
+        "The 40 psf ground figure from 780 CMR is the starting point. The engineer or designer converts it to a roof load based on slope and exposure, which is where the 30 psf flat-roof value comes in for a low-pitched cover. A deck roof set below the main eave has a second problem: snow sliding off the house roof lands on it and piles up as drift. The design should account for that extra weight, and in practice it often pushes toward a steeper pitch or a stronger beam.",
+        "Underneath, the load runs through posts to footings. A roof over an existing deck usually needs new or enlarged footings under each post, because deck footings sized for people and furniture were not meant to carry a roof full of wet snow."
+      ]
+    },
+    {
+      "heading": "Pitch and attachment choices",
+      "paragraphs": [
+        "Three shapes cover most jobs. A shed roof sloping away from the house is the simplest to attach under a second-floor window line. A gable roof with its ridge running out from the house gives a tall vaulted ceiling and sheds snow to both sides. A hip roof fits houses that already use hips. Low-slope covers under about a quarter pitch need membrane roofing rather than shingles.",
+        "Where the new roof meets the house wall, flashing does the real work: step flashing behind the siding, a self-adhering ice barrier at the lower edge and kick-out flashing at the eave so water does not run into the wall."
+      ]
+    },
+    {
+      "heading": "A covered deck we built",
+      "paragraphs": [
+        "Our [Groton project](/projects/groton-siding-windows-deck-and-front-porch) included a new covered deck with white railings and a vaulted ceiling, built after the old deck and stairs were removed, along with new siding and windows on the house. We have not documented a Winchester deck roof yet, so this is the nearest published example."
+      ]
+    },
+    {
+      "heading": "Ceilings, gutters and what to ask",
+      "paragraphs": [
+        "A finished ceiling of beadboard, tongue-and-groove pine or PVC panels hides the framing and holds lights and a fan. A gutter on the low edge keeps runoff off the steps and away from the foundation.",
+        "Ask how the snow and drift loads were calculated, how many new footings are included, how the roof attaches to the house and which roofing material goes on top. See the [deck roof service](/services/deck-roofs) and the [Winchester service area](/service-areas/winchester)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Winchester deck carry a roof?",
+      "answer": "Sometimes, after reinforcement. The frame is checked for post size, beam span, ledger attachment and footing depth. Most decks need new footings under the roof posts at minimum."
+    },
+    {
+      "question": "Will a deck roof make the rooms behind it darker?",
+      "answer": "It can. A higher pitch, a vaulted ceiling, skylights or a partial cover that leaves part of the deck open keep more daylight reaching the kitchen or living room windows."
+    },
+    {
+      "question": "Do I need a permit for a roof over my deck?",
+      "answer": "Yes. A roof is a structural addition, so it goes through the building department with drawings, footing inspection and a final inspection."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

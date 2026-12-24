@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in Weston, MA: framing for 40 psf ground snow, the specialized energy code, and new wings that fit Colonial Revival proportions.",
+  "answer": "FBS Construction designs and builds home additions in Weston, MA, from rear family-room wings to second floors over garages. Two Weston specifics drive the engineering: a ground snow load of 40 psf in 780 CMR and the specialized energy code the town has applied to construction since July 2024.",
+  "sections": [
+    {
+      "heading": "Snow load sets the size of the new framing",
+      "paragraphs": [
+        "Every roof framed in Weston is designed for 40 pounds per square foot of ground snow. On an addition that number shows up in three places: rafter or truss depth, the headers over wide openings, and the connection where the new roof meets the old one. Where a new gable runs into an existing roof, snow slides and drifts into the valley, so the drawings should show how that heavier drift area is carried down through posts to the foundation.",
+        "Ask how the new footings relate to the old ones. A wing built on a full basement, a crawlspace or a frost-wall slab each settles differently from a house that has been sitting still for decades, and the joint between them is where cracks appear if the detail is careless."
+      ]
+    },
+    {
+      "heading": "Energy rules for new conditioned space",
+      "paragraphs": [
+        "Since the summer of 2024 Weston permits work under the specialized opt-in code, after following the stretch code from January 2012. For an addition, the energy compliance path should be named on the permit drawings, together with the wall, roof and window assemblies, the insulation levels and the air-sealing details the inspector will check.",
+        "The heating question comes next. Extending an old boiler loop into a new wing, adding a ducted or ductless heat pump, or combining the two are all workable, but ducts and refrigerant line sets need chases, and those are planned before framing, not cut in afterward."
+      ]
+    },
+    {
+      "heading": "Making the new wing belong to the old house",
+      "paragraphs": [
+        "Colonial Revival is the style Weston's historic inventory records most often, and many houses that get additions here are center-entry or side-hall colonials with a symmetrical front. An addition looks native when it steps back from the main facade, sits below the main eave line, and repeats the head height of the original windows and the width of the original casings. Siding exposure and corner-board width matter more than paint color.",
+        "Over a garage, the first check is whether the slab, footings and garage door header can take a second floor, and whether the garage ceiling can be built as a fire-separating assembly. The FBS job in Groton, a [second story over the garage](/projects/second-story-addition-over-garage), follows that sequence from winter framing to finished bedrooms, a walk-in closet and a laundry room."
+      ]
+    },
+    {
+      "heading": "What the estimate should spell out",
+      "paragraphs": [
+        "Ask for the foundation type, beam and header sizes at the tie-in, the roof covering and how it is flashed into the old roof, the window schedule and the heating plan. FBS Construction does structural work under Massachusetts Construction Supervisor License CS-117744 and writes a free estimate after walking the site. More on our [home additions service](/services/home-additions); for the town as a whole, see the [Weston overview](/service-areas/weston). We also build in [Lincoln](/service-areas/lincoln) and [Wayland](/service-areas/wayland)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a Weston addition need engineered drawings?",
+      "answer": "Structural work needs a permit with construction documents the building department accepts. For a second story or a long opening into the existing house, stamped engineering for beams and connections is common, and the building official decides what is required."
+    },
+    {
+      "question": "Is it smarter to build up or out on a Weston lot?",
+      "answer": "Building out needs a new foundation and has to meet zoning setbacks. Building up uses the footprint already there but depends on what the walls and footings below can carry. A site visit shows which one the house can take."
+    },
+    {
+      "question": "Can the new rooms run off the existing boiler?",
+      "answer": "Sometimes, if the boiler has spare capacity and the piping can be extended cleanly. If the boiler is near the end of its life, a separate heat pump for the addition is often the simpler path."
+    }
+  ],
+  "sources": "780 CMR 10th ed.; Mass. DOER; MACRIS"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Basement finishing in Weston, MA: working around oil tanks and boilers, moisture control, egress windows and insulation for foundation walls.",
+  "answer": "FBS Construction finishes basements in Weston, MA. Two things shape most of these jobs here: water, with about 48 inches of precipitation a year in the NOAA normals, and mechanical equipment, since 741 Weston households still heat with fuel oil and the tank and burner usually sit downstairs.",
+  "sections": [
+    {
+      "heading": "Plan around the oil system first",
+      "paragraphs": [
+        "An oil tank needs clear access for the fill and vent lines, inspection and eventual removal, and the burner needs combustion air. Walls built tight around a boiler can starve it, so the mechanical room should keep the louvered door or ducted air the installer calls for. If the tank is old or weeping at the seams, replace or remove it before finishes go in rather than through a new wall later.",
+        "Owners planning a switch to heat pumps sometimes remove the tank entirely and gain the floor space. That decision belongs at the start of the layout."
+      ]
+    },
+    {
+      "heading": "Moisture before framing",
+      "paragraphs": [
+        "Find the water source before choosing materials: downspouts that dump at the foundation, grading that slopes toward the house, or groundwater rising at the slab joint. Fix the outside first, then add an interior drain and sump if the floor still gets wet.",
+        "On the walls, rigid foam board against the concrete keeps warm room air off the cold foundation; fiberglass batts pressed against bare concrete tend to grow mold. Use pressure-treated bottom plates, and keep wood and paper-faced drywall off the slab where possible."
+      ]
+    },
+    {
+      "heading": "Egress, headroom and alarms",
+      "paragraphs": [
+        "Any bedroom below grade needs an emergency escape opening, either an egress window with a well or a door to the outside. Ceiling height, stair headroom and smoke and carbon monoxide alarms are checked at inspection, and the CO alarms matter more when a fuel-burning appliance shares the floor.",
+        "Ducts, beams and drain lines often hang below the joists in houses from the 1950s and 1960s. Plan soffits around them so they line up with walls instead of cutting across the middle of a room."
+      ]
+    },
+    {
+      "heading": "Next steps",
+      "paragraphs": [
+        "A building permit covers framing, electrical and any plumbing. FBS Construction writes a free estimate after looking at the space. See the [basement finishing service](/services/basement-finishing), the [Weston page](/service-areas/weston), or [contact FBS](/contact)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a Weston basement with an oil tank be finished?",
+      "answer": "Yes. Keep the tank and boiler in a separate mechanical room with the access and combustion air they need, or plan the tank's removal before finishing."
+    },
+    {
+      "question": "Is a dehumidifier still needed after the basement is finished?",
+      "answer": "Often, in summer. Below-grade rooms run cooler and damper, and a dehumidifier with a drain line keeps humidity in check."
+    },
+    {
+      "question": "What flooring holds up on a concrete slab?",
+      "answer": "Vinyl plank, tile or engineered flooring over a dimpled underlayment handle occasional dampness far better than solid wood or carpet laid on bare concrete."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); NOAA 1991-2020"
+}

@@ -1,0 +1,47 @@
+{
+  "meta": "Home additions in Westford, MA: second stories and rooms over the garage on newer colonials, framed for a 50 psf ground snow load and the 2028 code.",
+  "answer": "A Westford addition is most often a second floor or a set of rooms over the attached garage of a colonial, and its new roof has to be framed for the 50 psf ground snow load the state code assigns to the town. FBS Construction plans the structural tie-in, the heat for the new space and the permit date together, because Westford is listed to switch to the specialized energy code in January 2028.",
+  "sections": [
+    {
+      "heading": "Going up over the attached garage",
+      "paragraphs": [
+        "Colonials built in the 1980s, 1990s and 2000s often have an attached garage with a low storage attic above it. That attic is the obvious place to add space, because the footprint, the slab and the foundation already exist. The catch is that the garage walls and the long header over the doors were sized to hold a roof, not a floor of bedrooms with furniture and people in them.",
+        "Before anything is drawn, someone should dig beside a garage footing to see its depth and width, look at the header, and trace the load path down to the ground. Where it breaks, an engineer specifies new posts, a heavier header or added footings inside the garage. FBS documented this exact kind of project in neighboring Groton, where a [second story went up over the garage](/projects/second-story-addition-over-garage), framed in winter and finished as a hallway, bedrooms, a walk-in closet and a laundry room."
+      ]
+    },
+    {
+      "heading": "Valleys, drifts and the new roofline",
+      "paragraphs": [
+        "Where the addition roof meets the existing one, snow slides and drifts into the valley and stays there long after the rest of the roof has cleared. Rafters and headers near that valley may need to be heavier than the ones in the open field of the roof. Ask the designer to show drift loads on the framing plan, and ask for ice barrier membrane up both sides of every valley and along the eaves."
+      ]
+    },
+    {
+      "heading": "Heat, power and the code calendar",
+      "paragraphs": [
+        "New rooms add heating and cooling load. A forced-air system installed with a 1990s house was usually sized close to the original square footage, so a long duct run from the old furnace to a room over the garage tends to leave that room cold. A ductless heat pump or a separate zone is the common answer, chosen from a load calculation that covers the whole house. Check the electrical panel at the same visit, since a service upgrade with National Grid needs lead time.",
+        "Westford has used the stretch energy code since 2014, and the state DOER list shows the specialized code taking effect in January 2028. Insulation, ventilation and electrification requirements can differ on each side of that date, so treat the permit application date as a design decision and confirm with the building department which code will apply."
+      ]
+    },
+    {
+      "heading": "Septic, zoning and who signs for the structure",
+      "paragraphs": [
+        "If the house has a septic system, adding a bedroom can trigger a review of the system's design capacity, so settle that before planning an extra bedroom. Zoning setbacks, height and lot coverage come next. Massachusetts ties structural work to a licensed Construction Supervisor; FBS holds CSL CS-117744 and HIC registration 179686. Read about [home additions](/services/home-additions), return to the [Westford service area](/service-areas/westford), or see nearby [Littleton](/service-areas/littleton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the garage under a Westford colonial carry a second story?",
+      "answer": "Sometimes as built, often with help. Footing size, the door header and point loads are checked first; where they fall short, posts and new footings go in before framing starts."
+    },
+    {
+      "question": "Does the January 2028 energy code change affect an addition I am designing now?",
+      "answer": "It depends on when the permit application is filed. Confirm the applicable code with the building department before the insulation and heating plan is final."
+    },
+    {
+      "question": "Will I need an engineer for a room over the garage?",
+      "answer": "Expect stamped calculations for beams and headers at minimum, and a full structural review when the load path to the foundation changes."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); Mass. DOER; ACS 2020-2024; FBS Groton project"
+}

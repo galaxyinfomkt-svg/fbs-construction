@@ -1,0 +1,42 @@
+{
+  "meta": "Interior remodeling in Wrentham, MA: opening 1980s floor plans, beams for bearing walls, plaster in pre-1960 houses and dust control.",
+  "answer": "Most interior remodels in Wrentham begin with a 1980s or 1990s colonial whose formal front rooms no longer match daily life. The job is mainly structural carpentry: find the bearing walls, size a beam, reroute ducts and wiring, then rebuild floors, trim and paint so the change looks original.",
+  "sections": [
+    {
+      "heading": "Reading the plan before a wall comes down",
+      "paragraphs": [
+        "Subdivision-era colonials follow a familiar layout: living and dining rooms at the front, kitchen and family room at the back, and a center hall with the stair. In many of them the partition between kitchen and dining room runs parallel to the joists and carries little, while the wall at the back of the hall supports the second floor. The only way to know is to look at joist direction, what sits above, and whether a post below lands on a basement girder.",
+        "When a bearing wall goes, its load moves to a new beam and then to posts that need solid bearing all the way to the footing. A flush beam hidden in the ceiling needs hangers and often a deeper member than a dropped one. Ask which the estimate assumes; it changes the look of the room and how much ceiling gets opened."
+      ]
+    },
+    {
+      "heading": "Plaster, lath and the pre-1960 house",
+      "paragraphs": [
+        "Not every Wrentham interior is from the subdivision era: 30% of homes were built before 1960, the 1950s alone accounting for 9%. Those houses usually have plaster on wood or rock lath, smaller rooms and wiring extended several times over. Plaster demolition makes heavy dust, so the work area should be sealed with plastic and kept under negative air, and painted trim should be tested for lead before anyone sands or cuts it.",
+        "In an older cape the stair and the chimney often dictate the plan. Moving a chimney is rarely sensible; working around it and using the space beside it for shelving or a closet usually is."
+      ]
+    },
+    {
+      "heading": "What hides inside the walls",
+      "paragraphs": [
+        "Almost every interior wall carries something: a supply duct, a return, a vent stack or a loop of baseboard piping. Rerouting these is often a bigger part of an open-plan job than the carpentry, and the plumbing and electrical work is done by licensed trades. In Massachusetts a structural change needs a building permit, so the beam is inspected before the ceiling is closed.",
+        "Finish carpentry decides whether the result looks planned. Flooring has to be woven through where the wall stood, trim profiles matched, and the ceiling patched so the old wall line does not show under raking light. Our [interior remodeling service](/services/interior-remodeling) lists the scope; for the town itself see [Wrentham](/service-areas/wrentham). We also serve [Franklin](/service-areas/franklin)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can interior work continue through a Wrentham winter?",
+      "answer": "Yes. It does not depend on the weather, so it is a common winter project as long as the work area stays heated and dust is contained."
+    },
+    {
+      "question": "How can I tell if the wall I want gone is load-bearing?",
+      "answer": "Check the joists from the basement and the attic and see what sits above the wall. A contractor should confirm it on site and show the beam on the drawings before demolition."
+    },
+    {
+      "question": "Will taking out a wall affect my heating?",
+      "answer": "It can. A removed wall may hold a duct or a baseboard loop, so the heat layout for the new open room belongs in the plan from the start."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25034)"
+}

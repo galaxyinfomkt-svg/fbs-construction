@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Wayland, MA: which gas utility serves the street, all-electric homes, hood ducting and opening a 1960s galley, planned in order.",
+  "answer": "In Wayland the first kitchen question is fuel: 3,168 occupied homes heat with utility gas, 602 with electricity and 82 with bottled gas, and two different gas companies serve the town. FBS Construction remodels Wayland kitchens with the layout, cabinets and the gas, plumbing and electrical work behind them laid out as one plan.",
+  "sections": [
+    {
+      "heading": "Two gas companies, one question to ask",
+      "paragraphs": [
+        "MassGIS maps show both Eversource (NSTAR Gas) and National Grid (Boston Gas) territory in Wayland. The company on your street handles any meter upgrade or service change, and a bigger range plus a new furnace can push the existing meter past its rating. A recent gas bill answers the question in seconds and belongs in the planning folder.",
+        "Houses already heating with electricity often have no gas service at all. For those, an induction cooktop or electric range is the natural fit, and the real planning item is the Eversource panel: a dedicated high-amperage circuit for the cooking appliance, plus separate circuits for the dishwasher, disposal and microwave."
+      ]
+    },
+    {
+      "heading": "Opening a 1960s kitchen",
+      "paragraphs": [
+        "About 15% of Wayland homes were built in the 1960s, and a colonial or split-level of that decade often has a closed galley kitchen beside a formal dining room. Taking out the wall between them is the most requested change. That wall often carries the ceiling joists above, and it usually hides a plumbing vent or a heating duct that needs a new path.",
+        "Split-levels add one more wrinkle: the kitchen floor may sit only a few steps above a lower level, so moving the sink can mean running a drain through a finished ceiling below. That access belongs in the plan."
+      ]
+    },
+    {
+      "heading": "Ventilation is part of the design",
+      "paragraphs": [
+        "A hood is only as good as its duct. The shortest, straightest run to an exterior wall moves the most air, and a duct that snakes through the attic loses much of its effect and can drip condensation. Powerful hoods in a tight, well-sealed house may also need make-up air, which is easier to plan now than to retrofit.",
+        "On a gas range, the hood matters for air quality as much as for odors, which is one more reason to decide on fuel before choosing cabinets."
+      ]
+    },
+    {
+      "heading": "From estimate to installation",
+      "paragraphs": [
+        "Ask for an estimate that separates demolition, framing changes, rough trades, insulation, wallboard, cabinet setting, counter templating and finish work, and that names who receives the cabinet delivery. Counters are templated only after base cabinets are set and level, so that step should appear in sequence.",
+        "Our [kitchen remodeling page](/services/kitchen-remodeling) explains scope options, and the [Wayland service area page](/service-areas/wayland) covers the town. FBS Construction works under CSL CS-117744 and HIC 179686 and also serves [Framingham](/service-areas/framingham). A visit comes first, then a free written estimate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which gas company serves my Wayland house?",
+      "answer": "Either Eversource or National Grid, depending on the street. The name on your gas bill tells you, and that company handles meter or service changes."
+    },
+    {
+      "question": "Can I switch from a gas range to induction?",
+      "answer": "Yes. The old gas line is capped by a licensed gas fitter, and a dedicated circuit is run from the panel if there is capacity for it."
+    },
+    {
+      "question": "Where should a range hood vent in a split-level?",
+      "answer": "Through the nearest exterior wall when possible. Long attic runs reduce airflow and can collect condensation in winter."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040, B25034); MassGIS"
+}

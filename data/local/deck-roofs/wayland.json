@@ -1,0 +1,49 @@
+{
+  "meta": "Deck roofs in Wayland, MA: covering a deck to resist 119 mph design wind and 35 psf flat roof snow, with posts, ties and flashing done right.",
+  "answer": "A roof over a Wayland deck is built for the state code's 119 mph design wind and 35 psf flat roof snow load, which means real footings, uplift connectors and careful flashing at the house. FBS Construction adds roofs over new and existing decks in Wayland after checking the frame below.",
+  "sections": [
+    {
+      "heading": "Wind pulls up, snow pushes down",
+      "paragraphs": [
+        "An open-sided roof acts like a wing. Wind blowing under it lifts the whole structure, so posts are anchored to footings with metal bases, beams are fastened to posts with rated connectors, and rafters are tied down with hurricane ties. Toe-nails alone are not enough at 119 mph.",
+        "Snow loads the other direction. A low-slope roof holds more snow than a steep one, and the 35 psf figure from 780 CMR sets rafter size and spacing. Beams and footings are sized for that weight plus the roof itself."
+      ]
+    },
+    {
+      "heading": "Tying into the house without a leak",
+      "paragraphs": [
+        "The connection to the house is where most covered-deck problems start. Options include tying rafters to a ledger on the wall below the eave, extending the existing roof plane, or building a freestanding roof with its own beam at the house. Each has a different flashing detail.",
+        "Ask how the estimate handles the wall: siding removed where the ledger goes, membrane and metal flashing installed, then siding replaced. A ledger lagged straight over siding is a common failure."
+      ]
+    },
+    {
+      "heading": "Roof shape and finish",
+      "paragraphs": [
+        "A gable roof sheds snow well and adds height; a shed roof is simpler where the eave is high enough. Very low slopes need membrane roofing instead of shingles. Gutters along the outer edge carry water away from steps.",
+        "The underside can be left as exposed rafters or finished with beadboard or soffit panels. A finished ceiling hides wiring for lights and a fan and gives a cleaner look from the kitchen window."
+      ]
+    },
+    {
+      "heading": "An example from Groton",
+      "paragraphs": [
+        "Our published [Groton exterior project](/projects/groton-siding-windows-deck-and-front-porch) included a new covered deck with white railings, built alongside new siding and windows. When a deck roof and new siding happen in the same job, the wall flashing at the roof line can go in behind the new cladding instead of being cut into finished siding later.",
+        "Options are listed on the [deck roofs service page](/services/deck-roofs), and the [Wayland overview](/service-areas/wayland) covers the town. FBS Construction holds CSL CS-117744 and HIC 179686, serves [Natick](/service-areas/natick) as well, and gives a free written estimate after a visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a roof go over my existing deck?",
+      "answer": "Only if the posts, beams and footings can carry the new load, or after they are upgraded. That check happens before design."
+    },
+    {
+      "question": "Does a covered deck in Wayland need a permit?",
+      "answer": "Yes. A roof is a structural addition, and the building department reviews the framing and connections."
+    },
+    {
+      "question": "Will snow slide off onto the deck stairs?",
+      "answer": "It can. Placing stairs away from the roof edge or adding snow guards avoids that problem."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

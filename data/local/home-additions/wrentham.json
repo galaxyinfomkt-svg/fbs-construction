@@ -1,0 +1,49 @@
+{
+  "meta": "Home additions in Wrentham, MA: second stories, bump-outs and rooms over the garage, framed for 40 psf ground snow and the stretch energy code.",
+  "answer": "An addition in Wrentham has to carry the 40 psf ground snow load that 780 CMR assigns to the town and pass the stretch energy code adopted there in 2022. The structure, the roof tie-in and the insulation are planned together, then built from framing to final inspection.",
+  "sections": [
+    {
+      "heading": "Snow load is where the design starts",
+      "paragraphs": [
+        "Massachusetts publishes a ground snow value for every municipality, and Wrentham's is 40 psf, with 35 psf on a flat roof. Those figures size the rafters, the headers over new openings and the beam that picks up the old exterior wall once it is opened. Where the new roof meets the existing one, snow slides and drifts into the valley and stays there, so the framing at that junction is designed for the heavier drift load, not the average.",
+        "A second story brings a second question: the existing walls and footings were sized for one floor and a roof. Before anything is drawn, the foundation, the sill and the first-floor framing are opened in a few spots to see what is really there. Some houses need new posts in the basement or a wider footing under a bearing line; others carry the new floor with no change below."
+      ]
+    },
+    {
+      "heading": "Which kind of addition suits the lot",
+      "paragraphs": [
+        "The median Wrentham house was built in 1984, and 3,485 of the town's 4,636 homes are detached. A detached colonial or cape on its own parcel usually has room for a rear bump-out, a family room off the kitchen or bedrooms above an attached garage. Setbacks and lot coverage come from the zoning bylaw, so ask the building department what your parcel allows before paying for full drawings.",
+        "Going up over the garage avoids a new foundation, which makes it a frequent choice on 1980s and 1990s plans. Our documented example is in Groton, where a [second story was built over the garage](/projects/second-story-addition-over-garage) and carried from winter framing to finished bedrooms, a walk-in closet and a laundry room."
+      ]
+    },
+    {
+      "heading": "Insulation and heat for the new rooms",
+      "paragraphs": [
+        "Wrentham has followed the stretch energy code since January 1, 2022. The new walls, roof and windows go through that stricter review, so insulation levels, air sealing details and window ratings should be settled on the drawings rather than argued about at the insulation inspection.",
+        "Heat is the other half. Oil, gas and electric systems all appear in town, and new rooms need a plan of their own: extend the ductwork, add a zone to the boiler, or install a separate heat pump. Ask which option the proposal assumes, because the answer also changes the electrical scope."
+      ]
+    },
+    {
+      "heading": "Licensing, drawings and the proposal",
+      "paragraphs": [
+        "Structural work on a Massachusetts home must run under a licensed construction supervisor; FBS holds CSL CS-117744 and HIC registration 179686. The written estimate should break out foundation, framing, roofing, windows, siding, insulation, drywall and finishes so you can see what is in and what is not.",
+        "Our [home additions service](/services/home-additions) describes the full scope, and the [Wrentham service area page](/service-areas/wrentham) gives the town overview. We also build in [Walpole](/service-areas/walpole) and [Sharon](/service-areas/sharon)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the garage on my Wrentham colonial carry rooms above it?",
+      "answer": "Often, but its walls and slab edge were built for a roof, not a floor. The header over the garage door is the usual weak point and is commonly replaced with an engineered beam."
+    },
+    {
+      "question": "Does an addition put the whole house under the stretch code?",
+      "answer": "The code applies to the new work. The existing rooms are not rebuilt to the new standard, but the joint between old and new has to be sealed and insulated properly."
+    },
+    {
+      "question": "Who prepares the plans for an addition?",
+      "answer": "The building department needs drawings with framing details, and longer spans usually need an engineer's beam calculations. The estimate should state who provides them."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2); DOER; ACS 2020-2024"
+}

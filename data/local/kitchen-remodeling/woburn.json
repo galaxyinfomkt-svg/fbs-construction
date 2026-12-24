@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Woburn, MA two-families and multi-unit houses: stacked kitchens, shared drains, gas ranges on National Grid, fire separation.",
+  "answer": "A large share of Woburn kitchens sit in two- and three-family houses, where the kitchen upstairs stands right over the one downstairs and they share a drain stack. FBS Construction remodels kitchens in Woburn, in owner units and rental units alike, from new cabinets and counters to full layout changes, planned around the unit above or below.",
+  "sections": [
+    {
+      "heading": "Kitchens stacked on kitchens",
+      "paragraphs": [
+        "Census counts 2,212 Woburn homes in two-unit buildings and 1,077 more in buildings with three or four units. In most of them the kitchens line up floor over floor because they share a drain stack and a vent through the roof. Keeping the sink on that wall makes plumbing simple; moving it to an island or across the room means a new drain path through the floor framing, and in an upper unit that framing is the ceiling of the neighbor's kitchen.",
+        "Before demolition, confirm where the shutoffs are for each unit and whether the stack itself needs replacing. Old cast iron with rusted hubs is easier to swap while the wall is open than after new cabinets are hung."
+      ]
+    },
+    {
+      "heading": "Fire separation and sound between units",
+      "paragraphs": [
+        "The floor-ceiling assembly between two dwelling units is a fire separation, and so are the walls around a shared stairway. Cutting into either for a recessed light, a duct or a new drain means restoring the rating with the right drywall, sealant and fittings. Ask the estimate to say how penetrations will be closed.",
+        "Sound is the other neighbor issue. Tile or wood on the upper kitchen floor carries footsteps downstairs; an acoustic underlayment and insulation in the joist bays cut that noticeably."
+      ]
+    },
+    {
+      "heading": "Gas service and the range hood",
+      "paragraphs": [
+        "Gas heats 51% of occupied Woburn homes, and National Grid (Boston Gas) is the gas utility, so most kitchens here can keep or add a gas range. Each unit usually has its own meter; a new range location means a new branch line by a licensed gas fitter, with its own permit.",
+        "Venting is where many multi-family kitchens fall short. A recirculating microwave hood moves grease but not moisture or combustion byproducts. Ducting a hood outside through an exterior wall is usually possible in a side-facing kitchen; in an interior kitchen, plan the duct route before choosing cabinets, since it often has to run through an upper cabinet or a soffit."
+      ]
+    },
+    {
+      "heading": "Rental units and owner units",
+      "paragraphs": [
+        "Owners who live in one unit and rent the other often remodel both on different schedules. The rental kitchen favors durable, easily replaced parts: solid cabinet boxes, a single-bowl sink, simple stone or quartz, and flooring that survives move-outs. The owner kitchen can take the island and the custom details.",
+        "Plumbing, gas and electrical each carry a permit in Massachusetts, separate from the building permit. FBS Construction is licensed under CSL CS-117744 and HIC 179686, has been in business since 2010 and is based in Whitinsville, about 60 min from Woburn. After a site visit you receive a free written estimate. Details are on the [kitchen remodeling service](/services/kitchen-remodeling) and the [Woburn page](/service-areas/woburn); [Reading](/service-areas/reading) is nearby."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move the sink in my Woburn two-family kitchen?",
+      "answer": "Usually, but the drain needs slope and a vent, and in an upper unit it runs through the ceiling below. Short moves along the same wall are simplest."
+    },
+    {
+      "question": "Do the tenants downstairs need notice?",
+      "answer": "Plan for it. Water may be shut off for the whole building during stack work, and noise carries through the floor, so agree on days and hours before work starts."
+    },
+    {
+      "question": "Gas or induction for a multi-family kitchen?",
+      "answer": "Both work. Gas needs a fitter and a vented hood; induction needs a dedicated circuit, so check that the unit's electrical panel has room."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25024, B25040); MassGIS utilities"
+}

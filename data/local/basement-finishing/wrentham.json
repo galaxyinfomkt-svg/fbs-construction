@@ -1,0 +1,42 @@
+{
+  "meta": "Basement finishing in Wrentham, MA: dry walls first, rooms planned around oil tanks and boilers, egress for bedrooms, flooring for below grade.",
+  "answer": "Nearly half of Wrentham's homes heat with oil, so most basements hold a burner and a tank that the finished plan must work around. With about 50 inches of precipitation a year, the space also has to be proven dry before any framing goes up.",
+  "sections": [
+    {
+      "heading": "Working around the oil tank and burner",
+      "paragraphs": [
+        "The Census counts 2,019 Wrentham homes heated with oil, 47% of those occupied. In most, the tank and the boiler or furnace live in the basement. They need clear space for service and filling, combustion air, and fire separation where a finished room sits beside them. If the tank is aging, the basement project is the moment to decide whether to replace it, move it or change the heating system.",
+        "Gas-heated houses have similar needs around the furnace, water heater and flue. Either way, keep the mechanical room reachable through a full-size door, and never box in the main shutoffs or a cleanout."
+      ]
+    },
+    {
+      "heading": "Water before walls",
+      "paragraphs": [
+        "NOAA's 1991-2020 normals give Wrentham about 50 inches of rain and melted snow a year. Most basement water starts outdoors: gutters that empty at the foundation, grade that slopes toward the house, a window well with no drain. Fix those first, then look for white mineral deposits, staining at the floor joint and damp patches after a storm.",
+        "Inside, pick materials that survive a wet episode: rigid foam against the concrete instead of fiberglass touching the wall, treated bottom plates, and flooring made for below grade. If the house has a sump, ask whether it needs a battery backup, and plan a dehumidifier with a drain line."
+      ]
+    },
+    {
+      "heading": "Bedrooms, ceilings and code",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape opening, either an egress window with a proper well or a door to the outside. Girders and trunk ducts in 1980s and 1990s homes often run down the middle of the basement, so lay out rooms so the lowest soffit falls over a hall or closet rather than across a family room.",
+        "Wiring, smoke and carbon monoxide alarms and any bath plumbing are done by licensed trades under permits. Our [basement finishing service](/services/basement-finishing) lists the scope, and the [Wrentham page](/service-areas/wrentham) covers the town. We also serve [Sharon](/service-areas/sharon)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I finish the basement next to my oil tank?",
+      "answer": "Yes, with clearance for service and delivery, fire separation where required and good ventilation. Many owners replace an aging tank before the walls go up."
+    },
+    {
+      "question": "What flooring holds up in a Wrentham basement?",
+      "answer": "Products rated for below grade, such as luxury vinyl plank or tile over a vapor control layer. Solid hardwood and standard carpet pad hold moisture and tend to fail."
+    },
+    {
+      "question": "Does a finished basement need its own heat source?",
+      "answer": "It needs heat sized for the space, either an extension of the existing system or a separate unit. Left unheated, the room usually stays damp and cold."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); NOAA 1991-2020"
+}

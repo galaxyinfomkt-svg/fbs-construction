@@ -1,0 +1,47 @@
+{
+  "meta": "Kitchen remodeling in Weston, MA for 1950s and 1960s houses: opening ranch walls, rewiring, island clearances, gas lines and outdoor venting.",
+  "answer": "FBS Construction remodels kitchens in Weston, MA, including the many houses built after the war. The Census puts 16% of Weston homes in the 1950s and 12% in the 1960s, and kitchens from those decades share the same limits: a closed room, short counter runs and wiring planned for far fewer appliances.",
+  "sections": [
+    {
+      "heading": "The postwar kitchen and what holds it back",
+      "paragraphs": [
+        "The state inventory lists 79 Postwar Traditional houses and 56 ranches in town. Their kitchens were usually walled off from the dining room, lit by one ceiling fixture and fed by a handful of circuits. A full remodel normally rewires the room to current code with dedicated appliance circuits and properly spaced countertop receptacles, and that alone can mean new runs back to the panel.",
+        "In a ranch, the wall between kitchen and living room often carries ceiling joists. A flush beam keeps the ceiling flat; a dropped beam is quicker to install and leaves a visible header. Because the choice shapes how the open room looks, settle it on the drawings rather than after the wall is down."
+      ]
+    },
+    {
+      "heading": "Gas, venting and the cooktop",
+      "paragraphs": [
+        "Utility gas heats 2,570 Weston homes in the ACS count, so a line is often already in the basement. Moving a range is permitted work for a licensed gas fitter. Whatever the fuel, the hood should discharge outdoors, and a high-capacity hood in a tight house may need makeup air so it does not pull exhaust from a water heater back into the room."
+      ]
+    },
+    {
+      "heading": "Layout choices that last",
+      "paragraphs": [
+        "Lay out the work zones first: sink, cooktop and refrigerator each with landing space beside them, and an aisle wide enough for two cooks. An island only works with clearance on every side; in many mid-century rooms a peninsula fits better. Wall cabinets on an exterior wall may need blocking added, because original studs are not always where the installer expects them.",
+        "Floor height is easy to miss. New tile or wood laid over old layers can leave the kitchen higher than the hall next to it, so agree early on a transition or on stripping old layers. The dishwasher and range also need the finished floor to run under them."
+      ]
+    },
+    {
+      "heading": "Before you sign",
+      "paragraphs": [
+        "Ask that the estimate show cabinets, counters, electrical, plumbing, gas, flooring, drywall and paint as separate lines, and name who pulls each permit. FBS Construction writes a free estimate after seeing the room. See the [kitchen remodeling service](/services/kitchen-remodeling) and the [Weston service area page](/service-areas/weston), or [reach us here](/contact). We also serve [Natick](/service-areas/natick)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a 1950s Weston kitchen be opened to the living room?",
+      "answer": "Often yes. If the wall is bearing, a beam with posts carried down to the foundation replaces it, sized from span tables or by an engineer, under a building permit."
+    },
+    {
+      "question": "Will a new kitchen force a panel upgrade?",
+      "answer": "Not always. The electrician should run a load calculation with the new appliances listed. A panel with no open spaces is the usual reason an upgrade is needed."
+    },
+    {
+      "question": "What happens to old flooring layers under the cabinets?",
+      "answer": "If several layers have built up, removing them to the subfloor keeps heights in line with the rest of the house. Old sheet flooring and its adhesive should be tested for asbestos before it is disturbed."
+    }
+  ],
+  "sources": "ACS 2020-2024; MACRIS"
+}

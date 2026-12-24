@@ -1,0 +1,49 @@
+{
+  "meta": "Kitchen remodeling in Winchester, MA: keeping or retiring the gas range, venting a hood through old walls, and laying out the back-of-house kitchen.",
+  "answer": "In Winchester, 4,822 homes heat with utility gas from National Grid, and where gas already heats the house a line to the range is usually close by, so a kitchen remodel here starts with one practical choice: stay with gas cooking or move to induction. FBS Construction plans the layout, coordinates the licensed trades and builds the cabinets, counters and floor.",
+  "sections": [
+    {
+      "heading": "The fuel decision comes before the cabinet order",
+      "paragraphs": [
+        "If the range stays gas and stays in place, the existing shutoff and flex connector usually carry over. Moving it across the room means a new gas run, a pressure test and an inspection, handled by a licensed gas fitter. A pro-style range with high-output burners may also need a larger hood and makeup air, which affects the wall and ceiling plan.",
+        "Choosing induction shifts the work to the electrical side. The cooktop wants its own heavy circuit, and in a house with an older panel the electrician should confirm capacity before the appliance is ordered. About 1,238 Winchester homes already heat with electricity, and those owners in particular should check whether the service has room for both heat and cooking. Either way, decide before cabinets are measured, because appliance width and depth set every run beside them."
+      ]
+    },
+    {
+      "heading": "Getting a hood vented in an older house",
+      "paragraphs": [
+        "A hood that blows into a cabinet does little. The duct should go outdoors by the shortest path with few elbows, which in a two-story colonial usually means through the rear wall rather than up through the bedroom floor. Check what sits in that wall first: windows, the back door, a gutter downspout or the meter can all limit where the cap goes.",
+        "If the kitchen shares a wall with a stair or a chimney chase, the duct route may have to change. Planning it with the layout avoids a hood placed where it can never be ducted properly."
+      ]
+    },
+    {
+      "heading": "Laying out the back-of-house kitchen",
+      "paragraphs": [
+        "Kitchens in prewar colonials typically sit at the rear corner of the house with a door to the yard, a back stair or a butler's pantry, and windows on two walls. That leaves less wall for upper cabinets than people expect. Common fixes are tall pantry units on the one solid wall, a peninsula instead of a full island, or absorbing the pantry and back hall into the room.",
+        "Before removing a pantry or back hall wall, confirm whether it hides a waste line from an upstairs bath or a heating riser. Those can be rerouted, but they belong in the plan and the estimate, not as a discovery during demolition."
+      ]
+    },
+    {
+      "heading": "What the estimate should name",
+      "paragraphs": [
+        "Cabinet maker and door style, counter material and edge, sink and faucet, every appliance with its fuel and circuit, the hood model and duct path, flooring and underlayment, lighting, and who obtains each permit. Plumbing, gas and electrical permits in Massachusetts are pulled by the licensed trade doing that work, with the general contractor coordinating the schedule.",
+        "See the [kitchen remodeling service](/services/kitchen-remodeling) for the range of options, and the [Winchester service area](/service-areas/winchester) for the town overview. FBS Construction also builds kitchens in nearby [Medford](/service-areas/medford) and [Arlington](/service-areas/arlington)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can our Winchester kitchen keep its radiator under the window?",
+      "answer": "Yes, if the sink or base cabinets are planned around it, though that wall usually holds the sink. Many owners swap the radiator for a toe-kick heater or a slim panel unit placed elsewhere so the wall is free for cabinets."
+    },
+    {
+      "question": "Is a gas line needed for a new range location?",
+      "answer": "Only if you stay with gas and the range moves. A licensed gas fitter runs and tests the new line under its own permit. If the range becomes induction, the old line is capped properly instead."
+    },
+    {
+      "question": "Do we lose the kitchen for the whole project?",
+      "answer": "For the main part, yes. Setting up a temporary station with a microwave, a sink nearby and the old refrigerator in another room makes that period manageable."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Wrentham, MA: covered decks built for 122 mph design wind, uplift connectors, flashing at the house and footings for the load.",
+  "answer": "Wrentham sits 24 miles from the coast, and 780 CMR gives it a 122 mph design wind speed. A roof over a deck behaves like a sail in that wind, so posts, beams and rafters need uplift hardware and footings that hold the structure down as well as up.",
+  "sections": [
+    {
+      "heading": "Why wind matters as much as weight",
+      "paragraphs": [
+        "A deck roof is open underneath. Wind from the side pushes up on its underside as well as on top, and every connection has to resist that pull. At Wrentham's 122 mph design speed that means metal connectors from rafter to beam, beam to post and post to footing, not toenails. The footing itself must be heavy or deep enough to resist being lifted, which is a different check from the one used for the deck floor.",
+        "Snow still counts. A low roof beside a taller house wall collects snow sliding off the main roof, so the rafters and beam are sized for that drift as well as for the town's 40 psf ground snow."
+      ]
+    },
+    {
+      "heading": "Checking the deck underneath",
+      "paragraphs": [
+        "A deck built for people is not automatically ready for a roof. Before design, look at what the existing posts sit on, how the ledger is fastened, and whether the beam spans can take point loads where the roof posts land. Often the answer is new footings at the roof posts with the deck floor left in place around them.",
+        "Our documented example comes from Groton, where a whole-house exterior job included a [new covered deck with white railings](/projects/groton-siding-windows-deck-and-front-porch), built after the old deck came out."
+      ]
+    },
+    {
+      "heading": "Tying the roof into the house",
+      "paragraphs": [
+        "The new roof meets the house either at the wall or at the main roof plane. Against the wall, a ledger is bolted through the sheathing into the house framing, with step and counter flashing behind the siding and a kick-out at the lower end. Tying into the main roof means cutting in a valley, lined with ice barrier and woven into the existing shingles.",
+        "Underneath, choose exposed rafters, a vaulted beadboard ceiling or a flat finished ceiling, and run wiring for a fan and lights before it closes."
+      ]
+    },
+    {
+      "heading": "Plans and permits",
+      "paragraphs": [
+        "A roof over a deck is structural and needs a building permit. See the [deck roofs service](/services/deck-roofs) or the [Wrentham page](/service-areas/wrentham). We also serve [Sharon](/service-areas/sharon) and [Walpole](/service-areas/walpole)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my Wrentham deck roof be nearly flat?",
+      "answer": "Yes, with a membrane instead of shingles. A low-slope roof holds more snow, so it is framed for the 35 psf flat-roof value."
+    },
+    {
+      "question": "Do I need new footings to cover my deck?",
+      "answer": "Usually at least under the posts that carry the roof. Original deck footings were sized for the floor and rarely for a roof's weight and uplift."
+    },
+    {
+      "question": "Should the deck roof match the house shingles?",
+      "answer": "On a pitched roof, yes; it is the simplest way to make the addition look original. A low-slope membrane roof is not visible from the ground."
+    }
+  ],
+  "sources": "780 CMR Table 301.2(2)"
+}

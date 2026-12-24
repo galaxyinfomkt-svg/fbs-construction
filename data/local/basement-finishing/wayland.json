@@ -1,0 +1,49 @@
+{
+  "meta": "Basement finishing in Wayland, MA: dealing with oil tanks, damp foundations near the Sudbury River and Dudley Pond, egress and insulation before framing.",
+  "answer": "Finishing a Wayland basement often starts with what sits in it: 1,192 occupied homes in town (24%) still heat with oil, and the tank and boiler usually occupy prime floor space. FBS Construction finishes Wayland basements once water, mechanicals and insulation are sorted, so the new room stays dry and comfortable.",
+  "sections": [
+    {
+      "heading": "The oil tank question",
+      "paragraphs": [
+        "An indoor oil tank can stay, but the finished room has to work around it, with access kept clear for deliveries and service. Many owners use a basement project as the time to move to gas, where a main reaches the street, or to heat pumps. In Massachusetts the local fire department issues a permit before an oil tank is taken out, and a licensed company cleans and removes it.",
+        "Changing the heating system also frees the chimney flue that served the boiler. If it is no longer needed, it can be capped or reused for a water heater, and that choice affects how the mechanical corner is framed."
+      ]
+    },
+    {
+      "heading": "Water before walls",
+      "paragraphs": [
+        "Wayland sits at 117 feet above sea level, and lots close to the Sudbury River or Dudley Pond can have a higher water table than houses on the ridges. If the basement shows efflorescence, a tide line on the walls or a damp slab in spring, the fix comes first: grading and gutters outside, then an interior perimeter drain to a sump if water still finds its way in.",
+        "A simple test is a square of plastic taped to the slab for a few days. Moisture under it points to vapor coming through the concrete, which calls for a vapor-retarding layer under any new floor."
+      ]
+    },
+    {
+      "heading": "Insulation and framing",
+      "paragraphs": [
+        "Fiberglass batts against a concrete wall trap moisture and grow mold. Rigid foam or closed-cell spray foam applied directly to the foundation, then a stud wall inside it, keeps the cold surface away from anything that can rot. The rim joist above the wall is a major air leak and gets sealed in the same step.",
+        "Ceiling height decides a lot. Ducts and beams that hang low may be boxed in, rerouted or left exposed and painted."
+      ]
+    },
+    {
+      "heading": "Bedrooms, exits and permits",
+      "paragraphs": [
+        "A basement bedroom needs an emergency escape opening, usually an egress window with a well dug outside it, plus smoke and carbon monoxide alarms. A bathroom below the main drain line may need an ejector pump.",
+        "Details on scope are on the [basement finishing service page](/services/basement-finishing), and the [Wayland area page](/service-areas/wayland) covers the town. FBS Construction, CSL CS-117744 and HIC 179686, also finishes basements in [Lincoln](/service-areas/lincoln) and offers a free written estimate after a site visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I have to remove the oil tank to finish my basement?",
+      "answer": "No. It can stay with proper clearances and access, but many owners switch fuels during the project to gain the space."
+    },
+    {
+      "question": "Is a sump pump required in a Wayland basement?",
+      "answer": "Only where water shows up. Homes with seasonal dampness or a high water table often benefit from an interior drain and sump."
+    },
+    {
+      "question": "Can a finished basement have a legal bedroom?",
+      "answer": "Yes, with an egress opening, adequate ceiling height and working smoke and carbon monoxide alarms."
+    }
+  ],
+  "sources": "ACS 2020-2024 (B25040); USGS; Mass. fire code"
+}

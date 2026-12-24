@@ -1,0 +1,47 @@
+{
+  "meta": "Interior remodeling in Weston, MA: plaster and lath, balloon framing, Queen Anne floor plans and lead-safe work in houses from the 1800s on.",
+  "answer": "FBS Construction remodels interiors in Weston, MA: reworked floor plans, new trim and flooring, finished attics and second-floor rooms. The state inventory dates 286 Weston buildings to the 1800s, so interior work here often starts with finding out what the walls and floors are made of.",
+  "sections": [
+    {
+      "heading": "Reading an older interior before demolition",
+      "paragraphs": [
+        "Plaster on wood lath, balloon framing with stud bays running from basement to attic, and floors that have settled out of level are all normal in houses of that age, and each one changes the plan. Plaster cracks well beyond the wall being cut, so the scope should say whether damaged areas are patched, skimmed, or rebuilt in blueboard and veneer plaster. Balloon framing needs fire blocking at each floor once the bays are open. A sagging floor is sometimes a joist notched long ago for a drain line rather than a true structural fault.",
+        "Treat painted surfaces in any house built before the late 1970s as lead-containing until tested. The contractor should be certified for lead-safe renovation and describe containment and cleanup in writing."
+      ]
+    },
+    {
+      "heading": "Queen Anne plans and modern living",
+      "paragraphs": [
+        "MACRIS records 69 Queen Anne houses in Weston. Their plans are irregular: turrets, angled bays, back stairs and small rooms around a central hall. Owners usually want a larger kitchen and family space without losing the woodwork that gives the house its character. The practical route is to take out secondary walls such as a pantry partition or a servant hall, keep the front parlors and main stair, and reuse trim from the removed walls to patch what remains.",
+        "Pocket doors, built-in china cabinets and mantels can usually be rehung or restored rather than replaced. Tracing casing and baseboard profiles at the start lets a millwork shop run matching stock for any new openings."
+      ]
+    },
+    {
+      "heading": "Mid-century interiors",
+      "paragraphs": [
+        "Weston's postwar ranches and modern houses have drywall, plainer trim, and sometimes exposed beams or tongue-and-groove ceilings. Removing a wall under a cathedral ceiling is rarely as simple as it looks, because ridge beams and point loads have to be traced to the foundation. Radiant tubing in floors or ceilings must be located before any fastener goes in."
+      ]
+    },
+    {
+      "heading": "Scope, permits and where to start",
+      "paragraphs": [
+        "Removing or altering a bearing wall is permitted work in Massachusetts under a licensed construction supervisor; FBS holds CS-117744. A useful estimate separates demolition, structure, electrical, plumbing, plaster or drywall, finish carpentry and painting, so you can see where each choice changes the scope. Our [interior remodeling service page](/services/interior-remodeling) lists what we take on, and the [Weston page](/service-areas/weston) covers the town. We also work in [Newton](/service-areas/newton) and [Waltham](/service-areas/waltham)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the plaster walls in an old Weston house be kept?",
+      "answer": "Usually, where they are sound. Loose plaster can be reattached with plaster washers or injected adhesive and then skim-coated. Walls opened for new wiring are often easier to rebuild in blueboard and veneer plaster."
+    },
+    {
+      "question": "Does a Weston interior remodel need a permit if no walls move?",
+      "answer": "Paint and flooring usually do not. New wiring, plumbing or any structural change does, and the town building department makes the final call."
+    },
+    {
+      "question": "How is dust kept out of the rest of an occupied house?",
+      "answer": "Ask for plastic containment with zipper doors, sealed return grilles, floor protection along the work path, and HEPA vacuuming at the end of each day."
+    }
+  ],
+  "sources": "MACRIS via MassGIS"
+}

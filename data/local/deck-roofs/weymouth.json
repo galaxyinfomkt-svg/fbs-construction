@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in Weymouth, MA: covers built for a 122 mph design wind and 30 psf flat-roof snow, with posts, footings and flashing checked first.",
+  "answer": "Massachusetts code assigns Weymouth a 122 mph design wind, and an open roof over a deck catches wind from below as well as above. FBS Construction builds roofs over new and existing decks in Weymouth, anchored against uplift, sized for snow and flashed into the house so the cover does not start a leak.",
+  "sections": [
+    {
+      "heading": "Wind under an open roof",
+      "paragraphs": [
+        "An enclosed room has walls that resist wind. A deck roof is open on three sides, so a gust can get under the roof deck and lift it. With a 122 mph design wind in 780 CMR for Weymouth, the load path has to run continuously from the rafters down to the footings: hurricane ties or straps at every rafter, rated post-to-beam connectors, post bases anchored into concrete, and footings heavy and deep enough to resist being pulled up.",
+        "Toenailed rafters and posts set loose in a bracket are the details that fail first. On an estimate, ask what connector hardware is specified at each joint and whether it is rated for the exposure."
+      ]
+    },
+    {
+      "heading": "Snow on a low pitch",
+      "paragraphs": [
+        "The state table lists Weymouth's flat-roof snow load at 30 psf. Deck roofs are often low-slope, because they run under second-floor windows, so snow sits on them instead of sliding off. That pushes rafter depth, beam size and post spacing up. A roof that meets the main house under an eave also collects what slides off the upper roof, which is a heavier, concentrated load right at the ledger.",
+        "Low slopes also affect the roofing. Below a certain pitch, asphalt shingles are not allowed; a membrane or standing-seam metal roof is used instead. Metal sheds snow quickly but can drop it onto the deck stairs, so think about where it will land."
+      ]
+    },
+    {
+      "heading": "Tying into the house",
+      "paragraphs": [
+        "Where the deck roof meets the wall, the siding is opened, a ledger or rafter plate is fastened to the house framing, and step or counter flashing is woven behind the siding and over the new roof. Skipping that and relying on caulk is the most common source of leaks into the rim joist and the room below.",
+        "Inside the cover, a ceiling of beadboard or PVC hides the framing and gives a place for a fan, lights and a heater. Plan those boxes and wire runs before the ceiling is installed."
+      ]
+    },
+    {
+      "heading": "Planning the cover",
+      "paragraphs": [
+        "Adding a roof to a deck is a structural change that needs a building permit. FBS supervises it under CSL CS-117744. See the [deck roofs service page](/services/deck-roofs) for options, and the [Weymouth page](/service-areas/weymouth) for town details. The [covered deck FBS built in Groton](/projects/groton-siding-windows-deck-and-front-porch), part of a whole-house exterior job, shows the finished result; there is no published Weymouth deck roof yet. Deck roofs in [Milton](/service-areas/milton) are planned the same way. The estimate is in writing and free once we have seen the deck."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my existing Weymouth deck support a roof?",
+      "answer": "Only if the footings, posts and beam are sized for the roof and snow, and the ledger is properly bolted and flashed. Most existing decks need new footings and posts at the roof corners."
+    },
+    {
+      "question": "What roofing goes on a low-slope deck cover?",
+      "answer": "If the pitch is too low for shingles, use a single-ply membrane or standing-seam metal. Both handle low slopes; metal sheds snow faster but needs a plan for where the snow drops."
+    },
+    {
+      "question": "Why does wind matter so much for a deck roof?",
+      "answer": "It is open underneath, so wind pushes up on it. Every connection from rafter to footing needs rated hardware to hold it down."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": "Window replacement in West Boylston, MA: insert or full-frame units in pre-1980 houses, lead-safe removal, and choices for electric-heated homes.",
+  "answer": "Two-thirds of West Boylston homes, 67%, were built before 1980, so most window projects there replace original wood sash or early replacements in old frames. FBS Construction measures each opening, decides between insert and full-frame units, and removes old painted sash with lead-safe methods.",
+  "sections": [
+    {
+      "heading": "Insert or full-frame",
+      "paragraphs": [
+        "An insert window fits inside the existing frame after the old sash, stops and weights are removed. It keeps the interior trim and plaster intact and is the common choice when the frame and sill are sound. The weight pockets left behind should be filled with insulation before the insert is set.",
+        "A full-frame replacement takes the window out to the rough opening. It is more work but lets the installer see the framing, repair rot at the sill, and flash the opening properly with sill pan and tape into the weather barrier. It is the right call when the sill is soft, when the siding is also coming off, or when the opening size will change."
+      ]
+    },
+    {
+      "heading": "Lead paint on old sash",
+      "paragraphs": [
+        "Wood windows in houses from before 1980 very often carry lead paint, and the friction surfaces of a double-hung window are where it turns to dust. Massachusetts requires lead-safe work practices from renovators who disturb painted surfaces in older homes: containment, plastic on the floor, HEPA cleanup and verification. Ask the contractor to describe the containment before the work starts."
+      ]
+    },
+    {
+      "heading": "Electric heat and window choice",
+      "paragraphs": [
+        "The Census counts 401 West Boylston homes heated mainly by electricity, supplied by the West Boylston Municipal Lighting Plant. In those houses, heat loss through old single glazing shows up directly on the electric bill. A low-e double-glazed unit with warm-edge spacers and a tight air seal helps, and in north-facing rooms triple glazing may be worth comparing. Ask the light plant whether it has its own efficiency programs before choosing.",
+        "Whatever the heating fuel, the air seal around the frame matters as much as the glass. Low-expansion foam or backer rod and sealant between frame and opening, then trim reinstalled, keeps drafts from bypassing the new window."
+      ]
+    },
+    {
+      "heading": "Bedrooms, styles and the estimate",
+      "paragraphs": [
+        "In a bedroom, the replacement window has to keep or improve the emergency escape opening the original provided. On older houses, a double-hung with simulated divided lites usually matches the facade better than a slider or casement.",
+        "A good estimate lists each opening, insert or full-frame, the glass package, the exterior trim treatment and the interior finish. FBS Construction gives that in writing after a site visit. Read more on the [window replacement service](/services/window-replacement), and about the town's houses on the [West Boylston page](/service-areas/west-boylston). We also serve nearby [Sterling](/service-areas/sterling) and [Princeton](/service-areas/princeton)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are insert windows a good choice for a West Boylston house from the 1950s?",
+      "answer": "If the frames and sills are sound, yes. If the sill is rotted or the siding is being replaced, full-frame units are the better option."
+    },
+    {
+      "question": "Do old windows in West Boylston homes contain lead paint?",
+      "answer": "In houses built before 1980 that is likely. Removal should follow lead-safe practices with containment and HEPA cleanup."
+    },
+    {
+      "question": "Does the town's light plant offer window incentives?",
+      "answer": "Ask the West Boylston Municipal Lighting Plant directly. Municipal plants run their own programs, separate from statewide ones."
+    }
+  ],
+  "sources": "ACS 2020-2024; MassGIS utilities"
+}

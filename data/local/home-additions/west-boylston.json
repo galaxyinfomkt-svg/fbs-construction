@@ -1,0 +1,48 @@
+{
+  "meta": "Home additions in West Boylston, MA: dormers and second floors on 1950s capes, rear bump-outs, and roof framing sized for the town's 50 psf ground snow.",
+  "answer": "In West Boylston 78% of homes are owner-occupied, and many of those owners would rather build a bedroom suite than sell. FBS Construction plans additions there around the house that already stands, with the 50 psf ground snow load written into the roof framing from the first drawing.",
+  "sections": [
+    {
+      "heading": "Three ways a West Boylston house usually grows",
+      "paragraphs": [
+        "The Census counts 2,012 detached houses in town, and the addition that fits depends on which one you own. On a cape, the easiest square footage to claim is often already overhead: a full-width shed dormer on the back slope turns two sloped bedrooms with knee walls into rooms you can stand up in, and leaves the street side looking much as it did. On a ranch, the choice is between a rear bump-out on its own foundation and a full second floor, which changes the house far more.",
+        "The third option is the garage. Building rooms over an attached garage keeps the yard intact and reuses a foundation that is already there. Our [second-story addition over a garage in Groton](/projects/second-story-addition-over-garage) shows that sequence from winter framing to the finished hallway, bedrooms, walk-in closet and laundry."
+      ]
+    },
+    {
+      "heading": "Roof framing for a 50 psf snow town",
+      "paragraphs": [
+        "780 CMR sets the ground snow load for West Boylston at 50 psf. That number drives rafter or truss size, header size over new openings and the connections at the top plate. The detail that gets missed is the step: wherever a new roof sits lower than an existing one, or meets it in a valley, wind piles snow into a drift, and the engineer has to design that section for more than the flat number.",
+        "At the tie-in, ask how the new roof will meet the old one. A clean job strips the existing shingles back far enough to weave in an ice-and-water membrane along the eaves and through every valley, rather than lapping new roofing over old."
+      ]
+    },
+    {
+      "heading": "What the old house has to support",
+      "paragraphs": [
+        "A footing poured for a one-story house was never sized for a second floor. Before anyone draws a second story, the existing foundation, the girder in the basement and the posts under it need to be checked, and some houses need new footings or a steel beam before framing can start. A bump-out avoids most of that because it sits on its own foundation.",
+        "Adding a bedroom has a second consequence. If the house has a septic system, the board of health reviews whether that system is rated for the new bedroom count under Title 5, and that answer should come before design money is spent. Heating is the other check: a boiler or furnace sized for the original rooms may not carry the new ones without a new zone or a separate system."
+      ]
+    },
+    {
+      "heading": "Reading an addition estimate",
+      "paragraphs": [
+        "Structural work like this is permitted under a licensed construction supervisor; FBS Construction holds CSL CS-117744. The written estimate should show the foundation type, framing and sheathing, how the roof ties in, the siding and trim to match the house, windows, insulation, the heating and electrical extensions, and who handles the drawings. The [home additions service](/services/home-additions) covers the addition types in more detail, and the [West Boylston page](/service-areas/west-boylston) looks at the town's housing as a whole."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a dormer or a full second floor the better fit for a West Boylston cape?",
+      "answer": "A rear shed dormer adds usable upstairs space with less structural work and keeps the front of the house intact. A full second floor gives more room but usually means reinforcing the foundation and girder first."
+    },
+    {
+      "question": "Do I need an engineer for an addition?",
+      "answer": "For a second story, an over-garage addition or any roof that creates a snow drift against the house, yes. The building department will want stamped framing or beam sizing for those."
+    },
+    {
+      "question": "Can my current boiler heat the new rooms?",
+      "answer": "Sometimes, with a new zone. Have a heat-loss calculation done for the addition and compare it with the spare capacity of the existing system before deciding."
+    }
+  ],
+  "sources": "ACS 2020-2024; 780 CMR 10th ed."
+}

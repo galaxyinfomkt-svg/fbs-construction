@@ -1,0 +1,48 @@
+{
+  "meta": "Kitchen remodeling in West Boylston, MA: gas ranges on Eversource lines, induction on the town light plant, and cabinets fit to older, out-of-square walls.",
+  "answer": "About 1,254 West Boylston homes heat with utility gas from Eversource, so many kitchens there can keep or add a gas range, while others plan around induction and the town's own electric plant. FBS Construction settles that fuel choice, the circuits and the cabinet layout before anything is ordered.",
+  "sections": [
+    {
+      "heading": "Gas cooking on an existing service",
+      "paragraphs": [
+        "In houses already on Eversource (NSTAR Gas), a gas range is usually a branch off the existing line. The questions are whether that line is large enough to feed a bigger range on top of the furnace or boiler and water heater, and where the new shutoff will sit behind the appliance. A licensed gas fitter does the connection under its own permit, and the work is pressure-tested before the range is set.",
+        "A stronger burner also means a stronger hood. Duct it outside through the shortest route with smooth metal pipe, and ask whether the size chosen will require make-up air, since a powerful hood in a tight house can pull exhaust back down the flue of a gas appliance."
+      ]
+    },
+    {
+      "heading": "Induction and the West Boylston Municipal Lighting Plant",
+      "paragraphs": [
+        "Electric service in town comes from the West Boylston Municipal Lighting Plant. An induction cooktop or electric range needs a dedicated heavy circuit, and in a house with an older panel the electrician may recommend a new panel or a larger service. Any meter or service change is coordinated with the light plant, so have the load calculation done during design.",
+        "A kitchen remodel also adds smaller loads that add up: a microwave and dishwasher on separate circuits, countertop outlets every few feet with GFCI and AFCI protection, and lighting under the cabinets. Those belong on the electrical plan, not left to the day of rough wiring."
+      ]
+    },
+    {
+      "heading": "Cabinets in houses that are not square",
+      "paragraphs": [
+        "Older kitchens in town rarely have straight walls or level floors. Before cabinets go in, the installer finds the high point of the floor, shims every base to a level line and scribes filler strips and end panels to the wall. Skipping that step shows up as gaps along the countertop backsplash and doors that drift open.",
+        "Soffits over the upper cabinets often hide a duct, a drain or a beam. Ask that they be opened during demolition rather than assumed empty, because that decides whether the uppers can run to the ceiling. Stone counters are templated after the base cabinets are fixed in place, not from the drawings."
+      ]
+    },
+    {
+      "heading": "Writing down the scope",
+      "paragraphs": [
+        "A clear estimate lists the cabinet line, door style and finish, the countertop material and edge, each appliance with its fuel or circuit, the hood and its duct route, flooring, backsplash and lighting. FBS Construction gives that estimate in writing after visiting the kitchen. The [kitchen remodeling service](/services/kitchen-remodeling) shows the project types, and the [West Boylston page](/service-areas/west-boylston) explains how the town's houses were built."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I move my gas range to an island in a West Boylston kitchen?",
+      "answer": "Yes, if a gas line can run under the floor to the island and the hood or downdraft can vent outside. A finished ceiling below makes that harder, so check the basement first."
+    },
+    {
+      "question": "Who approves a larger electric service for an induction range?",
+      "answer": "Your electrician files the permit, and the meter work is scheduled with the West Boylston Municipal Lighting Plant."
+    },
+    {
+      "question": "Why do cabinet installers scribe and shim so much in older houses?",
+      "answer": "Floors and walls settle out of level and plumb. Shimming and scribing make the cabinets straight even when the room is not, which keeps counters flat and doors closed."
+    }
+  ],
+  "sources": "ACS 2020-2024 (heating fuel); MassGIS utilities"
+}

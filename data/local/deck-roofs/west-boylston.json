@@ -1,0 +1,48 @@
+{
+  "meta": "Deck roofs in West Boylston, MA: covering a deck for 35 psf flat-roof snow, posts and footings for the new load, and flashing where it meets the house.",
+  "answer": "A roof over a West Boylston deck has to hold the 35 psf flat-roof snow load the state code sets for the town, on posts and footings that were usually built for a bare deck. FBS Construction checks that structure first, then frames and flashes the roof so it reads as part of the house.",
+  "sections": [
+    {
+      "heading": "Why low roofs carry the most snow",
+      "paragraphs": [
+        "780 CMR lists West Boylston at 50 psf ground snow and 35 psf flat-roof snow. A deck roof is almost always low and fairly flat, and it often sits under the eave of the main house, so snow sliding off the upper roof lands on it and drifts against the wall. The framing has to be designed for that combined load, not just for what falls on it directly.",
+        "In practice that means rafters or trusses sized for the drift zone near the house, a beam that spans between posts without sagging, and a pitch steep enough to shed water and let snow slide. A shed roof can go as low as the roofing material allows; a gable or hip gives more height and a better match with older houses."
+      ]
+    },
+    {
+      "heading": "Posts, beams and footings underneath",
+      "paragraphs": [
+        "A roof concentrates weight on a few posts. Each post needs a footing sized for that load and set below frost depth, and the post has to be fastened to the footing and the beam with metal connectors that resist uplift, since wind under a roof pushes up as well as sideways. If the existing deck posts sit on small precast blocks or shallow piers, they get replaced.",
+        "Where the deck is in good shape, the roof posts can be independent of the deck framing, with their own footings, so the deck itself does not carry the roof. Ask which approach the estimate uses."
+      ]
+    },
+    {
+      "heading": "The joint with the house",
+      "paragraphs": [
+        "Leaks on covered decks start where the new roof meets the old wall or roof. If the new rafters bear on a ledger fastened to the house wall, the siding is removed in that area, the ledger is flashed with a membrane and metal, and the siding returns over the flashing. If the roof ties into the main roof, the shingles are opened and new valleys are lined with ice-and-water membrane before new shingles are woven in.",
+        "Underneath, a finished ceiling of vinyl or wood beadboard hides the framing and holds lights and a fan. Plan the wiring before the ceiling goes up."
+      ]
+    },
+    {
+      "heading": "An example and next steps",
+      "paragraphs": [
+        "There is no published FBS job in West Boylston yet. The closest documented project is in Groton, where a new covered deck with white railings was part of a [whole-house exterior renovation](/projects/groton-siding-windows-deck-and-front-porch). A deck roof is structural, so it is permitted with a licensed construction supervisor; FBS Construction holds CSL CS-117744. More on the service at [deck roofs](/services/deck-roofs), and on the town at the [West Boylston page](/service-areas/west-boylston)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I add a roof to my existing West Boylston deck?",
+      "answer": "Often, once the posts and footings are checked or replaced for the roof load. Some roofs are built on their own posts so the deck framing carries none of it."
+    },
+    {
+      "question": "Why does a covered deck need such large posts?",
+      "answer": "The roof's weight, the snow on it and wind uplift all travel down a handful of posts to the footings, so each one carries a lot."
+    },
+    {
+      "question": "Should the deck roof tie into my main roof?",
+      "answer": "When the pitch and height allow it, tying in looks more natural. Otherwise a shed roof on a flashed ledger below the eave works well."
+    }
+  ],
+  "sources": "780 CMR 10th ed., Table 301.2(2)"
+}
