@@ -7,13 +7,15 @@ import { PhoneIcon } from '@phosphor-icons/react';
 import { site } from '@/lib/site';
 import { hero } from '@/lib/home';
 import { LeadForm } from '@/components/LeadForm';
+import { HeroActions, accentWords } from '@/components/HeroActions';
 
 const ease = [0.16, 1, 0.3, 1] as const;
 const SLIDE_MS = 6500;
 
 /**
  * Hero over a slideshow of real FBS jobs: the words on the left and the quote
- * form on the right, both in the first screen (phones: title, form, details).
+ * form on the right, both in the first screen (phones: a centered stack, badge,
+ * title, text, two buttons, checks, then the form).
  * The form box owns id="estimate", the target of every quote button.
  *
  * Slides cross-fade while each one settles from a slow zoom (Ken Burns), so
@@ -51,6 +53,7 @@ export function HomeHero({ eyebrow, title, subtitle, ariaLabel }: HomeHeroProps 
   }, [index, slides.length]);
 
   const words = copy.title.split(' ');
+  const accent = title === undefined ? hero.accentWords : accentWords(copy.title);
   // Always the same props on server and client: a conditional on `reduce`
   // here left the server's starting style stuck on screen once hydration
   // decided not to animate. A short rise in place is fine for everyone; under
@@ -110,17 +113,21 @@ export function HomeHero({ eyebrow, title, subtitle, ariaLabel }: HomeHeroProps 
       <div aria-hidden className="absolute inset-x-0 top-0 -z-10 h-40 bg-gradient-to-b from-ink/70 to-transparent" />
 
       <div className="container-x relative grid gap-x-14 pb-16 pt-32 lg:min-h-[min(100dvh,50rem)] lg:grid-cols-[minmax(0,1fr)_26rem] lg:grid-rows-[1fr_auto_auto_1fr] lg:pb-16 lg:pt-32">
-        <div className="lg:row-start-2">
+        <div className="max-lg:text-center lg:row-start-2">
           <motion.p
             {...rise(0)}
-            className="hidden items-center rounded-full bg-white/10 px-4 py-1.5 text-sm font-medium text-gold ring-1 ring-white/15 backdrop-blur-md sm:inline-flex"
+            className="inline-flex items-center rounded-full px-4 py-1.5 text-sm font-medium max-lg:bg-gold max-lg:text-ink lg:bg-white/10 lg:text-gold lg:ring-1 lg:ring-white/15 lg:backdrop-blur-md"
           >
             {copy.eyebrow}
           </motion.p>
 
-          <h1 className="max-w-[20ch] text-balance text-[1.875rem] font-semibold leading-[1.05] tracking-[-0.035em] [text-shadow:0_2px_30px_rgba(0,0,0,0.35)] sm:mt-6 sm:text-5xl lg:text-[3.5rem]">
+          <h1
+            className={`max-w-[20ch] text-balance font-semibold leading-[1.05] tracking-[-0.035em] [text-shadow:0_2px_30px_rgba(0,0,0,0.35)] max-lg:mx-auto max-lg:mt-5 sm:text-5xl lg:mt-6 lg:text-[3.5rem] ${
+              copy.title.length > 50 ? 'text-[2.125rem]' : 'text-[2.5rem]'
+            }`}
+          >
             {words.map((w, i) => (
-              <motion.span key={`${w}-${i}`} {...rise(0.12 + i * 0.06)} className="inline-block whitespace-pre">
+              <motion.span key={`${w}-${i}`} {...rise(0.12 + i * 0.06)} className={`inline-block whitespace-pre ${i < accent ? 'max-lg:text-gold' : ''}`}>
                 {w}
                 {i < words.length - 1 ? ' ' : ''}
               </motion.span>
@@ -128,26 +135,27 @@ export function HomeHero({ eyebrow, title, subtitle, ariaLabel }: HomeHeroProps 
           </h1>
         </div>
 
-        <div
-          id="estimate"
-          className="mt-5 w-full max-w-[26rem] scroll-mt-28 justify-self-center rounded-2xl bg-white px-2 pb-2 pt-5 text-ink shadow-2xl lg:col-start-2 lg:row-span-4 lg:row-start-1 lg:mt-0 lg:self-center"
-        >
-          {/* z-10: the form's own blank top margin slides under the title */}
-          <h2 className="relative z-10 text-center text-2xl font-semibold tracking-[-0.03em]">{hero.formTitle}</h2>
-          <LeadForm instance="hero" eager className="-mt-5" />
-        </div>
-
-        <div className="mt-7 lg:row-start-3">
-          <p className="max-w-[36rem] text-lg leading-relaxed text-white/85 [text-shadow:0_1px_16px_rgba(0,0,0,0.6)] sm:text-xl">
+        <div className="mt-5 max-lg:mx-auto max-lg:max-w-[26rem] max-lg:text-center lg:mt-7 lg:row-start-3">
+          <p className="max-w-[36rem] text-lg leading-relaxed text-white/85 max-lg:text-balance [text-shadow:0_1px_16px_rgba(0,0,0,0.6)] lg:text-xl">
             {copy.subtitle}
           </p>
+          <HeroActions />
           <a
             href={`tel:${site.phoneRaw}`}
-            className="mt-7 inline-flex w-full items-center justify-center gap-3 rounded-full bg-white/10 px-8 py-4 text-lg font-semibold text-white ring-1 ring-white/30 backdrop-blur-md transition hover:bg-white/20 hover:ring-white/60 active:scale-[0.98] sm:w-auto"
+            className="mt-7 hidden items-center justify-center gap-3 rounded-full bg-white/10 px-8 py-4 text-lg font-semibold text-white ring-1 ring-white/30 backdrop-blur-md transition hover:bg-white/20 hover:ring-white/60 active:scale-[0.98] lg:inline-flex"
           >
             <PhoneIcon aria-hidden weight="fill" className="h-5 w-5 text-gold" />
             {site.phone}
           </a>
+        </div>
+
+        <div
+          id="estimate"
+          className="mt-8 w-full max-w-[26rem] scroll-mt-28 justify-self-center rounded-2xl border-gold bg-white px-2 pb-2 pt-5 text-ink shadow-2xl max-lg:scroll-mt-0 max-lg:border-t-[6px] lg:col-start-2 lg:row-span-4 lg:row-start-1 lg:mt-0 lg:self-center"
+        >
+          {/* z-10: the form's own blank top margin slides under the title */}
+          <h2 className="relative z-10 text-center text-2xl font-semibold tracking-[-0.03em]">{hero.formTitle}</h2>
+          <LeadForm instance="hero" eager className="-mt-5" />
         </div>
       </div>
 

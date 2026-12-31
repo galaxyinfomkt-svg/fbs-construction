@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { site } from '@/lib/site';
 import { PhoneIcon, ArrowRightIcon, ShieldIcon } from './icons';
 import { LeadForm } from './LeadForm';
+import { HeroActions } from './HeroActions';
+import { hero } from '@/lib/home';
 
 type Crumb = { label: string; href?: string };
 
@@ -50,8 +52,11 @@ export function PageHero({
           showForm ? 'lg:grid-cols-[1fr_27rem]' : ''
         }`}
       >
-        <div>
-          <nav aria-label="Breadcrumb" className="mb-4 animate-fadeUp">
+        <div className={showForm ? 'max-lg:text-center' : ''}>
+          {showForm && (
+            <p className="mx-auto w-fit rounded-full bg-gold px-4 py-1.5 text-sm font-medium text-ink lg:hidden">{hero.eyebrow}</p>
+          )}
+          <nav aria-label="Breadcrumb" className={`mb-4 animate-fadeUp ${showForm ? 'max-lg:hidden' : ''}`}>
             <ol className="flex flex-wrap items-center gap-1.5 text-sm font-medium text-white/60">
               {crumbs.map((c, i) => (
                 <li key={c.label} className="flex items-center gap-1.5">
@@ -68,18 +73,25 @@ export function PageHero({
             </ol>
           </nav>
           <h1
-            className="max-w-3xl text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-white animate-fadeUp sm:text-5xl lg:text-6xl"
+            className={`max-w-3xl font-semibold leading-[1.05] tracking-[-0.035em] text-white animate-fadeUp sm:text-5xl lg:text-6xl ${
+              showForm ? 'text-[2.5rem] max-lg:mx-auto max-lg:mt-5 max-lg:text-balance' : 'text-4xl'
+            }`}
             style={{ animationDelay: '80ms' }}
           >
             {title}
           </h1>
           {subtitle && (
             <p
-              className="mt-4 max-w-2xl text-lg text-white/85 animate-fadeUp"
+              className={`mt-4 max-w-2xl text-lg text-white/85 animate-fadeUp ${showForm ? 'max-lg:mx-auto max-lg:max-w-[26rem] max-lg:text-balance' : ''}`}
               style={{ animationDelay: '160ms' }}
             >
               {subtitle}
             </p>
+          )}
+          {showForm && (
+            <div className="mx-auto max-w-[27rem]">
+              <HeroActions href="#get-estimate" />
+            </div>
           )}
           {showCtas && (
             <div
@@ -117,7 +129,7 @@ export function PageHero({
         {showForm && (
           <div
             id="get-estimate"
-            className="animate-fadeUp scroll-mt-32"
+            className="mx-auto w-full max-w-[27rem] animate-fadeUp scroll-mt-32 max-lg:scroll-mt-2 lg:mx-0 lg:max-w-none"
             style={{ animationDelay: '200ms' }}
           >
             <div className="relative">
@@ -125,8 +137,8 @@ export function PageHero({
                 className="absolute -inset-1 -z-10 rounded-3xl bg-gradient-to-br from-gold/40 to-gold/0 blur-xl"
                 aria-hidden
               />
-              <div className="rounded-2xl border border-white/15 bg-white/95 p-5 shadow-2xl backdrop-blur-md sm:p-6">
-                <h2 className="relative z-10 text-xl font-semibold tracking-[-0.02em] text-charcoal">
+              <div className="rounded-2xl border border-white/15 bg-white/95 p-5 max-lg:border-t-[6px] max-lg:border-t-gold shadow-2xl backdrop-blur-md sm:p-6">
+                <h2 className="relative z-10 text-xl font-semibold tracking-[-0.02em] text-charcoal max-lg:text-center">
                   Get Your Free Estimate
                 </h2>
                 <div className="-mt-5">

@@ -30,6 +30,10 @@ export const homeSeo = {
 export const hero = {
   eyebrow: `Licensed MA builder · CSL ${site.licenses.csl}`,
   title: 'Home additions and remodeling in Whitinsville, MA',
+  // Phones: how many opening words of the title take the brand gold.
+  accentWords: 2,
+  // Phones: checks under the hero buttons.
+  checks: ['Fully insured', 'Free quotes', 'Permits handled'],
   // 19 words.
   subtitle:
     'Second-story additions, in-law suites, kitchens, baths and basements. Built by a licensed Massachusetts crew, permits handled start to finish.',
