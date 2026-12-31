@@ -40,7 +40,7 @@ export function RemodelingServicePage({
     <>
       <main id="main">
       <PageHero
-        title={service.title}
+        title={`${service.title} in Whitinsville, MA`}
         subtitle={content.heroTagline}
         crumbs={[
           { label: 'Home', href: '/' },

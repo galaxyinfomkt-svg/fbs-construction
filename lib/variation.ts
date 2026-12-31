@@ -89,23 +89,15 @@ export function sectionOrder(...keys: string[]): SectionName[] {
 
 /* ─────────── Copy pools ─────────── */
 
-/** Headline shapes for a city + service page. */
-export const HEADLINE_SHAPES = [
-  (service: string, city: string) => `${service} in ${city}, MA`,
-  (service: string, city: string) => `${city} ${service.toLowerCase()}, built by a licensed MA crew`,
-  (service: string, city: string) => `Looking for ${service.toLowerCase()} in ${city}?`,
-  (service: string, city: string) => `${service} for ${city} homeowners`,
-  (service: string, city: string) => `${city}, MA ${service.toLowerCase()} done start to finish`,
-  (service: string, city: string) => `The ${service.toLowerCase()} crew ${city} keeps calling back`,
-] as const;
+/**
+ * H1 of the city pages: always service + town, the words people search (Rhai, 31/12/2026).
+ * The rotating slogans were dropped; one of them ("the crew X keeps calling back") was a claim
+ * with nothing behind it. What makes each page different is its body copy.
+ */
+export const HEADLINE_SHAPES = [(service: string, city: string) => `${service} in ${city}, MA`] as const;
 
-/** Headline shapes for a city hub page. */
 export const CITY_HEADLINE_SHAPES = [
-  (city: string) => `Home additions and remodeling in ${city}, MA`,
-  (city: string) => `${city}'s licensed addition and remodeling contractor`,
-  (city: string) => `Building additions in ${city}, MA since 2010`,
-  (city: string) => `${city} home additions, kitchens, baths and basements`,
-  (city: string) => `Remodeling ${city} homes, permit to final inspection`,
+  (city: string) => `Home Additions & Remodeling in ${city}, MA`,
 ] as const;
 
 /**

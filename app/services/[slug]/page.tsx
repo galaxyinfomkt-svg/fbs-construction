@@ -53,6 +53,21 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   };
 }
 
+/** FAQPage node for the questions printed on the page; inline [text](/route) links become plain text. */
+function faqNode(written: ReturnType<typeof getWrittenService>) {
+  if (!written?.faqs.length) return [];
+  return [
+    {
+      '@type': 'FAQPage',
+      mainEntity: written.faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.question,
+        acceptedAnswer: { '@type': 'Answer', text: f.answer.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1') },
+      })),
+    },
+  ];
+}
+
 export default async function ServicePage({ params }: Params) {
   const { slug } = await params;
 
@@ -89,6 +104,7 @@ export default async function ServicePage({ params }: Params) {
             },
           ],
         },
+        ...faqNode(getWrittenService(remodeling.slug)),
       ],
     };
 
@@ -131,6 +147,7 @@ export default async function ServicePage({ params }: Params) {
           { '@type': 'ListItem', position: 3, name: service.title, item: `${site.url}/services/${service.slug}` },
         ],
       },
+      ...faqNode(written),
     ],
   };
 
@@ -140,7 +157,7 @@ export default async function ServicePage({ params }: Params) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <PageHero
-        title={service.title}
+        title={`${service.title} in Whitinsville, MA`}
         subtitle={service.heroTagline}
         image={service.image}
         imageAlt={service.imageAlt}
