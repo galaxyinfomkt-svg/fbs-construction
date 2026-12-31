@@ -8,7 +8,6 @@ import { TopBar } from '@/components/TopBar';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/sections/Footer';
 import { FloatingPhone } from '@/components/FloatingPhone';
-import { MobileCta } from '@/components/MobileCta';
 import { ReviewsWidget } from '@/components/ReviewsWidget';
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 
@@ -98,11 +97,10 @@ export default function RootLayout({
       <body className="font-sans antialiased">
         <TopBar />
         <Header />
-        <div className="overflow-x-clip pb-14 lg:pb-0">{children}</div>
+        <div className="overflow-x-clip">{children}</div>
         <ReviewsWidget />
         <Footer />
         <FloatingPhone />
-        <MobileCta />
         <JsonLd />
         {/* Bee Pro Hub External Tracking: page views + attribution */}
         <script

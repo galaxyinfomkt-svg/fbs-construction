@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { useEffect, useState } from 'react';
-import { PhoneIcon } from '@phosphor-icons/react';
+import { CheckIcon, PhoneIcon } from '@phosphor-icons/react';
 import { site } from '@/lib/site';
 import { hero } from '@/lib/home';
 import { LeadForm } from '@/components/LeadForm';
@@ -39,6 +39,9 @@ export function HomeHero({ eyebrow, title, subtitle, ariaLabel }: HomeHeroProps 
   const reduce = useReducedMotion();
   const [index, setIndex] = useState(0);
   const slides = hero.slides;
+  // The home page passes no words of its own. Below lg it shows a centered stack
+  // (badge, H1, text, two buttons, checks) with the form after it.
+  const home = title === undefined;
   const copy = {
     eyebrow: eyebrow ?? hero.eyebrow,
     title: title ?? hero.title,
@@ -110,34 +113,71 @@ export function HomeHero({ eyebrow, title, subtitle, ariaLabel }: HomeHeroProps 
       <div aria-hidden className="absolute inset-x-0 top-0 -z-10 h-40 bg-gradient-to-b from-ink/70 to-transparent" />
 
       <div className="container-x relative grid gap-x-14 pb-16 pt-32 lg:min-h-[min(100dvh,50rem)] lg:grid-cols-[minmax(0,1fr)_26rem] lg:grid-rows-[1fr_auto_auto_1fr] lg:pb-16 lg:pt-32">
-        <div className="lg:row-start-2">
+        <div className={`lg:row-start-2 ${home ? 'max-lg:text-center' : ''}`}>
           <motion.p
             {...rise(0)}
-            className="hidden items-center rounded-full bg-white/10 px-4 py-1.5 text-sm font-medium text-gold ring-1 ring-white/15 backdrop-blur-md sm:inline-flex"
+            className={`items-center rounded-full px-4 py-1.5 text-sm font-medium lg:bg-white/10 lg:text-gold lg:ring-1 lg:ring-white/15 lg:backdrop-blur-md ${
+              home ? 'inline-flex max-lg:bg-gold max-lg:text-ink' : 'hidden bg-white/10 text-gold ring-1 ring-white/15 backdrop-blur-md sm:inline-flex'
+            }`}
           >
             {copy.eyebrow}
           </motion.p>
 
-          <h1 className="max-w-[20ch] text-balance text-[1.875rem] font-semibold leading-[1.05] tracking-[-0.035em] [text-shadow:0_2px_30px_rgba(0,0,0,0.35)] sm:mt-6 sm:text-5xl lg:text-[3.5rem]">
+          <h1
+            className={`max-w-[20ch] text-balance font-semibold leading-[1.05] tracking-[-0.035em] [text-shadow:0_2px_30px_rgba(0,0,0,0.35)] sm:mt-6 sm:text-5xl lg:text-[3.5rem] ${
+              home ? 'text-[2.5rem] max-lg:mx-auto max-lg:mt-5' : 'text-[1.875rem]'
+            }`}
+          >
             {words.map((w, i) => (
-              <motion.span key={`${w}-${i}`} {...rise(0.12 + i * 0.06)} className="inline-block whitespace-pre">
+              <motion.span key={`${w}-${i}`} {...rise(0.12 + i * 0.06)} className={`inline-block whitespace-pre ${home && i < hero.accentWords ? 'max-lg:text-gold' : ''}`}>
                 {w}
                 {i < words.length - 1 ? ' ' : ''}
               </motion.span>
             ))}
           </h1>
+
+          {home && (
+            <div className="mx-auto mt-5 max-w-[26rem] lg:hidden">
+              <p className="text-balance text-lg leading-relaxed text-white/85 [text-shadow:0_1px_16px_rgba(0,0,0,0.6)]">
+                {copy.subtitle}
+              </p>
+              <a
+                href={`tel:${site.phoneRaw}`}
+                className="mt-7 flex min-h-14 w-full items-center justify-center gap-3 rounded-full bg-gold px-8 text-lg font-semibold text-ink transition active:scale-[0.98]"
+              >
+                <PhoneIcon aria-hidden weight="fill" className="h-5 w-5" />
+                {site.phone}
+              </a>
+              <a
+                href="#estimate"
+                className="mt-3 flex min-h-14 w-full items-center justify-center rounded-full px-8 text-lg font-semibold text-white ring-2 ring-inset ring-white transition active:scale-[0.98]"
+              >
+                {hero.cta}
+              </a>
+              <ul className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-2 text-base font-medium">
+                {hero.checks.map((c) => (
+                  <li key={c} className="inline-flex items-center gap-2">
+                    <CheckIcon aria-hidden weight="bold" className="h-4 w-4 text-gold" />
+                    {c}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
 
         <div
           id="estimate"
-          className="mt-5 w-full max-w-[26rem] scroll-mt-28 justify-self-center rounded-2xl bg-white px-2 pb-2 pt-5 text-ink shadow-2xl lg:col-start-2 lg:row-span-4 lg:row-start-1 lg:mt-0 lg:self-center"
+          className={`w-full max-w-[26rem] scroll-mt-28 justify-self-center rounded-2xl bg-white px-2 pb-2 pt-5 text-ink shadow-2xl lg:col-start-2 lg:row-span-4 lg:row-start-1 lg:mt-0 lg:self-center ${
+            home ? 'mt-8 max-lg:scroll-mt-0 max-lg:border-t-[6px] max-lg:border-gold' : 'mt-5'
+          }`}
         >
           {/* z-10: the form's own blank top margin slides under the title */}
           <h2 className="relative z-10 text-center text-2xl font-semibold tracking-[-0.03em]">{hero.formTitle}</h2>
           <LeadForm instance="hero" eager className="-mt-5" />
         </div>
 
-        <div className="mt-7 lg:row-start-3">
+        <div className={`mt-7 lg:row-start-3 ${home ? 'max-lg:hidden' : ''}`}>
           <p className="max-w-[36rem] text-lg leading-relaxed text-white/85 [text-shadow:0_1px_16px_rgba(0,0,0,0.6)] sm:text-xl">
             {copy.subtitle}
           </p>
