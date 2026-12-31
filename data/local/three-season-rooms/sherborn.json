@@ -1,0 +1,47 @@
+{
+  "meta": "Three-season rooms in Sherborn, MA: tucked in the corner of a farmhouse ell or beside a 1970s garage, with the well and the septic field kept clear.",
+  "answer": "Sherborn houses tend to have corners. A farmhouse grew an ell, a colonial grew a garage, and between the two parts there is a sheltered spot that catches the sun and never gets used. FBS Construction likes that corner for a three-season room, because two of its walls are already standing.",
+  "sections": [
+    {
+      "heading": "Why the inside corner works",
+      "paragraphs": [
+        "You build two walls where a freestanding room needs three or four. The house blocks the wind, the kitchen is often on the other side of the wall, and the roof has something solid to lean on from two directions. The price of that shelter is water. Two older roofs may already empty into the same corner, and a new one adds to it. Bigger gutters, a cricket behind any chimney and a planned path for runoff belong on the drawing."
+      ]
+    },
+    {
+      "heading": "Farmhouse framing",
+      "paragraphs": [
+        "A fifth of the town's homes were built before 1940. In an old ell the floor may be several inches off from the main house, and the studs may be anywhere. Let the new floor follow one of them and make the step obvious, because a one-inch lip is what people trip on. If the ell's own foundation is dry-laid stone, keep the new footings from undermining it."
+      ]
+    },
+    {
+      "heading": "Beside a 1960s or 1970s garage",
+      "paragraphs": [
+        "Here the walls are regular and the job is mostly about height and roofline. A garage wall also has fire separation rules when a room is attached to it, so door and wall details there are checked by the inspector."
+      ]
+    },
+    {
+      "heading": "Well, septic, wetland",
+      "paragraphs": [
+        "Many lots rely on a private well and septic system. Bring the plan. If the corner you want is over a pipe, a beam can sometimes bridge it. If it is over the leaching area, choose another corner.",
+        "Sherborn Center is a local historic district, with commission review for what faces the street. The code asks for 40 psf of ground snow and 120 mph of wind, and NOAA counts 134 nights a year at freezing or below.",
+        "Year-round space brings in the specialized energy code; the [Sherborn additions page](/service-areas/sherborn/home-additions) covers that. Floors, glass and the order of work are on [our three-season page](/services/three-season-rooms)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will a room in the corner block light to the kitchen?",
+      "answer": "Partly. Use glass on both new walls, keep the ceiling light in color, and put a skylight close to the house wall, where it reaches the kitchen window."
+    },
+    {
+      "question": "Can you attach to a barn that is joined to the house?",
+      "answer": "Only after someone checks the barn frame. Many old barns carry their own load and little else, so the new roof may need separate posts."
+    },
+    {
+      "question": "Is a stone or brick floor a good idea?",
+      "answer": "It suits these houses. Set it over a drained base or a slab with frost protection, since a thin mortar bed on moving ground cracks."
+    }
+  ],
+  "sources": "ACS 2020-2024 (Census); MHC MACRIS; 780 CMR; NOAA 1991-2020"
+}

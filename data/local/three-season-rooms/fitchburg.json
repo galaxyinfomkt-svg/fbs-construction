@@ -1,0 +1,48 @@
+{
+  "meta": "Three-season rooms in Fitchburg, MA, framed for a 60 psf snow load: roof shape, old porches with layers of siding, and what to do on steep streets.",
+  "answer": "Fitchburg carries one of the heaviest snow figures in the towns we serve: 60 psf on the ground in the state code. A glass room looks light, and in this city its roof cannot be. FBS Construction sizes the roof, the header over the windows and the posts before talking about the windows themselves.",
+  "sections": [
+    {
+      "heading": "What 60 psf changes",
+      "paragraphs": [
+        "The beam over a run of windows holds up half the roof. Make that opening wider and the beam gets deeper, which pushes the glass down or the roof up. So there is a trade. Three medium windows with posts between them may give you a taller view than one very wide unit.",
+        "Pitch is the other tool. A steeper roof sheds sooner, though it has to dump the snow somewhere other than your steps. Plan the yard door on the gable end, out of the slide path."
+      ]
+    },
+    {
+      "heading": "Removing the layers",
+      "paragraphs": [
+        "About 43% of the city's homes were built before 1940, and walls often wear several coats: clapboard, asbestos-cement shingle, aluminum, vinyl. Every layer has to come off where the new room joins the house, since flashing needs to reach the sheathing. Cement shingles should be tested first. Peeling old paint is treated as lead until a test says otherwise.",
+        "What is behind the wall sometimes changes the plan. A rotted rim under an old porch gets rebuilt before anything is hung from it."
+      ]
+    },
+    {
+      "heading": "On a triple-decker",
+      "paragraphs": [
+        "More than 3,200 homes are in three- and four-unit buildings, where the rear porch is usually an exit. Glass there is rarely a good idea. A single-family or a side porch with no stair is a better bet."
+      ]
+    },
+    {
+      "heading": "On a hill",
+      "paragraphs": [
+        "Lots that climb behind the house need the room set against the slope, with a drain and possibly a retaining wall. Lots that drop need tall braced posts. The town center averages 140 frost nights, so both kinds of footing go deep.",
+        "Monument Park is the one local historic district. Heated space must follow the stretch energy code; [Fitchburg sunrooms](/service-areas/fitchburg/sunrooms) describes it. The rest of the choices are on [the three-season rooms page](/services/three-season-rooms)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a prefabricated kit meet the snow load?",
+      "answer": "Only if its engineering sheet lists a roof rating that meets Fitchburg's figures. Ask for that page before paying a deposit on any kit."
+    },
+    {
+      "question": "Can the roof be glass or clear panels?",
+      "answer": "It is possible with a rated system, but it adds heat in July and weight in the frame. A solid roof with one or two skylights is easier to live under."
+    },
+    {
+      "question": "Who supplies power if I add circuits?",
+      "answer": "Unitil serves the city for electricity and gas. A few lights and outlets rarely involve them, and your electrician will know if the panel is short."
+    }
+  ],
+  "sources": "780 CMR; ACS 2020-2024 (Census); NOAA 1991-2020; MHC MACRIS; MassGIS (utilities)"
+}

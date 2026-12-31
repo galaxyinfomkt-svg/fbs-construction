@@ -1,0 +1,48 @@
+{
+  "meta": "Three-season rooms in Norwood, MA for 1950s capes and small colonials: lights, fan and outlets planned early, and a low roof framed for 35 psf snow.",
+  "answer": "One in five Norwood homes was built in the 1950s, and those capes and small colonials were wired for a refrigerator and a radio. A three-season room does not ask for much power, but it asks for some. FBS Construction settles the wiring, the door and the roof on paper before the first hole is dug.",
+  "sections": [
+    {
+      "heading": "Plan the wiring while the walls are open",
+      "paragraphs": [
+        "Think in evenings, since that is when you will sit there. You want a switch at the house door, light over the table, a ceiling fan on a fan-rated box, and outlets on each wall. A light outside the yard door helps too. All of it goes in before the ceiling is closed, under a separate electrical permit.",
+        "If the old panel is full, a small subpanel may solve it. When a bigger service is needed, it is arranged with the Norwood Municipal Light Department, because the town runs its own electric utility."
+      ]
+    },
+    {
+      "heading": "The low roof",
+      "paragraphs": [
+        "In a small postwar house the new roof often has to fit under second-floor windows. That makes it shallow. Norwood's code figure is 35 psf of snow on a flat roof and the wind is 121 mph, so the rafters are deeper than people picture and the ceiling loses a few inches. A membrane and proper flashing up the wall do the waterproofing.",
+        "A cape has more freedom, since its back wall is usually just one story and the roof can rise with the main slope."
+      ]
+    },
+    {
+      "heading": "Getting to the room",
+      "paragraphs": [
+        "These kitchens are compact, and a new door eats a cabinet run. Look for a window that can become a door. The header above it may already be wide enough, and the sink wall stays put. From there, one step down keeps rainwater on the right side of the threshold."
+      ]
+    },
+    {
+      "heading": "Setbacks and wetlands",
+      "paragraphs": [
+        "Town lots are tight at the rear, so a surveyed plot plan is worth finding. Yards near the Neponset may need the conservation commission. There is no local historic district in the state data.",
+        "Want it for February? Norwood uses the specialized energy code, and a [heated sunroom](/service-areas/norwood/sunrooms) is a different set of drawings. Everything common to this type of room is under [three-season rooms](/services/three-season-rooms), and other work in town is on the [Norwood page](/service-areas/norwood)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I put a TV and speakers out there?",
+      "answer": "Yes, if you treat it as a damp location. Use covered outlets, run the cable during framing, and take the screen indoors before hard freezes."
+    },
+    {
+      "question": "Is one ceiling fan enough on a hot day?",
+      "answer": "It helps you feel cooler, but it does not remove heat. Openings on opposite walls and shade on the west glass do more."
+    },
+    {
+      "question": "Do outlets out there need special protection?",
+      "answer": "An unheated room open to moisture generally calls for ground-fault protection. The electrician and the wiring inspector decide the details."
+    }
+  ],
+  "sources": "ACS 2020-2024 (Census); 780 CMR; MassGIS (utilities); MHC MACRIS"
+}

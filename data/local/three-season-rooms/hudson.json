@@ -1,0 +1,54 @@
+{
+  "meta": "Three-season rooms in Hudson, MA for split-levels and river-side homes: half-flight stairs, a floor that dries, and windows that open on two sides.",
+  "answer": "Hudson lies low, about 210 feet up, with the Assabet running through the middle of it. Damp is part of life here, and a room that is closed for months needs to dry on its own. FBS Construction plans three-season rooms in Hudson around air movement first and looks second.",
+  "sections": [
+    {
+      "heading": "Let it breathe",
+      "paragraphs": [
+        "Put windows that open on opposite walls, low on one and high on the other if you can. Cool air comes in at the bottom and warm air leaves at the top. Double-hung units do this nicely, because the upper sash drops. A ridge or soffit vent keeps the underside of the roof from sweating on cold mornings.",
+        "Below the floor, leave a crawl space you can see into and cover the dirt. Near the river, look for a water line on the foundation before picking the height of the floor."
+      ]
+    },
+    {
+      "heading": "The split-level puzzle",
+      "paragraphs": [
+        "The 1960s produced 19% of the town's homes, and many are splits. The kitchen is half a flight above the yard, too high for a patio door and too low for a room above another room. That gives you a floor three or four feet off the ground, with a short stair to the lawn.",
+        "It is a comfortable height. You see over the shrubs, the framing has air under it, and a few steps do not take much space. The roof can usually meet the taller half of the house, where there is wall to spare."
+      ]
+    },
+    {
+      "heading": "Houses near Main Street",
+      "paragraphs": [
+        "About 23% of Hudson homes predate 1940. A Queen Anne back porch with deep eaves might need nothing more than repair and a set of windows. Balloon-framed walls are common on those houses, so the attachment needs added blocking. In the Silas Felton Historic District, exterior work is reviewed before the permit."
+      ]
+    },
+    {
+      "heading": "If you want lights and a fan",
+      "paragraphs": [
+        "Service questions go to the Hudson Light and Power Department, which belongs to the town. A few circuits for a room like this are normally modest."
+      ]
+    },
+    {
+      "heading": "Numbers for the drawings",
+      "paragraphs": [
+        "Ground snow of 50 psf, flat-roof snow of 35, wind at 117 mph, and 137 frost nights in a typical year. Your permit set should show the same ones.",
+        "See the [parts of a three-season room](/services/three-season-rooms), or [window replacement in Hudson](/service-areas/hudson/window-replacement) if the ones next to it are also ready to go."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why do the windows fog on fall mornings?",
+      "answer": "Damp air meets cold glass. Opening a window at each end for half an hour usually clears it. If fog sits between the panes, the seal has failed."
+    },
+    {
+      "question": "Is a dehumidifier needed?",
+      "answer": "Not if air can move. If the room smells musty in spring, look below the floor before you buy a machine."
+    },
+    {
+      "question": "Can it be built near the Assabet?",
+      "answer": "Possibly, after checking the flood map and wetland buffers. Both can limit how low the floor sits and where footings go."
+    }
+  ],
+  "sources": "ACS 2020-2024 (Census); NOAA 1991-2020; MHC MACRIS; 780 CMR; MassGIS (utilities)"
+}

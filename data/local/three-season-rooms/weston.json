@@ -1,0 +1,53 @@
+{
+  "meta": "Three-season rooms in Weston, MA, designed to belong to the house: Colonial Revival, postwar Contemporary, or a newer home with a deck past its prime.",
+  "answer": "A three-season room in Weston has to look as if the architect of the house drew it. The state inventory records 486 Colonial Revival buildings in town and 134 Contemporary ones, and the same glass box would look wrong on both. FBS Construction sets the roof pitch, window size and trim from the house that is standing there.",
+  "sections": [
+    {
+      "heading": "Behind a Colonial Revival",
+      "paragraphs": [
+        "These houses run on order. Windows line up, the eaves are deep and the trim is heavy. A room on the back works best with a low wall, a row of evenly spaced double-hung windows and wide corner posts that repeat the casings already on the house. Keep the new ridge under the second-floor sills so no bedroom window has to shrink.",
+        "Plaster is the hidden cost. Cutting a wider opening through an old wall shakes plaster on wood lath, so the estimate should say who protects it and who repairs it."
+      ]
+    },
+    {
+      "heading": "Beside a Contemporary",
+      "paragraphs": [
+        "Low roofs and tall glass were the point of these houses. Here the walls want slim posts, large sliding panels and siding boards that run the same direction as the originals. The roof may be too flat for shingles and need a membrane, with its drainage planned so meltwater does not end up against the old wall."
+      ]
+    },
+    {
+      "heading": "On a 1990s or 2000s house",
+      "paragraphs": [
+        "About a fifth of Weston homes come from those two decades, and many still have the builder's deck. That deck is usually the site of the new room. Treat it as a place to build on fresh footings, and assume nothing about the frame until it is measured."
+      ]
+    },
+    {
+      "heading": "Loads and winter",
+      "paragraphs": [
+        "The code gives the town a 40 psf ground snow load and a 119 mph wind. A wall that is mostly window has little solid area to resist wind, so the corners carry the work. Between 107 and 152 nights a year reach freezing, depending on the winter. The floor, the finish and any plumbing nearby have to accept that."
+      ]
+    },
+    {
+      "heading": "Approvals to look up",
+      "paragraphs": [
+        "Crescent Street is the one local historic district, with commission review of what can be seen from a public way. Weston's many National Register areas generally put no such limit on a privately paid project. Large lots do help with setbacks, but a septic field or a wetland can still rule out the obvious corner.",
+        "Read the [general guide to three-season rooms](/services/three-season-rooms) for flooring and window types, or see [additions in Weston](/service-areas/weston/home-additions) if you need heated space."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should the new room match the old siding exactly?",
+      "answer": "Match the exposure and the trim widths. A small difference in shade fades, but clapboards that do not line up at the corner will always show."
+    },
+    {
+      "question": "Can a three-season room have a fireplace?",
+      "answer": "It can be designed for one, with its own footing, chimney clearances and permit. Decide at the start, since a masonry fireplace cannot be added to a light floor later."
+    },
+    {
+      "question": "Will it change my heating bill?",
+      "answer": "Hardly, if the exterior door between the room and the house stays in place and gets closed when it is cold."
+    }
+  ],
+  "sources": "MHC MACRIS; ACS 2020-2024 (Census); 780 CMR; NOAA 1991-2020"
+}

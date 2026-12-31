@@ -1,0 +1,48 @@
+{
+  "meta": "Three-season rooms in Worcester, MA: when a triple-decker porch can be glazed, when it should stay open, and how to build on a sloping lot with ledge.",
+  "answer": "Worcester has two very different versions of this job. One is a new room behind a single-family house on a hill. The other is a request to close in the porch of a triple-decker, and there the right answer is often \"not that way\". FBS Construction explains why before anyone pays for windows.",
+  "sections": [
+    {
+      "heading": "Triple-decker porches: read this first",
+      "paragraphs": [
+        "The city has 21,346 homes in three- and four-unit buildings. On many of them the rear porches carry the stairs that serve as a second exit. Put walls and windows around that stair and you may change how people get out in a fire, along with the light and air that bedrooms behind it depend on. Expect the city to look hard at it.",
+        "A front porch with no exit stair is a better candidate. Even then, the third-floor porch, the roof above it and every post below act as one frame. Glazing one level adds weight and catches wind for the whole stack. An engineer should look at all three levels, even if only one gets windows."
+      ]
+    },
+    {
+      "heading": "One-family houses on the hills",
+      "paragraphs": [
+        "Around 27,000 detached houses are the simpler case. Many yards fall away from the back door, so the room ends up a story above the grass. That height gives light and privacy. It also means taller posts, more bracing, and a stair with a landing.",
+        "Ledge is the wild card. In parts of Worcester rock sits just under the topsoil, and a footing may be pinned to it instead of dug to frost depth. A test hole before the price is final turns an unknown into a number."
+      ]
+    },
+    {
+      "heading": "Older frames",
+      "paragraphs": [
+        "Balloon-framed walls have no solid rim for a ledger to bolt into. The crew can add blocking from inside, or the room can stand on its own row of posts next to the house. Ask which method is in your price."
+      ]
+    },
+    {
+      "heading": "Rules in the city",
+      "paragraphs": [
+        "Six local historic districts, including Crown Hill, Montvale and Elm Street, send visible exterior changes to the historical commission. On any house built before 1978, paint disturbed by the work is handled with lead-safe methods. On a narrow street, plan where the dumpster and lumber will sit.",
+        "The [three-season rooms page](/services/three-season-rooms) covers windows and floors. Owners who want bugs out and nothing more should read [screen porches in Worcester](/service-areas/worcester/screen-porches)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a tenant's porch be enclosed while they live there?",
+      "answer": "Only with a plan for the exit. If the stair is their second way out, it has to stay usable during the job or be replaced in an agreed order."
+    },
+    {
+      "question": "Do I need an engineer for a tall room on a slope?",
+      "answer": "Often, yes. Tall posts, ledge anchors and a 50 psf ground snow load go beyond the simple tables, and the city may ask for stamped drawings."
+    },
+    {
+      "question": "Is a room under an existing second-floor porch possible?",
+      "answer": "It can be, if that porch is sound and drains. The deck above becomes your ceiling, so it needs a real waterproof layer."
+    }
+  ],
+  "sources": "ACS 2020-2024 (Census); MHC MACRIS; 780 CMR; EPA RRP rule"
+}
