@@ -26,7 +26,7 @@ export function PageHero({
   showForm?: boolean;
 }) {
   return (
-    <section className="relative overflow-hidden bg-charcoal pt-32 pb-16 md:pt-40 md:pb-20">
+    <section className="relative overflow-hidden bg-charcoal pt-32 pb-16 lg:pt-40 md:pb-20">
       {image ? (
         <Image
           src={image}
@@ -46,7 +46,7 @@ export function PageHero({
       <div className="absolute inset-0 bg-gradient-to-t from-charcoal to-transparent" />
 
       <div
-        className={`container-x relative z-10 grid items-center gap-10 ${
+        className={`container-x relative z-10 grid items-center gap-6 lg:gap-10 ${
           showForm ? 'lg:grid-cols-[1fr_27rem]' : ''
         }`}
       >
@@ -83,7 +83,7 @@ export function PageHero({
           )}
           {showCtas && (
             <div
-              className="mt-7 flex flex-col gap-3 sm:flex-row animate-fadeUp"
+              className={`mt-7 flex-col gap-3 sm:flex-row animate-fadeUp ${showForm ? 'hidden lg:flex' : 'flex'}`}
               style={{ animationDelay: '240ms' }}
             >
               {showForm ? (
@@ -105,7 +105,7 @@ export function PageHero({
           )}
           {!image && (
             <p
-              className="mt-6 flex items-center gap-2 text-sm text-white/70 animate-fadeUp"
+              className={`mt-6 items-center gap-2 text-sm text-white/70 animate-fadeUp ${showForm ? 'hidden lg:flex' : 'flex'}`}
               style={{ animationDelay: '320ms' }}
             >
               <ShieldIcon className="h-4 w-4 text-gold" />
@@ -126,11 +126,11 @@ export function PageHero({
                 aria-hidden
               />
               <div className="rounded-2xl border border-white/15 bg-white/95 p-5 shadow-2xl backdrop-blur-md sm:p-6">
-                <h2 className="text-xl font-semibold tracking-[-0.02em] text-charcoal">
+                <h2 className="relative z-10 text-xl font-semibold tracking-[-0.02em] text-charcoal">
                   Get Your Free Estimate
                 </h2>
-                <div className="mt-3">
-                  <LeadForm />
+                <div className="-mt-5">
+                  <LeadForm eager />
                 </div>
                 <p className="mt-2 flex items-center justify-center gap-1.5 text-center text-[11px] text-gray-400">
                   <ShieldIcon className="h-3.5 w-3.5" />

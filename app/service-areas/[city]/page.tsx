@@ -129,7 +129,6 @@ export default async function CityPage({ params }: Params) {
       <QuoteSection
         title={`Free quote in ${found.name}`}
         text={page.cta}
-        instance={`city-${found.slug}`}
       />
       <main id="main">
         {written ? (

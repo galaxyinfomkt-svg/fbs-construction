@@ -1,25 +1,24 @@
 import { PhoneIcon, CheckCircleIcon } from '@phosphor-icons/react/ssr';
 import { site } from '@/lib/site';
 import { quote } from '@/lib/home';
-import { LeadForm } from '@/components/LeadForm';
 
 type QuoteSectionProps = {
   /** City and service pages pass their own heading and lead-in. */
   title?: string;
   text?: string;
-  /** Each page needs its own iframe id when the form appears more than once. */
-  instance?: string;
 };
 
-// The form, directly under the hero. The hero's main button scrolls here.
-export function QuoteSection({ title, text, instance = 'top' }: QuoteSectionProps = {}) {
+// What happens after the form, directly under the hero (the form itself is in the hero).
+export function QuoteSection({ title, text }: QuoteSectionProps = {}) {
   return (
-    <section id="estimate" className="scroll-mt-28 bg-ink pb-20 font-geist text-white sm:pb-28">
-      <div className="container-x grid gap-10 lg:grid-cols-12 lg:gap-14">
-        <div className="lg:col-span-5 lg:pt-6">
+    <section className="bg-ink py-14 font-geist text-white sm:py-20">
+      <div className="container-x grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+        <div className="lg:col-span-7">
           <h2 className="text-4xl font-semibold leading-[1.06] tracking-[-0.035em] sm:text-5xl">{title ?? quote.title}</h2>
           <p className="mt-5 max-w-[46ch] text-lg leading-relaxed text-white/70">{text ?? quote.text}</p>
-          <ol className="mt-9 space-y-4">
+        </div>
+        <div className="lg:col-span-5">
+          <ol className=" space-y-4">
             {quote.steps.map((s) => (
               <li key={s} className="flex items-center gap-3 text-[1.05rem] text-white/90">
                 <CheckCircleIcon aria-hidden weight="fill" className="h-6 w-6 shrink-0 text-gold" />
@@ -36,11 +35,6 @@ export function QuoteSection({ title, text, instance = 'top' }: QuoteSectionProp
             </span>
             {site.phone}
           </a>
-        </div>
-        <div className="lg:col-span-7">
-          <div className="mx-auto max-w-[36rem]">
-            <LeadForm instance={instance} />
-          </div>
         </div>
       </div>
     </section>
