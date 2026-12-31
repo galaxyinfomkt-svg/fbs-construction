@@ -89,6 +89,8 @@ export type RemodelingService = {
   short: string;
   bullets: string[];
   icon: 'addition' | 'interior' | 'kitchen' | 'bath' | 'basement' | 'sunroom' | 'porch' | 'deckRoof';
+  /** Town pages exist only where data/local/<slug>/<city>.json was written; elsewhere link to /services/<slug>. */
+  mainPageOnly?: boolean;
 };
 
 export const remodelingServices: RemodelingService[] = [
@@ -166,6 +168,19 @@ export const remodelingServices: RemodelingService[] = [
       'Glass, screen and hybrid walls',
     ],
     icon: 'sunroom',
+  },
+  {
+    slug: 'three-season-rooms',
+    title: 'Three-Season Rooms',
+    short: 'A windowed, unheated room for spring through fall: drier than a porch, simpler than a year-round sunroom.',
+    bullets: [
+      'Real windows with screens',
+      'New builds and porch conversions',
+      'Floors that can take a freeze',
+      'Permit and inspections handled',
+    ],
+    icon: 'sunroom',
+    mainPageOnly: true,
   },
   {
     slug: 'screen-porches',

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { Geist } from 'next/font/google';
 import { site } from '@/lib/site';
 import { citiesByRegion, cities } from '@/lib/cities';
-import { allServices } from '@/lib/all-services';
+import { allServices, writtenOnlyServices } from '@/lib/all-services';
 import { HomeHero } from '@/components/home/HomeHero';
 import { QuoteSection } from '@/components/home/QuoteSection';
 import { Credentials } from '@/components/home/Credentials';
@@ -82,6 +82,17 @@ export default function ServiceAreasPage() {
               </Link>
             ))}
           </div>
+          <p className="mt-6 text-lg text-white/70">
+            Also available:{' '}
+            {writtenOnlyServices.map((s, i) => (
+              <span key={s.slug}>
+                {i > 0 && ', '}
+                <Link href={`/services/${s.slug}`} className="font-semibold text-white underline decoration-gold underline-offset-4">
+                  {s.title}
+                </Link>
+              </span>
+            ))}
+          </p>
         </div>
       </section>
 

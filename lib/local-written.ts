@@ -12,6 +12,8 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { allServices, writtenOnlyServices } from './all-services';
+import { cities } from './cities';
 
 export type WrittenSection = { heading: string; paragraphs: string[] };
 export type WrittenFaq = { question: string; answer: string };
@@ -59,4 +61,27 @@ export function getWrittenProject(slug: string): WrittenPage | null {
 export function getWrittenService(slug: string): WrittenPage | null {
   if (!/^[a-z0-9-]+$/.test(slug)) return null;
   return read(path.join('_services', `${slug}.json`));
+}
+
+/** Is there a page at /service-areas/<city>/<service>? Written-only services need their own text file. */
+export function hasCityServicePage(citySlug: string, serviceSlug: string): boolean {
+  return (
+    !writtenOnlyServices.some((s) => s.slug === serviceSlug) || getWrittenCityService(citySlug, serviceSlug) !== null
+  );
+}
+
+/** The town page when it exists, otherwise the main service page. */
+export function cityServiceHref(citySlug: string, serviceSlug: string): string {
+  return hasCityServicePage(citySlug, serviceSlug)
+    ? `/service-areas/${citySlug}/${serviceSlug}`
+    : `/services/${serviceSlug}`;
+}
+
+/** Every city + service page of the site: used by the route and by the sitemap. */
+export function cityServicePairs(): { city: string; slug: string }[] {
+  return cities.flatMap((c) =>
+    [...allServices, ...writtenOnlyServices]
+      .filter((s) => hasCityServicePage(c.slug, s.slug))
+      .map((s) => ({ city: c.slug, slug: s.slug })),
+  );
 }

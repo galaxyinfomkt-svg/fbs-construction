@@ -132,6 +132,12 @@ export const homeServices = [
     text: 'Covered decks for shade, rain and a dry grill.',
     icon: 'deckRoof',
   },
+  {
+    slug: 'three-season-rooms',
+    title: 'Three-Season Rooms',
+    text: 'Windows instead of screens and no heating bill: a dry, bright room from spring to late fall.',
+    icon: 'sunroom',
+  },
 ] as const;
 
 export const whyAdd = {

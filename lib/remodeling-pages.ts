@@ -323,6 +323,44 @@ export const remodelingPages: Record<string, RemodelingPage> = {
     ],
   },
 
+  'three-season-rooms': {
+    metaTitle: 'Three-Season Rooms in Whitinsville, MA',
+    metaDescription:
+      'Three-season rooms in Whitinsville, MA: windows instead of screens, a floor that can freeze, and a roof tied into your house. Free written estimate.',
+    heroTagline: 'Close the windows on a wet April day, open them in July. A bright room for spring through fall, without the cost of heating it.',
+    overview: [
+      'We build three-season rooms as new additions and as conversions of an existing porch or deck. Either way it starts with the footings and the frame, then a roof tied into the house, then the windows.',
+    ],
+    features: [
+      'New rooms built from the footings up',
+      'Porch and deck conversions, after a frame check',
+      'Roof flashed into the house wall',
+      'Windows, screens and exterior doors',
+      'Lighting, outlets and ceiling fan',
+      'Drawings, permit and inspections',
+    ],
+    benefits: [
+      {
+        title: 'Rain Stays Out',
+        text: 'Screens stop insects. Windows also stop the rain, the wind and most of the pollen.',
+      },
+      {
+        title: 'Spring and Fall Back',
+        text: 'With the windows shut, a sunny room is comfortable on days when an open porch is too cold.',
+      },
+      {
+        title: 'A Straight Answer First',
+        text: 'If you plan to use the room in February, we will tell you to look at a four-season room instead.',
+      },
+    ],
+    options: [
+      { name: 'New Room on Footings', text: 'Floor, walls and roof framed as an addition, on footings below the frost line.' },
+      { name: 'Covered Porch Enclosed', text: 'Windows and short walls set into a porch whose roof and posts are sound.' },
+      { name: 'Built Over a Deck', text: 'Possible once the deck frame and footings are proven or rebuilt to carry a room.' },
+      { name: 'Ready for Later', text: 'Deeper framing and the right footings now, if you may insulate and heat the room one day.' },
+    ],
+  },
+
   'screen-porches': {
     metaTitle: 'Screen Porches in Whitinsville, MA | Screened-In Porch Builder',
     metaDescription:

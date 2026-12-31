@@ -26,7 +26,7 @@ export type LocalService = {
   group: 'additions-remodeling' | 'exterior';
 };
 
-const remodeling: LocalService[] = remodelingServices.map((s) => {
+function toLocal(s: (typeof remodelingServices)[number]): LocalService {
   const content = remodelingPages[s.slug];
   return {
     slug: s.slug,
@@ -40,7 +40,9 @@ const remodeling: LocalService[] = remodelingServices.map((s) => {
     options: content?.options ?? [],
     group: 'additions-remodeling',
   };
-});
+}
+
+const remodeling: LocalService[] = remodelingServices.filter((s) => !s.mainPageOnly).map(toLocal);
 
 const exterior: LocalService[] = services.map((s) => ({
   slug: s.slug,
@@ -60,7 +62,14 @@ const exterior: LocalService[] = services.map((s) => ({
 /** Additions and remodeling first — that is the work the site is built to sell. */
 export const allServices: LocalService[] = [...remodeling, ...exterior];
 
-const bySlug = new Map(allServices.map((s) => [s.slug, s]));
+/**
+ * Services whose town pages exist only where data/local/<service>/<city>.json
+ * was written (see cityServicePairs in lib/local-written.ts). They stay out of
+ * allServices so no template copy with the town name swapped is generated.
+ */
+export const writtenOnlyServices: LocalService[] = remodelingServices.filter((s) => s.mainPageOnly).map(toLocal);
+
+const bySlug = new Map([...allServices, ...writtenOnlyServices].map((s) => [s.slug, s]));
 
 export function getService(slug: string): LocalService | undefined {
   return bySlug.get(slug);

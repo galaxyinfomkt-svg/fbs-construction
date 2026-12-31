@@ -13,6 +13,7 @@ import { Rise } from './Rise';
  * Desktop grid (4 cols):  [ Additions 2x2 ][ Interior 2x1 ]
  *                         [               ][ Kitchen ][ Bath ]
  *                         [ Basement ][ Sunroom ][ Porch ][ Deck roof ]
+ *                         [ Three-season rooms, full width ]
  * Mobile: single column, Additions first.
  * Service pages are scheduled (24/11 to 08/12); until then every tile opens
  * the estimate form instead of a 404.
@@ -26,6 +27,7 @@ const cellClass: Record<string, string> = {
   sunrooms: 'bg-white text-ink ring-1 ring-line',
   'screen-porches': 'bg-white text-ink ring-1 ring-line',
   'deck-roofs': 'bg-ink-soft text-white',
+  'three-season-rooms': 'sm:col-span-2 lg:col-span-4 bg-white text-ink ring-1 ring-line',
 };
 
 export function ServicesBento() {

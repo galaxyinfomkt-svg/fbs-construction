@@ -44,7 +44,12 @@ export default function ServicesPage() {
             {remodelingServices.map((s, i) => {
               const Icon = remodelingIconMap[s.icon];
               return (
-                <Reveal key={s.slug} delay={(i % 4) * 80} variant="scale">
+                <Reveal
+                  key={s.slug}
+                  delay={(i % 4) * 80}
+                  variant="scale"
+                  className={i === remodelingServices.length - 1 && i % 4 === 0 ? 'sm:col-span-2 lg:col-span-4' : ''}
+                >
                   <Link
                     href={`/services/${s.slug}`}
                     className="group flex h-full flex-col rounded-2xl bg-white p-6 shadow-card ring-1 ring-gray-100 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:ring-gold/40"

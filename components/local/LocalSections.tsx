@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import { ArrowRightIcon, CheckCircleIcon, MapPinIcon } from '@phosphor-icons/react/ssr';
 import type { City } from '@/lib/cities';
-import type { LocalService } from '@/lib/all-services';
+import { writtenOnlyServices, type LocalService } from '@/lib/all-services';
+import { hasCityServicePage } from '@/lib/local-written';
 import type { LocalPage } from '@/lib/local-copy';
 
 /**
@@ -63,7 +64,13 @@ export function LocalServices({
   title: string;
   currentSlug?: string;
 }) {
-  const list = services.filter((s) => s.slug !== currentSlug);
+  const extra = writtenOnlyServices.filter((s) => s.slug !== currentSlug);
+  const list = [
+    ...services.filter((s) => s.slug !== currentSlug),
+    ...extra.filter((s) => hasCityServicePage(city.slug, s.slug)),
+  ];
+  // No page of their own in this town yet: point to the main service page.
+  const elsewhere = extra.filter((s) => !hasCityServicePage(city.slug, s.slug));
   return (
     <section className="bg-white py-20 font-geist sm:py-24">
       <div className="container-x">
@@ -89,6 +96,23 @@ export function LocalServices({
             </Link>
           ))}
         </div>
+        {elsewhere.length > 0 && (
+          <p className="mt-6 text-lg text-gray-600">
+            We also build{' '}
+            {elsewhere.map((s, i) => (
+              <span key={s.slug}>
+                {i > 0 && ', '}
+                <Link
+                  href={`/services/${s.slug}`}
+                  className="font-semibold text-ink underline decoration-gold decoration-2 underline-offset-4 hover:decoration-ink"
+                >
+                  {s.title.toLowerCase()}
+                </Link>
+              </span>
+            ))}
+            .
+          </p>
+        )}
       </div>
     </section>
   );
@@ -140,7 +164,7 @@ export function NearbyTowns({
           {page.nearby.map((c) => (
             <Link
               key={c.slug}
-              href={serviceSlug ? `/service-areas/${c.slug}/${serviceSlug}` : `/service-areas/${c.slug}`}
+              href={serviceSlug && hasCityServicePage(c.slug, serviceSlug) ? `/service-areas/${c.slug}/${serviceSlug}` : `/service-areas/${c.slug}`}
               className="inline-flex items-center gap-2 rounded-full border border-gray-200 px-5 py-2.5 text-sm font-semibold text-ink transition hover:border-gold hover:bg-paper"
             >
               <MapPinIcon aria-hidden weight="fill" className="h-4 w-4 text-gold" />

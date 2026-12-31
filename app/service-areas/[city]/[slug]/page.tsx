@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Geist } from 'next/font/google';
-import { cities, getCity } from '@/lib/cities';
+import { getCity } from '@/lib/cities';
 import { site } from '@/lib/site';
-import { allServices, getService } from '@/lib/all-services';
+import { allServices, writtenOnlyServices, getService } from '@/lib/all-services';
 import { buildCityServicePage } from '@/lib/local-copy';
 import { HomeHero } from '@/components/home/HomeHero';
 import { QuoteSection } from '@/components/home/QuoteSection';
@@ -14,21 +14,21 @@ import { WinterBand } from '@/components/home/WinterBand';
 import { FinalCta } from '@/components/home/FinalCta';
 import { LocalIntro, LocalWhy, LocalServices, LocalFaq, NearbyTowns } from '@/components/local/LocalSections';
 import { LocalBody } from '@/components/local/LocalBody';
-import { getWrittenCityService } from '@/lib/local-written';
+import { cityServicePairs, getWrittenCityService, hasCityServicePage } from '@/lib/local-written';
 
 const geist = Geist({ subsets: ['latin'], display: 'swap', variable: '--font-geist' });
 
 type Params = { params: Promise<{ city: string; slug: string }> };
 
 export function generateStaticParams() {
-  return cities.flatMap((c) => allServices.map((s) => ({ city: c.slug, slug: s.slug })));
+  return cityServicePairs();
 }
 
 function build(citySlug: string, serviceSlug: string) {
   const city = getCity(citySlug);
   const service = getService(serviceSlug);
-  if (!city || !service) return null;
-  const index = allServices.findIndex((s) => s.slug === service.slug);
+  if (!city || !service || !hasCityServicePage(city.slug, service.slug)) return null;
+  const index = [...allServices, ...writtenOnlyServices].findIndex((s) => s.slug === service.slug);
   return { city, service, page: buildCityServicePage(city, service, index) };
 }
 

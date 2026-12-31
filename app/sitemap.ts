@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { site, services, remodelingServices, cities } from '@/lib/site';
-import { allServices } from '@/lib/all-services';
+import { writtenOnlyServices } from '@/lib/all-services';
+import { cityServicePairs } from '@/lib/local-written';
 import { jobs } from '@/lib/jobs';
 import { blogPosts } from '@/lib/blog';
 
@@ -49,7 +50,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // is built around, so they carry the higher priority.
   const remodelingRoutes: MetadataRoute.Sitemap = remodelingServices.map((s) => ({
     url: `${site.url}/services/${s.slug}`,
-    lastModified: homeModified,
+    lastModified: s.mainPageOnly ? new Date('2026-12-31') : homeModified,
     changeFrequency: 'monthly',
     priority: 0.9,
   }));
@@ -63,14 +64,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const cityServiceRoutes: MetadataRoute.Sitemap = cities.flatMap((c) =>
-    allServices.map((s) => ({
-      url: `${site.url}/service-areas/${c.slug}/${s.slug}`,
-      lastModified: homeModified,
-      changeFrequency: 'monthly' as const,
-      priority: 0.6,
-    })),
-  );
+  const writtenOnly = new Set(writtenOnlyServices.map((s) => s.slug));
+  const cityServiceRoutes: MetadataRoute.Sitemap = cityServicePairs().map(({ city, slug }) => ({
+    url: `${site.url}/service-areas/${city}/${slug}`,
+    lastModified: writtenOnly.has(slug) ? new Date('2026-12-31') : homeModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }));
 
   return [
     ...staticRoutes,

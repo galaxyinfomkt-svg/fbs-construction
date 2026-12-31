@@ -81,6 +81,7 @@ export function JsonLd() {
       'Bathroom remodeling',
       'Basement finishing',
       'Sunrooms',
+      'Three-season rooms',
       'Screen porches',
       'Deck roofs',
     ],
